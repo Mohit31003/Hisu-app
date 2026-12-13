@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HISU — Article Editor</title>
+<style>
+  :root { --bg:#f4f7f6; --surface:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --accent:#10b981; --accent-strong:#0f766e; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--text); }
+  header { position:sticky; top:0; z-index:5; background:var(--surface); border-bottom:1px solid var(--border); padding:12px 16px; display:flex; align-items:center; gap:10px; }
+  .logo { width:34px; height:34px; border-radius:10px; background:var(--accent); color:#fff; display:grid; place-items:center; font-weight:800; }
+  header h1 { font-size:1rem; margin:0; }
+  header p { margin:0; font-size:.72rem; color:var(--muted); }
+  main { max-width:1180px; margin:0 auto; padding:16px; display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:16px; }
+  h2 { font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 12px; }
+  label { display:block; margin-bottom:10px; }
+  label span { display:block; font-size:.72rem; font-weight:700; color:var(--muted); margin-bottom:4px; }
+  input, select, textarea { width:100%; padding:9px 11px; border:1px solid var(--border); border-radius:10px; font-family:inherit; font-size:.86rem; background:#fff; color:var(--text); }
+  textarea { min-height:58px; resize:vertical; }
+  input:focus, textarea:focus, select:focus { outline:2px solid var(--accent); outline-offset:1px; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .btns { display:flex; gap:8px; flex-wrap:wrap; margin-top:6px; }
+  button { padding:11px 14px; border-radius:10px; border:1px solid var(--border); background:#fff; font-family:inherit; font-size:.82rem; font-weight:750; cursor:pointer; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button.ghost { background:transparent; }
+  pre { background:#0f172a; color:#e2e8f0; padding:12px; border-radius:12px; font-size:.72rem; overflow:auto; max-height:340px; margin:0 0 10px; }
+  .hint { font-size:.72rem; color:var(--muted); margin:6px 0 12px; line-height:1.5; }
+  .quiz-q { border:1px solid var(--border); border-radius:12px; padding:10px; margin-bottom:10px; }
+  .quiz-q h3 { font-size:.72rem; margin:0 0 8px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+  .ok { color:#059669; font-weight:700; font-size:.76rem; }
+  .err { color:#be123c; font-weight:700; font-size:.76rem; }
+  .tabs { display:flex; gap:6px; margin-bottom:10px; }
+  .tabs button { padding:7px 10px; font-size:.74rem; }
+  .tabs button.on { background:var(--accent-strong); border-color:var(--accent-strong); color:#fff; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">₹</div>
+  <div>
+    <h1>HISU Article Editor</h1>
+    <p>Form bharo → files download karo → content/articles/ me daalo → push</p>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>Article</h2>
+
+    <label><span>Title</span><input id="fTitle" placeholder="PPF: the 15-year tax-free account" /></label>
+    <div class="row">
+      <label><span>ID (auto from title)</span><input id="fId" placeholder="ppf" /></label>
+      <label><span>Category</span>
+        <select id="fCat">
+          <option value="savings">Savings</option>
+          <option value="invest">Invest</option>
+          <option value="tax">Tax</option>
+          <option value="loans">Loans</option>
+          <option value="salary">Salary</option>
+          <option value="retirement">Retirement</option>
+          <option value="basics">Basics</option>
+        </select>
+      </label>
+    </div>
+    <label><span>Instrument</span><input id="fInst" placeholder="Public Provident Fund" /></label>
+    <label><span>One line summary</span><textarea id="fOne" placeholder="A government savings account where deposit, interest and maturity are all tax-free."></textarea></label>
+
+    <h2 style="margin-top:16px;">How it works (3 lines)</h2>
+    <textarea id="fHow1" placeholder="Line 1"></textarea>
+    <div style="height:6px"></div>
+    <textarea id="fHow2" placeholder="Line 2"></textarea>
+    <div style="height:6px"></div>
+    <textarea id="fHow3" placeholder="Line 3"></textarea>
+
+    <h2 style="margin-top:16px;">With numbers</h2>
+    <label><span>Numbers line</span><textarea id="fNumText" placeholder="₹1.5 lakh a year for 15 years at 7.1% ≈ ₹40 lakh, fully tax-free."></textarea></label>
+    <label><span>Linked tool id (optional)</span><input id="fToolId" placeholder="ppf" /></label>
+
+    <h2 style="margin-top:16px;">Good for / Not for / Watch out</h2>
+    <label><span>Good for (comma separated)</span><input id="fSuits" placeholder="Long-term savings, Tax-free returns" /></label>
+    <label><span>Not for (comma separated)</span><input id="fNot" placeholder="Money needed within 5 years" /></label>
+    <label><span>Watch out (comma separated)</span><input id="fWatch" placeholder="₹1.5 lakh limit, 15-year lock-in" /></label>
+    <label><span>Read next (article ids, comma separated)</span><input id="fRelated" placeholder="fd, ppf-vs-fd" /></label>
+
+    <h2 style="margin-top:16px;">Quiz (3 questions)</h2>
+    <div id="quizWrap"></div>
+
+    <label style="margin-top:10px;"><span>Also add to learning path (optional)</span>
+      <select id="fPath">
+        <option value="">— none —</option>
+        <option value="first-salary">Your first salary</option>
+        <option value="tax-basics">Understanding tax</option>
+        <option value="before-loan">Before you take a loan</option>
+        <option value="retirement">Retirement planning</option>
+        <option value="safe-saving">Start with safe savings</option>
+        <option value="safety-net">Build your safety net</option>
+        <option value="investing-basics">Investing basics</option>
+        <option value="get-out-of-debt">Get out of debt</option>
+      </select>
+    </label>
+
+    <div class="btns">
+      <button class="primary" id="btnGen">Generate</button>
+      <button id="btnCopyArticle">Copy article.json</button>
+      <button id="btnCopyQuiz">Copy quiz.json</button>
+      <button id="btnDownload">Download files</button>
+      <button class="ghost" id="btnCopyPath">Copy path update</button>
+    </div>
+    <div id="msg" class="hint"></div>
+  </section>
+
+  <section class="card">
+    <h2>Output</h2>
+    <div class="tabs">
+      <button data-tab="article" class="on">article.json</button>
+      <button data-tab="quiz">quiz.json</button>
+      <button data-tab="path">paths.json line</button>
+    </div>
+    <pre id="out">Fill the form and press Generate.</pre>
+    <div class="hint">
+      1. Download dono files<br />
+      2. <code>content/articles/&lt;id&gt;/</code> folder banao aur dono files wahan rakho<br />
+      3. Path me jodna hai to <code>content/paths.json</code> me line paste karo<br />
+      4. <code>node scripts/build-content.mjs</code> → <code>node scripts/verify.mjs</code> → push
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
+const list = (s) => (s || '').split(',').map((x) => x.trim()).filter(Boolean);
+
+// quiz builder
+const quizWrap = $('quizWrap');
+for (let i = 0; i < 3; i += 1) {
+  const d = document.createElement('div');
+  d.className = 'quiz-q';
+  d.innerHTML = `
+    <h3>Question ${i + 1}</h3>
+    <label><span>Question</span><input data-q="${i}" data-k="q" /></label>
+    <label><span>Options (comma separated)</span><input data-q="${i}" data-k="opts" placeholder="Option A, Option B, Option C" /></label>
+    <div class="row">
+      <label><span>Correct option number (1-3)</span><input data-q="${i}" data-k="a" type="number" min="1" max="3" value="1" /></label>
+      <label><span>Why</span><input data-q="${i}" data-k="why" /></label>
+    </div>`;
+  quizWrap.appendChild(d);
+}
+
+let tab = 'article';
+let generated = { article: null, quiz: null, path: null };
+
+$('fTitle').addEventListener('input', () => {
+  if (!$('fId').dataset.touched) $('fId').value = slug($('fTitle').value);
+});
+$('fId').addEventListener('input', (e) => { e.target.dataset.touched = '1'; });
+
+document.querySelectorAll('.tabs button').forEach((b) => {
+  b.addEventListener('click', () => {
+    tab = b.dataset.tab;
+    document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
+    paint();
+  });
+});
+
+function readQuiz() {
+  const out = [];
+  for (let i = 0; i < 3; i += 1) {
+    const q = document.querySelector(`[data-q="${i}"][data-k="q"]`).value.trim();
+    if (!q) continue;
+    const opts = list(document.querySelector(`[data-q="${i}"][data-k="opts"]`).value);
+    const a = Number(document.querySelector(`[data-q="${i}"][data-k="a"]`).value) - 1;
+    const why = document.querySelector(`[data-q="${i}"][data-k="why"]`).value.trim();
+    out.push({ q, options: opts, a: Math.max(0, Math.min(opts.length - 1, a)), why });
+  }
+  return out;
+}
+
+function build() {
+  const id = ($('fId').value || slug($('fTitle').value)).trim();
+  const article = {
+    id,
+    category: $('fCat').value,
+    instrument: $('fInst').value.trim() || $('fTitle').value.trim(),
+    title: $('fTitle').value.trim(),
+    oneLine: $('fOne').value.trim(),
+    how: [$('fHow1').value.trim(), $('fHow2').value.trim(), $('fHow3').value.trim()].filter(Boolean)
+  };
+  const numText = $('fNumText').value.trim();
+  const toolId = $('fToolId').value.trim();
+  if (numText) article.numbers = { text: numText, toolId: toolId || null };
+  const suits = list($('fSuits').value);
+  const notSuits = list($('fNot').value);
+  const watch = list($('fWatch').value);
+  const related = list($('fRelated').value);
+  if (suits.length) article.suits = suits;
+  if (notSuits.length) article.notSuits = notSuits;
+  if (watch.length) article.watch = watch;
+  if (related.length) article.related = related;
+
+  const quiz = readQuiz();
+  const path = $('fPath').value ? { path: $('fPath').value, id } : null;
+
+  const errors = [];
+  if (!article.title) errors.push('Title required');
+  if (!article.id) errors.push('ID required');
+  if (!article.oneLine) errors.push('One-line summary required');
+  if (article.how.length < 2) errors.push('At least 2 "how it works" lines');
+  quiz.forEach((q, i) => {
+    if (q.options.length < 2) errors.push(`Quiz ${i + 1}: at least 2 options`);
+  });
+
+  generated = { article, quiz, path };
+  return errors;
+}
+
+function paint() {
+  const box = $('out');
+  if (tab === 'article') box.textContent = generated.article ? JSON.stringify(generated.article, null, 2) : 'Press Generate first.';
+  else if (tab === 'quiz') box.textContent = generated.quiz && generated.quiz.length ? JSON.stringify(generated.quiz, null, 2) : 'No quiz questions filled.';
+  else box.textContent = generated.path
+    ? `// content/paths.json me "${generated.path.path}" ke articles array me ye id jodo:\n"${generated.path.id}"`
+    : 'No path selected.';
+}
+
+$('btnGen').addEventListener('click', () => {
+  const errors = build();
+  const msg = $('msg');
+  if (errors.length) {
+    msg.className = 'err';
+    msg.textContent = errors.join(' · ');
+  } else {
+    msg.className = 'ok';
+    msg.textContent = `Ready: ${generated.article.id} · ${generated.quiz.length} quiz question(s)`;
+  }
+  paint();
+});
+
+function download(name, text) {
+  const blob = new Blob([text], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+async function copyText(text, label) {
+  try {
+    await navigator.clipboard.writeText(text);
+    $('msg').className = 'ok';
+    $('msg').textContent = label + ' copied — ab paste karke file me rakho.';
+  } catch (e) {
+    // fallback: hidden textarea
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); $('msg').className = 'ok'; $('msg').textContent = label + ' copied.'; }
+    catch (err) { $('msg').className = 'err'; $('msg').textContent = 'Copy nahi hua — text select karke manually copy karo.'; }
+    document.body.removeChild(ta);
+  }
+}
+
+$('btnCopyArticle').addEventListener('click', () => {
+  const errors = build();
+  if (errors.length) { $('msg').className = 'err'; $('msg').textContent = errors.join(' · '); return; }
+  copyText(JSON.stringify(generated.article, null, 2), 'article.json');
+});
+
+$('btnCopyQuiz').addEventListener('click', () => {
+  const errors = build();
+  if (errors.length) { $('msg').className = 'err'; $('msg').textContent = errors.join(' · '); return; }
+  if (!generated.quiz.length) { $('msg').className = 'err'; $('msg').textContent = 'Quiz khaali hai.'; return; }
+  copyText(JSON.stringify(generated.quiz, null, 2), 'quiz.json');
+});
+
+$('btnDownload').addEventListener('click', () => {
+  const errors = build();
+  if (errors.length) { $('msg').className = 'err'; $('msg').textContent = errors.join(' · '); return; }
+  download('article.json', JSON.stringify(generated.article, null, 2) + '\n');
+  if (generated.quiz.length) download('quiz.json', JSON.stringify(generated.quiz, null, 2) + '\n');
+  $('msg').className = 'ok';
+  $('msg').textContent = 'Downloaded. Ab content/articles/' + generated.article.id + '/ me rakho.';
+  paint();
+});
+
+$('btnCopyPath').addEventListener('click', async () => {
+  const errors = build();
+  if (errors.length) { $('msg').className = 'err'; $('msg').textContent = errors.join(' · '); return; }
+  if (!generated.path) { $('msg').className = 'err'; $('msg').textContent = 'Pehle path select karo.'; return; }
+  const text = `"${generated.path.id}"`;
+  try { await navigator.clipboard.writeText(text); $('msg').className = 'ok'; $('msg').textContent = 'Copied: ' + text; }
+  catch (e) { $('msg').textContent = 'Copy: ' + text; }
+});
+</script>
+</body>
+</html>
