@@ -27,9 +27,26 @@ window.FHContentSync = (() => {
     try { localStorage.setItem(CACHE_KEY, JSON.stringify(obj)); } catch (e) {}
   }
 
+  // draft ya future publishOn wale articles app me nahi dikhte
+  function isVisible(a) {
+    if (!a) return false;
+    if (a.status === 'draft') return false;
+    if (a.publishOn) {
+      const d = new Date(a.publishOn + 'T00:00:00');
+      if (!isNaN(d) && d.getTime() > Date.now()) return false;
+    }
+    return true;
+  }
+
   function validArticles(j) {
     return j && Array.isArray(j.items) && j.items.length > 0 && Array.isArray(j.categories) && j.categories.length > 0;
   }
+  // expiry wale notices app me nahi dikhte
+  function liveNotices(items) {
+    const today = new Date().toISOString().slice(0, 10);
+    return (items || []).filter((n) => !n.expiresOn || n.expiresOn >= today);
+  }
+
   function validItems(j) {
     return j && Array.isArray(j.items) && j.items.length > 0;
   }
@@ -43,7 +60,7 @@ window.FHContentSync = (() => {
       if (!validArticles(json)) return false;
       window.FHLearnContent = window.FHLearnContent || {};
       window.FHLearnContent.categories = json.categories;
-      window.FHLearnContent.articles = json.items;
+      window.FHLearnContent.articles = json.items.filter(isVisible);
       window.FHLearnContent.updatedOn = json.updatedOn || window.FHLearnContent.updatedOn;
       return true;
     }
@@ -64,7 +81,7 @@ window.FHContentSync = (() => {
     }
     if (key === 'notices') {
       if (!Array.isArray(json.items)) return false;
-      window.FHNotices = json.items;
+      window.FHNotices = liveNotices(json.items);
       return true;
     }
     return false;
