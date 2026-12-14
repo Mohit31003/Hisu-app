@@ -27,17 +27,6 @@
       "url": "https://example.com/cards?sub=compare",
       "priority": 5,
       "active": true
-    },
-    {
-      "id": "acche-laghe-ho-dekho-compare",
-      "surfaces": [
-        "article"
-      ],
-      "format": "line",
-      "title": "acche laghe ho dekho compare",
-      "url": "https://google.com",
-      "priority": 1,
-      "active": true
     }
   ]
 }
