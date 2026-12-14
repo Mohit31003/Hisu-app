@@ -4381,14 +4381,6 @@ window.FHLearnPaths = [
 ];
 window.FHNotices = [
   {
-    "id": "new-demo-dekhe-ab-dekho",
-    "kind": "rate",
-    "title": "new demo dekhe ab dekho",
-    "body": "isko sahi se dkeho",
-    "date": "2026-12-14",
-    "link": "Rates/learn-dates"
-  },
-  {
     "id": "repo-2026-12",
     "kind": "rate",
     "title": "Repo rate unchanged this cycle",
