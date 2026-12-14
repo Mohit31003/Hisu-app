@@ -811,17 +811,6 @@
       ]
     },
     {
-      "id": "hello-world",
-      "category": "tax",
-      "instrument": "hello world",
-      "title": "hello world",
-      "oneLine": "one line",
-      "how": [
-        "line",
-        "line 2"
-      ]
-    },
-    {
       "id": "home-loan-process",
       "category": "loans",
       "instrument": "Home loan",
