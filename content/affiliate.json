@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-14",
   "disclosure": "HISU may earn a commission from some links. It never changes our ranking.",
   "offers": [
     {
@@ -14,7 +14,7 @@
       "sub": "Partner rates, updated weekly",
       "url": "https://example.com/fd?sub=fd_calc",
       "priority": 10,
-      "active": false
+      "active": true
     },
     {
       "id": "cards-sample",
@@ -26,7 +26,7 @@
       "title": "Compare credit cards",
       "url": "https://example.com/cards?sub=compare",
       "priority": 5,
-      "active": false
+      "active": true
     }
   ]
 }
