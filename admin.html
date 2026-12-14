@@ -746,10 +746,16 @@ routes.offers = async () => {
       const t = $('oTitle').value.trim();
       const u = $('oUrl').value.trim();
       if (t && u) {
-        const surfaces = [...document.querySelectorAll('#oS surf input:checked')].map((x) => x.value);
+        const surfaces = [...document.querySelectorAll('#oSurf input:checked')].map((x) => x.value);
+        if (!surfaces.length) {
+          $('msg').className = 'msg err';
+          $('msg').textContent = 'Kam se kam ek jagah chuno (Home, Tools, Bills…)';
+          return;
+        }
         data.offers.push({
-          id: slug(t), surfaces: surfaces.length ? surfaces : ['article'], format: $('oFormat').value,
-          title: t, url: u, priority: Number($('oPrio').value) || 5, active: false
+          id: slug(t), surfaces, format: $('oFormat').value,
+          title: t, url: u, priority: Number($('oPrio').value) || 5,
+          active: true          // naya offer turant live
         });
       }
       data.updatedOn = today();
