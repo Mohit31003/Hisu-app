@@ -27,6 +27,17 @@
       "url": "https://example.com/cards?sub=compare",
       "priority": 5,
       "active": true
+    },
+    {
+      "id": "demo-offer-dekho",
+      "surfaces": [
+        "article"
+      ],
+      "format": "block",
+      "title": "demo offer dekho",
+      "url": "https://google.com",
+      "priority": 4,
+      "active": false
     }
   ]
 }
