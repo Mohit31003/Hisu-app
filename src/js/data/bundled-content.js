@@ -4414,6 +4414,14 @@ window.FHLearnPaths = [
 ];
 window.FHNotices = [
   {
+    "id": "hlo-ji",
+    "kind": "rate",
+    "title": "hlo ji",
+    "body": "kaise ho aap",
+    "date": "2026-12-14",
+    "link": null
+  },
+  {
     "id": "demo-notice",
     "kind": "update",
     "title": "demo notice",
