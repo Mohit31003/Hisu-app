@@ -1,0 +1,35 @@
+{
+  "id": "epf",
+  "category": "salary",
+  "instrument": "EPF",
+  "title": "EPF: the salary you do not see",
+  "oneLine": "12% of your basic goes into PF, and your employer adds another 12% — most of it into the same account.",
+  "how": [
+    "Employee contribution is 12% of basic plus DA. Employer contribution is also 12%, but 8.33% of it goes to EPS pension and the rest to PF.",
+    "PF earns a declared rate each year, compounded, and is exempt on investment, interest and withdrawal if you have 5 years of service.",
+    "You can withdraw on job change by transferring, or after two months of unemployment. Partial withdrawal is allowed for specific needs like medical or housing.",
+    "The balance grows quietly and is often the largest single retirement asset for salaried people."
+  ],
+  "numbers": {
+    "text": "On a 40,000 basic, 4,800 a month from you and 4,800 from the employer build the corpus, and it compounds every year.",
+    "toolId": "epf"
+  },
+  "suits": [
+    "Every salaried employee",
+    "Long-term retirement planning",
+    "Anyone changing jobs and wondering about PF transfer"
+  ],
+  "notSuits": [
+    "Withdrawing early without a plan",
+    "Treating PF as an emergency fund"
+  ],
+  "watch": [
+    "EPS pension is carved out of the employer share",
+    "Interest is taxable if you withdraw before 5 years",
+    "Keep the UAN and transfer instead of withdrawing"
+  ],
+  "related": [
+    "gratuity",
+    "nps"
+  ]
+}

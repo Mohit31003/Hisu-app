@@ -1,0 +1,35 @@
+{
+  "id": "eps",
+  "category": "retirement",
+  "instrument": "EPS pension",
+  "title": "EPS: the pension hidden inside your PF",
+  "oneLine": "8.33% of your employer PF contribution goes to a pension scheme that pays a fixed monthly amount after 58.",
+  "how": [
+    "Pension is calculated as pensionable salary x years of service / 70, with a salary cap and minimum 10 years of service.",
+    "Pensionable salary is capped (currently 15,000 for most members), which is why the pension is modest.",
+    "You can take a reduced pension from 50 or wait until 60 for a higher one.",
+    "If you leave before 10 years, you can withdraw the EPS portion instead of taking a pension."
+  ],
+  "numbers": {
+    "text": "15,000 pensionable salary with 20 years of service gives a pension of about 4,300 a month.",
+    "toolId": "eps-pension"
+  },
+  "suits": [
+    "Employees with 10+ years of PF service",
+    "Planning retirement income",
+    "Checking what your PF actually contains"
+  ],
+  "notSuits": [
+    "Assuming EPS alone is enough to retire on",
+    "Those with less than 10 years of service"
+  ],
+  "watch": [
+    "The salary cap limits the pension",
+    "Past service before 1995 has separate rules",
+    "Higher pension options have their own conditions"
+  ],
+  "related": [
+    "nps",
+    "retirement-corpus"
+  ]
+}

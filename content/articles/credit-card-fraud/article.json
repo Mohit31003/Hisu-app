@@ -1,0 +1,31 @@
+{
+  "id": "credit-card-fraud",
+  "category": "basics",
+  "instrument": "Card fraud",
+  "title": "Card fraud: what to do in the first hour",
+  "oneLine": "Block the card, report it, and remember: no bank ever asks for your OTP or CVV.",
+  "how": [
+    "Most card frauds start with a phone call, a link in a message, or a screen-sharing app. The fraudster needs one thing from you: the OTP, the CVV, or your PIN.",
+    "The moment you see an unknown transaction, block the card in the app and call the number on the back of the card. Then report on the national cyber-fraud helpline 1930.",
+    "Under RBI rules, if you report an unauthorised transaction within 3 working days, your liability is zero. Delay beyond that and the bank can hold you liable for part of the loss.",
+    "Keep the dispute reference number. Follow up in writing and ask for the chargeback status."
+  ],
+  "numbers": {
+    "text": "Reporting within 3 working days: zero liability. Reporting after that can leave you liable for part of the amount, depending on the bank's policy.",
+    "toolId": null
+  },
+  "suits": [
+    "Anyone with a credit or debit card",
+    "You shop online or share card details on calls"
+  ],
+  "notSuits": [],
+  "watch": [
+    "A \"refund\" that needs your CVV is a fraud",
+    "Never install a screen-sharing app for a bank call",
+    "OTP SMS says \"do not share\" for a reason"
+  ],
+  "related": [
+    "upi-safety",
+    "credit-card-basics"
+  ]
+}

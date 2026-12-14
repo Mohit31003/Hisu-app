@@ -1,0 +1,34 @@
+{
+  "id": "inflation",
+  "category": "basics",
+  "instrument": "Inflation",
+  "title": "Inflation: why 7% is not really 7%",
+  "oneLine": "Prices rise every year, so a return below inflation is not a real gain.",
+  "how": [
+    "If prices rise 6% a year, something costing 100 today costs 179 in ten years.",
+    "A fixed deposit at 7.1% taxed at 30% gives about 5% after tax. Against 6% inflation, that is a real loss.",
+    "Real return is roughly the return minus inflation. For accuracy, use the ratio: (1 + return) / (1 + inflation) - 1.",
+    "This is why long-term goals usually need some equity exposure, while short-term money needs safety."
+  ],
+  "numbers": {
+    "text": "1,00,000 at 6% inflation becomes 1.79 lakh in 10 years just to buy the same things.",
+    "toolId": "inflation"
+  },
+  "suits": [
+    "Comparing two investments",
+    "Setting a goal amount for the future",
+    "Checking if your FD beats inflation"
+  ],
+  "notSuits": [
+    "Do not use it to predict exact prices",
+    "Inflation differs by category: education and medical rise faster"
+  ],
+  "watch": [
+    "Education inflation often runs higher than headline inflation",
+    "Tax reduces your real return further"
+  ],
+  "related": [
+    "fd",
+    "sip"
+  ]
+}

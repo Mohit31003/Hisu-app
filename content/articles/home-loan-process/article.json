@@ -1,0 +1,33 @@
+{
+  "id": "home-loan-process",
+  "category": "loans",
+  "instrument": "Home loan",
+  "title": "Home loan: the numbers that decide your EMI",
+  "oneLine": "EMI depends on three things — amount, rate and tenure. Only one of them is worth stretching.",
+  "how": [
+    "A ₹50 lakh loan at 8.75% for 20 years has an EMI of about ₹44,200 and total interest of about ₹56 lakh. Stretch to 25 years and the EMI falls to ₹41,000, but total interest rises to about ₹73 lakh.",
+    "Prepayment is the most powerful lever: paying just ₹5,000 extra a month on that loan can close it about 4 years early and save ₹15 lakh or more in interest.",
+    "Keep the EMI under 40% of take-home pay. Lenders may approve more; that does not make it affordable.",
+    "Floating-rate home loans usually have no prepayment penalty. Fixed-rate loans often do — check before you prepay."
+  ],
+  "numbers": {
+    "text": "₹50 lakh, 8.75%, 20 years: EMI ₹44,200, interest ₹56 lakh. Add ₹5,000 a month prepayment and the loan closes about 4 years earlier, saving roughly ₹15 lakh.",
+    "toolId": "loan-emi"
+  },
+  "suits": [
+    "You are buying your first home",
+    "You want to know how much loan is safe"
+  ],
+  "notSuits": [
+    "You are buying as an investment and cannot cover the EMI from income"
+  ],
+  "watch": [
+    "Processing fees and insurance add to the cost — ask for the total",
+    "A longer tenure feels cheaper monthly but costs much more overall",
+    "Check whether the rate is linked to an external benchmark"
+  ],
+  "related": [
+    "emi",
+    "prepayment"
+  ]
+}

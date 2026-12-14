@@ -1,0 +1,32 @@
+[
+  {
+    "q": "The avalanche method pays off first…",
+    "options": [
+      "The smallest balance",
+      "The highest interest rate",
+      "The newest loan"
+    ],
+    "a": 1,
+    "why": "It targets the most expensive debt, saving the most interest."
+  },
+  {
+    "q": "The snowball method pays off first…",
+    "options": [
+      "The smallest balance",
+      "The highest rate",
+      "The largest loan"
+    ],
+    "a": 0,
+    "why": "Quick wins keep motivation going."
+  },
+  {
+    "q": "Which debt should almost always go first?",
+    "options": [
+      "Home loan",
+      "Credit card balance",
+      "Education loan"
+    ],
+    "a": 1,
+    "why": "Cards charge 36–42% a year — far more than any other loan."
+  }
+]

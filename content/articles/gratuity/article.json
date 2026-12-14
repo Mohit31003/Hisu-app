@@ -1,0 +1,35 @@
+{
+  "id": "gratuity",
+  "category": "salary",
+  "instrument": "Gratuity",
+  "title": "Gratuity: the 5-year rule",
+  "oneLine": "After five years of continuous service, your employer owes you a lump sum based on your last salary.",
+  "how": [
+    "For employers covered by the Payment of Gratuity Act, gratuity is 15/26 of last drawn basic plus DA for each year of service. Otherwise it is 15/30.",
+    "Part of a year above six months counts as a full year. Below that, it is ignored.",
+    "Up to 20 lakh of gratuity is tax-free. Above that, it is taxable.",
+    "The five-year rule is waived on death or disablement, and sometimes on termination without fault."
+  ],
+  "numbers": {
+    "text": "40,000 basic with 8 years of service under the Act gives about 1.85 lakh.",
+    "toolId": "gratuity"
+  },
+  "suits": [
+    "Anyone with 5+ years in one company",
+    "Planning a job change",
+    "Estimating final settlement"
+  ],
+  "notSuits": [
+    "Service under 5 years, except specific cases",
+    "Treating it as a monthly benefit"
+  ],
+  "watch": [
+    "Check whether your employer is covered by the Act",
+    "Basic plus DA is used, not full salary",
+    "Tax-free limit is 20 lakh in total, not per employer"
+  ],
+  "related": [
+    "ctc",
+    "epf"
+  ]
+}

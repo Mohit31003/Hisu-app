@@ -1,0 +1,34 @@
+{
+  "id": "budget-50-30-20",
+  "category": "basics",
+  "instrument": "Budget rule",
+  "title": "50/30/20: a budget you can actually follow",
+  "oneLine": "Needs 50%, wants 30%, savings 20%. A starting point, not a law.",
+  "how": [
+    "Needs are what you must pay to live: rent, groceries, utilities, school fees, EMIs, insurance. Wants are everything optional: eating out, subscriptions, travel, shopping. Savings is what you keep.",
+    "The rule is a diagnostic, not a target. If needs cross 60%, the problem is usually rent or EMIs, not your coffee. If wants cross 40%, that is the easiest place to cut.",
+    "Track for one month with the app's Budget tab. Most people are surprised by one category — often food delivery or subscriptions they forgot about.",
+    "Once savings reach 20%, the next step is not \"save more\" but \"save in the right place\": emergency fund first, then goals, then long-term investing."
+  ],
+  "numbers": {
+    "text": "On ₹60,000 income: needs ₹30,000, wants ₹18,000, savings ₹12,000. Saving ₹12,000 a month at 10% becomes about ₹23 lakh in 10 years.",
+    "toolId": "goal-planner"
+  },
+  "suits": [
+    "You have never tracked spending",
+    "Your salary comes and disappears",
+    "You want one simple rule instead of an app full of categories"
+  ],
+  "notSuits": [
+    "Your income is irregular month to month — use a percentage of each payment instead"
+  ],
+  "watch": [
+    "EMIs count as needs, which is why a big loan squeezes everything else",
+    "Savings is not \"whatever is left\" — move it out on salary day",
+    "The rule ignores irregular costs like insurance and school fees; spread them monthly"
+  ],
+  "related": [
+    "emergency-fund",
+    "inflation"
+  ]
+}

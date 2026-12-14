@@ -1,0 +1,33 @@
+{
+  "id": "capital-gains-tax",
+  "category": "tax",
+  "instrument": "Capital gains tax",
+  "title": "Capital gains: the tax depends on how long you held",
+  "oneLine": "Sell within the holding period and you pay a higher rate. Hold longer and the rate drops — or an exemption appears.",
+  "how": [
+    "For equity shares and equity mutual funds, more than 12 months is long-term: gains above ₹1.25 lakh a year are taxed at 12.5%. Under 12 months it is short-term at 20%.",
+    "For property and gold, the long-term threshold is 24 months. Debt funds are always taxed at your slab, regardless of holding period.",
+    "Losses can be set off against gains of the same type, and carried forward for eight years if you file on time. That makes a loss year less painful than it looks.",
+    "Keep the purchase and sale statements. Without a cost basis, the entire sale value can be treated as gain."
+  ],
+  "numbers": {
+    "text": "₹2 lakh invested, ₹3.5 lakh after 18 months: gain ₹1.5 lakh. As equity long-term, tax is 12.5% on ₹25,000 (after the ₹1.25 lakh exemption) = ₹3,125. Sell at 6 months and the tax is ₹30,000.",
+    "toolId": "capital-gains"
+  },
+  "suits": [
+    "You sold shares, funds, gold or property this year",
+    "You have losses you want to set off"
+  ],
+  "notSuits": [
+    "You only hold and have not sold anything — there is nothing to tax yet"
+  ],
+  "watch": [
+    "Each sale resets the holding period for the units sold",
+    "The exemption is per financial year, not per sale",
+    "Property indexation rules have changed — check the current rule before selling"
+  ],
+  "related": [
+    "itr-filing",
+    "elss"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "credit-card-basics",
+  "category": "basics",
+  "instrument": "Credit card",
+  "title": "Credit cards: the 45-day interest-free window",
+  "oneLine": "A card is a short loan with a free period. Used well it costs nothing; used badly it charges 36–42% a year.",
+  "how": [
+    "Every purchase sits between your statement date and your due date — typically 20 to 50 days of free credit. Pay the full statement amount by the due date and you pay zero interest.",
+    "The moment you pay less than the full amount, interest starts from the purchase date (not the due date) on the entire outstanding, and cash withdrawals start charging from day one.",
+    "Rewards are worth 1–3% at best. Interest is 36–42% a year. One missed full payment wipes out years of reward points.",
+    "Never withdraw cash on a credit card unless it is an emergency. There is a fee plus interest from day one, and no free period."
+  ],
+  "numbers": {
+    "text": "A ₹40,000 balance carried for a year at 40% costs about ₹16,000 in interest — more than most people earn in rewards over three years.",
+    "toolId": "simple-compound-interest"
+  },
+  "suits": [
+    "You can pay the full statement every month",
+    "You want purchase protection and rewards on spending you already do"
+  ],
+  "notSuits": [
+    "You are using it to cover a shortfall in income",
+    "You cannot pay the full amount this month"
+  ],
+  "watch": [
+    "Minimum due is a trap: it keeps the card alive, not your money safe",
+    "EMI conversion on a card is usually 15–18% a year, not \"0%\"",
+    "Autopay should be set to the full amount, never the minimum"
+  ],
+  "related": [
+    "credit-score",
+    "emi"
+  ]
+}

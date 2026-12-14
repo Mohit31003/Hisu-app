@@ -1,0 +1,34 @@
+{
+  "id": "health-insurance",
+  "category": "basics",
+  "instrument": "Health insurance",
+  "title": "Health insurance: the bill nobody plans for",
+  "oneLine": "A hospital stay can cost ₹2–10 lakh. Health cover turns that into a fixed yearly premium.",
+  "how": [
+    "A family floater of ₹10 lakh for two adults and a child typically costs ₹18,000–30,000 a year at age 30. Premiums rise sharply with age and with every claim-free year you miss.",
+    "Check three things before buying: waiting period for pre-existing conditions (2–4 years), room-rent limits (avoid capped policies), and whether the network hospital near you is covered.",
+    "Employer cover is a good start but it ends the day you leave the job, and it usually does not cover parents. Keep a personal policy running alongside.",
+    "Never hide a pre-existing condition. Insurers can reject the claim later, and the policy can be cancelled for non-disclosure."
+  ],
+  "numbers": {
+    "text": "A ₹10 lakh family floater at age 30 costs about ₹22,000 a year. One week in a private hospital ICU can cost ₹1.5–3 lakh — the policy pays for itself in a single event.",
+    "toolId": "goal-planner"
+  },
+  "suits": [
+    "You are under 35 — premiums are lowest now",
+    "Your employer cover is your only cover",
+    "You have parents who depend on you"
+  ],
+  "notSuits": [
+    "You already have a personal policy with adequate cover — a second one may just duplicate"
+  ],
+  "watch": [
+    "Cheapest policy is often the one that rejects the claim",
+    "Sub-limits on cataract, maternity and modern treatments matter",
+    "Premium rises with age — budget for it"
+  ],
+  "related": [
+    "term-insurance",
+    "emergency-fund"
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "q": "An index fund…",
+    "options": [
+      "Beats the market by picking stocks",
+      "Copies an index at low cost",
+      "Invests only in bonds"
+    ],
+    "a": 1,
+    "why": "It mirrors the index instead of trying to beat it."
+  },
+  {
+    "q": "The most important thing to check in an index fund is…",
+    "options": [
+      "Last year's return",
+      "Tracking error and expense ratio",
+      "The fund manager's name"
+    ],
+    "a": 1,
+    "why": "Low cost and close tracking matter more than past returns."
+  },
+  {
+    "q": "Are index funds safe from falls?",
+    "options": [
+      "Yes",
+      "No, they fall with the market",
+      "Only in a crash"
+    ],
+    "a": 1,
+    "why": "They carry full market risk — the index can fall 30% or more in a bad year."
+  }
+]

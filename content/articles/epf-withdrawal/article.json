@@ -1,0 +1,34 @@
+{
+  "id": "epf-withdrawal",
+  "category": "salary",
+  "instrument": "EPF withdrawal",
+  "title": "EPF withdrawal: when it is tax-free and when it is not",
+  "oneLine": "Five years of service makes the whole corpus tax-free. Before that, TDS applies.",
+  "how": [
+    "You can withdraw your PF after two months of leaving a job. Form 19 covers the PF balance, Form 10C covers the pension part.",
+    "If you have 5 years of continuous service, the withdrawal is tax-free. With less, TDS at 10% applies when you have submitted PAN (higher without PAN).",
+    "While employed, you can take advances for a house, medical treatment, education or marriage — each has its own limit and conditions.",
+    "Do not withdraw just because you changed jobs. Transfer the PF to the new employer and let it keep compounding tax-free."
+  ],
+  "numbers": {
+    "text": "₹5 lakh PF withdrawn after 3 years of service: about ₹50,000 TDS at 10%. The same ₹5 lakh after 5 years of service: ₹0 tax.",
+    "toolId": "epf"
+  },
+  "suits": [
+    "You left a job and have no new PF account",
+    "You need money for a house or medical treatment"
+  ],
+  "notSuits": [
+    "You changed jobs — transfer it instead",
+    "You are close to 5 years of service"
+  ],
+  "watch": [
+    "Withdrawing early resets your retirement savings",
+    "Multiple UANs are a common reason claims get rejected",
+    "Keep the passbook updated before applying"
+  ],
+  "related": [
+    "epf",
+    "salary-structure"
+  ]
+}

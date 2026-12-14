@@ -1,0 +1,33 @@
+{
+  "id": "debt-payoff",
+  "category": "basics",
+  "instrument": "Debt payoff",
+  "title": "Snowball vs avalanche: the fastest way out of debt",
+  "oneLine": "Pay the highest interest rate first (avalanche) or the smallest balance first (snowball).",
+  "how": [
+    "Avalanche: list debts by interest rate, pay minimums on all, throw every spare rupee at the highest rate. It saves the most money.",
+    "Snowball: list by smallest balance, clear it fast for a quick win, then move to the next. It costs a little more but keeps people going.",
+    "Order matters more than method. Credit cards at 36–42% a year cost far more than a home loan at 8.75%, so cards go first.",
+    "Never borrow to invest. A 12% expected return cannot beat a 40% card rate."
+  ],
+  "numbers": {
+    "text": "₹2 lakh of credit card debt at 40% costs about ₹80,000 in interest in a year. The same ₹2 lakh as a personal loan at 14% costs about ₹28,000 — ₹52,000 less for the same money.",
+    "toolId": "loan-emi"
+  },
+  "suits": [
+    "You have more than one loan or card balance",
+    "You can free up a fixed amount each month"
+  ],
+  "notSuits": [
+    "You have no emergency fund — one shock pushes you back into debt"
+  ],
+  "watch": [
+    "Minimum due keeps the card alive, not your money safe",
+    "Balance transfer fees can cancel the saving",
+    "Closing old cards can hurt your credit score"
+  ],
+  "related": [
+    "credit-card-basics",
+    "prepayment"
+  ]
+}

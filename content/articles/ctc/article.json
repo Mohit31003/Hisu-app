@@ -1,0 +1,35 @@
+{
+  "id": "ctc",
+  "category": "salary",
+  "instrument": "CTC",
+  "title": "CTC to in-hand: where your salary goes",
+  "oneLine": "CTC is the company cost, not your salary. PF, gratuity and insurance come out before the money reaches you.",
+  "how": [
+    "CTC includes your gross salary plus employer PF, gratuity provision and sometimes insurance premiums.",
+    "From gross salary, employee PF, professional tax and income tax (TDS) are deducted to reach in-hand.",
+    "Variable pay is not paid monthly, so your monthly in-hand can be lower than the annual figure divided by twelve.",
+    "Employer NPS contribution, if offered, is part of CTC and is deductible under both regimes."
+  ],
+  "numbers": {
+    "text": "A 12 lakh CTC with 40% basic can give roughly 79,000 a month in-hand when 10% is variable pay, before income tax.",
+    "toolId": "ctc-inhand"
+  },
+  "suits": [
+    "Comparing two job offers",
+    "Understanding a payslip",
+    "Planning monthly budget from salary"
+  ],
+  "notSuits": [
+    "Comparing CTC numbers across companies without checking structure",
+    "Assuming the joining bonus is permanent"
+  ],
+  "watch": [
+    "Gratuity vests only after 5 years",
+    "Variable pay depends on performance",
+    "Income tax is deducted on top of PF and professional tax"
+  ],
+  "related": [
+    "epf",
+    "gratuity"
+  ]
+}

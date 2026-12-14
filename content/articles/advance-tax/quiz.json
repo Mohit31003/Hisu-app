@@ -1,0 +1,32 @@
+[
+  {
+    "q": "Advance tax applies when your tax liability is…",
+    "options": [
+      "Above ₹1,000",
+      "Above ₹10,000 after TDS",
+      "Any amount"
+    ],
+    "a": 1,
+    "why": "₹10,000 or more of tax after TDS requires advance tax."
+  },
+  {
+    "q": "The first instalment, due 15 June, is what percentage?",
+    "options": [
+      "10%",
+      "15%",
+      "45%"
+    ],
+    "a": 1,
+    "why": "15%, then 45% by September, 75% by December and 100% by March."
+  },
+  {
+    "q": "Paying late attracts interest of about…",
+    "options": [
+      "1% per month",
+      "10% per month",
+      "Nothing"
+    ],
+    "a": 0,
+    "why": "Sections 234B and 234C charge roughly 1% a month."
+  }
+]

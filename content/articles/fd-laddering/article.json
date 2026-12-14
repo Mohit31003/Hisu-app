@@ -1,0 +1,35 @@
+{
+  "id": "fd-laddering",
+  "category": "savings",
+  "instrument": "FD laddering",
+  "title": "FD laddering: liquidity without giving up the rate",
+  "oneLine": "Split one large FD into several tenures so money frees up every year.",
+  "how": [
+    "Instead of ₹5 lakh in a single 5-year FD, open five FDs of ₹1 lakh each for 1, 2, 3, 4 and 5 years.",
+    "Every year one FD matures, so you get liquidity without breaking anything, and you reinvest at whatever rate is then available.",
+    "If rates rise, your maturing FD gets the higher rate. If rates fall, the longer FDs are already locked at the older, higher rate.",
+    "Laddering also helps with tax: interest is spread across years instead of bunching in one.",
+    "Keep the ladder simple — 3 to 5 rungs is enough for most people."
+  ],
+  "numbers": {
+    "text": "₹5 lakh in one 5-year FD at 7% becomes about ₹7.01 lakh, but the money is locked. A 5-year ladder gives a similar return with ₹1 lakh becoming available every year.",
+    "toolId": "fd"
+  },
+  "suits": [
+    "You have a large amount and may need part of it",
+    "You want to benefit from rising rates"
+  ],
+  "notSuits": [
+    "The amount is small — one FD is simpler",
+    "You need the highest possible return and no liquidity"
+  ],
+  "watch": [
+    "Each FD has its own rate and maturity date",
+    "Reinvesting at lower rates can reduce the overall return",
+    "Premature withdrawal still carries a penalty"
+  ],
+  "related": [
+    "fd",
+    "ppf-vs-fd"
+  ]
+}

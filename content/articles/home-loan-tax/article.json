@@ -1,0 +1,35 @@
+{
+  "id": "home-loan-tax",
+  "category": "loans",
+  "instrument": "Home loan tax benefit",
+  "title": "Home loan interest: Section 24(b)",
+  "oneLine": "Under the old regime, interest paid on a home loan can reduce your taxable income by up to 2 lakh a year.",
+  "how": [
+    "Section 24(b) allows a deduction of up to 2 lakh on interest for a self-occupied house. On a let-out property, the rules are different.",
+    "Principal repayment qualifies under Section 80C within the 1.5 lakh overall limit.",
+    "Both benefits exist only in the old regime. In the new regime, the deduction is not available for a self-occupied house.",
+    "The total benefit over 20 years can be large, which is why the old regime sometimes wins for people with big home loans."
+  ],
+  "numbers": {
+    "text": "With 2 lakh interest and 1.5 lakh principal a year, the old regime can save up to about 1.05 lakh in tax at a 30% slab.",
+    "toolId": "income-tax"
+  },
+  "suits": [
+    "Old regime users with a home loan",
+    "Anyone comparing the two regimes",
+    "Planning how much loan to take"
+  ],
+  "notSuits": [
+    "New regime users: this deduction does not apply",
+    "Loans on an under-construction property before possession"
+  ],
+  "watch": [
+    "The 2 lakh cap applies to self-occupied property",
+    "Keep interest certificates from the lender",
+    "The deduction is on interest actually paid, not on EMI"
+  ],
+  "related": [
+    "emi",
+    "prepayment"
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "q": "Under Section 24(b), the home loan interest deduction is up to…",
+    "options": [
+      "₹1.5 lakh",
+      "₹2 lakh",
+      "₹3 lakh"
+    ],
+    "a": 1,
+    "why": "₹2 lakh a year for a self-occupied property, in the old regime."
+  },
+  {
+    "q": "Principal repayment of a home loan qualifies under…",
+    "options": [
+      "80C",
+      "80D",
+      "24(b)"
+    ],
+    "a": 0,
+    "why": "Principal is part of the ₹1.5 lakh 80C limit; interest is separate under 24(b)."
+  },
+  {
+    "q": "Are these deductions available in the new tax regime?",
+    "options": [
+      "Yes, all of them",
+      "No, the new regime removes most deductions",
+      "Only for first-time buyers"
+    ],
+    "a": 1,
+    "why": "The new regime offers lower slabs but not 80C or 24(b) deductions."
+  },
+  {
+    "q": "For a let-out property, the interest deduction is…",
+    "options": [
+      "Also capped at ₹2 lakh",
+      "Not capped the same way, with loss set-off limits",
+      "Not allowed"
+    ],
+    "a": 1,
+    "why": "Let-out property follows different rules, with limits on setting off the loss against other income."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "q": "A safe EMI limit is usually what share of take-home pay?",
+    "options": [
+      "Under 40%",
+      "Under 70%",
+      "Any amount"
+    ],
+    "a": 0,
+    "why": "Banks may approve more, but 40% keeps room for everything else."
+  },
+  {
+    "q": "On a floating-rate home loan, prepayment penalty is usually…",
+    "options": [
+      "2%",
+      "Nil for individuals",
+      "5%"
+    ],
+    "a": 1,
+    "why": "RBI does not permit a penalty on floating-rate home loans for individuals."
+  },
+  {
+    "q": "Stretching the tenure from 20 to 25 years…",
+    "options": [
+      "Lowers EMI and total interest",
+      "Lowers EMI but raises total interest",
+      "Raises both"
+    ],
+    "a": 1,
+    "why": "The monthly burden falls, but you pay interest for five more years."
+  }
+]

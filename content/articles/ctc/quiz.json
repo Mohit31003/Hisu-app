@@ -1,0 +1,32 @@
+[
+  {
+    "q": "CTC includes the employer's PF contribution?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for government jobs"
+    ],
+    "a": 0,
+    "why": "CTC = gross salary + employer PF + gratuity + insurance premiums."
+  },
+  {
+    "q": "Gratuity is paid after how many years of service?",
+    "options": [
+      "1 year",
+      "5 years",
+      "10 years"
+    ],
+    "a": 1,
+    "why": "Five continuous years, with limited exceptions such as death or disability."
+  },
+  {
+    "q": "Your in-hand salary is…",
+    "options": [
+      "CTC minus tax only",
+      "CTC minus PF, tax and other deductions",
+      "The same as CTC"
+    ],
+    "a": 1,
+    "why": "Employer PF and gratuity never reach your bank account this month."
+  }
+]

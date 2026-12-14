@@ -1,0 +1,34 @@
+{
+  "id": "debt-funds",
+  "category": "invest",
+  "instrument": "Debt funds",
+  "title": "Debt funds: the middle ground between FD and equity",
+  "oneLine": "Funds that lend to governments and companies. Lower swings than equity, higher potential than a savings account.",
+  "how": [
+    "A debt fund holds bonds. When interest rates fall, bond prices rise and the fund's NAV goes up; when rates rise, the opposite happens. So they are not risk-free, just less volatile than equity.",
+    "Credit risk matters: a fund holding AAA-rated paper is very different from one holding lower-rated paper for extra yield. Read the credit quality section of the factsheet.",
+    "Duration decides interest-rate sensitivity. Short-duration funds move little; long-duration funds can swing several percent when rates change.",
+    "Tax: gains are added to your income and taxed at your slab, regardless of how long you hold. That makes them less attractive than they look for high earners."
+  ],
+  "numbers": {
+    "text": "A short-duration debt fund yielding 7% before tax gives about 4.9% after tax at a 30% slab — lower than a good FD. The advantage is liquidity and lower lock-in.",
+    "toolId": "fd"
+  },
+  "suits": [
+    "You need money in 1–3 years and want better than a savings account",
+    "You want to reduce equity risk in a portfolio"
+  ],
+  "notSuits": [
+    "You are in the 30% slab and comparing purely on post-tax return with an FD",
+    "You need a guaranteed amount on a fixed date"
+  ],
+  "watch": [
+    "\"Credit risk funds\" can lose money when a company defaults",
+    "Do not assume debt funds are as safe as FDs",
+    "Exit loads apply in the first few months"
+  ],
+  "related": [
+    "fd",
+    "index-funds"
+  ]
+}

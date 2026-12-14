@@ -1,0 +1,32 @@
+[
+  {
+    "q": "FD interest is taxed…",
+    "options": [
+      "Only at maturity",
+      "Every year at your slab",
+      "Not at all"
+    ],
+    "a": 1,
+    "why": "Interest is added to your income each year, even if you do not withdraw it."
+  },
+  {
+    "q": "Breaking an FD before maturity usually…",
+    "options": [
+      "Costs nothing",
+      "Costs a small rate penalty",
+      "Forfeits all interest"
+    ],
+    "a": 1,
+    "why": "Banks typically cut the rate by 0.5–1% for the period already run."
+  },
+  {
+    "q": "Senior citizen FD rates are usually…",
+    "options": [
+      "The same",
+      "0.25–0.5% higher",
+      "Double"
+    ],
+    "a": 1,
+    "why": "Most banks add 0.25–0.5% for senior citizens on select tenures."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "q": "The interest-free period ends on…",
+    "options": [
+      "The statement date",
+      "The payment due date",
+      "The purchase date"
+    ],
+    "a": 1,
+    "why": "Pay the full statement amount by the due date and you pay no interest."
+  },
+  {
+    "q": "Paying only the minimum due means…",
+    "options": [
+      "No interest",
+      "Interest on the full outstanding from the purchase date",
+      "A small fixed fee"
+    ],
+    "a": 1,
+    "why": "That is why minimum due is the most expensive habit on a card."
+  },
+  {
+    "q": "Cash withdrawal on a credit card…",
+    "options": [
+      "Is free",
+      "Has a fee plus interest from day one",
+      "Works like a purchase"
+    ],
+    "a": 1,
+    "why": "There is no interest-free period on cash advances."
+  }
+]

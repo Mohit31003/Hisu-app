@@ -1,0 +1,32 @@
+[
+  {
+    "q": "How many months of expenses should an emergency fund usually cover?",
+    "options": [
+      "1–2 months",
+      "About 6 months",
+      "3 years"
+    ],
+    "a": 1,
+    "why": "Most planners suggest 6 months; freelancers and single earners often keep 9–12."
+  },
+  {
+    "q": "Where should the emergency fund sit?",
+    "options": [
+      "Equity mutual funds",
+      "Savings account + short FD",
+      "A 5-year locked FD"
+    ],
+    "a": 1,
+    "why": "It must be reachable within a day, without market risk or penalty."
+  },
+  {
+    "q": "Which of these counts as an emergency?",
+    "options": [
+      "A wedding you planned for",
+      "Job loss or a hospital bill",
+      "A phone upgrade"
+    ],
+    "a": 1,
+    "why": "Emergencies are unexpected and unavoidable. Planned events belong in goals."
+  }
+]

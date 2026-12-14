@@ -1,0 +1,34 @@
+{
+  "id": "credit-score",
+  "category": "basics",
+  "instrument": "Credit score",
+  "title": "Credit score: the number that decides your loan",
+  "oneLine": "A 300–900 number built from how you repay borrowed money. Above 750 usually gets you the best rates.",
+  "how": [
+    "Four things build it: paying on time, how much of your card limit you use, how long your accounts have been open, and how often you apply for new credit. Missed payments hurt the most.",
+    "Using under 30% of your card limit keeps the score healthy. Paying only the minimum due every month is the fastest way to damage it, because the balance keeps growing at 36–42% a year.",
+    "You can check your score free once a year from each credit bureau, and most banks show it in their app. Checking your own score does not lower it; a lender checking it does, slightly.",
+    "Errors are common. If a closed loan still shows as open, raise a dispute with the bureau — it is free and usually fixed in 30 days."
+  ],
+  "numbers": {
+    "text": "A ₹5 lakh loan at 9% costs about ₹1.04 lakh in interest over 5 years. At 12% (weaker score) the same loan costs ₹1.67 lakh — ₹63,000 more for the same money.",
+    "toolId": "loan-eligibility"
+  },
+  "suits": [
+    "You are about to apply for a home or car loan",
+    "Your card balance stays above 30% of the limit",
+    "You were rejected once and do not know why"
+  ],
+  "notSuits": [
+    "You have no borrowing history at all — start with a small card or a secured card"
+  ],
+  "watch": [
+    "Closing an old card shortens your history and can lower the score",
+    "Multiple loan enquiries in one month look like desperation to lenders",
+    "A \"credit score improvement\" service that charges money is almost always unnecessary"
+  ],
+  "related": [
+    "credit-card-basics",
+    "loan-eligibility"
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "q": "At 6% inflation, how long does it take for prices to roughly double?",
+    "options": [
+      "About 6 years",
+      "About 12 years",
+      "About 25 years"
+    ],
+    "a": 1,
+    "why": "Using the rule of 72: 72 ÷ 6 = 12 years."
+  },
+  {
+    "q": "If your FD earns 7% and inflation is 6%, your real return is about…",
+    "options": [
+      "13%",
+      "1%",
+      "7%"
+    ],
+    "a": 1,
+    "why": "Real return ≈ nominal return minus inflation. That is why post-tax real returns matter."
+  },
+  {
+    "q": "Which of these usually beats inflation over 15 years?",
+    "options": [
+      "Savings account",
+      "Equity index funds",
+      "Cash at home"
+    ],
+    "a": 1,
+    "why": "Equity has historically grown faster than inflation over long periods, with more ups and downs."
+  }
+]

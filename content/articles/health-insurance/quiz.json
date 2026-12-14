@@ -1,0 +1,32 @@
+[
+  {
+    "q": "Pre-existing conditions are usually covered after…",
+    "options": [
+      "Day one",
+      "A waiting period of 2–4 years",
+      "Never"
+    ],
+    "a": 1,
+    "why": "Most policies have a waiting period, which is why buying early matters."
+  },
+  {
+    "q": "A \"room rent cap\" in a policy means…",
+    "options": [
+      "You can take any room",
+      "Your claim is limited by room category",
+      "Room rent is free"
+    ],
+    "a": 1,
+    "why": "Caps can reduce the whole claim proportionally — avoid capped policies if you can."
+  },
+  {
+    "q": "Employer health cover is…",
+    "options": [
+      "Enough for life",
+      "Useful but ends when you leave the job",
+      "Always better than a personal policy"
+    ],
+    "a": 1,
+    "why": "A personal policy continues after a job change and covers what the employer plan does not."
+  }
+]

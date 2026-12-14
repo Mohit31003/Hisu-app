@@ -1,0 +1,34 @@
+{
+  "id": "hra-rules",
+  "category": "tax",
+  "instrument": "HRA",
+  "title": "HRA: the three-rule test that decides your exemption",
+  "oneLine": "Exemption is the smallest of three numbers: HRA received, rent minus 10% of basic, and 50%/40% of basic.",
+  "how": [
+    "Metro cities (Delhi, Mumbai, Kolkata, Chennai) use 50% of basic salary; everywhere else uses 40%. The city is where you actually live and pay rent.",
+    "The test is monthly but reported annually. Salary here means basic plus dearness allowance, not your full CTC.",
+    "If you pay rent to a parent, it can be claimed — but they must declare it as income, and transfers should be traceable. Cash payments above ₹1 lakh a year need the landlord's PAN.",
+    "HRA exemption is available only under the old regime. The new regime gives lower slabs instead and does not allow HRA."
+  ],
+  "numbers": {
+    "text": "Basic ₹50,000, HRA received ₹20,000, rent ₹25,000: rule 1 = ₹20,000, rule 2 = ₹25,000 − ₹5,000 = ₹20,000, rule 3 = ₹25,000 (metro). Exemption is the smallest, ₹20,000 a month.",
+    "toolId": "hra"
+  },
+  "suits": [
+    "You receive HRA as part of salary and pay rent",
+    "You are on the old regime"
+  ],
+  "notSuits": [
+    "You own the house you live in",
+    "You are on the new regime"
+  ],
+  "watch": [
+    "Claiming rent to a family member without their tax declaration is a common mistake",
+    "Rent receipts and a rent agreement are asked for during scrutiny",
+    "The 10% of basic deduction is often forgotten"
+  ],
+  "related": [
+    "tax-regime",
+    "ctc"
+  ]
+}

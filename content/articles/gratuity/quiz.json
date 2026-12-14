@@ -1,0 +1,32 @@
+[
+  {
+    "q": "Gratuity is calculated as…",
+    "options": [
+      "Basic × years",
+      "15/26 × last salary × years of service",
+      "One month salary per year"
+    ],
+    "a": 1,
+    "why": "15 days of salary per year, using 26 working days as the base."
+  },
+  {
+    "q": "Gratuity requires continuous service of at least…",
+    "options": [
+      "1 year",
+      "5 years",
+      "10 years"
+    ],
+    "a": 1,
+    "why": "Five years, with exceptions such as death or disability."
+  },
+  {
+    "q": "Gratuity up to what amount is tax-exempt for private employees?",
+    "options": [
+      "₹5 lakh",
+      "₹10 lakh",
+      "₹20 lakh"
+    ],
+    "a": 2,
+    "why": "Up to ₹20 lakh in a lifetime under the current limit."
+  }
+]
