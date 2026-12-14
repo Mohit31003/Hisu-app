@@ -688,7 +688,7 @@ routes.offers = async () => {
   app.querySelector('[data-go]').addEventListener('click', () => go('home'));
   let data;
   try { data = await loadOffers(); } catch (e) { return; }
-  const SURFACES = ['tool:fd', 'tool:rd', 'tool:tax-saver-fd', 'tool:sip', 'tool:ppf', 'compare', 'article'];
+  const SURFACES = ['home', 'tools', 'bills', 'learn', 'portfolio', 'goals', 'compare', 'article', 'tool:fd', 'tool:rd', 'tool:tax-saver-fd', 'tool:sip', 'tool:ppf'];
 
   const draw = () => {
     app.innerHTML = `
@@ -809,8 +809,77 @@ routes.backup = async () => {
   });
 };
 
+
+/* ---------------------- PIN lock ---------------------- */
+const PIN_KEY = 'hisu_admin_pin';
+const UNLOCK_KEY = 'hisu_admin_unlocked';
+
+async function hashPin(pin) {
+  try {
+    if (crypto && crypto.subtle) {
+      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('hisu:' + pin));
+      return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+    }
+  } catch (e) {}
+  return 'plain:' + btoa('hisu:' + pin);   // file:// fallback
+}
+
+function lockScreen(mode) {
+  const setup = mode === 'setup';
+  app.innerHTML = `
+    <div class="card" style="margin-top:40px;text-align:center;">
+      <div style="font-size:2rem;margin-bottom:6px;">🔒</div>
+      <div style="font-size:.95rem;font-weight:800;margin-bottom:4px;">${setup ? 'Set a 4-digit PIN' : 'Enter PIN'}</div>
+      <div class="hint" style="margin-bottom:12px;">${setup ? 'Admin panel kholne ke liye PIN banao.' : 'Admin panel locked hai.'}</div>
+      <input id="pin1" type="password" inputmode="numeric" maxlength="4" placeholder="••••" style="text-align:center;font-size:1.4rem;letter-spacing:.5em;" />
+      ${setup ? '<div style="height:8px"></div><input id="pin2" type="password" inputmode="numeric" maxlength="4" placeholder="dobara likho" style="text-align:center;font-size:1.1rem;" />' : ''}
+      <div class="btns" style="margin-top:12px;"><button class="btn primary" id="pinGo" style="flex:1">${setup ? 'Set PIN' : 'Unlock'}</button></div>
+      <div class="msg" id="pinMsg"></div>
+      ${setup ? '' : '<button class="back" id="pinForgot" style="margin-top:10px;">PIN bhool gaye? Reset karo</button>'}
+    </div>`;
+  const go2 = async () => {
+    const a = $('pin1').value.trim();
+    const msg = $('pinMsg');
+    if (!/^[0-9]{4}$/.test(a)) { msg.className = 'msg err'; msg.textContent = '4 digit ka PIN daalo'; return; }
+    if (setup) {
+      const b = $('pin2').value.trim();
+      if (a !== b) { msg.className = 'msg err'; msg.textContent = 'Dono PIN match nahi kar rahe'; return; }
+      localStorage.setItem(PIN_KEY, await hashPin(a));
+      go('home');
+      return;
+    }
+    const saved = localStorage.getItem(PIN_KEY);
+    if ((await hashPin(a)) === saved) {
+      go('home');
+    } else {
+      msg.className = 'msg err';
+      msg.textContent = 'Galat PIN';
+      $('pin1').value = '';
+    }
+  };
+  $('pinGo').addEventListener('click', go2);
+  $('pin1').addEventListener('keydown', (e) => { if (e.key === 'Enter') go2(); });
+  if (setup) $('pin2').addEventListener('keydown', (e) => { if (e.key === 'Enter') go2(); });
+  const f = $('pinForgot');
+  if (f) f.addEventListener('click', () => {
+    if (!confirm('PIN aur token dono hat jayenge. Aage badhein?')) return;
+    localStorage.removeItem(PIN_KEY);
+    localStorage.removeItem('hisu_admin_token');
+    sessionStorage.removeItem(UNLOCK_KEY);
+    token = '';
+    location.reload();
+  });
+  $('pin1').focus();
+}
+
+function startApp() {
+  // har page load par PIN (reload par bhi)
+  if (!localStorage.getItem(PIN_KEY)) { lockScreen('setup'); return; }
+  lockScreen('lock');
+}
+
 /* ---------------------- start ---------------------- */
-go('home');
+startApp();
 </script>
 </body>
 </html>
