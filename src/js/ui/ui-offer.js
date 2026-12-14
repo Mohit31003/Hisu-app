@@ -41,7 +41,6 @@ window.FHUIOffer = (() => {
       <div class="offer-block">
         <div class="offer-top">
           <span class="offer-badge">Partner offer</span>
-          <button type="button" class="offer-close" aria-label="Dismiss offer" data-offer-x="${offer.id}" aria-label="Dismiss">✕</button>
         </div>
         <button type="button" class="offer-main" data-offer="${offer.id}" data-surface="${surface}">
           <span class="offer-title">${offer.title}</span>
@@ -62,16 +61,12 @@ window.FHUIOffer = (() => {
     const offer = list[0];
     container.innerHTML = html(offer, surface, format);
     window.FHOffers.markShown(surface);
+    if (window.FHOffers.pick) window.FHOffers.pick(surface, offer);
 
     container.querySelectorAll('[data-offer]').forEach((el) => {
       el.addEventListener('click', () => open(offer.url, offer.id, surface));
     });
-    const x = container.querySelector('[data-offer-x]');
-    if (x) x.addEventListener('click', (e) => {
-      e.stopPropagation();
-      window.FHOffers.dismiss(offer.id);
-      container.innerHTML = '';
-    });
+    // X nahi hai — offer apni jagah rehta hai; Settings se poora band ho sakta hai
   }
 
   return { mount, html };
