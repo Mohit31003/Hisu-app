@@ -811,6 +811,18 @@
       ]
     },
     {
+      "id": "hello-world",
+      "category": "savings",
+      "instrument": "hello world new changes",
+      "title": "hello world new changes",
+      "oneLine": "one line",
+      "how": [
+        "line1",
+        "lne2"
+      ],
+      "publishOn": "2026-12-14"
+    },
+    {
       "id": "home-loan-process",
       "category": "loans",
       "instrument": "Home loan",

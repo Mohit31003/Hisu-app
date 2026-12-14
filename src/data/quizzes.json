@@ -684,6 +684,18 @@
         "why": "A personal policy continues after a job change and covers what the employer plan does not."
       }
     ],
+    "hello-world": [
+      {
+        "q": "guess karo",
+        "options": [
+          "righ",
+          "lef",
+          "cener"
+        ],
+        "a": 0,
+        "why": "righ is alwas righ"
+      }
+    ],
     "home-loan-process": [
       {
         "q": "A safe EMI limit is usually what share of take-home pay?",
