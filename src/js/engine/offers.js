@@ -10,11 +10,12 @@ window.FHOffers = (() => {
     return URL_LOCAL;
   }
   const DAY = 86400000;
-  const DISMISS_DAYS = 30;
+  const DISMISS_DAYS = 3;      // X dabane par sirf 3 din chhupti hai
   const REPEAT_DAYS = 7;      // ek surface par itne din me ek baar
   const MAX_PER_SURFACE = 1;
 
   let cache = null;
+  const sessionPick = {};   // surface -> offer (ek session me wahi offer dikhe)
 
   function state() {
     try {
@@ -67,6 +68,13 @@ window.FHOffers = (() => {
 
   // surface ke liye offers: rules lagakar max 1
   function forSurface(surface) {
+    // is session me pehle chuna hua offer wahi rahega (re-render par gayab na ho)
+    if (sessionPick[surface]) {
+      const s = state();
+      const d = (s.dismissed || {})[sessionPick[surface].id];
+      if (d && (Date.now() - d) < DISMISS_DAYS * DAY) return [];
+      return [sessionPick[surface]];
+    }
     if (!enabled()) return [];
     const s = state();
     const dismissed = s.dismissed || {};
@@ -84,6 +92,10 @@ window.FHOffers = (() => {
     }).sort((a, b) => (b.priority || 0) - (a.priority || 0));
 
     return list.slice(0, MAX_PER_SURFACE);
+  }
+
+  function pick(surface, offer) {
+    if (offer) sessionPick[surface] = offer;
   }
 
   function markShown(surface) {
@@ -113,5 +125,5 @@ window.FHOffers = (() => {
     return (data().disclosure || 'HISU may earn a commission from some links.');
   }
 
-  return { refresh, forSurface, markShown, dismiss, click, enabled, setEnabled, disclosure, allActive };
+  return { refresh, forSurface, markShown, pick, dismiss, click, enabled, setEnabled, disclosure, allActive };
 })();
