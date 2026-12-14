@@ -29,17 +29,6 @@
       "active": true
     },
     {
-      "id": "demo-offer-dekho",
-      "surfaces": [
-        "article"
-      ],
-      "format": "block",
-      "title": "demo offer dekho",
-      "url": "google.com",
-      "priority": 5,
-      "active": true
-    },
-    {
       "id": "acche-laghe-ho-dekho",
       "surfaces": [
         "article"
