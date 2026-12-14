@@ -37,7 +37,7 @@
       "title": "demo offer dekho",
       "url": "https://google.com",
       "priority": 4,
-      "active": true
+      "active": false
     }
   ]
 }
