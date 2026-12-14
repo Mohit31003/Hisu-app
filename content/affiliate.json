@@ -38,6 +38,17 @@
       "url": "https://google.com",
       "priority": 4,
       "active": false
+    },
+    {
+      "id": "demo-offer-dekho-ca",
+      "surfaces": [
+        "article"
+      ],
+      "format": "cta",
+      "title": "demo offer dekho ca",
+      "url": "https://google.com",
+      "priority": 5,
+      "active": false
     }
   ]
 }
