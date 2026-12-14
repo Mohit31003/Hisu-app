@@ -1,13 +1,19 @@
 /* js/core/content-sync.js — remote content (data/*.json) with cache + fallback */
 window.FHContentSync = (() => {
   const CACHE_KEY = 'hisu_content_cache_v1';
-  const FILES = [
-    { key: 'articles', url: './data/articles.json' },
-    { key: 'quizzes', url: './data/quizzes.json' },
-    { key: 'glossary', url: './data/glossary.json' },
-    { key: 'paths', url: './data/paths.json' },
-    { key: 'notices', url: './data/notices.json' }
-  ];
+  const REMOTE_BASE = 'https://mohit31003.github.io/Hisu-app/src/data/';
+  const FILES = ['articles', 'quizzes', 'glossary', 'paths', 'notices'];
+
+  // APK (Capacitor) me app apne andar se chalti hai — wahan ./data/ build ke waqt ka
+  // purana copy hota hai. Isliye wahan remote URL se fetch karte hain.
+  function base() {
+    const h = location.hostname;
+    const local = location.protocol === 'file:' || h === 'localhost' || h === '127.0.0.1' || h === '';
+    // Capacitor Android/iOS localhost se serve karta hai -> remote
+    if (location.protocol === 'file:') return null;      // bundled
+    if (h === 'localhost' || h === '127.0.0.1') return REMOTE_BASE;
+    return './data/';
+  }
 
   function readCache() {
     try {
@@ -82,33 +88,36 @@ window.FHContentSync = (() => {
   async function sync() {
     const report = { source: 'bundled', files: {}, errors: [] };
 
+    const BASE = base();
     // file:// par fetch nahi chalta — seedha bundled
-    if (location.protocol === 'file:') {
+    if (!BASE) {
       report.source = 'file (bundled)';
       return report;
     }
+    report.base = BASE;
 
     const cache = readCache();
     let usedRemote = 0;
     let usedCache = 0;
 
-    await Promise.all(FILES.map(async (f) => {
-      const json = await fetchOne(f.url);
-      if (json && apply(f.key, json)) {
-        cache[f.key] = json;
+    await Promise.all(FILES.map(async (key) => {
+      const url = BASE + key + '.json';
+      const json = await fetchOne(url);
+      if (json && apply(key, json)) {
+        cache[key] = json;
         usedRemote += 1;
-        report.files[f.key] = 'remote';
+        report.files[key] = 'remote';
         return;
       }
       // remote fail -> cache
-      if (cache[f.key] && apply(f.key, cache[f.key])) {
+      if (cache[key] && apply(key, cache[key])) {
         usedCache += 1;
-        report.files[f.key] = 'cache';
+        report.files[key] = 'cache';
         return;
       }
-      report.files[f.key] = 'bundled';
-      if (json === null) report.errors.push(f.key + ': fetch failed');
-      else report.errors.push(f.key + ': invalid data');
+      report.files[key] = 'bundled';
+      if (json === null) report.errors.push(key + ': fetch failed');
+      else report.errors.push(key + ': invalid data');
     }));
 
     if (usedRemote || usedCache) writeCache(cache);
