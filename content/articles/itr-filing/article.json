@@ -1,0 +1,34 @@
+{
+  "id": "itr-filing",
+  "category": "tax",
+  "instrument": "ITR filing",
+  "title": "ITR filing: who must file, and what happens if you skip",
+  "oneLine": "Filing is not only for people who owe tax — refunds, loans and visas all depend on it.",
+  "how": [
+    "You must file if your income crosses the basic exemption limit, if you have foreign assets, if you want a refund of TDS, or if you have capital gains or business income.",
+    "The usual deadline is 31 July for non-audit cases. A belated return can be filed until 31 December with a late fee of ₹1,000–5,000 and interest.",
+    "Keep three things ready: Form 16 or 26AS/AIS, bank interest certificates, and proof of deductions. AIS in the income tax portal shows most of what the department already knows.",
+    "Filing on time also lets you carry forward capital losses — which can save real tax in later years."
+  ],
+  "numbers": {
+    "text": "A ₹50,000 TDS refund sitting unclaimed for two years is ₹50,000 of your own money not working for you — and after some years it becomes hard to claim.",
+    "toolId": "income-tax"
+  },
+  "suits": [
+    "TDS was deducted from your income",
+    "You sold shares, mutual funds or property",
+    "You are applying for a home loan or a visa"
+  ],
+  "notSuits": [
+    "Your income is below the exemption limit and no TDS was cut — filing is optional but still useful"
+  ],
+  "watch": [
+    "Not filing does not make income invisible — AIS already has it",
+    "Claiming deductions without proof invites a notice",
+    "Filing a revised return is normal; hiding income is not"
+  ],
+  "related": [
+    "advance-tax",
+    "capital-gains-tax"
+  ]
+}

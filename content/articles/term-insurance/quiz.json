@@ -1,0 +1,32 @@
+[
+  {
+    "q": "A term plan pays…",
+    "options": [
+      "On maturity",
+      "On death during the term",
+      "In both cases"
+    ],
+    "a": 1,
+    "why": "It is pure protection; there is no maturity value."
+  },
+  {
+    "q": "Cover should be roughly…",
+    "options": [
+      "1–2 times annual income",
+      "10–15 times annual income",
+      "30 times annual income"
+    ],
+    "a": 1,
+    "why": "Enough to replace income and clear loans for your family."
+  },
+  {
+    "q": "Buying the same cover at an older age costs…",
+    "options": [
+      "The same",
+      "More",
+      "Less"
+    ],
+    "a": 1,
+    "why": "Premiums are locked at the age and health at purchase, so earlier is cheaper."
+  }
+]

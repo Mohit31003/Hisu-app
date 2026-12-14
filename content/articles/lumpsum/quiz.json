@@ -1,0 +1,32 @@
+[
+  {
+    "q": "The main risk in a lumpsum investment is…",
+    "options": [
+      "Tax",
+      "Investing just before a market fall",
+      "Low returns"
+    ],
+    "a": 1,
+    "why": "A single entry point exposes you to the market level on that day."
+  },
+  {
+    "q": "Splitting a lumpsum over a few months is called…",
+    "options": [
+      "SWP",
+      "STP (systematic transfer)",
+      "SIP"
+    ],
+    "a": 1,
+    "why": "An STP moves money from a debt fund into equity in instalments."
+  },
+  {
+    "q": "Over 15+ years, lumpsum versus SIP usually differs mainly because of…",
+    "options": [
+      "Tax",
+      "The entry price and time in the market",
+      "Fees"
+    ],
+    "a": 1,
+    "why": "Long horizons reduce timing risk, but entry price still matters."
+  }
+]

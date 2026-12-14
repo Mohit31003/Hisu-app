@@ -1,0 +1,35 @@
+{
+  "id": "nsc",
+  "category": "savings",
+  "instrument": "National Savings Certificate",
+  "title": "NSC: a 5-year post office certificate",
+  "oneLine": "A five-year post office certificate with a fixed rate, where the interest counts as a fresh 80C investment each year.",
+  "how": [
+    "You buy the certificate at a post office for any amount from 1,000 upwards. The term is 5 years and the rate is fixed at purchase.",
+    "Interest is compounded annually but paid at maturity. Because it is treated as reinvested, that interest also qualifies under Section 80C in the following years.",
+    "There is no premature withdrawal, but you can pledge it as security for a loan.",
+    "Interest is taxable at your slab. The 80C benefit applies only if you use the old regime."
+  ],
+  "numbers": {
+    "text": "1,00,000 for 5 years at 7.7% becomes about 1.45 lakh, and roughly 45,000 of interest is taxable.",
+    "toolId": "nsc"
+  },
+  "suits": [
+    "A 5-year goal",
+    "Old regime users looking to fill 80C",
+    "You want a post office instrument shorter than PPF"
+  ],
+  "notSuits": [
+    "You may need the money early",
+    "You are on the new regime and want tax-free returns"
+  ],
+  "watch": [
+    "Physical certificate must be kept safe and pledged carefully",
+    "No partial withdrawal",
+    "Interest is taxable even though you receive it at maturity"
+  ],
+  "related": [
+    "kvp",
+    "ppf"
+  ]
+}

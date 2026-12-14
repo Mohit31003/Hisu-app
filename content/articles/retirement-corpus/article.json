@@ -1,0 +1,35 @@
+{
+  "id": "retirement-corpus",
+  "category": "retirement",
+  "instrument": "Retirement corpus",
+  "title": "How much corpus do you actually need?",
+  "oneLine": "Corpus = annual expenses at retirement, divided by a real return you can rely on, adjusted for inflation.",
+  "how": [
+    "Start with today monthly expenses, add inflation until retirement, then multiply by the number of years you will need income.",
+    "The safe rule of thumb is 25 to 30 times your annual expenses, which assumes a 4% withdrawal rate.",
+    "The gap between your expenses and your corpus is what your SIP must fill. Start early and the monthly number shrinks dramatically.",
+    "Medical inflation runs higher than headline inflation, so keep a separate buffer."
+  ],
+  "numbers": {
+    "text": "35,000 monthly expenses today, 6% inflation and 31 years to retirement needs a corpus of about 6.6 crore.",
+    "toolId": "retirement"
+  },
+  "suits": [
+    "Anyone with 10+ years to retirement",
+    "Checking whether your SIP is enough",
+    "Planning a FIRE number"
+  ],
+  "notSuits": [
+    "Using a single return assumption for 30 years without review",
+    "Ignoring health cover"
+  ],
+  "watch": [
+    "Post-retirement return matters as much as the corpus",
+    "Review every 3 years",
+    "Keep 2 years of expenses liquid in retirement"
+  ],
+  "related": [
+    "nps",
+    "eps"
+  ]
+}

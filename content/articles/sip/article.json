@@ -1,0 +1,35 @@
+{
+  "id": "sip",
+  "category": "invest",
+  "instrument": "SIP",
+  "title": "SIP: investing a fixed amount every month",
+  "oneLine": "A fixed monthly investment into a mutual fund, which averages your purchase price over time.",
+  "how": [
+    "You choose a fund and an amount, and it is debited on a fixed date each month. You get units at that day's NAV.",
+    "When prices fall you buy more units, and when they rise you buy fewer. Over time this averages your cost.",
+    "A SIP is a method, not a product. What you own is still a mutual fund, with market risk.",
+    "Gains are taxed as capital gains: equity LTCG above 1.25 lakh at 12.5% after one year, and 20% STCG within a year."
+  ],
+  "numbers": {
+    "text": "10,000 a month at an assumed 12% becomes about 23 lakh in 10 years, of which 12 lakh is your money.",
+    "toolId": "sip"
+  },
+  "suits": [
+    "Salaried investors building a corpus",
+    "Long horizons of 7 years or more",
+    "Anyone who wants to avoid timing the market"
+  ],
+  "notSuits": [
+    "Money needed within 2 to 3 years",
+    "Anyone who cannot tolerate a fall in value"
+  ],
+  "watch": [
+    "A 12% return is an assumption, not a promise",
+    "Step up the amount as income rises",
+    "Review the fund, not just the return"
+  ],
+  "related": [
+    "lumpsum",
+    "ppf"
+  ]
+}

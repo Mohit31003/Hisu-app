@@ -1,0 +1,34 @@
+{
+  "id": "tax-saver-fd",
+  "category": "savings",
+  "instrument": "Tax saver FD",
+  "title": "Tax saver FD: 80C deduction with a 5-year lock",
+  "oneLine": "A fixed deposit that gives a Section 80C deduction — but the interest is still taxed, and the money is locked for 5 years.",
+  "how": [
+    "You get a deduction up to ₹1.5 lakh under 80C in the old regime. The FD runs 5 years and cannot be broken early, not even with a penalty.",
+    "Interest is taxable at your slab every year, and TDS applies. So the effective return at a 30% slab is roughly the rate minus 30%.",
+    "Compare with ELSS: same 80C benefit, 3-year lock-in, market-linked returns, and gains taxed at 12.5% above ₹1.25 lakh. ELSS usually wins over 5+ years, but with market risk.",
+    "If you are on the new regime, there is no 80C benefit — a normal FD or a debt fund makes more sense."
+  ],
+  "numbers": {
+    "text": "₹1.5 lakh at 7% for 5 years: maturity ≈ ₹2.10 lakh, interest ₹60,000. At a 30% slab, tax on interest is about ₹18,000, so the post-tax value is roughly ₹1.92 lakh — about 5% a year.",
+    "toolId": "tax-saver-fd"
+  },
+  "suits": [
+    "You are on the old regime and have unused 80C limit",
+    "You want zero market risk with a tax benefit"
+  ],
+  "notSuits": [
+    "You are on the new regime",
+    "You may need the money within 5 years"
+  ],
+  "watch": [
+    "The 5-year lock is absolute",
+    "Interest is taxed every year, not at maturity",
+    "Do not buy it only for the deduction — compare the post-tax return"
+  ],
+  "related": [
+    "elss",
+    "fd"
+  ]
+}

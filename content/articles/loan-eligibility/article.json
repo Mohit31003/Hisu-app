@@ -1,0 +1,35 @@
+{
+  "id": "loan-eligibility",
+  "category": "loans",
+  "instrument": "Loan eligibility",
+  "title": "How banks decide how much you can borrow",
+  "oneLine": "Banks cap your total EMIs at roughly 40 to 55% of monthly income, and existing loans count against that limit.",
+  "how": [
+    "The FOIR (fixed obligation to income ratio) is the share of income already committed to EMIs. Lenders usually allow a total of 40 to 55%.",
+    "Your eligible EMI is that cap minus existing EMIs. The loan amount then follows from the EMI, rate and tenure.",
+    "Credit score, employer category, age and co-applicant income all affect the final sanction. A co-applicant can raise the eligible amount.",
+    "A longer tenure increases eligibility but also increases total interest."
+  ],
+  "numbers": {
+    "text": "On 60,000 income with a 50% cap, the maximum EMI is 30,000, which supports about 33 lakh over 20 years at 9%.",
+    "toolId": "loan-eligibility"
+  },
+  "suits": [
+    "Before house hunting",
+    "Adding a co-applicant",
+    "Checking if an existing loan is blocking a new one"
+  ],
+  "notSuits": [
+    "Treating eligibility as affordability: your own comfort matters more",
+    "Borrowing the maximum just because the bank allows it"
+  ],
+  "watch": [
+    "A credit card limit or overdraft can also count",
+    "Processing fees are separate from eligibility",
+    "Your EMI should survive a job change"
+  ],
+  "related": [
+    "emi",
+    "prepayment"
+  ]
+}

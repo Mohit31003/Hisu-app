@@ -1,0 +1,32 @@
+[
+  {
+    "q": "A balance transfer makes sense when…",
+    "options": [
+      "The rate difference is small",
+      "The interest saved beats the fees by a wide margin",
+      "The new bank has a nicer app"
+    ],
+    "a": 1,
+    "why": "A common test is that interest saved should be at least 3 times the transfer cost."
+  },
+  {
+    "q": "Which cost is often forgotten in a balance transfer?",
+    "options": [
+      "Processing and legal fees",
+      "The EMI",
+      "GST on the loan"
+    ],
+    "a": 0,
+    "why": "Processing, valuation and legal charges add up and delay the break-even."
+  },
+  {
+    "q": "A teaser rate loan…",
+    "options": [
+      "Stays low forever",
+      "Resets to a higher rate later",
+      "Is illegal"
+    ],
+    "a": 1,
+    "why": "The low rate applies only for an initial period."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "q": "XIRR is used when…",
+    "options": [
+      "You invest once and withdraw once",
+      "There are multiple investments at different dates",
+      "Only for fixed deposits"
+    ],
+    "a": 1,
+    "why": "XIRR handles irregular cash flows, which CAGR cannot."
+  },
+  {
+    "q": "CAGR assumes…",
+    "options": [
+      "Multiple cash flows",
+      "A single investment growing steadily",
+      "Only equity"
+    ],
+    "a": 1,
+    "why": "CAGR works for one lump sum over a period."
+  },
+  {
+    "q": "If you invested ₹10,000 monthly and the value is ₹2.5 lakh after 2 years, the right measure is…",
+    "options": [
+      "CAGR",
+      "XIRR",
+      "Simple interest"
+    ],
+    "a": 1,
+    "why": "Monthly investments are multiple cash flows, so XIRR is correct."
+  },
+  {
+    "q": "XIRR of 12% means…",
+    "options": [
+      "You earned 12% in total",
+      "The annualised return on your cash flows is 12%",
+      "Your fund returned 12% last year"
+    ],
+    "a": 1,
+    "why": "It is an annualised rate that accounts for the timing of each investment."
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "q": "A common rule of thumb for retirement corpus is…",
+    "options": [
+      "5 times annual expenses",
+      "25–30 times annual expenses",
+      "100 times annual expenses"
+    ],
+    "a": 1,
+    "why": "That corresponds to roughly a 3.5–4% withdrawal rate."
+  },
+  {
+    "q": "Which cost is most often underestimated in retirement planning?",
+    "options": [
+      "Travel",
+      "Health care and insurance premiums",
+      "Food"
+    ],
+    "a": 1,
+    "why": "Health costs rise faster than general inflation with age."
+  },
+  {
+    "q": "Inflation matters because…",
+    "options": [
+      "It increases your returns",
+      "The same lifestyle costs more each year",
+      "It only affects loans"
+    ],
+    "a": 1,
+    "why": "At 6% inflation, monthly expenses double in about 12 years."
+  },
+  {
+    "q": "Starting 10 years later usually means…",
+    "options": [
+      "A small difference",
+      "You must save much more each month",
+      "No difference"
+    ],
+    "a": 1,
+    "why": "Missing years of compounding is expensive — the monthly amount needed rises sharply."
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "tax-notice",
+  "category": "tax",
+  "instrument": "Tax notice",
+  "title": "Got an income tax notice? Read it before you panic",
+  "oneLine": "Most notices are information mismatches, not accusations — reply within the deadline with proof.",
+  "how": [
+    "Check the notice type first. A 143(1) intimation is usually a small mismatch; 139(9) means your return was defective; 148 is a reassessment and needs professional help.",
+    "Open the e-proceedings tab on the income tax portal and see exactly what is being asked. The deadline is written there — usually 15–30 days.",
+    "Common causes: interest income not reported, TDS mismatch with Form 26AS/AIS, or a deduction claimed without proof.",
+    "Reply with documents, not explanations. Form 16, bank interest certificates, rent receipts and the deduction proofs usually close a mismatch notice."
+  ],
+  "numbers": {
+    "text": "A ₹50,000 TDS mismatch is often closed by uploading Form 16 and the bank interest certificate — no tax, just proof.",
+    "toolId": "income-tax"
+  },
+  "suits": [
+    "You received any notice on the portal",
+    "Your AIS shows income you did not report"
+  ],
+  "notSuits": [
+    "You have ignored it for months — get help quickly"
+  ],
+  "watch": [
+    "Do not ignore a notice; penalties grow",
+    "Reply only on the portal, not to random emails",
+    "Keep the acknowledgement of every submission"
+  ],
+  "related": [
+    "itr-filing",
+    "advance-tax"
+  ]
+}

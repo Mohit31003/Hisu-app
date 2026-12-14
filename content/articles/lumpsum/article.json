@@ -1,0 +1,35 @@
+{
+  "id": "lumpsum",
+  "category": "invest",
+  "instrument": "Lumpsum vs SIP",
+  "title": "Lumpsum or SIP: which one to use",
+  "oneLine": "SIP suits monthly income; lumpsum suits money you already have. Neither is automatically better.",
+  "how": [
+    "A SIP spreads purchases over time, averaging your cost and removing the need to time the market.",
+    "A lumpsum invests everything at once. If the market rises, it does better; if it falls, the loss is immediate.",
+    "Money you already hold can be invested in instalments over 6 to 12 months through a liquid fund, which is a middle path.",
+    "The longer your horizon, the less the entry timing matters."
+  ],
+  "numbers": {
+    "text": "1 lakh invested as a lumpsum for 10 years at 12% becomes about 3.1 lakh. The same 1 lakh through a 10-year SIP from monthly income depends on when each instalment went in.",
+    "toolId": "lumpsum"
+  },
+  "suits": [
+    "Salaried investors: SIP from monthly income",
+    "Bonus or maturity proceeds: staged lumpsum",
+    "Long horizons where timing matters less"
+  ],
+  "notSuits": [
+    "Investing a lumpsum into equity all at once without a buffer",
+    "Stopping a SIP during a market fall"
+  ],
+  "watch": [
+    "A 12% return is an assumption",
+    "Keep an emergency fund before any lumpsum",
+    "Tax treatment is the same for both"
+  ],
+  "related": [
+    "sip",
+    "xirr"
+  ]
+}

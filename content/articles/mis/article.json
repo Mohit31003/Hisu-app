@@ -1,0 +1,35 @@
+{
+  "id": "mis",
+  "category": "savings",
+  "instrument": "Post Office Monthly Income Scheme",
+  "title": "MIS: a monthly cheque from the post office",
+  "oneLine": "A five-year post office deposit that pays interest every month, with a cap of 9 lakh for a single account.",
+  "how": [
+    "Deposit up to 9 lakh in a single account, or 15 lakh in a joint account. The term is 5 years and the rate is fixed at opening.",
+    "Interest is paid out monthly. The deposit itself comes back at maturity.",
+    "Interest is fully taxable at your slab. There is no 80C benefit.",
+    "It is often used together with SCSS by retirees to spread income across instruments."
+  ],
+  "numbers": {
+    "text": "9,00,000 at 7.4% pays 5,550 every month for 5 years, and the deposit returns at maturity.",
+    "toolId": "post-office-mis"
+  },
+  "suits": [
+    "You want a monthly income, not quarterly",
+    "A retiree spreading deposits",
+    "You want post office safety"
+  ],
+  "notSuits": [
+    "You want compounding growth",
+    "You need tax-free income"
+  ],
+  "watch": [
+    "Interest is taxable every year",
+    "No premature withdrawal in the first year",
+    "Monthly payout does not compound"
+  ],
+  "related": [
+    "scss",
+    "kvp"
+  ]
+}

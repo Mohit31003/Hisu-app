@@ -1,0 +1,35 @@
+{
+  "id": "prepayment",
+  "category": "loans",
+  "instrument": "Loan prepayment",
+  "title": "Prepayment: the safest high return you can get",
+  "oneLine": "Every rupee you prepay saves interest at your loan rate, guaranteed — which usually beats a fixed deposit.",
+  "how": [
+    "When you prepay, the amount goes straight to the principal, so future interest is calculated on a smaller balance.",
+    "You can choose to reduce the EMI or keep the EMI and cut the tenure. Cutting the tenure saves much more interest.",
+    "The earlier you prepay, the bigger the saving, because early EMIs are mostly interest.",
+    "Compare the loan rate with what your money would earn after tax elsewhere. If the loan costs 9% and an FD pays 5% after tax, prepaying is better."
+  ],
+  "numbers": {
+    "text": "On a 20 lakh loan at 9% for 20 years, paying 5,000 extra every month can save about 10.7 lakh in interest and close the loan around 8 years early.",
+    "toolId": "prepayment-savings"
+  },
+  "suits": [
+    "Loans above 8% interest",
+    "You have spare cash and no better use for it",
+    "You want a guaranteed saving"
+  ],
+  "notSuits": [
+    "You have no emergency fund yet",
+    "The loan rate is lower than your post-tax investment return"
+  ],
+  "watch": [
+    "Some loans charge a prepayment fee",
+    "Keep the emergency fund intact first",
+    "Tell the bank to reduce tenure, not EMI, if you want maximum saving"
+  ],
+  "related": [
+    "emi",
+    "home-loan-tax"
+  ]
+}

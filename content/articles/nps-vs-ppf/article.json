@@ -1,0 +1,33 @@
+{
+  "id": "nps-vs-ppf",
+  "category": "retirement",
+  "instrument": "NPS vs PPF",
+  "title": "NPS vs PPF: which one for retirement?",
+  "oneLine": "PPF is a guaranteed, tax-free savings account. NPS is a market-linked pension with an extra tax deduction and a locked annuity.",
+  "how": [
+    "PPF: government rate (currently ~7.1%), fully tax-free at all three stages, 15-year lock-in with partial withdrawal from year 7. No market risk.",
+    "NPS: you choose equity/debt mix, so returns vary. At exit, at least 40% must buy an annuity that pays a pension; the rest can be withdrawn. Contributions get an extra ₹50,000 deduction under 80CCD(1B) in the old regime.",
+    "If you want certainty and simplicity, PPF. If you want higher expected returns and can accept market risk plus a locked annuity, NPS.",
+    "Most people do not need to choose one: PPF for the safe part of retirement money, NPS or equity funds for the growth part."
+  ],
+  "numbers": {
+    "text": "₹1.5 lakh a year for 25 years: PPF at 7.1% gives about ₹1 crore, fully tax-free. NPS at 10% gives about ₹1.65 crore, of which 40% must go into an annuity.",
+    "toolId": "nps"
+  },
+  "suits": [
+    "You are 5+ years from retirement",
+    "You want a tax deduction beyond 80C"
+  ],
+  "notSuits": [
+    "You need the money before 15 years (PPF) or 60 (NPS)"
+  ],
+  "watch": [
+    "NPS annuity rates at retirement are outside your control",
+    "PPF rate changes every quarter",
+    "Do not lock everything in one product"
+  ],
+  "related": [
+    "retirement-corpus",
+    "nps"
+  ]
+}

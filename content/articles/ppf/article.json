@@ -1,0 +1,35 @@
+{
+  "id": "ppf",
+  "category": "savings",
+  "instrument": "Public Provident Fund",
+  "title": "PPF: the 15-year tax-free account",
+  "oneLine": "A government savings account where the money you put in, the interest it earns, and the final amount are all tax-free.",
+  "how": [
+    "You open a PPF account at a bank or post office and deposit between 500 and 1.5 lakh in a financial year. The account runs for 15 years, and you can extend it in blocks of 5 years.",
+    "Interest is credited once a year and compounds. The rate is set by the government every quarter, so it changes slightly over time.",
+    "Partial withdrawal is allowed from the 7th year. A loan against the balance is possible between the 3rd and 6th year. You cannot close it early except on specific grounds such as serious illness or education.",
+    "It falls in the EEE category: the deposit qualifies under Section 80C (old regime), the interest is exempt, and the maturity amount is exempt."
+  ],
+  "numbers": {
+    "text": "1,00,000 every year for 15 years at 7.1% grows to about 27 lakh, and none of it is taxed.",
+    "toolId": "ppf"
+  },
+  "suits": [
+    "A goal that is at least 10 years away",
+    "You want zero market risk",
+    "You already use the old tax regime and want 80C"
+  ],
+  "notSuits": [
+    "You may need the money within 5 years",
+    "You are on the new tax regime and only want a tax benefit"
+  ],
+  "watch": [
+    "Only one account per person (a minor can have one too)",
+    "Deposits above 1.5 lakh a year earn no interest and no deduction",
+    "The rate is revised every quarter, so projections are estimates"
+  ],
+  "related": [
+    "fd",
+    "ssy"
+  ]
+}

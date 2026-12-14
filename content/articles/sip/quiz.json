@@ -1,0 +1,32 @@
+[
+  {
+    "q": "A monthly SIP buys…",
+    "options": [
+      "The same number of units every month",
+      "More units when the price is low",
+      "Units only at year end"
+    ],
+    "a": 1,
+    "why": "That is rupee-cost averaging — a fixed amount buys more units when prices fall."
+  },
+  {
+    "q": "Does a SIP guarantee returns?",
+    "options": [
+      "Yes",
+      "No",
+      "Only in equity funds"
+    ],
+    "a": 1,
+    "why": "A SIP averages your purchase price; it does not remove market risk."
+  },
+  {
+    "q": "A step-up SIP means…",
+    "options": [
+      "Raising the amount every year",
+      "Pausing in bad months",
+      "Switching funds yearly"
+    ],
+    "a": 0,
+    "why": "Increasing the SIP yearly with your income is the single biggest lever."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "id": "ssy",
+  "category": "savings",
+  "instrument": "Sukanya Samriddhi Yojana",
+  "title": "SSY: a daughter savings account",
+  "oneLine": "A government scheme for a girl child under 10, with the highest small-savings rate and fully tax-free returns.",
+  "how": [
+    "The account is opened for a girl below 10 years. Deposits run for 15 years, and the account matures 21 years after opening.",
+    "You can deposit 250 to 1.5 lakh a year. Interest compounds annually and is fully exempt, along with the deposit and maturity amount.",
+    "Up to 50% can be withdrawn for higher education once the girl turns 18. The account can be closed early for marriage after 18.",
+    "One account per girl, and a family can open for up to two girls (three in the case of twins)."
+  ],
+  "numbers": {
+    "text": "1,00,000 a year for 15 years at 8.2% becomes roughly 48 lakh at the 21-year mark, entirely tax-free.",
+    "toolId": "ssy"
+  },
+  "suits": [
+    "A daughter under 10 years old",
+    "A 15 to 21 year horizon",
+    "You want the safest option with the best rate"
+  ],
+  "notSuits": [
+    "The girl is already above 10",
+    "You need money before 15 years"
+  ],
+  "watch": [
+    "Deposits after 15 years do not earn the scheme rate",
+    "Rate is revised quarterly",
+    "Keep the birth certificate and guardian documents safe"
+  ],
+  "related": [
+    "ppf",
+    "nsc"
+  ]
+}

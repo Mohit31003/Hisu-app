@@ -1,0 +1,34 @@
+{
+  "id": "ppf-vs-fd",
+  "category": "savings",
+  "instrument": "PPF vs FD",
+  "title": "PPF vs FD: same safety, very different tax",
+  "oneLine": "Both are government-backed. The difference is tax and lock-in, and tax decides the winner.",
+  "how": [
+    "FD interest is taxed at your slab every year, even if you do not withdraw it. At a 30% slab, a 7% FD gives about 4.9% after tax.",
+    "PPF is exempt at all three stages — deposit, interest and maturity. At 7.1%, you keep the full 7.1%.",
+    "The price is lock-in: PPF runs 15 years with partial withdrawal from year 7. FD can be broken anytime, usually with a small rate penalty.",
+    "So: money you may need soon goes to an FD. Money for 10+ years goes to PPF, especially in the 20–30% slab."
+  ],
+  "numbers": {
+    "text": "₹1 lakh for 5 years: FD at 7% becomes ₹1.40 lakh before tax, about ₹1.29 lakh after 30% tax. PPF at 7.1% becomes ₹1.41 lakh, fully tax-free — and it keeps compounding for 15 years.",
+    "toolId": "ppf"
+  },
+  "suits": [
+    "You are in the 20% or 30% slab",
+    "You have money you will not touch for 10+ years"
+  ],
+  "notSuits": [
+    "You may need the money within 5 years",
+    "You have already used your ₹1.5 lakh 80C limit and want liquidity"
+  ],
+  "watch": [
+    "PPF deposits above ₹1.5 lakh a year earn no interest",
+    "FD TDS applies above the bank threshold even if you are below the taxable limit — claim it back",
+    "Both rates change; do not lock based on today's rate alone"
+  ],
+  "related": [
+    "ppf",
+    "fd"
+  ]
+}

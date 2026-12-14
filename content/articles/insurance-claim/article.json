@@ -1,0 +1,33 @@
+{
+  "id": "insurance-claim",
+  "category": "basics",
+  "instrument": "Health claim",
+  "title": "Health insurance claim: cashless vs reimbursement",
+  "oneLine": "Cashless needs pre-approval before treatment. Reimbursement needs every bill after it.",
+  "how": [
+    "Inform the insurer early — usually within 24 hours for an emergency admission, and a few days ahead for planned treatment.",
+    "Cashless: use a network hospital, show the card, the hospital sends a pre-authorisation request. The insurer pays the hospital directly.",
+    "Reimbursement: you pay first, then submit bills, discharge summary, prescriptions and reports. Settlement usually takes 15–30 days.",
+    "Check exclusions and the room-rent limit before admission. A room above the cap can cut the whole claim proportionally."
+  ],
+  "numbers": {
+    "text": "On a ₹2 lakh hospital bill, cashless means you pay nothing upfront; reimbursement means you arrange ₹2 lakh yourself and get it back later.",
+    "toolId": null
+  },
+  "suits": [
+    "You have a policy and a planned admission",
+    "You want to know what documents to keep"
+  ],
+  "notSuits": [
+    "You are choosing a policy — that is a different decision"
+  ],
+  "watch": [
+    "Non-disclosure can void a claim years later",
+    "Keep original bills and the discharge summary",
+    "Ask for the claim rejection reason in writing"
+  ],
+  "related": [
+    "health-insurance",
+    "term-insurance"
+  ]
+}

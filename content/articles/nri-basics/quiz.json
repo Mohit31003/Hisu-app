@@ -1,0 +1,32 @@
+[
+  {
+    "q": "Interest on an NRE account is…",
+    "options": [
+      "Taxable at slab",
+      "Tax-free in India",
+      "Taxed at 30%"
+    ],
+    "a": 1,
+    "why": "NRE interest is exempt in India."
+  },
+  {
+    "q": "Income earned in India by an NRI goes into…",
+    "options": [
+      "NRE",
+      "NRO",
+      "FCNR"
+    ],
+    "a": 1,
+    "why": "NRO is for India-sourced income and is taxable."
+  },
+  {
+    "q": "FCNR deposits are held in…",
+    "options": [
+      "Rupees",
+      "Foreign currency",
+      "Gold"
+    ],
+    "a": 1,
+    "why": "FCNR is a foreign-currency deposit, protecting against rupee movement."
+  }
+]

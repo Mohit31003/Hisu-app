@@ -1,0 +1,22 @@
+[
+  {
+    "q": "SCSS is available to people aged…",
+    "options": [
+      "50 and above",
+      "60 and above",
+      "Any age"
+    ],
+    "a": 1,
+    "why": "60+, or 55+ for certain retirement cases."
+  },
+  {
+    "q": "SCSS pays interest…",
+    "options": [
+      "At maturity",
+      "Every quarter",
+      "Every month"
+    ],
+    "a": 1,
+    "why": "Interest is paid quarterly — the principal stays invested."
+  }
+]

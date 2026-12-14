@@ -1,0 +1,31 @@
+{
+  "id": "upi-safety",
+  "category": "basics",
+  "instrument": "UPI safety",
+  "title": "UPI safety: the five rules that stop most frauds",
+  "oneLine": "Almost every UPI fraud works because the victim approved a request. Approving is never required to receive money.",
+  "how": [
+    "Rule one: you never need to enter a PIN or approve a request to receive money. Any request to \"receive\" a payment is a fraud.",
+    "Rule two: a QR code is only for paying. Scanning a QR to receive a refund is a fraud pattern, not a feature.",
+    "Rule three: nobody from a bank, UPI app, police or government will ask for your PIN, OTP or screen share. Not ever.",
+    "Rule four: keep a separate UPI ID or bank account for online payments, with a small balance. Rule five: if money leaves wrongly, report in the app within 24 hours and call 1930 — the sooner you report, the better the chance of a freeze."
+  ],
+  "numbers": {
+    "text": "RBI data shows the average fraud amount on UPI is in the tens of thousands, and recovery falls sharply after the first 24 hours.",
+    "toolId": null
+  },
+  "suits": [
+    "Anyone using UPI daily",
+    "You pay strangers on marketplaces or social media"
+  ],
+  "notSuits": [],
+  "watch": [
+    "\"Collect request\" from an unknown ID is a payment request, not a refund",
+    "Screen-sharing apps during a \"bank call\" give the fraudster your phone",
+    "A missed call from a bank number proves nothing — numbers can be spoofed"
+  ],
+  "related": [
+    "credit-card-basics",
+    "emergency-fund"
+  ]
+}

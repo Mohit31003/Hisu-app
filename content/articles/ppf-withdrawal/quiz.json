@@ -1,0 +1,32 @@
+[
+  {
+    "q": "A loan against PPF is available from…",
+    "options": [
+      "Year 3",
+      "Year 7",
+      "Year 15"
+    ],
+    "a": 0,
+    "why": "From the third financial year, up to 25% of the second-year balance."
+  },
+  {
+    "q": "Partial withdrawal starts from…",
+    "options": [
+      "Year 3",
+      "Year 7",
+      "Year 10"
+    ],
+    "a": 1,
+    "why": "One withdrawal per year from the 7th year, capped at 50% of the 4th-year balance."
+  },
+  {
+    "q": "To earn interest for a month, deposit before…",
+    "options": [
+      "The 5th",
+      "The 15th",
+      "The last day"
+    ],
+    "a": 0,
+    "why": "Interest uses the lowest balance between the 5th and month-end."
+  }
+]

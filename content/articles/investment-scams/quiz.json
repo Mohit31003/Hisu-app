@@ -1,0 +1,32 @@
+[
+  {
+    "q": "A promise of 3% per month works out to roughly…",
+    "options": [
+      "12% a year",
+      "42% a year",
+      "3% a year"
+    ],
+    "a": 1,
+    "why": "3% × 12 = 36% simple, and about 42% compounded — no legal product sustains that."
+  },
+  {
+    "q": "Which regulator covers securities and investment advisors?",
+    "options": [
+      "SEBI",
+      "IRDAI",
+      "RBI"
+    ],
+    "a": 0,
+    "why": "SEBI regulates securities markets and registered advisors."
+  },
+  {
+    "q": "A Ponzi scheme pays early investors with…",
+    "options": [
+      "Profits from real assets",
+      "Money from new investors",
+      "Government funds"
+    ],
+    "a": 1,
+    "why": "There is no real business — it collapses when new money stops."
+  }
+]

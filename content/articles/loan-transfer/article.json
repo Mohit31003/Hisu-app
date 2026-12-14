@@ -1,0 +1,34 @@
+{
+  "id": "loan-transfer",
+  "category": "loans",
+  "instrument": "Balance transfer",
+  "title": "Balance transfer: when moving your loan actually saves money",
+  "oneLine": "Shifting a loan to a cheaper lender can save lakhs — but only if the saving beats the fees.",
+  "how": [
+    "The gain comes from the rate difference. A ₹40 lakh loan at 9.5% versus 8.75% saves about ₹2.2 lakh over 15 years — but only if the tenure stays the same.",
+    "Costs to add up: processing fee (0.5–1%), legal and valuation charges for home loans, and sometimes a prepayment penalty on the old loan (usually nil on floating-rate home loans).",
+    "A simple check: total interest saved must be at least three times the transfer cost. If the break-even is beyond four years, it is usually not worth it.",
+    "Transferring to a longer tenure lowers the EMI but can increase total interest. Compare total cost, not the monthly payment."
+  ],
+  "numbers": {
+    "text": "₹40 lakh at 9.5% for 15 years: interest ≈ ₹37.5 lakh. At 8.75%: ≈ ₹33.9 lakh. Saving ≈ ₹3.6 lakh. If transfer costs ₹45,000, net gain is about ₹3.1 lakh.",
+    "toolId": "loan-comparison"
+  },
+  "suits": [
+    "Your current rate is 0.5%+ above the market",
+    "You have 5+ years left on the loan"
+  ],
+  "notSuits": [
+    "You have 2 years left — fees eat the gain",
+    "The new lender offers a teaser rate that resets after 2 years"
+  ],
+  "watch": [
+    "Teaser rates are not real savings",
+    "Reset the tenure only after checking total interest",
+    "Balance transfer plus top-up increases your debt — be careful"
+  ],
+  "related": [
+    "prepayment",
+    "loan-eligibility"
+  ]
+}

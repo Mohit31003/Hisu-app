@@ -1,0 +1,35 @@
+{
+  "id": "tax-regime",
+  "category": "tax",
+  "instrument": "Old vs New Tax Regime",
+  "title": "Old vs new regime: the 2026 reality",
+  "oneLine": "The new regime is the default and gives lower rates but almost no deductions. Most deductions like 80C only help in the old regime.",
+  "how": [
+    "Under the new regime you get lower slab rates and a higher basic exemption, but you give up most deductions, including 80C, 80D and HRA.",
+    "Under the old regime the rates are higher, but you can subtract 80C, 80D, HRA and home loan interest before tax is calculated.",
+    "Because the new regime is the default, \"invest 1.5 lakh in ELSS to save tax\" is no longer good advice for most salaried people. PPF and ELSS are still fine as savings, just not as a tax move.",
+    "The old regime can still win if your deductions are large, usually from high rent or a big home loan interest bill. It is a calculation, not a default."
+  ],
+  "numbers": {
+    "text": "Run your own income and deductions in the Income Tax tool, once under each regime, and compare the tax.",
+    "toolId": "income-tax"
+  },
+  "suits": [
+    "Checking which regime is cheaper for you this year",
+    "Salaried users with HRA or home loan interest",
+    "Anyone told to \"invest for tax saving\""
+  ],
+  "notSuits": [
+    "Do not copy someone else's choice: it depends on your numbers",
+    "Do not skip deductions you actually have"
+  ],
+  "watch": [
+    "Slabs and rebate limits change every Budget",
+    "Employer NPS contribution is deductible in both regimes",
+    "Keep proofs if you claim deductions"
+  ],
+  "related": [
+    "ppf",
+    "sip"
+  ]
+}

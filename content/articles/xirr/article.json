@@ -1,0 +1,35 @@
+{
+  "id": "xirr",
+  "category": "invest",
+  "instrument": "XIRR",
+  "title": "XIRR: the honest return number",
+  "oneLine": "XIRR gives one annual return for money invested on many different dates, like a SIP.",
+  "how": [
+    "CAGR works for a single lump sum. For SIPs, each instalment stays invested for a different length of time, so CAGR cannot be applied directly.",
+    "XIRR solves for the annual rate that makes all your cash flows add up to the current value.",
+    "It is the only fair way to compare a SIP with an FD or a lumpsum investment.",
+    "A SIP of 10,000 for 10 years totalling 12 lakh that becomes 23 lakh has an XIRR of about 12%, not 92%."
+  ],
+  "numbers": {
+    "text": "Use the CAGR / XIRR tool to convert a total gain into an annual rate you can compare with any other option.",
+    "toolId": "cagr-xirr"
+  },
+  "suits": [
+    "Comparing SIP returns with FDs",
+    "Reviewing a portfolio with many purchases",
+    "Checking a fund fact sheet claim"
+  ],
+  "notSuits": [
+    "Comparing two investments over different periods without annualising",
+    "Using absolute returns for multi-year holdings"
+  ],
+  "watch": [
+    "XIRR assumes reinvestment at the same rate",
+    "Include all cash flows, including withdrawals",
+    "Tax reduces the real number"
+  ],
+  "related": [
+    "sip",
+    "lumpsum"
+  ]
+}

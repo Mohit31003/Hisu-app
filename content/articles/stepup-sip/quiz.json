@@ -1,0 +1,32 @@
+[
+  {
+    "q": "A step-up SIP increases your investment…",
+    "options": [
+      "Every month",
+      "Every year by a chosen percentage",
+      "Only when the market falls"
+    ],
+    "a": 1,
+    "why": "Typically 5–10% a year, aligned with salary growth."
+  },
+  {
+    "q": "Compared with a flat SIP, a step-up SIP usually…",
+    "options": [
+      "Invests less overall",
+      "Invests more and builds a larger corpus",
+      "Has lower returns"
+    ],
+    "a": 1,
+    "why": "More money goes in each year, so compounding works on a bigger base."
+  },
+  {
+    "q": "The step-up percentage should be…",
+    "options": [
+      "As high as possible",
+      "Below your expected annual raise",
+      "Fixed at 50%"
+    ],
+    "a": 1,
+    "why": "A step-up you cannot sustain is worse than a smaller flat SIP."
+  }
+]

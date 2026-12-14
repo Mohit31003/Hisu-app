@@ -1,0 +1,32 @@
+[
+  {
+    "q": "The usual ITR deadline for non-audit cases is…",
+    "options": [
+      "31 March",
+      "31 July",
+      "31 December"
+    ],
+    "a": 1,
+    "why": "31 July; a belated return can be filed until 31 December with a fee."
+  },
+  {
+    "q": "Which document shows most income the tax department already knows about?",
+    "options": [
+      "Form 16",
+      "AIS",
+      "Bank statement"
+    ],
+    "a": 1,
+    "why": "The Annual Information Statement lists interest, dividends and other reported income."
+  },
+  {
+    "q": "Filing on time lets you…",
+    "options": [
+      "Avoid all tax",
+      "Carry forward capital losses",
+      "Skip TDS next year"
+    ],
+    "a": 1,
+    "why": "Losses can be carried forward for eight years only if you file on time."
+  }
+]

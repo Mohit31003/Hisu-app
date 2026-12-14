@@ -1,0 +1,33 @@
+{
+  "id": "salary-structure",
+  "category": "salary",
+  "instrument": "Salary structure",
+  "title": "Salary structure: why CTC is not your salary",
+  "oneLine": "CTC includes the employer's PF and gratuity — money you never see in your bank account this month.",
+  "how": [
+    "CTC = gross salary + employer PF + gratuity + insurance premiums. Your in-hand is gross minus employee PF, professional tax, TDS and any salary components paid later.",
+    "Basic is usually 40–50% of CTC. A higher basic means more PF (good for retirement, less cash now) and more HRA exemption if you rent.",
+    "Variable pay and joining bonuses are usually conditional. Treat them as zero when planning a monthly budget or a home loan EMI.",
+    "When comparing offers, compare in-hand and total fixed pay — not CTC. A ₹2 lakh higher CTC with a big variable component can pay less every month."
+  ],
+  "numbers": {
+    "text": "₹12 lakh CTC with 40% basic: in-hand is roughly ₹85,000–90,000 a month after PF and tax. The gap of ₹10,000+ is PF, gratuity and insurance — savings, not loss.",
+    "toolId": "ctc-inhand"
+  },
+  "suits": [
+    "You are comparing two job offers",
+    "You are planning a home loan on your salary"
+  ],
+  "notSuits": [
+    "You are a freelancer or business owner — income works differently"
+  ],
+  "watch": [
+    "Gratuity is paid only after 5 years of service",
+    "A high basic reduces take-home but raises retirement savings",
+    "Reimbursements are tax-free only with bills"
+  ],
+  "related": [
+    "ctc",
+    "epf"
+  ]
+}

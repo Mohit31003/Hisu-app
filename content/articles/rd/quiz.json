@@ -1,0 +1,22 @@
+[
+  {
+    "q": "In an RD, interest is calculated on…",
+    "options": [
+      "The final balance only",
+      "Each monthly deposit for the time it stays",
+      "Only the first deposit"
+    ],
+    "a": 1,
+    "why": "Every instalment earns interest for the months it stays in the account."
+  },
+  {
+    "q": "Breaking an RD early usually…",
+    "options": [
+      "Costs nothing",
+      "Applies a small rate penalty",
+      "Returns no interest"
+    ],
+    "a": 1,
+    "why": "Banks cut the applicable rate by about 0.5–1% if you close before maturity."
+  }
+]

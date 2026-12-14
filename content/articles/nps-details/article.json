@@ -1,0 +1,34 @@
+{
+  "id": "nps-details",
+  "category": "retirement",
+  "instrument": "NPS",
+  "title": "NPS in detail: tiers, tax sections and the 40% annuity",
+  "oneLine": "Two accounts, two tax sections, and at 60 you must put at least 40% into an annuity.",
+  "how": [
+    "Tier-1 is the retirement account — locked until 60, with tax benefits. Tier-2 is a voluntary account you can withdraw from anytime.",
+    "Contributions qualify under 80CCD(1) inside the ₹1.5 lakh 80C limit, plus an extra ₹50,000 under 80CCD(1B) in the old regime. Employer contributions have their own limit.",
+    "At 60, at least 40% of the corpus must buy an annuity that pays a pension. The remaining 60% can be withdrawn, mostly tax-free.",
+    "You choose the equity/debt mix yourself (auto-choice if you do not). More equity means more ups and downs, and a bigger corpus if you stay invested."
+  ],
+  "numbers": {
+    "text": "₹50,000 a year for 25 years at 10% grows to about ₹49 lakh. Of that, at least ₹19.6 lakh must go into an annuity at 60.",
+    "toolId": "nps"
+  },
+  "suits": [
+    "You want an extra ₹50,000 deduction",
+    "You are 10+ years from retirement"
+  ],
+  "notSuits": [
+    "You may need the money before 60",
+    "You already have a pension from EPS and want liquidity"
+  ],
+  "watch": [
+    "Annuity rates at retirement are out of your control",
+    "Premature exit rules are strict",
+    "Do not put everything in one product"
+  ],
+  "related": [
+    "nps-vs-ppf",
+    "retirement-corpus"
+  ]
+}

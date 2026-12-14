@@ -1,0 +1,32 @@
+[
+  {
+    "q": "Your basic salary is usually what share of CTC?",
+    "options": [
+      "10–20%",
+      "40–50%",
+      "80–90%"
+    ],
+    "a": 1,
+    "why": "Around 40–50%; it drives PF and HRA calculations."
+  },
+  {
+    "q": "A higher basic means…",
+    "options": [
+      "More take-home pay",
+      "More PF and less take-home",
+      "No difference"
+    ],
+    "a": 1,
+    "why": "PF is a percentage of basic, so a higher basic increases retirement savings and cuts cash in hand."
+  },
+  {
+    "q": "While comparing job offers, you should compare…",
+    "options": [
+      "CTC",
+      "Fixed pay and in-hand",
+      "Variable pay"
+    ],
+    "a": 1,
+    "why": "CTC includes employer PF and gratuity; variable pay may never be paid."
+  }
+]

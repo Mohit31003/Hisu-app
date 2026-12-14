@@ -1,0 +1,35 @@
+{
+  "id": "scss",
+  "category": "savings",
+  "instrument": "Senior Citizens Savings Scheme",
+  "title": "SCSS: quarterly income for 60+",
+  "oneLine": "A five-year deposit for people aged 60 and above that pays interest every quarter, with a 80C benefit.",
+  "how": [
+    "Anyone aged 60 or above can open one, and early retirees between 55 and 60 can open with retirement benefits. The deposit limit is 30 lakh.",
+    "Interest is paid every quarter at a fixed rate and is fully taxable at your slab. TDS applies above the threshold.",
+    "The term is 5 years and can be extended once for 3 more years.",
+    "The deposit qualifies under Section 80C in the year you open it, if you use the old regime."
+  ],
+  "numbers": {
+    "text": "10,00,000 at 8.2% pays about 20,500 every quarter, and that interest is taxed at your slab.",
+    "toolId": "scss"
+  },
+  "suits": [
+    "A retiree who wants regular income",
+    "You want the highest small-savings rate",
+    "You have a lump sum after retirement"
+  ],
+  "notSuits": [
+    "You are below 60 and not an early retiree",
+    "You do not need regular payouts"
+  ],
+  "watch": [
+    "Premature closure has a penalty in the first year",
+    "Interest is taxable, so plan TDS",
+    "Only one account per person"
+  ],
+  "related": [
+    "mis",
+    "ppf"
+  ]
+}

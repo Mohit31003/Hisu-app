@@ -1,0 +1,32 @@
+[
+  {
+    "q": "A SIP buys more units when…",
+    "options": [
+      "Prices are high",
+      "Prices are low",
+      "Never"
+    ],
+    "a": 1,
+    "why": "A fixed amount buys more units when the price falls."
+  },
+  {
+    "q": "Why can a lumpsum beat a SIP over 10 years?",
+    "options": [
+      "It has lower fees",
+      "The money stays invested longer",
+      "It avoids tax"
+    ],
+    "a": 1,
+    "why": "All the money compounds from day one."
+  },
+  {
+    "q": "An STP is used to…",
+    "options": [
+      "Move money into equity in instalments",
+      "Withdraw monthly income",
+      "Buy insurance"
+    ],
+    "a": 0,
+    "why": "It spreads entry over months from a debt fund."
+  }
+]

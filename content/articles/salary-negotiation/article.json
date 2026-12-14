@@ -1,0 +1,33 @@
+{
+  "id": "salary-negotiation",
+  "category": "salary",
+  "instrument": "Salary negotiation",
+  "title": "Negotiate fixed pay, not CTC",
+  "oneLine": "CTC includes employer PF and gratuity. Variable pay may never arrive. Ask for fixed.",
+  "how": [
+    "Get the full breakdown in writing before you accept: basic, HRA, special allowance, variable, joining bonus, employer PF and gratuity.",
+    "A high CTC with 20% variable can pay much less every month than a lower CTC that is all fixed. Compare in-hand, not the headline.",
+    "Ask for a higher fixed component instead of a bigger variable. Fixed pay also raises PF and gratuity, which are computed on basic.",
+    "Joining bonuses are one-time. Do not treat them as part of your monthly budget or your home-loan eligibility."
+  ],
+  "numbers": {
+    "text": "₹18 lakh CTC with 20% variable versus ₹16 lakh all-fixed: monthly in-hand can differ by ₹15,000+, and the variable may pay zero if targets are missed.",
+    "toolId": "ctc-inhand"
+  },
+  "suits": [
+    "You have an offer in hand",
+    "You are switching jobs for a hike"
+  ],
+  "notSuits": [
+    "You are a freelancer negotiating project rates"
+  ],
+  "watch": [
+    "Verbal promises mean nothing without a letter",
+    "A hike on CTC can be smaller on fixed pay",
+    "Notice-period buyout terms matter"
+  ],
+  "related": [
+    "ctc",
+    "salary-structure"
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "q": "KVP is designed so that your money…",
+    "options": [
+      "Doubles in about 9 years 7 months",
+      "Triples in 10 years",
+      "Stays flat"
+    ],
+    "a": 0,
+    "why": "KVP doubles the invested amount over its tenure of roughly 115 months."
+  },
+  {
+    "q": "KVP qualifies for 80C deduction?",
+    "options": [
+      "Yes",
+      "No"
+    ],
+    "a": 1,
+    "why": "KVP does not give an 80C deduction, though interest is tax-free."
+  }
+]

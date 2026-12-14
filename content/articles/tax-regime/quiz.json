@@ -1,0 +1,32 @@
+[
+  {
+    "q": "Can you claim 80C deductions under the new regime?",
+    "options": [
+      "Yes",
+      "No",
+      "Only for ELSS"
+    ],
+    "a": 1,
+    "why": "The new regime gives lower slabs but removes most deductions, including 80C."
+  },
+  {
+    "q": "Which regime generally has lower slab rates?",
+    "options": [
+      "Old regime",
+      "New regime",
+      "Both are identical"
+    ],
+    "a": 1,
+    "why": "New regime rates are lower, but you give up deductions."
+  },
+  {
+    "q": "Is the standard deduction available in the new regime?",
+    "options": [
+      "Yes, for salaried taxpayers",
+      "No",
+      "Only above 60"
+    ],
+    "a": 0,
+    "why": "Salaried filers get the standard deduction in both regimes."
+  }
+]
