@@ -1,7 +1,15 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-13",
+  "updatedOn": "2026-12-14",
   "items": [
+    {
+      "id": "demo-notice",
+      "kind": "update",
+      "title": "demo notice",
+      "body": "demo hai ek check karo",
+      "date": "2026-12-14",
+      "link": null
+    },
     {
       "id": "repo-2026-12",
       "kind": "rate",
