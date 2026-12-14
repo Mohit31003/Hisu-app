@@ -162,6 +162,34 @@
     let lastNavKey = '';
 
     function render() {
+      renderScreen();
+      mountOffers();
+    }
+
+    // home, tools, bills, learn, portfolio, goals par offer slot
+    function mountOffers() {
+      try {
+        if (!window.FHUIOffer || !window.FHOffers) return;
+        if (!window.FHOffers.enabled()) return;
+        const map = {
+          'money|': 'home',
+          'money|holdings': 'portfolio',
+          'money|goals': 'goals',
+          'bills|': 'bills',
+          'more|': 'learn',
+          'tools|': 'tools'
+        };
+        const key = state.tab + '|' + (state.page || '');
+        const surface = map[key];
+        if (!surface) return;
+        const slot = document.createElement('div');
+        slot.className = 'offer-slot-page';
+        els.mainView.appendChild(slot);
+        window.FHUIOffer.mount(slot, surface, 'block');
+      } catch (e) {}
+    }
+
+    function renderScreen() {
       const navKey = [state.tab, state.page, state.activeToolId, state.articleId, state.learnCatId].join('|');
       const navChanged = navKey !== lastNavKey;
       lastNavKey = navKey;
@@ -581,7 +609,7 @@
       render();
     });
 
-    if (window.FHOffers) { try { window.FHOffers.refresh(); } catch (e) {} }
+
     if (window.FHBadgeToast) { setTimeout(() => { try { window.FHBadgeToast.init(); } catch (e) {} }, 1200); }
 
     if (window.FHUIToolsSheet) {
@@ -673,6 +701,12 @@
       } catch (e) {}
     }
     await loadCalcScripts(window.FHCalcFiles);
+
+    // offers render se pehle load karo, warna pehle screen par slot khaali rehta hai
+    if (window.FHOffers) {
+      try { await window.FHOffers.refresh(); } catch (e) {}
+    }
+
     initApp();
   }
 
