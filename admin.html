@@ -527,11 +527,17 @@ routes.notices = async () => {
       $('nTitle').value = n.title; $('nBody').value = n.body; $('nKind').value = n.kind;
       $('nDate').value = n.date; $('nExp').value = n.expiresOn || ''; $('nLink').value = n.link || '';
     }));
-    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', () => {
+    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', async () => {
       const i = Number(b.dataset.d);
-      if (!confirm('Delete notice "' + data.items[i].title + '"?')) return;
+      if (!token) { alert('Demo mode — delete ke liye token chahiye.'); return; }
+      if (!confirm('Delete notice "' + data.items[i].title + '"? Ye turant publish ho jayega.')) return;
       data.items.splice(i, 1);
+      data.updatedOn = today();
+      const ok = await save('content/notices.json', data, 'delete notice', $('msg'));
+      if (ok) delete cache.notices;
       draw();
+      const m = $('msg');
+      if (m) { m.className = ok ? 'msg ok' : 'msg err'; m.textContent = ok ? 'Notice deleted aur publish ho gaya.' : 'Delete hua par publish fail.'; }
     }));
     $('nSave').addEventListener('click', async () => {
       const t = $('nTitle').value.trim();
@@ -649,10 +655,17 @@ routes.glossary = async () => {
       $('gTerm').value = data.items[editing].term;
       $('gText').value = data.items[editing].text || '';
     }));
-    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', () => {
+    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', async () => {
       const i = Number(b.dataset.d);
-      if (!confirm('Delete "' + data.items[i].term + '"?')) return;
-      data.items.splice(i, 1); draw();
+      if (!token) { alert('Demo mode — delete ke liye token chahiye.'); return; }
+      if (!confirm('Delete "' + data.items[i].term + '"? Ye turant publish ho jayega.')) return;
+      data.items.splice(i, 1);
+      data.updatedOn = today();
+      const ok = await save('content/glossary.json', data, 'delete term', $('msg'));
+      if (ok) delete cache.glossary;
+      draw();
+      const m = $('msg');
+      if (m) { m.className = ok ? 'msg ok' : 'msg err'; m.textContent = ok ? 'Term deleted aur publish ho gaya.' : 'Delete hua par publish fail.'; }
     }));
     $('gSave').addEventListener('click', async () => {
       const term = $('gTerm').value.trim();
@@ -707,15 +720,27 @@ routes.offers = async () => {
       </div>`;
 
     app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-    app.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => {
+    app.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', async () => {
       const i = Number(b.dataset.t);
       data.offers[i].active = !data.offers[i].active;
+      data.updatedOn = today();
+      const ok = await save('content/affiliate.json', data, 'toggle offer', null);
+      if (ok) delete cache.offers;
       draw();
+      const m = $('msg');
+      if (m) { m.className = ok ? 'msg ok' : 'msg err'; m.textContent = ok ? 'Offer ' + (data.offers[i].active ? 'ON' : 'OFF') + ' — publish ho gaya.' : 'Toggle hua par publish fail.'; }
     }));
-    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', () => {
+    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', async () => {
       const i = Number(b.dataset.d);
-      if (!confirm('Delete offer "' + data.offers[i].title + '"?')) return;
-      data.offers.splice(i, 1); draw();
+      if (!token) { alert('Demo mode — delete ke liye token chahiye.'); return; }
+      if (!confirm('Delete offer "' + data.offers[i].title + '"? Ye turant publish ho jayega.')) return;
+      data.offers.splice(i, 1);
+      data.updatedOn = today();
+      const ok = await save('content/affiliate.json', data, 'delete offer', $('msg'));
+      if (ok) delete cache.offers;
+      draw();
+      const m = $('msg');
+      if (m) { m.className = ok ? 'msg ok' : 'msg err'; m.textContent = ok ? 'Offer deleted aur publish ho gaya.' : 'Delete hua par publish fail.'; }
     }));
     $('oSave').addEventListener('click', async () => {
       const t = $('oTitle').value.trim();
