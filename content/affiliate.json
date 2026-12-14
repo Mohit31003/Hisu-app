@@ -37,7 +37,7 @@
       "title": "acche laghe ho dekho compare",
       "url": "https://google.com",
       "priority": 1,
-      "active": false
+      "active": true
     }
   ]
 }
