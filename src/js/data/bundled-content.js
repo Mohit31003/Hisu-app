@@ -4110,10 +4110,6 @@ window.FHGlossary = [
     "text": "An account that holds shares and securities in electronic form."
   },
   {
-    "term": "demo",
-    "text": "his is a demo menaing"
-  },
-  {
     "term": "ELSS",
     "text": "Equity linked savings scheme — a mutual fund with a 3-year lock-in and 80C benefit."
   },
