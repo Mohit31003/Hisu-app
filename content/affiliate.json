@@ -1,0 +1,32 @@
+{
+  "updatedOn": "2026-12-11",
+  "disclosure": "HISU may earn a commission from some links. It never changes our ranking.",
+  "offers": [
+    {
+      "id": "fd-rates-sample",
+      "surfaces": [
+        "tool:fd",
+        "tool:rd",
+        "tool:tax-saver-fd"
+      ],
+      "format": "block",
+      "title": "Compare FD rates from 6 banks",
+      "sub": "Partner rates, updated weekly",
+      "url": "https://example.com/fd?sub=fd_calc",
+      "priority": 10,
+      "active": false
+    },
+    {
+      "id": "cards-sample",
+      "surfaces": [
+        "compare",
+        "article"
+      ],
+      "format": "cta",
+      "title": "Compare credit cards",
+      "url": "https://example.com/cards?sub=compare",
+      "priority": 5,
+      "active": false
+    }
+  ]
+}

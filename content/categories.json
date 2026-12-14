@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-13",
+  "items": [
+    {
+      "id": "savings",
+      "title": "Savings",
+      "sub": "PPF, FD, RD, SSY, NSC, KVP, SCSS, MIS",
+      "icon": "bank",
+      "tools": [
+        "fd",
+        "rd",
+        "ppf",
+        "ssy",
+        "nsc",
+        "kvp",
+        "scss",
+        "post-office-mis"
+      ]
+    },
+    {
+      "id": "tax",
+      "title": "Tax",
+      "sub": "Regime, 80C, HRA, TDS, advance tax",
+      "icon": "receipt",
+      "tools": [
+        "income-tax",
+        "advance-tax",
+        "tds",
+        "tax-80c-optimizer",
+        "hra",
+        "capital-gains"
+      ]
+    },
+    {
+      "id": "invest",
+      "title": "Invest",
+      "sub": "SIP, ELSS, lumpsum, XIRR, SWP",
+      "icon": "trend",
+      "tools": [
+        "sip",
+        "stepup-sip",
+        "lumpsum",
+        "swp",
+        "cagr-xirr",
+        "sip-inflation"
+      ]
+    },
+    {
+      "id": "loans",
+      "title": "Loans",
+      "sub": "EMI, prepayment, home loan, eligibility",
+      "icon": "home",
+      "tools": [
+        "loan-emi",
+        "loan-eligibility",
+        "prepayment-savings",
+        "loan-comparison"
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "Salary",
+      "sub": "CTC, PF, gratuity, in-hand",
+      "icon": "wallet",
+      "tools": [
+        "ctc-inhand",
+        "epf",
+        "gratuity"
+      ]
+    },
+    {
+      "id": "retirement",
+      "title": "Retirement",
+      "sub": "NPS, EPS, corpus, FIRE",
+      "icon": "target",
+      "tools": [
+        "nps",
+        "eps-pension",
+        "retirement"
+      ]
+    },
+    {
+      "id": "basics",
+      "title": "Basics",
+      "sub": "Emergency fund, inflation, credit score",
+      "icon": "book",
+      "tools": [
+        "emergency-fund",
+        "inflation",
+        "net-worth"
+      ]
+    }
+  ]
+}

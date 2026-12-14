@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-13",
+  "items": [
+    {
+      "id": "repo-2026-12",
+      "kind": "rate",
+      "title": "Repo rate unchanged this cycle",
+      "body": "The RBI kept the repo rate unchanged. If your home loan is on a floating rate, your EMI should stay the same. Loans linked to an external benchmark reset only when your bank announces it — update the rate in Loans if your EMI changes.",
+      "date": "2026-12-05",
+      "link": "rates"
+    },
+    {
+      "id": "advance-tax-dec",
+      "kind": "deadline",
+      "title": "Advance tax — 3rd instalment due 15 Dec",
+      "body": "If TDS does not cover your full tax, pay 75% of your estimated annual tax by 15 December to avoid interest under 234C.",
+      "date": "2026-12-01",
+      "link": "learn-dates"
+    }
+  ]
+}
