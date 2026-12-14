@@ -14,7 +14,7 @@
       "sub": "Partner rates, updated weekly",
       "url": "https://example.com/fd?sub=fd_calc",
       "priority": 10,
-      "active": false
+      "active": true
     },
     {
       "id": "cards-sample",
@@ -26,7 +26,7 @@
       "title": "Compare credit cards",
       "url": "https://example.com/cards?sub=compare",
       "priority": 5,
-      "active": false
+      "active": true
     },
     {
       "id": "demo-offer-dekho",
@@ -37,7 +37,7 @@
       "title": "demo offer dekho",
       "url": "google.com",
       "priority": 5,
-      "active": false
+      "active": true
     },
     {
       "id": "acche-laghe-ho-dekho",
@@ -48,7 +48,7 @@
       "title": "acche laghe ho dekho",
       "url": "google.com",
       "priority": 5,
-      "active": false
+      "active": true
     }
   ]
 }
