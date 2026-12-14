@@ -811,18 +811,6 @@ window.FHLearnContent = {
       ]
     },
     {
-      "id": "hello-world",
-      "category": "savings",
-      "instrument": "hello world new changes",
-      "title": "hello world new changes",
-      "oneLine": "one line",
-      "how": [
-        "line1",
-        "lne2"
-      ],
-      "publishOn": "2026-12-14"
-    },
-    {
       "id": "home-loan-process",
       "category": "loans",
       "instrument": "Home loan",
@@ -2830,18 +2818,6 @@ window.FHQuizData = {
       ],
       "a": 1,
       "why": "A personal policy continues after a job change and covers what the employer plan does not."
-    }
-  ],
-  "hello-world": [
-    {
-      "q": "guess karo",
-      "options": [
-        "righ",
-        "lef",
-        "cener"
-      ],
-      "a": 0,
-      "why": "righ is alwas righ"
     }
   ],
   "home-loan-process": [
