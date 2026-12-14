@@ -1,7 +1,16 @@
 /* js/rates.js — govt rates loader: remote -> cache -> bundled */
 window.FHRates = (() => {
   const CACHE_KEY = 'hisu_rates_v1';
-  const REMOTE_URL = './rates.json';
+  const REMOTE_LOCAL = './rates.json';
+  const REMOTE_PAGES = 'https://mohit31003.github.io/Hisu-app/src/rates.json';
+
+  // APK (Capacitor) me app apne andar se chalti hai — wahan local rates build ke waqt ka
+  // purana copy hota hai, isliye wahan GitHub Pages se fetch karte hain.
+  function remoteUrl() {
+    const h = location.hostname;
+    if (location.protocol === 'https:' && (h === 'localhost' || h === '127.0.0.1')) return REMOTE_PAGES;
+    return REMOTE_LOCAL;
+  }
 
   let remote = null;
 
@@ -43,7 +52,7 @@ window.FHRates = (() => {
     // file:// par browser network call block karta hai — bundled rates hi chalenge
     if (typeof location !== 'undefined' && location.protocol === 'file:') return false;
     try {
-      const res = await fetch(REMOTE_URL + '?v=' + Date.now(), { cache: 'no-store' });
+      const res = await fetch(remoteUrl() + '?v=' + Date.now(), { cache: 'no-store' });
       if (!res || !res.ok) return false;
       const data = await res.json();
       if (!data || typeof data.version !== 'number' || !data.savings) return false;
