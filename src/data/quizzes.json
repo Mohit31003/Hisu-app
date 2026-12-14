@@ -1,0 +1,1915 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-13",
+  "items": {
+    "advance-tax": [
+      {
+        "q": "Advance tax applies when your tax liability is…",
+        "options": [
+          "Above ₹1,000",
+          "Above ₹10,000 after TDS",
+          "Any amount"
+        ],
+        "a": 1,
+        "why": "₹10,000 or more of tax after TDS requires advance tax."
+      },
+      {
+        "q": "The first instalment, due 15 June, is what percentage?",
+        "options": [
+          "10%",
+          "15%",
+          "45%"
+        ],
+        "a": 1,
+        "why": "15%, then 45% by September, 75% by December and 100% by March."
+      },
+      {
+        "q": "Paying late attracts interest of about…",
+        "options": [
+          "1% per month",
+          "10% per month",
+          "Nothing"
+        ],
+        "a": 0,
+        "why": "Sections 234B and 234C charge roughly 1% a month."
+      }
+    ],
+    "budget-50-30-20": [
+      {
+        "q": "In 50/30/20, the 20% is for…",
+        "options": [
+          "Wants",
+          "Savings",
+          "Rent"
+        ],
+        "a": 1,
+        "why": "Needs 50%, wants 30%, savings 20%."
+      },
+      {
+        "q": "Home loan EMIs count as…",
+        "options": [
+          "Wants",
+          "Needs",
+          "Savings"
+        ],
+        "a": 1,
+        "why": "EMIs are a committed obligation, so they sit under needs."
+      },
+      {
+        "q": "If needs cross 60% of income, the usual cause is…",
+        "options": [
+          "Groceries",
+          "Rent or EMIs",
+          "Subscriptions"
+        ],
+        "a": 1,
+        "why": "Housing and debt usually dominate; those are the levers that matter."
+      }
+    ],
+    "capital-gains-tax": [
+      {
+        "q": "For equity, long-term means holding for more than…",
+        "options": [
+          "6 months",
+          "12 months",
+          "24 months"
+        ],
+        "a": 1,
+        "why": "Twelve months for equity shares and equity mutual funds."
+      },
+      {
+        "q": "Equity long-term gains above ₹1.25 lakh are taxed at…",
+        "options": [
+          "10%",
+          "12.5%",
+          "30%"
+        ],
+        "a": 1,
+        "why": "12.5% on the gain above the ₹1.25 lakh annual exemption."
+      },
+      {
+        "q": "Debt fund gains are taxed…",
+        "options": [
+          "At 12.5% if held 3 years",
+          "At your slab regardless of holding period",
+          "Not at all"
+        ],
+        "a": 1,
+        "why": "Debt funds follow slab rates now, whatever the holding period."
+      }
+    ],
+    "credit-card-basics": [
+      {
+        "q": "The interest-free period ends on…",
+        "options": [
+          "The statement date",
+          "The payment due date",
+          "The purchase date"
+        ],
+        "a": 1,
+        "why": "Pay the full statement amount by the due date and you pay no interest."
+      },
+      {
+        "q": "Paying only the minimum due means…",
+        "options": [
+          "No interest",
+          "Interest on the full outstanding from the purchase date",
+          "A small fixed fee"
+        ],
+        "a": 1,
+        "why": "That is why minimum due is the most expensive habit on a card."
+      },
+      {
+        "q": "Cash withdrawal on a credit card…",
+        "options": [
+          "Is free",
+          "Has a fee plus interest from day one",
+          "Works like a purchase"
+        ],
+        "a": 1,
+        "why": "There is no interest-free period on cash advances."
+      }
+    ],
+    "credit-card-fraud": [
+      {
+        "q": "To reverse an unauthorised card transaction, report within…",
+        "options": [
+          "3 working days",
+          "30 days",
+          "6 months"
+        ],
+        "a": 0,
+        "why": "Zero liability applies if you report within 3 working days."
+      },
+      {
+        "q": "Which helpline handles financial cyber-fraud?",
+        "options": [
+          "1930",
+          "100",
+          "181"
+        ],
+        "a": 0,
+        "why": "1930 is the national cyber-fraud reporting number."
+      },
+      {
+        "q": "A caller claiming to be from your bank asks for the CVV. You should…",
+        "options": [
+          "Share it",
+          "Never share it",
+          "Share only 3 digits"
+        ],
+        "a": 1,
+        "why": "No bank asks for CVV, OTP or PIN — ever."
+      }
+    ],
+    "credit-score": [
+      {
+        "q": "Credit score ranges from…",
+        "options": [
+          "0 to 100",
+          "300 to 900",
+          "1 to 10"
+        ],
+        "a": 1,
+        "why": "Bureaus like CIBIL use 300–900."
+      },
+      {
+        "q": "Which score usually gets the best loan rates?",
+        "options": [
+          "650+",
+          "750+",
+          "850+"
+        ],
+        "a": 1,
+        "why": "750 and above is treated as a low-risk borrower by most lenders."
+      },
+      {
+        "q": "Card utilisation should ideally stay under…",
+        "options": [
+          "30%",
+          "70%",
+          "100%"
+        ],
+        "a": 0,
+        "why": "Using under 30% of your limit keeps the score healthy."
+      }
+    ],
+    "ctc": [
+      {
+        "q": "CTC includes the employer's PF contribution?",
+        "options": [
+          "Yes",
+          "No",
+          "Only for government jobs"
+        ],
+        "a": 0,
+        "why": "CTC = gross salary + employer PF + gratuity + insurance premiums."
+      },
+      {
+        "q": "Gratuity is paid after how many years of service?",
+        "options": [
+          "1 year",
+          "5 years",
+          "10 years"
+        ],
+        "a": 1,
+        "why": "Five continuous years, with limited exceptions such as death or disability."
+      },
+      {
+        "q": "Your in-hand salary is…",
+        "options": [
+          "CTC minus tax only",
+          "CTC minus PF, tax and other deductions",
+          "The same as CTC"
+        ],
+        "a": 1,
+        "why": "Employer PF and gratuity never reach your bank account this month."
+      }
+    ],
+    "debt-funds": [
+      {
+        "q": "Debt fund gains are taxed…",
+        "options": [
+          "At 12.5% long-term",
+          "At your income slab",
+          "Not at all"
+        ],
+        "a": 1,
+        "why": "Debt fund gains are added to income and taxed at your slab."
+      },
+      {
+        "q": "When interest rates rise, debt fund NAVs usually…",
+        "options": [
+          "Rise",
+          "Fall",
+          "Stay flat"
+        ],
+        "a": 1,
+        "why": "Bond prices and yields move in opposite directions."
+      },
+      {
+        "q": "The main extra risk in a credit risk fund is…",
+        "options": [
+          "Currency risk",
+          "A company defaulting on its bonds",
+          "Liquidity risk only"
+        ],
+        "a": 1,
+        "why": "Higher yields usually mean lower-rated paper and more default risk."
+      }
+    ],
+    "debt-payoff": [
+      {
+        "q": "The avalanche method pays off first…",
+        "options": [
+          "The smallest balance",
+          "The highest interest rate",
+          "The newest loan"
+        ],
+        "a": 1,
+        "why": "It targets the most expensive debt, saving the most interest."
+      },
+      {
+        "q": "The snowball method pays off first…",
+        "options": [
+          "The smallest balance",
+          "The highest rate",
+          "The largest loan"
+        ],
+        "a": 0,
+        "why": "Quick wins keep motivation going."
+      },
+      {
+        "q": "Which debt should almost always go first?",
+        "options": [
+          "Home loan",
+          "Credit card balance",
+          "Education loan"
+        ],
+        "a": 1,
+        "why": "Cards charge 36–42% a year — far more than any other loan."
+      }
+    ],
+    "elss": [
+      {
+        "q": "ELSS lock-in is…",
+        "options": [
+          "1 year",
+          "3 years",
+          "5 years"
+        ],
+        "a": 1,
+        "why": "Three years from the date of each purchase."
+      },
+      {
+        "q": "ELSS qualifies for deduction under…",
+        "options": [
+          "80C",
+          "80D",
+          "80CCD(1B)"
+        ],
+        "a": 0,
+        "why": "ELSS is an 80C instrument, within the ₹1.5 lakh limit."
+      },
+      {
+        "q": "ELSS invests mainly in…",
+        "options": [
+          "Debt",
+          "Equity",
+          "Gold"
+        ],
+        "a": 1,
+        "why": "It is an equity-linked savings scheme, so it carries market risk."
+      }
+    ],
+    "emergency-fund": [
+      {
+        "q": "How many months of expenses should an emergency fund usually cover?",
+        "options": [
+          "1–2 months",
+          "About 6 months",
+          "3 years"
+        ],
+        "a": 1,
+        "why": "Most planners suggest 6 months; freelancers and single earners often keep 9–12."
+      },
+      {
+        "q": "Where should the emergency fund sit?",
+        "options": [
+          "Equity mutual funds",
+          "Savings account + short FD",
+          "A 5-year locked FD"
+        ],
+        "a": 1,
+        "why": "It must be reachable within a day, without market risk or penalty."
+      },
+      {
+        "q": "Which of these counts as an emergency?",
+        "options": [
+          "A wedding you planned for",
+          "Job loss or a hospital bill",
+          "A phone upgrade"
+        ],
+        "a": 1,
+        "why": "Emergencies are unexpected and unavoidable. Planned events belong in goals."
+      }
+    ],
+    "emi": [
+      {
+        "q": "A longer tenure means…",
+        "options": [
+          "Lower EMI and lower total interest",
+          "Lower EMI and higher total interest",
+          "Higher EMI and lower interest"
+        ],
+        "a": 1,
+        "why": "The monthly payment falls, but you pay interest for many more months."
+      },
+      {
+        "q": "EMI depends on…",
+        "options": [
+          "Only the loan amount",
+          "Amount, interest rate and tenure",
+          "Only the bank"
+        ],
+        "a": 1,
+        "why": "All three decide the EMI; change any one and it moves."
+      },
+      {
+        "q": "Prepayment on a loan reduces…",
+        "options": [
+          "Only the EMI",
+          "The principal, and then the tenure or EMI",
+          "Nothing"
+        ],
+        "a": 1,
+        "why": "The money cuts the principal first; you choose whether the EMI or tenure shrinks."
+      }
+    ],
+    "epf": [
+      {
+        "q": "The employee contributes what percentage of basic to EPF?",
+        "options": [
+          "8%",
+          "12%",
+          "15%"
+        ],
+        "a": 1,
+        "why": "12% of basic plus dearness allowance, matched by the employer."
+      },
+      {
+        "q": "Does the employer also contribute?",
+        "options": [
+          "Yes, 12%",
+          "No",
+          "Only 5%"
+        ],
+        "a": 0,
+        "why": "Employer contributes 12%, of which 8.33% goes to EPS (pension)."
+      },
+      {
+        "q": "EPF maturity is taxed how?",
+        "options": [
+          "Fully taxable",
+          "Exempt after 5 years of service",
+          "Always 30%"
+        ],
+        "a": 1,
+        "why": "With 5+ years of service, the corpus is tax-free."
+      }
+    ],
+    "epf-withdrawal": [
+      {
+        "q": "PF withdrawal is fully tax-free after how many years of service?",
+        "options": [
+          "2 years",
+          "5 years",
+          "10 years"
+        ],
+        "a": 1,
+        "why": "Five continuous years makes the corpus tax-free."
+      },
+      {
+        "q": "Form 10C is used for…",
+        "options": [
+          "PF balance",
+          "Pension (EPS) withdrawal",
+          "Income tax return"
+        ],
+        "a": 1,
+        "why": "Form 19 is PF, Form 10C is the pension component."
+      },
+      {
+        "q": "If you change jobs, the better option is…",
+        "options": [
+          "Withdraw the PF",
+          "Transfer it to the new employer",
+          "Leave it dormant forever"
+        ],
+        "a": 1,
+        "why": "Transfer keeps the money compounding tax-free."
+      }
+    ],
+    "eps": [
+      {
+        "q": "What share of the employer's PF contribution goes to EPS?",
+        "options": [
+          "3.67%",
+          "8.33%",
+          "12%"
+        ],
+        "a": 1,
+        "why": "8.33% of salary goes to the pension fund; 3.67% goes to EPF."
+      },
+      {
+        "q": "EPS pension requires at least how many years of service?",
+        "options": [
+          "5 years",
+          "10 years",
+          "20 years"
+        ],
+        "a": 1,
+        "why": "Ten years of pensionable service for a monthly pension."
+      },
+      {
+        "q": "The pensionable salary for EPS is capped at…",
+        "options": [
+          "₹15,000 a month",
+          "₹50,000 a month",
+          "No cap"
+        ],
+        "a": 0,
+        "why": "The statutory ceiling is ₹15,000, though courts have allowed higher in some cases."
+      }
+    ],
+    "fd": [
+      {
+        "q": "FD interest is taxed…",
+        "options": [
+          "Only at maturity",
+          "Every year at your slab",
+          "Not at all"
+        ],
+        "a": 1,
+        "why": "Interest is added to your income each year, even if you do not withdraw it."
+      },
+      {
+        "q": "Breaking an FD before maturity usually…",
+        "options": [
+          "Costs nothing",
+          "Costs a small rate penalty",
+          "Forfeits all interest"
+        ],
+        "a": 1,
+        "why": "Banks typically cut the rate by 0.5–1% for the period already run."
+      },
+      {
+        "q": "Senior citizen FD rates are usually…",
+        "options": [
+          "The same",
+          "0.25–0.5% higher",
+          "Double"
+        ],
+        "a": 1,
+        "why": "Most banks add 0.25–0.5% for senior citizens on select tenures."
+      }
+    ],
+    "fd-laddering": [
+      {
+        "q": "FD laddering means…",
+        "options": [
+          "One large long FD",
+          "Several FDs with different tenures",
+          "Only overnight FDs"
+        ],
+        "a": 1,
+        "why": "Multiple tenures create regular maturity dates."
+      },
+      {
+        "q": "The main benefit of a ladder is…",
+        "options": [
+          "Higher guaranteed rate",
+          "Liquidity without breaking an FD",
+          "Zero tax"
+        ],
+        "a": 1,
+        "why": "One rung matures every year."
+      },
+      {
+        "q": "If interest rates rise, a ladder helps because…",
+        "options": [
+          "All FDs reset automatically",
+          "Maturing FDs can be reinvested at higher rates",
+          "It avoids penalty"
+        ],
+        "a": 1,
+        "why": "Each maturity is a chance to lock a better rate."
+      }
+    ],
+    "fire-number": [
+      {
+        "q": "The FIRE number is usually…",
+        "options": [
+          "10 times annual expenses",
+          "25–30 times annual expenses",
+          "50 times annual income"
+        ],
+        "a": 1,
+        "why": "Based on a 3.3–4% withdrawal rate."
+      },
+      {
+        "q": "A 4% withdrawal rate means…",
+        "options": [
+          "You withdraw 4% of your salary",
+          "You withdraw 4% of the corpus a year",
+          "You earn 4% interest"
+        ],
+        "a": 1,
+        "why": "Withdrawals are a percentage of the corpus, adjusted for inflation."
+      },
+      {
+        "q": "If expenses rise 6% a year, your target corpus…",
+        "options": [
+          "Stays the same",
+          "Rises over time",
+          "Falls"
+        ],
+        "a": 1,
+        "why": "Higher future expenses need a bigger corpus."
+      },
+      {
+        "q": "Which cost is usually missed in FIRE calculations?",
+        "options": [
+          "Rent",
+          "Health insurance premiums and medical costs",
+          "Food"
+        ],
+        "a": 1,
+        "why": "These rise with age and are often left out of early calculations."
+      }
+    ],
+    "gold-sgb": [
+      {
+        "q": "Gold jewellery usually costs extra in…",
+        "options": [
+          "GST only",
+          "Making charges and buyback loss",
+          "Nothing"
+        ],
+        "a": 1,
+        "why": "Making charges of 8–25% plus a resale discount make it a poor investment form."
+      },
+      {
+        "q": "Sovereign Gold Bonds paid interest of…",
+        "options": [
+          "0%",
+          "2.5% a year on top of the gold price",
+          "10% a year"
+        ],
+        "a": 1,
+        "why": "That extra interest is what made SGBs the best form of gold investment."
+      },
+      {
+        "q": "A sensible gold allocation in a portfolio is about…",
+        "options": [
+          "30–40%",
+          "5–10%",
+          "50%"
+        ],
+        "a": 1,
+        "why": "Gold is a hedge, not the main engine of returns."
+      }
+    ],
+    "gratuity": [
+      {
+        "q": "Gratuity is calculated as…",
+        "options": [
+          "Basic × years",
+          "15/26 × last salary × years of service",
+          "One month salary per year"
+        ],
+        "a": 1,
+        "why": "15 days of salary per year, using 26 working days as the base."
+      },
+      {
+        "q": "Gratuity requires continuous service of at least…",
+        "options": [
+          "1 year",
+          "5 years",
+          "10 years"
+        ],
+        "a": 1,
+        "why": "Five years, with exceptions such as death or disability."
+      },
+      {
+        "q": "Gratuity up to what amount is tax-exempt for private employees?",
+        "options": [
+          "₹5 lakh",
+          "₹10 lakh",
+          "₹20 lakh"
+        ],
+        "a": 2,
+        "why": "Up to ₹20 lakh in a lifetime under the current limit."
+      }
+    ],
+    "health-insurance": [
+      {
+        "q": "Pre-existing conditions are usually covered after…",
+        "options": [
+          "Day one",
+          "A waiting period of 2–4 years",
+          "Never"
+        ],
+        "a": 1,
+        "why": "Most policies have a waiting period, which is why buying early matters."
+      },
+      {
+        "q": "A \"room rent cap\" in a policy means…",
+        "options": [
+          "You can take any room",
+          "Your claim is limited by room category",
+          "Room rent is free"
+        ],
+        "a": 1,
+        "why": "Caps can reduce the whole claim proportionally — avoid capped policies if you can."
+      },
+      {
+        "q": "Employer health cover is…",
+        "options": [
+          "Enough for life",
+          "Useful but ends when you leave the job",
+          "Always better than a personal policy"
+        ],
+        "a": 1,
+        "why": "A personal policy continues after a job change and covers what the employer plan does not."
+      }
+    ],
+    "home-loan-process": [
+      {
+        "q": "A safe EMI limit is usually what share of take-home pay?",
+        "options": [
+          "Under 40%",
+          "Under 70%",
+          "Any amount"
+        ],
+        "a": 0,
+        "why": "Banks may approve more, but 40% keeps room for everything else."
+      },
+      {
+        "q": "On a floating-rate home loan, prepayment penalty is usually…",
+        "options": [
+          "2%",
+          "Nil for individuals",
+          "5%"
+        ],
+        "a": 1,
+        "why": "RBI does not permit a penalty on floating-rate home loans for individuals."
+      },
+      {
+        "q": "Stretching the tenure from 20 to 25 years…",
+        "options": [
+          "Lowers EMI and total interest",
+          "Lowers EMI but raises total interest",
+          "Raises both"
+        ],
+        "a": 1,
+        "why": "The monthly burden falls, but you pay interest for five more years."
+      }
+    ],
+    "home-loan-tax": [
+      {
+        "q": "Under Section 24(b), the home loan interest deduction is up to…",
+        "options": [
+          "₹1.5 lakh",
+          "₹2 lakh",
+          "₹3 lakh"
+        ],
+        "a": 1,
+        "why": "₹2 lakh a year for a self-occupied property, in the old regime."
+      },
+      {
+        "q": "Principal repayment of a home loan qualifies under…",
+        "options": [
+          "80C",
+          "80D",
+          "24(b)"
+        ],
+        "a": 0,
+        "why": "Principal is part of the ₹1.5 lakh 80C limit; interest is separate under 24(b)."
+      },
+      {
+        "q": "Are these deductions available in the new tax regime?",
+        "options": [
+          "Yes, all of them",
+          "No, the new regime removes most deductions",
+          "Only for first-time buyers"
+        ],
+        "a": 1,
+        "why": "The new regime offers lower slabs but not 80C or 24(b) deductions."
+      },
+      {
+        "q": "For a let-out property, the interest deduction is…",
+        "options": [
+          "Also capped at ₹2 lakh",
+          "Not capped the same way, with loss set-off limits",
+          "Not allowed"
+        ],
+        "a": 1,
+        "why": "Let-out property follows different rules, with limits on setting off the loss against other income."
+      }
+    ],
+    "hra-rules": [
+      {
+        "q": "For metro cities, the HRA percentage of basic salary is…",
+        "options": [
+          "40%",
+          "50%",
+          "60%"
+        ],
+        "a": 1,
+        "why": "50% for Delhi, Mumbai, Kolkata and Chennai; 40% elsewhere."
+      },
+      {
+        "q": "The exemption is the…",
+        "options": [
+          "Highest of three amounts",
+          "Lowest of three amounts",
+          "Average of three"
+        ],
+        "a": 1,
+        "why": "Smallest of: HRA received, rent minus 10% of basic, and 50%/40% of basic."
+      },
+      {
+        "q": "HRA exemption is available in…",
+        "options": [
+          "Both regimes",
+          "Only the old regime",
+          "Only the new regime"
+        ],
+        "a": 1,
+        "why": "The new regime does not allow HRA."
+      }
+    ],
+    "index-funds": [
+      {
+        "q": "An index fund…",
+        "options": [
+          "Beats the market by picking stocks",
+          "Copies an index at low cost",
+          "Invests only in bonds"
+        ],
+        "a": 1,
+        "why": "It mirrors the index instead of trying to beat it."
+      },
+      {
+        "q": "The most important thing to check in an index fund is…",
+        "options": [
+          "Last year's return",
+          "Tracking error and expense ratio",
+          "The fund manager's name"
+        ],
+        "a": 1,
+        "why": "Low cost and close tracking matter more than past returns."
+      },
+      {
+        "q": "Are index funds safe from falls?",
+        "options": [
+          "Yes",
+          "No, they fall with the market",
+          "Only in a crash"
+        ],
+        "a": 1,
+        "why": "They carry full market risk — the index can fall 30% or more in a bad year."
+      }
+    ],
+    "inflation": [
+      {
+        "q": "At 6% inflation, how long does it take for prices to roughly double?",
+        "options": [
+          "About 6 years",
+          "About 12 years",
+          "About 25 years"
+        ],
+        "a": 1,
+        "why": "Using the rule of 72: 72 ÷ 6 = 12 years."
+      },
+      {
+        "q": "If your FD earns 7% and inflation is 6%, your real return is about…",
+        "options": [
+          "13%",
+          "1%",
+          "7%"
+        ],
+        "a": 1,
+        "why": "Real return ≈ nominal return minus inflation. That is why post-tax real returns matter."
+      },
+      {
+        "q": "Which of these usually beats inflation over 15 years?",
+        "options": [
+          "Savings account",
+          "Equity index funds",
+          "Cash at home"
+        ],
+        "a": 1,
+        "why": "Equity has historically grown faster than inflation over long periods, with more ups and downs."
+      }
+    ],
+    "insurance-claim": [
+      {
+        "q": "Cashless claims require…",
+        "options": [
+          "Pre-authorisation from the insurer",
+          "Only a bill after discharge",
+          "Nothing"
+        ],
+        "a": 0,
+        "why": "The hospital requests pre-auth and the insurer approves before treatment."
+      },
+      {
+        "q": "In reimbursement, who pays the hospital first?",
+        "options": [
+          "The insurer",
+          "You do",
+          "The government"
+        ],
+        "a": 1,
+        "why": "You pay and then claim the amount back."
+      },
+      {
+        "q": "A room-rent cap can…",
+        "options": [
+          "Increase the claim",
+          "Reduce the claim proportionally",
+          "Have no effect"
+        ],
+        "a": 1,
+        "why": "Exceeding the cap can cut the payable amount."
+      }
+    ],
+    "investment-scams": [
+      {
+        "q": "A promise of 3% per month works out to roughly…",
+        "options": [
+          "12% a year",
+          "42% a year",
+          "3% a year"
+        ],
+        "a": 1,
+        "why": "3% × 12 = 36% simple, and about 42% compounded — no legal product sustains that."
+      },
+      {
+        "q": "Which regulator covers securities and investment advisors?",
+        "options": [
+          "SEBI",
+          "IRDAI",
+          "RBI"
+        ],
+        "a": 0,
+        "why": "SEBI regulates securities markets and registered advisors."
+      },
+      {
+        "q": "A Ponzi scheme pays early investors with…",
+        "options": [
+          "Profits from real assets",
+          "Money from new investors",
+          "Government funds"
+        ],
+        "a": 1,
+        "why": "There is no real business — it collapses when new money stops."
+      }
+    ],
+    "itr-filing": [
+      {
+        "q": "The usual ITR deadline for non-audit cases is…",
+        "options": [
+          "31 March",
+          "31 July",
+          "31 December"
+        ],
+        "a": 1,
+        "why": "31 July; a belated return can be filed until 31 December with a fee."
+      },
+      {
+        "q": "Which document shows most income the tax department already knows about?",
+        "options": [
+          "Form 16",
+          "AIS",
+          "Bank statement"
+        ],
+        "a": 1,
+        "why": "The Annual Information Statement lists interest, dividends and other reported income."
+      },
+      {
+        "q": "Filing on time lets you…",
+        "options": [
+          "Avoid all tax",
+          "Carry forward capital losses",
+          "Skip TDS next year"
+        ],
+        "a": 1,
+        "why": "Losses can be carried forward for eight years only if you file on time."
+      }
+    ],
+    "kvp": [
+      {
+        "q": "KVP is designed so that your money…",
+        "options": [
+          "Doubles in about 9 years 7 months",
+          "Triples in 10 years",
+          "Stays flat"
+        ],
+        "a": 0,
+        "why": "KVP doubles the invested amount over its tenure of roughly 115 months."
+      },
+      {
+        "q": "KVP qualifies for 80C deduction?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "a": 1,
+        "why": "KVP does not give an 80C deduction, though interest is tax-free."
+      }
+    ],
+    "loan-eligibility": [
+      {
+        "q": "Lenders usually keep total EMIs within what share of income?",
+        "options": [
+          "About 20%",
+          "About 40–50%",
+          "About 80%"
+        ],
+        "a": 1,
+        "why": "The FOIR is usually 40–55% of net income, including all existing EMIs."
+      },
+      {
+        "q": "A longer tenure makes you eligible for…",
+        "options": [
+          "A smaller loan",
+          "A larger loan, but more total interest",
+          "The same loan"
+        ],
+        "a": 1,
+        "why": "A longer tenure lowers the EMI, so the bank can lend more — at a higher total cost."
+      },
+      {
+        "q": "Which of these most improves eligibility?",
+        "options": [
+          "A higher credit score and lower existing EMIs",
+          "A bigger car",
+          "More credit cards"
+        ],
+        "a": 0,
+        "why": "Score and existing obligations are the two biggest factors."
+      }
+    ],
+    "loan-transfer": [
+      {
+        "q": "A balance transfer makes sense when…",
+        "options": [
+          "The rate difference is small",
+          "The interest saved beats the fees by a wide margin",
+          "The new bank has a nicer app"
+        ],
+        "a": 1,
+        "why": "A common test is that interest saved should be at least 3 times the transfer cost."
+      },
+      {
+        "q": "Which cost is often forgotten in a balance transfer?",
+        "options": [
+          "Processing and legal fees",
+          "The EMI",
+          "GST on the loan"
+        ],
+        "a": 0,
+        "why": "Processing, valuation and legal charges add up and delay the break-even."
+      },
+      {
+        "q": "A teaser rate loan…",
+        "options": [
+          "Stays low forever",
+          "Resets to a higher rate later",
+          "Is illegal"
+        ],
+        "a": 1,
+        "why": "The low rate applies only for an initial period."
+      }
+    ],
+    "lumpsum": [
+      {
+        "q": "The main risk in a lumpsum investment is…",
+        "options": [
+          "Tax",
+          "Investing just before a market fall",
+          "Low returns"
+        ],
+        "a": 1,
+        "why": "A single entry point exposes you to the market level on that day."
+      },
+      {
+        "q": "Splitting a lumpsum over a few months is called…",
+        "options": [
+          "SWP",
+          "STP (systematic transfer)",
+          "SIP"
+        ],
+        "a": 1,
+        "why": "An STP moves money from a debt fund into equity in instalments."
+      },
+      {
+        "q": "Over 15+ years, lumpsum versus SIP usually differs mainly because of…",
+        "options": [
+          "Tax",
+          "The entry price and time in the market",
+          "Fees"
+        ],
+        "a": 1,
+        "why": "Long horizons reduce timing risk, but entry price still matters."
+      }
+    ],
+    "mis": [
+      {
+        "q": "Post Office MIS pays interest…",
+        "options": [
+          "Monthly",
+          "Quarterly",
+          "At maturity"
+        ],
+        "a": 0,
+        "why": "Monthly payout, which is why it is used as regular income."
+      },
+      {
+        "q": "In MIS, the deposit amount itself…",
+        "options": [
+          "Grows with interest",
+          "Stays the same and is returned at maturity",
+          "Is lost"
+        ],
+        "a": 1,
+        "why": "Only the interest is paid out; the principal comes back after 5 years."
+      }
+    ],
+    "mutual-fund-types": [
+      {
+        "q": "Equity funds mainly hold…",
+        "options": [
+          "Bonds",
+          "Shares",
+          "Gold"
+        ],
+        "a": 1,
+        "why": "Equity funds own company shares, so they carry market risk."
+      },
+      {
+        "q": "Money you need within a year should go to…",
+        "options": [
+          "Equity funds",
+          "Debt funds or an FD",
+          "Sectoral funds"
+        ],
+        "a": 1,
+        "why": "Short horizons cannot absorb a market fall."
+      },
+      {
+        "q": "An index fund…",
+        "options": [
+          "Tries to beat the market",
+          "Copies a benchmark at low cost",
+          "Only holds bonds"
+        ],
+        "a": 1,
+        "why": "It mirrors an index instead of picking stocks."
+      }
+    ],
+    "nps": [
+      {
+        "q": "At NPS exit, at least what percentage must buy an annuity?",
+        "options": [
+          "40%",
+          "60%",
+          "100%"
+        ],
+        "a": 0,
+        "why": "At least 40% of the corpus must buy an annuity that pays a pension."
+      },
+      {
+        "q": "The extra NPS deduction under 80CCD(1B) is…",
+        "options": [
+          "₹25,000",
+          "₹50,000",
+          "₹1.5 lakh"
+        ],
+        "a": 1,
+        "why": "₹50,000 over and above the ₹1.5 lakh 80C limit, in the old regime."
+      },
+      {
+        "q": "NPS returns are…",
+        "options": [
+          "Fixed",
+          "Market-linked",
+          "Guaranteed by the government"
+        ],
+        "a": 1,
+        "why": "You choose the equity/debt mix, so returns vary with the market."
+      }
+    ],
+    "nps-details": [
+      {
+        "q": "At 60, what share of NPS must buy an annuity?",
+        "options": [
+          "20%",
+          "40%",
+          "100%"
+        ],
+        "a": 1,
+        "why": "At least 40% goes into an annuity; 60% can be withdrawn."
+      },
+      {
+        "q": "The extra NPS deduction is under…",
+        "options": [
+          "80C",
+          "80CCD(1B)",
+          "80D"
+        ],
+        "a": 1,
+        "why": "₹50,000 extra under 80CCD(1B), in the old regime."
+      },
+      {
+        "q": "Tier-2 of NPS is…",
+        "options": [
+          "Locked till 60",
+          "Withdrawable anytime",
+          "Only for employers"
+        ],
+        "a": 1,
+        "why": "Tier-2 is voluntary and has no lock-in."
+      }
+    ],
+    "nps-vs-ppf": [
+      {
+        "q": "In NPS, at least what percentage must buy an annuity?",
+        "options": [
+          "20%",
+          "40%",
+          "60%"
+        ],
+        "a": 1,
+        "why": "At least 40% goes into an annuity that pays a pension."
+      },
+      {
+        "q": "PPF is taxed how?",
+        "options": [
+          "Exempt at all three stages",
+          "Only interest exempt",
+          "Fully taxable"
+        ],
+        "a": 0,
+        "why": "Deposit, interest and maturity are all exempt."
+      },
+      {
+        "q": "Which offers an extra deduction beyond 80C?",
+        "options": [
+          "PPF",
+          "NPS under 80CCD(1B)",
+          "Both"
+        ],
+        "a": 1,
+        "why": "NPS allows ₹50,000 extra in the old regime."
+      }
+    ],
+    "nri-basics": [
+      {
+        "q": "Interest on an NRE account is…",
+        "options": [
+          "Taxable at slab",
+          "Tax-free in India",
+          "Taxed at 30%"
+        ],
+        "a": 1,
+        "why": "NRE interest is exempt in India."
+      },
+      {
+        "q": "Income earned in India by an NRI goes into…",
+        "options": [
+          "NRE",
+          "NRO",
+          "FCNR"
+        ],
+        "a": 1,
+        "why": "NRO is for India-sourced income and is taxable."
+      },
+      {
+        "q": "FCNR deposits are held in…",
+        "options": [
+          "Rupees",
+          "Foreign currency",
+          "Gold"
+        ],
+        "a": 1,
+        "why": "FCNR is a foreign-currency deposit, protecting against rupee movement."
+      }
+    ],
+    "nsc": [
+      {
+        "q": "NSC has a fixed tenure of…",
+        "options": [
+          "3 years",
+          "5 years",
+          "10 years"
+        ],
+        "a": 1,
+        "why": "NSC is a 5-year instrument with annual compounding."
+      },
+      {
+        "q": "NSC qualifies for deduction under…",
+        "options": [
+          "80C",
+          "80D",
+          "80CCD"
+        ],
+        "a": 0,
+        "why": "It counts within the ₹1.5 lakh 80C limit, but the interest is taxable."
+      }
+    ],
+    "ppf": [
+      {
+        "q": "PPF has a lock-in of…",
+        "options": [
+          "10 years",
+          "15 years",
+          "20 years"
+        ],
+        "a": 1,
+        "why": "15 years, extendable in 5-year blocks. Partial withdrawal starts from year 7."
+      },
+      {
+        "q": "How much can you deposit in PPF each year?",
+        "options": [
+          "₹1 lakh",
+          "₹1.5 lakh",
+          "₹2.5 lakh"
+        ],
+        "a": 1,
+        "why": "₹1.5 lakh is the maximum that earns interest; extra deposits earn nothing."
+      },
+      {
+        "q": "PPF is taxed how?",
+        "options": [
+          "Exempt at all three stages",
+          "Only interest is exempt",
+          "Fully taxable"
+        ],
+        "a": 0,
+        "why": "Deposit, interest and maturity are all exempt — the EEE status."
+      }
+    ],
+    "ppf-vs-fd": [
+      {
+        "q": "FD interest is taxed…",
+        "options": [
+          "Every year at your slab",
+          "At maturity",
+          "Not at all"
+        ],
+        "a": 0,
+        "why": "It is added to income each year, even if not withdrawn."
+      },
+      {
+        "q": "PPF has a lock-in of…",
+        "options": [
+          "5 years",
+          "10 years",
+          "15 years"
+        ],
+        "a": 2,
+        "why": "Fifteen years, with partial withdrawal from year 7."
+      },
+      {
+        "q": "For a 30% slab taxpayer with a 10-year horizon, which usually wins?",
+        "options": [
+          "FD",
+          "PPF",
+          "Both equal"
+        ],
+        "a": 1,
+        "why": "PPF is fully tax-free, so the post-tax return is higher."
+      }
+    ],
+    "ppf-withdrawal": [
+      {
+        "q": "A loan against PPF is available from…",
+        "options": [
+          "Year 3",
+          "Year 7",
+          "Year 15"
+        ],
+        "a": 0,
+        "why": "From the third financial year, up to 25% of the second-year balance."
+      },
+      {
+        "q": "Partial withdrawal starts from…",
+        "options": [
+          "Year 3",
+          "Year 7",
+          "Year 10"
+        ],
+        "a": 1,
+        "why": "One withdrawal per year from the 7th year, capped at 50% of the 4th-year balance."
+      },
+      {
+        "q": "To earn interest for a month, deposit before…",
+        "options": [
+          "The 5th",
+          "The 15th",
+          "The last day"
+        ],
+        "a": 0,
+        "why": "Interest uses the lowest balance between the 5th and month-end."
+      }
+    ],
+    "prepayment": [
+      {
+        "q": "Prepayment penalty on a floating-rate home loan is usually…",
+        "options": [
+          "Nil",
+          "2% of the loan",
+          "Always charged"
+        ],
+        "a": 0,
+        "why": "RBI does not allow a penalty on floating-rate home loans for individuals."
+      },
+      {
+        "q": "A 9% loan versus a 6% FD — which costs more?",
+        "options": [
+          "The loan costs more",
+          "The FD costs more",
+          "Both equal"
+        ],
+        "a": 0,
+        "why": "Paying off a 9% loan is equivalent to earning 9% after tax — better than a 6% FD."
+      },
+      {
+        "q": "Prepayment mainly reduces…",
+        "options": [
+          "The interest you pay",
+          "The processing fee",
+          "Your credit score"
+        ],
+        "a": 0,
+        "why": "Cutting principal early removes the interest that would have compounded on it."
+      }
+    ],
+    "rd": [
+      {
+        "q": "In an RD, interest is calculated on…",
+        "options": [
+          "The final balance only",
+          "Each monthly deposit for the time it stays",
+          "Only the first deposit"
+        ],
+        "a": 1,
+        "why": "Every instalment earns interest for the months it stays in the account."
+      },
+      {
+        "q": "Breaking an RD early usually…",
+        "options": [
+          "Costs nothing",
+          "Applies a small rate penalty",
+          "Returns no interest"
+        ],
+        "a": 1,
+        "why": "Banks cut the applicable rate by about 0.5–1% if you close before maturity."
+      }
+    ],
+    "retirement-corpus": [
+      {
+        "q": "A common rule of thumb for retirement corpus is…",
+        "options": [
+          "5 times annual expenses",
+          "25–30 times annual expenses",
+          "100 times annual expenses"
+        ],
+        "a": 1,
+        "why": "That corresponds to roughly a 3.5–4% withdrawal rate."
+      },
+      {
+        "q": "Which cost is most often underestimated in retirement planning?",
+        "options": [
+          "Travel",
+          "Health care and insurance premiums",
+          "Food"
+        ],
+        "a": 1,
+        "why": "Health costs rise faster than general inflation with age."
+      },
+      {
+        "q": "Inflation matters because…",
+        "options": [
+          "It increases your returns",
+          "The same lifestyle costs more each year",
+          "It only affects loans"
+        ],
+        "a": 1,
+        "why": "At 6% inflation, monthly expenses double in about 12 years."
+      },
+      {
+        "q": "Starting 10 years later usually means…",
+        "options": [
+          "A small difference",
+          "You must save much more each month",
+          "No difference"
+        ],
+        "a": 1,
+        "why": "Missing years of compounding is expensive — the monthly amount needed rises sharply."
+      }
+    ],
+    "salary-negotiation": [
+      {
+        "q": "CTC includes…",
+        "options": [
+          "Only your salary",
+          "Employer PF and gratuity too",
+          "Only variable pay"
+        ],
+        "a": 1,
+        "why": "CTC is the total cost to company, including employer contributions."
+      },
+      {
+        "q": "Which is better for monthly cash flow?",
+        "options": [
+          "Higher variable, lower fixed",
+          "Higher fixed, lower variable",
+          "Both are equal"
+        ],
+        "a": 1,
+        "why": "Variable pay depends on targets; fixed pay arrives every month."
+      },
+      {
+        "q": "A joining bonus should be treated as…",
+        "options": [
+          "Monthly income",
+          "One-time income",
+          "Part of CTC forever"
+        ],
+        "a": 1,
+        "why": "It is paid once and often has a clawback clause."
+      }
+    ],
+    "salary-structure": [
+      {
+        "q": "Your basic salary is usually what share of CTC?",
+        "options": [
+          "10–20%",
+          "40–50%",
+          "80–90%"
+        ],
+        "a": 1,
+        "why": "Around 40–50%; it drives PF and HRA calculations."
+      },
+      {
+        "q": "A higher basic means…",
+        "options": [
+          "More take-home pay",
+          "More PF and less take-home",
+          "No difference"
+        ],
+        "a": 1,
+        "why": "PF is a percentage of basic, so a higher basic increases retirement savings and cuts cash in hand."
+      },
+      {
+        "q": "While comparing job offers, you should compare…",
+        "options": [
+          "CTC",
+          "Fixed pay and in-hand",
+          "Variable pay"
+        ],
+        "a": 1,
+        "why": "CTC includes employer PF and gratuity; variable pay may never be paid."
+      }
+    ],
+    "scss": [
+      {
+        "q": "SCSS is available to people aged…",
+        "options": [
+          "50 and above",
+          "60 and above",
+          "Any age"
+        ],
+        "a": 1,
+        "why": "60+, or 55+ for certain retirement cases."
+      },
+      {
+        "q": "SCSS pays interest…",
+        "options": [
+          "At maturity",
+          "Every quarter",
+          "Every month"
+        ],
+        "a": 1,
+        "why": "Interest is paid quarterly — the principal stays invested."
+      }
+    ],
+    "sip": [
+      {
+        "q": "A monthly SIP buys…",
+        "options": [
+          "The same number of units every month",
+          "More units when the price is low",
+          "Units only at year end"
+        ],
+        "a": 1,
+        "why": "That is rupee-cost averaging — a fixed amount buys more units when prices fall."
+      },
+      {
+        "q": "Does a SIP guarantee returns?",
+        "options": [
+          "Yes",
+          "No",
+          "Only in equity funds"
+        ],
+        "a": 1,
+        "why": "A SIP averages your purchase price; it does not remove market risk."
+      },
+      {
+        "q": "A step-up SIP means…",
+        "options": [
+          "Raising the amount every year",
+          "Pausing in bad months",
+          "Switching funds yearly"
+        ],
+        "a": 0,
+        "why": "Increasing the SIP yearly with your income is the single biggest lever."
+      }
+    ],
+    "sip-vs-lumpsum": [
+      {
+        "q": "A SIP buys more units when…",
+        "options": [
+          "Prices are high",
+          "Prices are low",
+          "Never"
+        ],
+        "a": 1,
+        "why": "A fixed amount buys more units when the price falls."
+      },
+      {
+        "q": "Why can a lumpsum beat a SIP over 10 years?",
+        "options": [
+          "It has lower fees",
+          "The money stays invested longer",
+          "It avoids tax"
+        ],
+        "a": 1,
+        "why": "All the money compounds from day one."
+      },
+      {
+        "q": "An STP is used to…",
+        "options": [
+          "Move money into equity in instalments",
+          "Withdraw monthly income",
+          "Buy insurance"
+        ],
+        "a": 0,
+        "why": "It spreads entry over months from a debt fund."
+      }
+    ],
+    "ssy": [
+      {
+        "q": "Sukanya Samriddhi matures after…",
+        "options": [
+          "15 years",
+          "21 years",
+          "10 years"
+        ],
+        "a": 1,
+        "why": "21 years from opening, though deposits stop after 15 years."
+      },
+      {
+        "q": "Maximum deposit per year in SSY is…",
+        "options": [
+          "₹1 lakh",
+          "₹1.5 lakh",
+          "₹2.5 lakh"
+        ],
+        "a": 1,
+        "why": "₹1.5 lakh a year, same as PPF."
+      },
+      {
+        "q": "Partial withdrawal is allowed for education at age…",
+        "options": [
+          "16",
+          "18",
+          "21"
+        ],
+        "a": 1,
+        "why": "Up to 50% of the balance can be withdrawn when the girl turns 18, for education."
+      }
+    ],
+    "stepup-sip": [
+      {
+        "q": "A step-up SIP increases your investment…",
+        "options": [
+          "Every month",
+          "Every year by a chosen percentage",
+          "Only when the market falls"
+        ],
+        "a": 1,
+        "why": "Typically 5–10% a year, aligned with salary growth."
+      },
+      {
+        "q": "Compared with a flat SIP, a step-up SIP usually…",
+        "options": [
+          "Invests less overall",
+          "Invests more and builds a larger corpus",
+          "Has lower returns"
+        ],
+        "a": 1,
+        "why": "More money goes in each year, so compounding works on a bigger base."
+      },
+      {
+        "q": "The step-up percentage should be…",
+        "options": [
+          "As high as possible",
+          "Below your expected annual raise",
+          "Fixed at 50%"
+        ],
+        "a": 1,
+        "why": "A step-up you cannot sustain is worse than a smaller flat SIP."
+      }
+    ],
+    "swp": [
+      {
+        "q": "In an SWP, the monthly amount comes from…",
+        "options": [
+          "Interest paid by the fund",
+          "Selling units each month",
+          "The fund house"
+        ],
+        "a": 1,
+        "why": "Units are redeemed to fund each withdrawal."
+      },
+      {
+        "q": "A commonly used safe withdrawal rate is…",
+        "options": [
+          "10–12% a year",
+          "4–6% a year",
+          "20% a year"
+        ],
+        "a": 1,
+        "why": "Higher rates risk exhausting the corpus, especially in a bad market."
+      },
+      {
+        "q": "Sequence-of-returns risk means…",
+        "options": [
+          "Order of returns does not matter",
+          "Bad years early hurt much more",
+          "Only taxes matter"
+        ],
+        "a": 1,
+        "why": "Withdrawing in a falling market locks in losses and shortens the corpus life."
+      }
+    ],
+    "tax-notice": [
+      {
+        "q": "A 143(1) intimation is usually…",
+        "options": [
+          "A reassessment",
+          "A mismatch intimation",
+          "A refund order only"
+        ],
+        "a": 1,
+        "why": "It compares your return with the department's data."
+      },
+      {
+        "q": "Where do you check the exact question being asked?",
+        "options": [
+          "E-proceedings on the portal",
+          "The bank",
+          "A newspaper"
+        ],
+        "a": 0,
+        "why": "The e-proceedings tab shows the notice and the deadline."
+      },
+      {
+        "q": "The best way to close a TDS mismatch is…",
+        "options": [
+          "Ignore it",
+          "Upload Form 16 and interest certificates",
+          "Pay the tax immediately"
+        ],
+        "a": 1,
+        "why": "Proof usually closes it without extra tax."
+      }
+    ],
+    "tax-regime": [
+      {
+        "q": "Can you claim 80C deductions under the new regime?",
+        "options": [
+          "Yes",
+          "No",
+          "Only for ELSS"
+        ],
+        "a": 1,
+        "why": "The new regime gives lower slabs but removes most deductions, including 80C."
+      },
+      {
+        "q": "Which regime generally has lower slab rates?",
+        "options": [
+          "Old regime",
+          "New regime",
+          "Both are identical"
+        ],
+        "a": 1,
+        "why": "New regime rates are lower, but you give up deductions."
+      },
+      {
+        "q": "Is the standard deduction available in the new regime?",
+        "options": [
+          "Yes, for salaried taxpayers",
+          "No",
+          "Only above 60"
+        ],
+        "a": 0,
+        "why": "Salaried filers get the standard deduction in both regimes."
+      }
+    ],
+    "tax-saver-fd": [
+      {
+        "q": "A tax saver FD is locked for…",
+        "options": [
+          "3 years",
+          "5 years",
+          "7 years"
+        ],
+        "a": 1,
+        "why": "Five years, and it cannot be broken early."
+      },
+      {
+        "q": "The interest on a tax saver FD is…",
+        "options": [
+          "Tax-free",
+          "Taxable at your slab",
+          "Taxed at 12.5%"
+        ],
+        "a": 1,
+        "why": "Only the deposit gets the 80C deduction; interest is taxed every year."
+      },
+      {
+        "q": "In the new tax regime, a tax saver FD…",
+        "options": [
+          "Still gives 80C benefit",
+          "Gives no 80C benefit",
+          "Gives double benefit"
+        ],
+        "a": 1,
+        "why": "The new regime does not allow 80C, so the main reason to choose it disappears."
+      }
+    ],
+    "term-insurance": [
+      {
+        "q": "A term plan pays…",
+        "options": [
+          "On maturity",
+          "On death during the term",
+          "In both cases"
+        ],
+        "a": 1,
+        "why": "It is pure protection; there is no maturity value."
+      },
+      {
+        "q": "Cover should be roughly…",
+        "options": [
+          "1–2 times annual income",
+          "10–15 times annual income",
+          "30 times annual income"
+        ],
+        "a": 1,
+        "why": "Enough to replace income and clear loans for your family."
+      },
+      {
+        "q": "Buying the same cover at an older age costs…",
+        "options": [
+          "The same",
+          "More",
+          "Less"
+        ],
+        "a": 1,
+        "why": "Premiums are locked at the age and health at purchase, so earlier is cheaper."
+      }
+    ],
+    "upi-safety": [
+      {
+        "q": "To receive money on UPI you must enter your PIN…",
+        "options": [
+          "Yes, always",
+          "No, never",
+          "Only above ₹5,000"
+        ],
+        "a": 1,
+        "why": "A PIN is only needed to send money. Any request to enter it to receive is a fraud."
+      },
+      {
+        "q": "The number to report a financial fraud is…",
+        "options": [
+          "1930",
+          "100",
+          "181"
+        ],
+        "a": 0,
+        "why": "1930 is the national cyber-fraud helpline; the earlier you call, the better the chance of a freeze."
+      },
+      {
+        "q": "Someone claiming to be from your bank asks for an OTP. You should…",
+        "options": [
+          "Share it if they know your name",
+          "Never share it",
+          "Share only the last four digits"
+        ],
+        "a": 1,
+        "why": "No bank, UPI app or police will ever ask for an OTP or PIN."
+      }
+    ],
+    "xirr": [
+      {
+        "q": "XIRR is used when…",
+        "options": [
+          "You invest once and withdraw once",
+          "There are multiple investments at different dates",
+          "Only for fixed deposits"
+        ],
+        "a": 1,
+        "why": "XIRR handles irregular cash flows, which CAGR cannot."
+      },
+      {
+        "q": "CAGR assumes…",
+        "options": [
+          "Multiple cash flows",
+          "A single investment growing steadily",
+          "Only equity"
+        ],
+        "a": 1,
+        "why": "CAGR works for one lump sum over a period."
+      },
+      {
+        "q": "If you invested ₹10,000 monthly and the value is ₹2.5 lakh after 2 years, the right measure is…",
+        "options": [
+          "CAGR",
+          "XIRR",
+          "Simple interest"
+        ],
+        "a": 1,
+        "why": "Monthly investments are multiple cash flows, so XIRR is correct."
+      },
+      {
+        "q": "XIRR of 12% means…",
+        "options": [
+          "You earned 12% in total",
+          "The annualised return on your cash flows is 12%",
+          "Your fund returned 12% last year"
+        ],
+        "a": 1,
+        "why": "It is an annualised rate that accounts for the timing of each investment."
+      }
+    ]
+  }
+}

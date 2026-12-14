@@ -1,0 +1,2139 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-13",
+  "categories": [
+    {
+      "id": "savings",
+      "title": "Savings",
+      "sub": "PPF, FD, RD, SSY, NSC, KVP, SCSS, MIS",
+      "icon": "bank",
+      "tools": [
+        "fd",
+        "rd",
+        "ppf",
+        "ssy",
+        "nsc",
+        "kvp",
+        "scss",
+        "post-office-mis"
+      ]
+    },
+    {
+      "id": "tax",
+      "title": "Tax",
+      "sub": "Regime, 80C, HRA, TDS, advance tax",
+      "icon": "receipt",
+      "tools": [
+        "income-tax",
+        "advance-tax",
+        "tds",
+        "tax-80c-optimizer",
+        "hra",
+        "capital-gains"
+      ]
+    },
+    {
+      "id": "invest",
+      "title": "Invest",
+      "sub": "SIP, ELSS, lumpsum, XIRR, SWP",
+      "icon": "trend",
+      "tools": [
+        "sip",
+        "stepup-sip",
+        "lumpsum",
+        "swp",
+        "cagr-xirr",
+        "sip-inflation"
+      ]
+    },
+    {
+      "id": "loans",
+      "title": "Loans",
+      "sub": "EMI, prepayment, home loan, eligibility",
+      "icon": "home",
+      "tools": [
+        "loan-emi",
+        "loan-eligibility",
+        "prepayment-savings",
+        "loan-comparison"
+      ]
+    },
+    {
+      "id": "salary",
+      "title": "Salary",
+      "sub": "CTC, PF, gratuity, in-hand",
+      "icon": "wallet",
+      "tools": [
+        "ctc-inhand",
+        "epf",
+        "gratuity"
+      ]
+    },
+    {
+      "id": "retirement",
+      "title": "Retirement",
+      "sub": "NPS, EPS, corpus, FIRE",
+      "icon": "target",
+      "tools": [
+        "nps",
+        "eps-pension",
+        "retirement"
+      ]
+    },
+    {
+      "id": "basics",
+      "title": "Basics",
+      "sub": "Emergency fund, inflation, credit score",
+      "icon": "book",
+      "tools": [
+        "emergency-fund",
+        "inflation",
+        "net-worth"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "advance-tax",
+      "category": "tax",
+      "instrument": "Advance tax",
+      "title": "Advance tax: paying tax before the year ends",
+      "oneLine": "If TDS does not cover your full tax, you pay it in four instalments during the year — or pay interest later.",
+      "how": [
+        "Instalments are 15% by 15 June, 45% by 15 September, 75% by 15 December and 100% by 15 March. Each is a percentage of your estimated annual tax, not of the income earned so far.",
+        "It applies when your total tax liability is ₹10,000 or more after TDS. Salaried people usually have TDS covering it, but freelance income, capital gains, rent and interest can push you over.",
+        "Missing an instalment attracts interest under sections 234B and 234C — roughly 1% per month. Paying late often costs more than the tax itself.",
+        "Estimate conservatively in June and correct in December. Overpaying is refundable; underpaying costs interest."
+      ],
+      "numbers": {
+        "text": "On ₹1,00,000 tax with ₹40,000 TDS, you must pay ₹9,000 by 15 June, ₹27,000 by 15 Sep, ₹45,000 by 15 Dec and ₹60,000 by 15 Mar.",
+        "toolId": "advance-tax"
+      },
+      "suits": [
+        "You have income without TDS: freelance, rent, capital gains",
+        "Your TDS is less than your actual liability"
+      ],
+      "notSuits": [
+        "Your employer TDS already covers the full liability",
+        "Your total tax is below ₹10,000"
+      ],
+      "watch": [
+        "Interest is charged even if you pay in March instead of June",
+        "Capital gains tax is often due in the quarter you sold",
+        "Keep proof of every challan"
+      ],
+      "related": [
+        "itr-filing",
+        "tax-regime"
+      ]
+    },
+    {
+      "id": "budget-50-30-20",
+      "category": "basics",
+      "instrument": "Budget rule",
+      "title": "50/30/20: a budget you can actually follow",
+      "oneLine": "Needs 50%, wants 30%, savings 20%. A starting point, not a law.",
+      "how": [
+        "Needs are what you must pay to live: rent, groceries, utilities, school fees, EMIs, insurance. Wants are everything optional: eating out, subscriptions, travel, shopping. Savings is what you keep.",
+        "The rule is a diagnostic, not a target. If needs cross 60%, the problem is usually rent or EMIs, not your coffee. If wants cross 40%, that is the easiest place to cut.",
+        "Track for one month with the app's Budget tab. Most people are surprised by one category — often food delivery or subscriptions they forgot about.",
+        "Once savings reach 20%, the next step is not \"save more\" but \"save in the right place\": emergency fund first, then goals, then long-term investing."
+      ],
+      "numbers": {
+        "text": "On ₹60,000 income: needs ₹30,000, wants ₹18,000, savings ₹12,000. Saving ₹12,000 a month at 10% becomes about ₹23 lakh in 10 years.",
+        "toolId": "goal-planner"
+      },
+      "suits": [
+        "You have never tracked spending",
+        "Your salary comes and disappears",
+        "You want one simple rule instead of an app full of categories"
+      ],
+      "notSuits": [
+        "Your income is irregular month to month — use a percentage of each payment instead"
+      ],
+      "watch": [
+        "EMIs count as needs, which is why a big loan squeezes everything else",
+        "Savings is not \"whatever is left\" — move it out on salary day",
+        "The rule ignores irregular costs like insurance and school fees; spread them monthly"
+      ],
+      "related": [
+        "emergency-fund",
+        "inflation"
+      ]
+    },
+    {
+      "id": "capital-gains-tax",
+      "category": "tax",
+      "instrument": "Capital gains tax",
+      "title": "Capital gains: the tax depends on how long you held",
+      "oneLine": "Sell within the holding period and you pay a higher rate. Hold longer and the rate drops — or an exemption appears.",
+      "how": [
+        "For equity shares and equity mutual funds, more than 12 months is long-term: gains above ₹1.25 lakh a year are taxed at 12.5%. Under 12 months it is short-term at 20%.",
+        "For property and gold, the long-term threshold is 24 months. Debt funds are always taxed at your slab, regardless of holding period.",
+        "Losses can be set off against gains of the same type, and carried forward for eight years if you file on time. That makes a loss year less painful than it looks.",
+        "Keep the purchase and sale statements. Without a cost basis, the entire sale value can be treated as gain."
+      ],
+      "numbers": {
+        "text": "₹2 lakh invested, ₹3.5 lakh after 18 months: gain ₹1.5 lakh. As equity long-term, tax is 12.5% on ₹25,000 (after the ₹1.25 lakh exemption) = ₹3,125. Sell at 6 months and the tax is ₹30,000.",
+        "toolId": "capital-gains"
+      },
+      "suits": [
+        "You sold shares, funds, gold or property this year",
+        "You have losses you want to set off"
+      ],
+      "notSuits": [
+        "You only hold and have not sold anything — there is nothing to tax yet"
+      ],
+      "watch": [
+        "Each sale resets the holding period for the units sold",
+        "The exemption is per financial year, not per sale",
+        "Property indexation rules have changed — check the current rule before selling"
+      ],
+      "related": [
+        "itr-filing",
+        "elss"
+      ]
+    },
+    {
+      "id": "credit-card-basics",
+      "category": "basics",
+      "instrument": "Credit card",
+      "title": "Credit cards: the 45-day interest-free window",
+      "oneLine": "A card is a short loan with a free period. Used well it costs nothing; used badly it charges 36–42% a year.",
+      "how": [
+        "Every purchase sits between your statement date and your due date — typically 20 to 50 days of free credit. Pay the full statement amount by the due date and you pay zero interest.",
+        "The moment you pay less than the full amount, interest starts from the purchase date (not the due date) on the entire outstanding, and cash withdrawals start charging from day one.",
+        "Rewards are worth 1–3% at best. Interest is 36–42% a year. One missed full payment wipes out years of reward points.",
+        "Never withdraw cash on a credit card unless it is an emergency. There is a fee plus interest from day one, and no free period."
+      ],
+      "numbers": {
+        "text": "A ₹40,000 balance carried for a year at 40% costs about ₹16,000 in interest — more than most people earn in rewards over three years.",
+        "toolId": "simple-compound-interest"
+      },
+      "suits": [
+        "You can pay the full statement every month",
+        "You want purchase protection and rewards on spending you already do"
+      ],
+      "notSuits": [
+        "You are using it to cover a shortfall in income",
+        "You cannot pay the full amount this month"
+      ],
+      "watch": [
+        "Minimum due is a trap: it keeps the card alive, not your money safe",
+        "EMI conversion on a card is usually 15–18% a year, not \"0%\"",
+        "Autopay should be set to the full amount, never the minimum"
+      ],
+      "related": [
+        "credit-score",
+        "emi"
+      ]
+    },
+    {
+      "id": "credit-card-fraud",
+      "category": "basics",
+      "instrument": "Card fraud",
+      "title": "Card fraud: what to do in the first hour",
+      "oneLine": "Block the card, report it, and remember: no bank ever asks for your OTP or CVV.",
+      "how": [
+        "Most card frauds start with a phone call, a link in a message, or a screen-sharing app. The fraudster needs one thing from you: the OTP, the CVV, or your PIN.",
+        "The moment you see an unknown transaction, block the card in the app and call the number on the back of the card. Then report on the national cyber-fraud helpline 1930.",
+        "Under RBI rules, if you report an unauthorised transaction within 3 working days, your liability is zero. Delay beyond that and the bank can hold you liable for part of the loss.",
+        "Keep the dispute reference number. Follow up in writing and ask for the chargeback status."
+      ],
+      "numbers": {
+        "text": "Reporting within 3 working days: zero liability. Reporting after that can leave you liable for part of the amount, depending on the bank's policy.",
+        "toolId": null
+      },
+      "suits": [
+        "Anyone with a credit or debit card",
+        "You shop online or share card details on calls"
+      ],
+      "notSuits": [],
+      "watch": [
+        "A \"refund\" that needs your CVV is a fraud",
+        "Never install a screen-sharing app for a bank call",
+        "OTP SMS says \"do not share\" for a reason"
+      ],
+      "related": [
+        "upi-safety",
+        "credit-card-basics"
+      ]
+    },
+    {
+      "id": "credit-score",
+      "category": "basics",
+      "instrument": "Credit score",
+      "title": "Credit score: the number that decides your loan",
+      "oneLine": "A 300–900 number built from how you repay borrowed money. Above 750 usually gets you the best rates.",
+      "how": [
+        "Four things build it: paying on time, how much of your card limit you use, how long your accounts have been open, and how often you apply for new credit. Missed payments hurt the most.",
+        "Using under 30% of your card limit keeps the score healthy. Paying only the minimum due every month is the fastest way to damage it, because the balance keeps growing at 36–42% a year.",
+        "You can check your score free once a year from each credit bureau, and most banks show it in their app. Checking your own score does not lower it; a lender checking it does, slightly.",
+        "Errors are common. If a closed loan still shows as open, raise a dispute with the bureau — it is free and usually fixed in 30 days."
+      ],
+      "numbers": {
+        "text": "A ₹5 lakh loan at 9% costs about ₹1.04 lakh in interest over 5 years. At 12% (weaker score) the same loan costs ₹1.67 lakh — ₹63,000 more for the same money.",
+        "toolId": "loan-eligibility"
+      },
+      "suits": [
+        "You are about to apply for a home or car loan",
+        "Your card balance stays above 30% of the limit",
+        "You were rejected once and do not know why"
+      ],
+      "notSuits": [
+        "You have no borrowing history at all — start with a small card or a secured card"
+      ],
+      "watch": [
+        "Closing an old card shortens your history and can lower the score",
+        "Multiple loan enquiries in one month look like desperation to lenders",
+        "A \"credit score improvement\" service that charges money is almost always unnecessary"
+      ],
+      "related": [
+        "credit-card-basics",
+        "loan-eligibility"
+      ]
+    },
+    {
+      "id": "ctc",
+      "category": "salary",
+      "instrument": "CTC",
+      "title": "CTC to in-hand: where your salary goes",
+      "oneLine": "CTC is the company cost, not your salary. PF, gratuity and insurance come out before the money reaches you.",
+      "how": [
+        "CTC includes your gross salary plus employer PF, gratuity provision and sometimes insurance premiums.",
+        "From gross salary, employee PF, professional tax and income tax (TDS) are deducted to reach in-hand.",
+        "Variable pay is not paid monthly, so your monthly in-hand can be lower than the annual figure divided by twelve.",
+        "Employer NPS contribution, if offered, is part of CTC and is deductible under both regimes."
+      ],
+      "numbers": {
+        "text": "A 12 lakh CTC with 40% basic can give roughly 79,000 a month in-hand when 10% is variable pay, before income tax.",
+        "toolId": "ctc-inhand"
+      },
+      "suits": [
+        "Comparing two job offers",
+        "Understanding a payslip",
+        "Planning monthly budget from salary"
+      ],
+      "notSuits": [
+        "Comparing CTC numbers across companies without checking structure",
+        "Assuming the joining bonus is permanent"
+      ],
+      "watch": [
+        "Gratuity vests only after 5 years",
+        "Variable pay depends on performance",
+        "Income tax is deducted on top of PF and professional tax"
+      ],
+      "related": [
+        "epf",
+        "gratuity"
+      ]
+    },
+    {
+      "id": "debt-funds",
+      "category": "invest",
+      "instrument": "Debt funds",
+      "title": "Debt funds: the middle ground between FD and equity",
+      "oneLine": "Funds that lend to governments and companies. Lower swings than equity, higher potential than a savings account.",
+      "how": [
+        "A debt fund holds bonds. When interest rates fall, bond prices rise and the fund's NAV goes up; when rates rise, the opposite happens. So they are not risk-free, just less volatile than equity.",
+        "Credit risk matters: a fund holding AAA-rated paper is very different from one holding lower-rated paper for extra yield. Read the credit quality section of the factsheet.",
+        "Duration decides interest-rate sensitivity. Short-duration funds move little; long-duration funds can swing several percent when rates change.",
+        "Tax: gains are added to your income and taxed at your slab, regardless of how long you hold. That makes them less attractive than they look for high earners."
+      ],
+      "numbers": {
+        "text": "A short-duration debt fund yielding 7% before tax gives about 4.9% after tax at a 30% slab — lower than a good FD. The advantage is liquidity and lower lock-in.",
+        "toolId": "fd"
+      },
+      "suits": [
+        "You need money in 1–3 years and want better than a savings account",
+        "You want to reduce equity risk in a portfolio"
+      ],
+      "notSuits": [
+        "You are in the 30% slab and comparing purely on post-tax return with an FD",
+        "You need a guaranteed amount on a fixed date"
+      ],
+      "watch": [
+        "\"Credit risk funds\" can lose money when a company defaults",
+        "Do not assume debt funds are as safe as FDs",
+        "Exit loads apply in the first few months"
+      ],
+      "related": [
+        "fd",
+        "index-funds"
+      ]
+    },
+    {
+      "id": "debt-payoff",
+      "category": "basics",
+      "instrument": "Debt payoff",
+      "title": "Snowball vs avalanche: the fastest way out of debt",
+      "oneLine": "Pay the highest interest rate first (avalanche) or the smallest balance first (snowball).",
+      "how": [
+        "Avalanche: list debts by interest rate, pay minimums on all, throw every spare rupee at the highest rate. It saves the most money.",
+        "Snowball: list by smallest balance, clear it fast for a quick win, then move to the next. It costs a little more but keeps people going.",
+        "Order matters more than method. Credit cards at 36–42% a year cost far more than a home loan at 8.75%, so cards go first.",
+        "Never borrow to invest. A 12% expected return cannot beat a 40% card rate."
+      ],
+      "numbers": {
+        "text": "₹2 lakh of credit card debt at 40% costs about ₹80,000 in interest in a year. The same ₹2 lakh as a personal loan at 14% costs about ₹28,000 — ₹52,000 less for the same money.",
+        "toolId": "loan-emi"
+      },
+      "suits": [
+        "You have more than one loan or card balance",
+        "You can free up a fixed amount each month"
+      ],
+      "notSuits": [
+        "You have no emergency fund — one shock pushes you back into debt"
+      ],
+      "watch": [
+        "Minimum due keeps the card alive, not your money safe",
+        "Balance transfer fees can cancel the saving",
+        "Closing old cards can hurt your credit score"
+      ],
+      "related": [
+        "credit-card-basics",
+        "prepayment"
+      ]
+    },
+    {
+      "id": "elss",
+      "category": "invest",
+      "instrument": "ELSS",
+      "title": "ELSS: equity with a 3-year lock-in",
+      "oneLine": "An equity mutual fund with the shortest lock-in among 80C options, and market-linked returns.",
+      "how": [
+        "ELSS invests at least 80% in equity. The lock-in is 3 years per instalment, which is the shortest among tax-saving options.",
+        "It qualifies under Section 80C, but only in the old regime. In the new regime it gives no tax benefit.",
+        "Returns are not guaranteed. Over 10-year periods equity has historically done well, but short periods can be negative.",
+        "Gains are taxed like other equity funds: LTCG above 1.25 lakh at 12.5%."
+      ],
+      "numbers": {
+        "text": "1,00,000 held for 3 years at an assumed 12% becomes about 1.40 lakh, before capital gains tax.",
+        "toolId": "lumpsum"
+      },
+      "suits": [
+        "Old regime users who want 80C with equity exposure",
+        "A horizon of 5 years or more",
+        "Investors comfortable with volatility"
+      ],
+      "notSuits": [
+        "New regime users looking only for tax saving",
+        "Anyone who needs the money within 3 years"
+      ],
+      "watch": [
+        "The lock-in is per investment, not per account",
+        "Do not choose a fund only for tax",
+        "Returns can be negative in a bad year"
+      ],
+      "related": [
+        "sip",
+        "ppf"
+      ]
+    },
+    {
+      "id": "emergency-fund",
+      "category": "basics",
+      "instrument": "Emergency Fund",
+      "title": "Emergency fund: your first safety net",
+      "oneLine": "Three to six months of essential expenses kept in cash, so a shock never becomes a loan.",
+      "how": [
+        "Size it on essential expenses only: rent, EMIs, groceries, utilities, school fees, medicines. Skip holidays and shopping.",
+        "A stable salaried job needs about 3 months. A freelancer, a single earner, or a variable income household needs 6 to 12.",
+        "Keep it in a separate savings account or a sweep-in FD. Not in equity, not in a locked scheme.",
+        "Build it before increasing your SIP. It is what stops an emergency from breaking your investments."
+      ],
+      "numbers": {
+        "text": "If essentials are 40,000 a month, six months means 2.40 lakh kept liquid.",
+        "toolId": "emergency-fund"
+      },
+      "suits": [
+        "Everyone, before any investing",
+        "Freelancers and single earners",
+        "Anyone with dependents"
+      ],
+      "notSuits": [
+        "Do not keep this money in market-linked products",
+        "Do not treat it as an investment"
+      ],
+      "watch": [
+        "Refill it the moment you use it",
+        "Review the size when rent or EMIs change",
+        "Keep it separate from your spending account"
+      ],
+      "related": [
+        "sip",
+        "fd"
+      ]
+    },
+    {
+      "id": "emi",
+      "category": "loans",
+      "instrument": "Loan EMI",
+      "title": "EMI: what you actually pay every month",
+      "oneLine": "An EMI is part interest and part principal. In the early years, most of it is interest.",
+      "how": [
+        "The EMI is calculated so that the loan is fully repaid by the end of the tenure, with interest charged on the reducing balance each month.",
+        "Early EMIs are mostly interest because the outstanding balance is large. Later EMIs are mostly principal. This is why prepaying early saves far more than prepaying late.",
+        "A longer tenure lowers the EMI but raises the total interest. A shorter tenure does the opposite.",
+        "The formula: EMI = P x r x (1+r)^n / ((1+r)^n - 1), where r is the monthly rate and n is the number of months."
+      ],
+      "numbers": {
+        "text": "A 10 lakh loan at 9% for 20 years means an EMI of about 9,000 and total interest of about 11.6 lakh — more than the loan itself.",
+        "toolId": "loan-emi"
+      },
+      "suits": [
+        "Choosing between tenures",
+        "Checking how much interest you will actually pay",
+        "Planning a home, car or personal loan"
+      ],
+      "notSuits": [
+        "Comparing loans with different fees: use total cost, not just EMI",
+        "Ignoring prepayment options"
+      ],
+      "watch": [
+        "Processing fees and insurance are extra",
+        "A floating rate can change your EMI or tenure",
+        "Check the amortisation schedule, not just the EMI"
+      ],
+      "related": [
+        "prepayment",
+        "loan-eligibility"
+      ]
+    },
+    {
+      "id": "epf",
+      "category": "salary",
+      "instrument": "EPF",
+      "title": "EPF: the salary you do not see",
+      "oneLine": "12% of your basic goes into PF, and your employer adds another 12% — most of it into the same account.",
+      "how": [
+        "Employee contribution is 12% of basic plus DA. Employer contribution is also 12%, but 8.33% of it goes to EPS pension and the rest to PF.",
+        "PF earns a declared rate each year, compounded, and is exempt on investment, interest and withdrawal if you have 5 years of service.",
+        "You can withdraw on job change by transferring, or after two months of unemployment. Partial withdrawal is allowed for specific needs like medical or housing.",
+        "The balance grows quietly and is often the largest single retirement asset for salaried people."
+      ],
+      "numbers": {
+        "text": "On a 40,000 basic, 4,800 a month from you and 4,800 from the employer build the corpus, and it compounds every year.",
+        "toolId": "epf"
+      },
+      "suits": [
+        "Every salaried employee",
+        "Long-term retirement planning",
+        "Anyone changing jobs and wondering about PF transfer"
+      ],
+      "notSuits": [
+        "Withdrawing early without a plan",
+        "Treating PF as an emergency fund"
+      ],
+      "watch": [
+        "EPS pension is carved out of the employer share",
+        "Interest is taxable if you withdraw before 5 years",
+        "Keep the UAN and transfer instead of withdrawing"
+      ],
+      "related": [
+        "gratuity",
+        "nps"
+      ]
+    },
+    {
+      "id": "epf-withdrawal",
+      "category": "salary",
+      "instrument": "EPF withdrawal",
+      "title": "EPF withdrawal: when it is tax-free and when it is not",
+      "oneLine": "Five years of service makes the whole corpus tax-free. Before that, TDS applies.",
+      "how": [
+        "You can withdraw your PF after two months of leaving a job. Form 19 covers the PF balance, Form 10C covers the pension part.",
+        "If you have 5 years of continuous service, the withdrawal is tax-free. With less, TDS at 10% applies when you have submitted PAN (higher without PAN).",
+        "While employed, you can take advances for a house, medical treatment, education or marriage — each has its own limit and conditions.",
+        "Do not withdraw just because you changed jobs. Transfer the PF to the new employer and let it keep compounding tax-free."
+      ],
+      "numbers": {
+        "text": "₹5 lakh PF withdrawn after 3 years of service: about ₹50,000 TDS at 10%. The same ₹5 lakh after 5 years of service: ₹0 tax.",
+        "toolId": "epf"
+      },
+      "suits": [
+        "You left a job and have no new PF account",
+        "You need money for a house or medical treatment"
+      ],
+      "notSuits": [
+        "You changed jobs — transfer it instead",
+        "You are close to 5 years of service"
+      ],
+      "watch": [
+        "Withdrawing early resets your retirement savings",
+        "Multiple UANs are a common reason claims get rejected",
+        "Keep the passbook updated before applying"
+      ],
+      "related": [
+        "epf",
+        "salary-structure"
+      ]
+    },
+    {
+      "id": "eps",
+      "category": "retirement",
+      "instrument": "EPS pension",
+      "title": "EPS: the pension hidden inside your PF",
+      "oneLine": "8.33% of your employer PF contribution goes to a pension scheme that pays a fixed monthly amount after 58.",
+      "how": [
+        "Pension is calculated as pensionable salary x years of service / 70, with a salary cap and minimum 10 years of service.",
+        "Pensionable salary is capped (currently 15,000 for most members), which is why the pension is modest.",
+        "You can take a reduced pension from 50 or wait until 60 for a higher one.",
+        "If you leave before 10 years, you can withdraw the EPS portion instead of taking a pension."
+      ],
+      "numbers": {
+        "text": "15,000 pensionable salary with 20 years of service gives a pension of about 4,300 a month.",
+        "toolId": "eps-pension"
+      },
+      "suits": [
+        "Employees with 10+ years of PF service",
+        "Planning retirement income",
+        "Checking what your PF actually contains"
+      ],
+      "notSuits": [
+        "Assuming EPS alone is enough to retire on",
+        "Those with less than 10 years of service"
+      ],
+      "watch": [
+        "The salary cap limits the pension",
+        "Past service before 1995 has separate rules",
+        "Higher pension options have their own conditions"
+      ],
+      "related": [
+        "nps",
+        "retirement-corpus"
+      ]
+    },
+    {
+      "id": "fd",
+      "category": "savings",
+      "instrument": "Fixed Deposit",
+      "title": "FD: money locked for a fixed date",
+      "oneLine": "You lend a lump sum to a bank for a fixed period at a fixed rate, and get it back with interest at maturity.",
+      "how": [
+        "Tenure can be as short as 7 days or as long as 10 years. The rate is fixed on the day you book, so later rate changes do not affect you.",
+        "Interest is usually compounded quarterly and paid at maturity. In a payout FD, the interest comes to your account monthly or quarterly instead.",
+        "Premature closure is allowed but usually costs 0.5% to 1% of the rate. A loan against the FD is cheaper than breaking it.",
+        "Interest is fully taxable at your slab, and TDS applies once interest crosses the bank threshold. Senior citizens usually get 0.5% extra."
+      ],
+      "numbers": {
+        "text": "1,00,000 at 7.25% for 5 years becomes about 1.43 lakh. At a 30% slab, roughly 13,000 goes as tax, leaving 1.30 lakh.",
+        "toolId": "fd"
+      },
+      "suits": [
+        "Money you need on a known date",
+        "You want a guaranteed return",
+        "Parking a lump sum for 1 to 3 years"
+      ],
+      "notSuits": [
+        "You want the highest long-term return",
+        "You may need the money urgently"
+      ],
+      "watch": [
+        "Deposits are insured up to 5 lakh per bank per depositor",
+        "Compare the post-tax return, not just the headline rate",
+        "Auto-renewal can lock your money again at a lower rate"
+      ],
+      "related": [
+        "ppf",
+        "rd"
+      ]
+    },
+    {
+      "id": "fd-laddering",
+      "category": "savings",
+      "instrument": "FD laddering",
+      "title": "FD laddering: liquidity without giving up the rate",
+      "oneLine": "Split one large FD into several tenures so money frees up every year.",
+      "how": [
+        "Instead of ₹5 lakh in a single 5-year FD, open five FDs of ₹1 lakh each for 1, 2, 3, 4 and 5 years.",
+        "Every year one FD matures, so you get liquidity without breaking anything, and you reinvest at whatever rate is then available.",
+        "If rates rise, your maturing FD gets the higher rate. If rates fall, the longer FDs are already locked at the older, higher rate.",
+        "Laddering also helps with tax: interest is spread across years instead of bunching in one.",
+        "Keep the ladder simple — 3 to 5 rungs is enough for most people."
+      ],
+      "numbers": {
+        "text": "₹5 lakh in one 5-year FD at 7% becomes about ₹7.01 lakh, but the money is locked. A 5-year ladder gives a similar return with ₹1 lakh becoming available every year.",
+        "toolId": "fd"
+      },
+      "suits": [
+        "You have a large amount and may need part of it",
+        "You want to benefit from rising rates"
+      ],
+      "notSuits": [
+        "The amount is small — one FD is simpler",
+        "You need the highest possible return and no liquidity"
+      ],
+      "watch": [
+        "Each FD has its own rate and maturity date",
+        "Reinvesting at lower rates can reduce the overall return",
+        "Premature withdrawal still carries a penalty"
+      ],
+      "related": [
+        "fd",
+        "ppf-vs-fd"
+      ]
+    },
+    {
+      "id": "fire-number",
+      "category": "retirement",
+      "instrument": "FIRE number",
+      "title": "Your FIRE number: how much is actually enough",
+      "oneLine": "The corpus you need so that withdrawals cover your expenses forever — usually 25–30 times your yearly expenses.",
+      "how": [
+        "Start with yearly expenses, not income. If you spend ₹6 lakh a year, a 4% withdrawal rate needs about ₹1.5 crore. A safer 3.3% needs about ₹1.8 crore.",
+        "Expenses change: children's education front-loads costs, health costs rise with age, and some costs disappear after retirement. Model the actual curve, not one flat number.",
+        "Inflation is the silent killer. At 6% inflation, ₹50,000 a month today is about ₹1.6 lakh in 20 years for the same lifestyle.",
+        "The number is a target, not a finish line. Recalculate every year — a 10% change in expenses moves the target by a large amount."
+      ],
+      "numbers": {
+        "text": "₹50,000 monthly expenses today, 6% inflation, retiring in 20 years: you need about ₹1.6 lakh a month then, which at a 4% withdrawal rate is roughly ₹4.8 crore.",
+        "toolId": "retirement"
+      },
+      "suits": [
+        "You are planning early retirement or financial independence",
+        "You want to know if your current savings rate is enough"
+      ],
+      "notSuits": [
+        "You are within 2 years of a planned retirement and have not modelled health costs"
+      ],
+      "watch": [
+        "4% is a rule of thumb from another country — many planners use 3–3.5% in India",
+        "Do not count your house as a withdrawal source unless you will sell it",
+        "Health insurance premiums are a large, rising retirement cost"
+      ],
+      "related": [
+        "retirement-corpus",
+        "swp"
+      ]
+    },
+    {
+      "id": "gold-sgb",
+      "category": "invest",
+      "instrument": "Gold and SGB",
+      "title": "Gold: jewellery, coins, ETF or SGB?",
+      "oneLine": "Gold protects against inflation and currency weakness, but the form you buy it in decides your return.",
+      "how": [
+        "Jewellery costs 8–25% in making charges and usually resells at a discount. Coins and bars cost 3–8% and need a locker. Neither is an investment in the strict sense.",
+        "Gold ETFs and gold funds track the price with about 1% annual cost, are easy to sell, and need no locker. This is the simplest route for most people.",
+        "Sovereign Gold Bonds (SGB) paid 2.5% interest on top of the gold price and were tax-free on maturity — the best form when issued. New issues are now limited, so buy from the secondary market only if you understand the price premium.",
+        "Gold should be 5–10% of a portfolio, not more. It produces nothing on its own; it is insurance against bad times."
+      ],
+      "numbers": {
+        "text": "₹1 lakh of gold jewellery bought and sold the same day can lose ₹10,000–20,000 in making charges and buyback spread. The same money in a gold ETF loses about ₹1,000.",
+        "toolId": "lumpsum"
+      },
+      "suits": [
+        "You want a hedge against inflation and currency risk",
+        "You already hold a lot of equity and want balance"
+      ],
+      "notSuits": [
+        "You are buying for a wedding — that is a purchase, not an investment",
+        "You need regular income"
+      ],
+      "watch": [
+        "Making charges are not an investment",
+        "SGB secondary-market prices can carry a premium over the metal",
+        "Gold does not beat equity over long periods"
+      ],
+      "related": [
+        "inflation",
+        "index-funds"
+      ]
+    },
+    {
+      "id": "gratuity",
+      "category": "salary",
+      "instrument": "Gratuity",
+      "title": "Gratuity: the 5-year rule",
+      "oneLine": "After five years of continuous service, your employer owes you a lump sum based on your last salary.",
+      "how": [
+        "For employers covered by the Payment of Gratuity Act, gratuity is 15/26 of last drawn basic plus DA for each year of service. Otherwise it is 15/30.",
+        "Part of a year above six months counts as a full year. Below that, it is ignored.",
+        "Up to 20 lakh of gratuity is tax-free. Above that, it is taxable.",
+        "The five-year rule is waived on death or disablement, and sometimes on termination without fault."
+      ],
+      "numbers": {
+        "text": "40,000 basic with 8 years of service under the Act gives about 1.85 lakh.",
+        "toolId": "gratuity"
+      },
+      "suits": [
+        "Anyone with 5+ years in one company",
+        "Planning a job change",
+        "Estimating final settlement"
+      ],
+      "notSuits": [
+        "Service under 5 years, except specific cases",
+        "Treating it as a monthly benefit"
+      ],
+      "watch": [
+        "Check whether your employer is covered by the Act",
+        "Basic plus DA is used, not full salary",
+        "Tax-free limit is 20 lakh in total, not per employer"
+      ],
+      "related": [
+        "ctc",
+        "epf"
+      ]
+    },
+    {
+      "id": "health-insurance",
+      "category": "basics",
+      "instrument": "Health insurance",
+      "title": "Health insurance: the bill nobody plans for",
+      "oneLine": "A hospital stay can cost ₹2–10 lakh. Health cover turns that into a fixed yearly premium.",
+      "how": [
+        "A family floater of ₹10 lakh for two adults and a child typically costs ₹18,000–30,000 a year at age 30. Premiums rise sharply with age and with every claim-free year you miss.",
+        "Check three things before buying: waiting period for pre-existing conditions (2–4 years), room-rent limits (avoid capped policies), and whether the network hospital near you is covered.",
+        "Employer cover is a good start but it ends the day you leave the job, and it usually does not cover parents. Keep a personal policy running alongside.",
+        "Never hide a pre-existing condition. Insurers can reject the claim later, and the policy can be cancelled for non-disclosure."
+      ],
+      "numbers": {
+        "text": "A ₹10 lakh family floater at age 30 costs about ₹22,000 a year. One week in a private hospital ICU can cost ₹1.5–3 lakh — the policy pays for itself in a single event.",
+        "toolId": "goal-planner"
+      },
+      "suits": [
+        "You are under 35 — premiums are lowest now",
+        "Your employer cover is your only cover",
+        "You have parents who depend on you"
+      ],
+      "notSuits": [
+        "You already have a personal policy with adequate cover — a second one may just duplicate"
+      ],
+      "watch": [
+        "Cheapest policy is often the one that rejects the claim",
+        "Sub-limits on cataract, maternity and modern treatments matter",
+        "Premium rises with age — budget for it"
+      ],
+      "related": [
+        "term-insurance",
+        "emergency-fund"
+      ]
+    },
+    {
+      "id": "home-loan-process",
+      "category": "loans",
+      "instrument": "Home loan",
+      "title": "Home loan: the numbers that decide your EMI",
+      "oneLine": "EMI depends on three things — amount, rate and tenure. Only one of them is worth stretching.",
+      "how": [
+        "A ₹50 lakh loan at 8.75% for 20 years has an EMI of about ₹44,200 and total interest of about ₹56 lakh. Stretch to 25 years and the EMI falls to ₹41,000, but total interest rises to about ₹73 lakh.",
+        "Prepayment is the most powerful lever: paying just ₹5,000 extra a month on that loan can close it about 4 years early and save ₹15 lakh or more in interest.",
+        "Keep the EMI under 40% of take-home pay. Lenders may approve more; that does not make it affordable.",
+        "Floating-rate home loans usually have no prepayment penalty. Fixed-rate loans often do — check before you prepay."
+      ],
+      "numbers": {
+        "text": "₹50 lakh, 8.75%, 20 years: EMI ₹44,200, interest ₹56 lakh. Add ₹5,000 a month prepayment and the loan closes about 4 years earlier, saving roughly ₹15 lakh.",
+        "toolId": "loan-emi"
+      },
+      "suits": [
+        "You are buying your first home",
+        "You want to know how much loan is safe"
+      ],
+      "notSuits": [
+        "You are buying as an investment and cannot cover the EMI from income"
+      ],
+      "watch": [
+        "Processing fees and insurance add to the cost — ask for the total",
+        "A longer tenure feels cheaper monthly but costs much more overall",
+        "Check whether the rate is linked to an external benchmark"
+      ],
+      "related": [
+        "emi",
+        "prepayment"
+      ]
+    },
+    {
+      "id": "home-loan-tax",
+      "category": "loans",
+      "instrument": "Home loan tax benefit",
+      "title": "Home loan interest: Section 24(b)",
+      "oneLine": "Under the old regime, interest paid on a home loan can reduce your taxable income by up to 2 lakh a year.",
+      "how": [
+        "Section 24(b) allows a deduction of up to 2 lakh on interest for a self-occupied house. On a let-out property, the rules are different.",
+        "Principal repayment qualifies under Section 80C within the 1.5 lakh overall limit.",
+        "Both benefits exist only in the old regime. In the new regime, the deduction is not available for a self-occupied house.",
+        "The total benefit over 20 years can be large, which is why the old regime sometimes wins for people with big home loans."
+      ],
+      "numbers": {
+        "text": "With 2 lakh interest and 1.5 lakh principal a year, the old regime can save up to about 1.05 lakh in tax at a 30% slab.",
+        "toolId": "income-tax"
+      },
+      "suits": [
+        "Old regime users with a home loan",
+        "Anyone comparing the two regimes",
+        "Planning how much loan to take"
+      ],
+      "notSuits": [
+        "New regime users: this deduction does not apply",
+        "Loans on an under-construction property before possession"
+      ],
+      "watch": [
+        "The 2 lakh cap applies to self-occupied property",
+        "Keep interest certificates from the lender",
+        "The deduction is on interest actually paid, not on EMI"
+      ],
+      "related": [
+        "emi",
+        "prepayment"
+      ]
+    },
+    {
+      "id": "hra-rules",
+      "category": "tax",
+      "instrument": "HRA",
+      "title": "HRA: the three-rule test that decides your exemption",
+      "oneLine": "Exemption is the smallest of three numbers: HRA received, rent minus 10% of basic, and 50%/40% of basic.",
+      "how": [
+        "Metro cities (Delhi, Mumbai, Kolkata, Chennai) use 50% of basic salary; everywhere else uses 40%. The city is where you actually live and pay rent.",
+        "The test is monthly but reported annually. Salary here means basic plus dearness allowance, not your full CTC.",
+        "If you pay rent to a parent, it can be claimed — but they must declare it as income, and transfers should be traceable. Cash payments above ₹1 lakh a year need the landlord's PAN.",
+        "HRA exemption is available only under the old regime. The new regime gives lower slabs instead and does not allow HRA."
+      ],
+      "numbers": {
+        "text": "Basic ₹50,000, HRA received ₹20,000, rent ₹25,000: rule 1 = ₹20,000, rule 2 = ₹25,000 − ₹5,000 = ₹20,000, rule 3 = ₹25,000 (metro). Exemption is the smallest, ₹20,000 a month.",
+        "toolId": "hra"
+      },
+      "suits": [
+        "You receive HRA as part of salary and pay rent",
+        "You are on the old regime"
+      ],
+      "notSuits": [
+        "You own the house you live in",
+        "You are on the new regime"
+      ],
+      "watch": [
+        "Claiming rent to a family member without their tax declaration is a common mistake",
+        "Rent receipts and a rent agreement are asked for during scrutiny",
+        "The 10% of basic deduction is often forgotten"
+      ],
+      "related": [
+        "tax-regime",
+        "ctc"
+      ]
+    },
+    {
+      "id": "index-funds",
+      "category": "invest",
+      "instrument": "Index funds",
+      "title": "Index funds: buy the market, not a guess",
+      "oneLine": "A fund that simply copies an index like the Nifty 50, at a very low fee.",
+      "how": [
+        "Instead of a manager picking stocks, the fund buys the same shares in the same proportion as the index. If the index has Reliance at 9%, the fund holds 9% Reliance.",
+        "Cost is the main advantage. An index fund charges 0.1–0.3% a year; an active fund charges 1–2%. Over 20 years that gap compounds into a large difference.",
+        "Most active large-cap funds fail to beat the index over long periods after fees. That is why index funds are a sensible default for the core of a portfolio.",
+        "Choose by tracking error (how closely it follows the index) and expense ratio, not by last year's return. Both are in the fund's monthly factsheet."
+      ],
+      "numbers": {
+        "text": "₹10,000 a month at 12% for 20 years becomes about ₹99 lakh. A 1.5% higher fee reduces that by roughly ₹25 lakh over the same period.",
+        "toolId": "sip"
+      },
+      "suits": [
+        "You want equity exposure without picking funds",
+        "You are investing for 10+ years"
+      ],
+      "notSuits": [
+        "You need the money within 3 years",
+        "You cannot tolerate a 30% fall in value without selling"
+      ],
+      "watch": [
+        "Index funds are not \"safe\" — they fall as much as the market",
+        "Tracking error matters more than the fund's name",
+        "Do not chase a new fund just because it is new"
+      ],
+      "related": [
+        "sip",
+        "debt-funds"
+      ]
+    },
+    {
+      "id": "inflation",
+      "category": "basics",
+      "instrument": "Inflation",
+      "title": "Inflation: why 7% is not really 7%",
+      "oneLine": "Prices rise every year, so a return below inflation is not a real gain.",
+      "how": [
+        "If prices rise 6% a year, something costing 100 today costs 179 in ten years.",
+        "A fixed deposit at 7.1% taxed at 30% gives about 5% after tax. Against 6% inflation, that is a real loss.",
+        "Real return is roughly the return minus inflation. For accuracy, use the ratio: (1 + return) / (1 + inflation) - 1.",
+        "This is why long-term goals usually need some equity exposure, while short-term money needs safety."
+      ],
+      "numbers": {
+        "text": "1,00,000 at 6% inflation becomes 1.79 lakh in 10 years just to buy the same things.",
+        "toolId": "inflation"
+      },
+      "suits": [
+        "Comparing two investments",
+        "Setting a goal amount for the future",
+        "Checking if your FD beats inflation"
+      ],
+      "notSuits": [
+        "Do not use it to predict exact prices",
+        "Inflation differs by category: education and medical rise faster"
+      ],
+      "watch": [
+        "Education inflation often runs higher than headline inflation",
+        "Tax reduces your real return further"
+      ],
+      "related": [
+        "fd",
+        "sip"
+      ]
+    },
+    {
+      "id": "insurance-claim",
+      "category": "basics",
+      "instrument": "Health claim",
+      "title": "Health insurance claim: cashless vs reimbursement",
+      "oneLine": "Cashless needs pre-approval before treatment. Reimbursement needs every bill after it.",
+      "how": [
+        "Inform the insurer early — usually within 24 hours for an emergency admission, and a few days ahead for planned treatment.",
+        "Cashless: use a network hospital, show the card, the hospital sends a pre-authorisation request. The insurer pays the hospital directly.",
+        "Reimbursement: you pay first, then submit bills, discharge summary, prescriptions and reports. Settlement usually takes 15–30 days.",
+        "Check exclusions and the room-rent limit before admission. A room above the cap can cut the whole claim proportionally."
+      ],
+      "numbers": {
+        "text": "On a ₹2 lakh hospital bill, cashless means you pay nothing upfront; reimbursement means you arrange ₹2 lakh yourself and get it back later.",
+        "toolId": null
+      },
+      "suits": [
+        "You have a policy and a planned admission",
+        "You want to know what documents to keep"
+      ],
+      "notSuits": [
+        "You are choosing a policy — that is a different decision"
+      ],
+      "watch": [
+        "Non-disclosure can void a claim years later",
+        "Keep original bills and the discharge summary",
+        "Ask for the claim rejection reason in writing"
+      ],
+      "related": [
+        "health-insurance",
+        "term-insurance"
+      ]
+    },
+    {
+      "id": "investment-scams",
+      "category": "basics",
+      "instrument": "Investment scams",
+      "title": "Three red flags that catch almost every investment scam",
+      "oneLine": "Guaranteed high returns, urgency, and no SEBI or RBI registration.",
+      "how": [
+        "No legal product guarantees a high fixed return. If someone promises 3% a month, that is 42% a year — nothing legitimate pays that sustainably.",
+        "Check registration before you transfer money: SEBI for securities and advisors, RBI for deposits and NBFCs, IRDAI for insurance. The registration number should be verifiable on the regulator's site.",
+        "Ponzi schemes pay early investors with new investors' money. They collapse when new money stops — usually within 1–3 years.",
+        "Urgency is a weapon: \"only today\", \"limited slots\", \"my senior will call you\". Real investments do not need pressure."
+      ],
+      "numbers": {
+        "text": "₹1 lakh at \"3% monthly guaranteed\" is 42% a year. If it were real, ₹1 lakh would become ₹66 lakh in 10 years — no legal product does that.",
+        "toolId": "cagr-xirr"
+      },
+      "suits": [
+        "Someone approached you with an investment offer",
+        "You see high-return ads on social media"
+      ],
+      "notSuits": [],
+      "watch": [
+        "WhatsApp and Telegram \"trading groups\" are the most common trap",
+        "A fancy office and a website prove nothing",
+        "Never transfer to a personal account"
+      ],
+      "related": [
+        "upi-safety",
+        "credit-card-fraud"
+      ]
+    },
+    {
+      "id": "itr-filing",
+      "category": "tax",
+      "instrument": "ITR filing",
+      "title": "ITR filing: who must file, and what happens if you skip",
+      "oneLine": "Filing is not only for people who owe tax — refunds, loans and visas all depend on it.",
+      "how": [
+        "You must file if your income crosses the basic exemption limit, if you have foreign assets, if you want a refund of TDS, or if you have capital gains or business income.",
+        "The usual deadline is 31 July for non-audit cases. A belated return can be filed until 31 December with a late fee of ₹1,000–5,000 and interest.",
+        "Keep three things ready: Form 16 or 26AS/AIS, bank interest certificates, and proof of deductions. AIS in the income tax portal shows most of what the department already knows.",
+        "Filing on time also lets you carry forward capital losses — which can save real tax in later years."
+      ],
+      "numbers": {
+        "text": "A ₹50,000 TDS refund sitting unclaimed for two years is ₹50,000 of your own money not working for you — and after some years it becomes hard to claim.",
+        "toolId": "income-tax"
+      },
+      "suits": [
+        "TDS was deducted from your income",
+        "You sold shares, mutual funds or property",
+        "You are applying for a home loan or a visa"
+      ],
+      "notSuits": [
+        "Your income is below the exemption limit and no TDS was cut — filing is optional but still useful"
+      ],
+      "watch": [
+        "Not filing does not make income invisible — AIS already has it",
+        "Claiming deductions without proof invites a notice",
+        "Filing a revised return is normal; hiding income is not"
+      ],
+      "related": [
+        "advance-tax",
+        "capital-gains-tax"
+      ]
+    },
+    {
+      "id": "kvp",
+      "category": "savings",
+      "instrument": "Kisan Vikas Patra",
+      "title": "KVP: the certificate that doubles",
+      "oneLine": "A post office certificate where your money doubles over a fixed period, currently a little under 10 years.",
+      "how": [
+        "You buy it at a post office for any amount above 1,000, with no upper limit. There is no fixed tenure input: the term is however long the money takes to double at the notified rate.",
+        "At the current rate it takes roughly 115 months, about 9 years 7 months.",
+        "It can be transferred to another person and can be pledged as security.",
+        "Interest is taxable at your slab. There is no 80C benefit on the deposit."
+      ],
+      "numbers": {
+        "text": "1,00,000 at 7.5% doubles to 2,00,000 in about 9 years 7 months. The 1,00,000 gain is taxable.",
+        "toolId": "kvp"
+      },
+      "suits": [
+        "You want a simple doubling target",
+        "No 80C need, just a safe lump sum",
+        "A horizon close to 10 years"
+      ],
+      "notSuits": [
+        "You want a defined maturity date you can choose",
+        "You need regular income"
+      ],
+      "watch": [
+        "Premature encashment is allowed only in specific cases",
+        "No tax benefit on investment",
+        "Interest is taxable on accrual"
+      ],
+      "related": [
+        "nsc",
+        "mis"
+      ]
+    },
+    {
+      "id": "loan-eligibility",
+      "category": "loans",
+      "instrument": "Loan eligibility",
+      "title": "How banks decide how much you can borrow",
+      "oneLine": "Banks cap your total EMIs at roughly 40 to 55% of monthly income, and existing loans count against that limit.",
+      "how": [
+        "The FOIR (fixed obligation to income ratio) is the share of income already committed to EMIs. Lenders usually allow a total of 40 to 55%.",
+        "Your eligible EMI is that cap minus existing EMIs. The loan amount then follows from the EMI, rate and tenure.",
+        "Credit score, employer category, age and co-applicant income all affect the final sanction. A co-applicant can raise the eligible amount.",
+        "A longer tenure increases eligibility but also increases total interest."
+      ],
+      "numbers": {
+        "text": "On 60,000 income with a 50% cap, the maximum EMI is 30,000, which supports about 33 lakh over 20 years at 9%.",
+        "toolId": "loan-eligibility"
+      },
+      "suits": [
+        "Before house hunting",
+        "Adding a co-applicant",
+        "Checking if an existing loan is blocking a new one"
+      ],
+      "notSuits": [
+        "Treating eligibility as affordability: your own comfort matters more",
+        "Borrowing the maximum just because the bank allows it"
+      ],
+      "watch": [
+        "A credit card limit or overdraft can also count",
+        "Processing fees are separate from eligibility",
+        "Your EMI should survive a job change"
+      ],
+      "related": [
+        "emi",
+        "prepayment"
+      ]
+    },
+    {
+      "id": "loan-transfer",
+      "category": "loans",
+      "instrument": "Balance transfer",
+      "title": "Balance transfer: when moving your loan actually saves money",
+      "oneLine": "Shifting a loan to a cheaper lender can save lakhs — but only if the saving beats the fees.",
+      "how": [
+        "The gain comes from the rate difference. A ₹40 lakh loan at 9.5% versus 8.75% saves about ₹2.2 lakh over 15 years — but only if the tenure stays the same.",
+        "Costs to add up: processing fee (0.5–1%), legal and valuation charges for home loans, and sometimes a prepayment penalty on the old loan (usually nil on floating-rate home loans).",
+        "A simple check: total interest saved must be at least three times the transfer cost. If the break-even is beyond four years, it is usually not worth it.",
+        "Transferring to a longer tenure lowers the EMI but can increase total interest. Compare total cost, not the monthly payment."
+      ],
+      "numbers": {
+        "text": "₹40 lakh at 9.5% for 15 years: interest ≈ ₹37.5 lakh. At 8.75%: ≈ ₹33.9 lakh. Saving ≈ ₹3.6 lakh. If transfer costs ₹45,000, net gain is about ₹3.1 lakh.",
+        "toolId": "loan-comparison"
+      },
+      "suits": [
+        "Your current rate is 0.5%+ above the market",
+        "You have 5+ years left on the loan"
+      ],
+      "notSuits": [
+        "You have 2 years left — fees eat the gain",
+        "The new lender offers a teaser rate that resets after 2 years"
+      ],
+      "watch": [
+        "Teaser rates are not real savings",
+        "Reset the tenure only after checking total interest",
+        "Balance transfer plus top-up increases your debt — be careful"
+      ],
+      "related": [
+        "prepayment",
+        "loan-eligibility"
+      ]
+    },
+    {
+      "id": "lumpsum",
+      "category": "invest",
+      "instrument": "Lumpsum vs SIP",
+      "title": "Lumpsum or SIP: which one to use",
+      "oneLine": "SIP suits monthly income; lumpsum suits money you already have. Neither is automatically better.",
+      "how": [
+        "A SIP spreads purchases over time, averaging your cost and removing the need to time the market.",
+        "A lumpsum invests everything at once. If the market rises, it does better; if it falls, the loss is immediate.",
+        "Money you already hold can be invested in instalments over 6 to 12 months through a liquid fund, which is a middle path.",
+        "The longer your horizon, the less the entry timing matters."
+      ],
+      "numbers": {
+        "text": "1 lakh invested as a lumpsum for 10 years at 12% becomes about 3.1 lakh. The same 1 lakh through a 10-year SIP from monthly income depends on when each instalment went in.",
+        "toolId": "lumpsum"
+      },
+      "suits": [
+        "Salaried investors: SIP from monthly income",
+        "Bonus or maturity proceeds: staged lumpsum",
+        "Long horizons where timing matters less"
+      ],
+      "notSuits": [
+        "Investing a lumpsum into equity all at once without a buffer",
+        "Stopping a SIP during a market fall"
+      ],
+      "watch": [
+        "A 12% return is an assumption",
+        "Keep an emergency fund before any lumpsum",
+        "Tax treatment is the same for both"
+      ],
+      "related": [
+        "sip",
+        "xirr"
+      ]
+    },
+    {
+      "id": "mis",
+      "category": "savings",
+      "instrument": "Post Office Monthly Income Scheme",
+      "title": "MIS: a monthly cheque from the post office",
+      "oneLine": "A five-year post office deposit that pays interest every month, with a cap of 9 lakh for a single account.",
+      "how": [
+        "Deposit up to 9 lakh in a single account, or 15 lakh in a joint account. The term is 5 years and the rate is fixed at opening.",
+        "Interest is paid out monthly. The deposit itself comes back at maturity.",
+        "Interest is fully taxable at your slab. There is no 80C benefit.",
+        "It is often used together with SCSS by retirees to spread income across instruments."
+      ],
+      "numbers": {
+        "text": "9,00,000 at 7.4% pays 5,550 every month for 5 years, and the deposit returns at maturity.",
+        "toolId": "post-office-mis"
+      },
+      "suits": [
+        "You want a monthly income, not quarterly",
+        "A retiree spreading deposits",
+        "You want post office safety"
+      ],
+      "notSuits": [
+        "You want compounding growth",
+        "You need tax-free income"
+      ],
+      "watch": [
+        "Interest is taxable every year",
+        "No premature withdrawal in the first year",
+        "Monthly payout does not compound"
+      ],
+      "related": [
+        "scss",
+        "kvp"
+      ]
+    },
+    {
+      "id": "mutual-fund-types",
+      "category": "invest",
+      "instrument": "Mutual fund types",
+      "title": "Equity, debt, hybrid, index: what a mutual fund actually holds",
+      "oneLine": "The fund type decides the risk, not the fund house. Match it to your horizon.",
+      "how": [
+        "Equity funds hold shares. Over 10+ years they have historically beaten inflation, but they can fall 30–40% in a bad year and take 2–3 years to recover.",
+        "Debt funds hold bonds and government paper. They move less, but they are not fixed deposits — when interest rates rise, their NAV can fall.",
+        "Hybrid funds mix both. Index funds copy a benchmark like the Nifty 50 at a very low fee, which is why they are a sensible core holding.",
+        "Rule of thumb: money needed within 3 years goes to debt or a fixed deposit. Money for 7+ years can go to equity."
+      ],
+      "numbers": {
+        "text": "₹10,000 a month for 10 years: at 12% (equity) about ₹23 lakh; at 7% (debt) about ₹17.3 lakh. The gap is the price of taking equity risk.",
+        "toolId": "sip"
+      },
+      "suits": [
+        "You are choosing your first fund",
+        "Your goal is 5+ years away"
+      ],
+      "notSuits": [
+        "You need the money within a year",
+        "You cannot watch the value fall 30% without selling"
+      ],
+      "watch": [
+        "Last year's top fund is rarely next year's",
+        "Sectoral funds are concentrated bets, not diversification",
+        "Regular plans pay commission; direct plans cost less"
+      ],
+      "related": [
+        "index-funds",
+        "debt-funds"
+      ]
+    },
+    {
+      "id": "nps",
+      "category": "retirement",
+      "instrument": "NPS",
+      "title": "NPS: market-linked retirement savings",
+      "oneLine": "A retirement account where your money is invested in funds you choose, with extra tax benefit for employer contributions.",
+      "how": [
+        "You contribute regularly and pick an allocation between equity, corporate debt, government bonds and alternative assets.",
+        "At 60, you can withdraw 60% tax-free and must use 40% to buy an annuity that pays a pension.",
+        "Employer contribution up to 14% of basic is deductible under both regimes, which makes NPS one of the few deductions that survives the new regime.",
+        "Returns are not guaranteed. Equity exposure means the corpus can fall in a bad year."
+      ],
+      "numbers": {
+        "text": "10,000 a month for 25 years at an assumed 10% builds about 1.3 crore before annuitisation.",
+        "toolId": "nps"
+      },
+      "suits": [
+        "People with 15+ years to retirement",
+        "Those whose employer offers NPS contribution",
+        "Investors comfortable with market risk"
+      ],
+      "notSuits": [
+        "Anyone near retirement without a plan",
+        "People who need the money before 60"
+      ],
+      "watch": [
+        "Annuity rates at 60 decide your pension",
+        "Fund management charges apply",
+        "Review the allocation as you age"
+      ],
+      "related": [
+        "eps",
+        "retirement-corpus"
+      ]
+    },
+    {
+      "id": "nps-details",
+      "category": "retirement",
+      "instrument": "NPS",
+      "title": "NPS in detail: tiers, tax sections and the 40% annuity",
+      "oneLine": "Two accounts, two tax sections, and at 60 you must put at least 40% into an annuity.",
+      "how": [
+        "Tier-1 is the retirement account — locked until 60, with tax benefits. Tier-2 is a voluntary account you can withdraw from anytime.",
+        "Contributions qualify under 80CCD(1) inside the ₹1.5 lakh 80C limit, plus an extra ₹50,000 under 80CCD(1B) in the old regime. Employer contributions have their own limit.",
+        "At 60, at least 40% of the corpus must buy an annuity that pays a pension. The remaining 60% can be withdrawn, mostly tax-free.",
+        "You choose the equity/debt mix yourself (auto-choice if you do not). More equity means more ups and downs, and a bigger corpus if you stay invested."
+      ],
+      "numbers": {
+        "text": "₹50,000 a year for 25 years at 10% grows to about ₹49 lakh. Of that, at least ₹19.6 lakh must go into an annuity at 60.",
+        "toolId": "nps"
+      },
+      "suits": [
+        "You want an extra ₹50,000 deduction",
+        "You are 10+ years from retirement"
+      ],
+      "notSuits": [
+        "You may need the money before 60",
+        "You already have a pension from EPS and want liquidity"
+      ],
+      "watch": [
+        "Annuity rates at retirement are out of your control",
+        "Premature exit rules are strict",
+        "Do not put everything in one product"
+      ],
+      "related": [
+        "nps-vs-ppf",
+        "retirement-corpus"
+      ]
+    },
+    {
+      "id": "nps-vs-ppf",
+      "category": "retirement",
+      "instrument": "NPS vs PPF",
+      "title": "NPS vs PPF: which one for retirement?",
+      "oneLine": "PPF is a guaranteed, tax-free savings account. NPS is a market-linked pension with an extra tax deduction and a locked annuity.",
+      "how": [
+        "PPF: government rate (currently ~7.1%), fully tax-free at all three stages, 15-year lock-in with partial withdrawal from year 7. No market risk.",
+        "NPS: you choose equity/debt mix, so returns vary. At exit, at least 40% must buy an annuity that pays a pension; the rest can be withdrawn. Contributions get an extra ₹50,000 deduction under 80CCD(1B) in the old regime.",
+        "If you want certainty and simplicity, PPF. If you want higher expected returns and can accept market risk plus a locked annuity, NPS.",
+        "Most people do not need to choose one: PPF for the safe part of retirement money, NPS or equity funds for the growth part."
+      ],
+      "numbers": {
+        "text": "₹1.5 lakh a year for 25 years: PPF at 7.1% gives about ₹1 crore, fully tax-free. NPS at 10% gives about ₹1.65 crore, of which 40% must go into an annuity.",
+        "toolId": "nps"
+      },
+      "suits": [
+        "You are 5+ years from retirement",
+        "You want a tax deduction beyond 80C"
+      ],
+      "notSuits": [
+        "You need the money before 15 years (PPF) or 60 (NPS)"
+      ],
+      "watch": [
+        "NPS annuity rates at retirement are outside your control",
+        "PPF rate changes every quarter",
+        "Do not lock everything in one product"
+      ],
+      "related": [
+        "retirement-corpus",
+        "nps"
+      ]
+    },
+    {
+      "id": "nri-basics",
+      "category": "tax",
+      "instrument": "NRI accounts",
+      "title": "NRE, NRO or FCNR: which account for which money",
+      "oneLine": "NRE is for foreign earnings and is tax-free in India. NRO is for India income and is taxable.",
+      "how": [
+        "NRE account: money you earn abroad, kept in rupees. Interest is tax-free in India and the balance is fully repatriable.",
+        "NRO account: income earned in India — rent, pension, dividends. Interest is taxable and TDS applies; repatriation has limits and needs a certificate.",
+        "FCNR: a foreign-currency deposit, so it protects you from rupee movement. Interest is tax-free in India.",
+        "If you are an NRI with Indian income, you still file an ITR in India. DTAA can reduce double taxation — keep the tax residency certificate."
+      ],
+      "numbers": {
+        "text": "₹10 lakh in an NRO FD at 7% earns ₹70,000 interest; TDS at 30% is about ₹21,000, though a DTAA benefit can lower it. The same money in NRE earns tax-free interest.",
+        "toolId": "fd"
+      },
+      "suits": [
+        "You moved abroad but have Indian income",
+        "You want to keep money in India tax-efficiently"
+      ],
+      "notSuits": [
+        "You are a resident Indian — NRE/NRO are not for you"
+      ],
+      "watch": [
+        "NRO repatriation needs Form 15CA/15CB",
+        "Residential status changes your tax treatment",
+        "Joint NRE accounts with residents have rules"
+      ],
+      "related": [
+        "fd",
+        "tax-regime"
+      ]
+    },
+    {
+      "id": "nsc",
+      "category": "savings",
+      "instrument": "National Savings Certificate",
+      "title": "NSC: a 5-year post office certificate",
+      "oneLine": "A five-year post office certificate with a fixed rate, where the interest counts as a fresh 80C investment each year.",
+      "how": [
+        "You buy the certificate at a post office for any amount from 1,000 upwards. The term is 5 years and the rate is fixed at purchase.",
+        "Interest is compounded annually but paid at maturity. Because it is treated as reinvested, that interest also qualifies under Section 80C in the following years.",
+        "There is no premature withdrawal, but you can pledge it as security for a loan.",
+        "Interest is taxable at your slab. The 80C benefit applies only if you use the old regime."
+      ],
+      "numbers": {
+        "text": "1,00,000 for 5 years at 7.7% becomes about 1.45 lakh, and roughly 45,000 of interest is taxable.",
+        "toolId": "nsc"
+      },
+      "suits": [
+        "A 5-year goal",
+        "Old regime users looking to fill 80C",
+        "You want a post office instrument shorter than PPF"
+      ],
+      "notSuits": [
+        "You may need the money early",
+        "You are on the new regime and want tax-free returns"
+      ],
+      "watch": [
+        "Physical certificate must be kept safe and pledged carefully",
+        "No partial withdrawal",
+        "Interest is taxable even though you receive it at maturity"
+      ],
+      "related": [
+        "kvp",
+        "ppf"
+      ]
+    },
+    {
+      "id": "ppf",
+      "category": "savings",
+      "instrument": "Public Provident Fund",
+      "title": "PPF: the 15-year tax-free account",
+      "oneLine": "A government savings account where the money you put in, the interest it earns, and the final amount are all tax-free.",
+      "how": [
+        "You open a PPF account at a bank or post office and deposit between 500 and 1.5 lakh in a financial year. The account runs for 15 years, and you can extend it in blocks of 5 years.",
+        "Interest is credited once a year and compounds. The rate is set by the government every quarter, so it changes slightly over time.",
+        "Partial withdrawal is allowed from the 7th year. A loan against the balance is possible between the 3rd and 6th year. You cannot close it early except on specific grounds such as serious illness or education.",
+        "It falls in the EEE category: the deposit qualifies under Section 80C (old regime), the interest is exempt, and the maturity amount is exempt."
+      ],
+      "numbers": {
+        "text": "1,00,000 every year for 15 years at 7.1% grows to about 27 lakh, and none of it is taxed.",
+        "toolId": "ppf"
+      },
+      "suits": [
+        "A goal that is at least 10 years away",
+        "You want zero market risk",
+        "You already use the old tax regime and want 80C"
+      ],
+      "notSuits": [
+        "You may need the money within 5 years",
+        "You are on the new tax regime and only want a tax benefit"
+      ],
+      "watch": [
+        "Only one account per person (a minor can have one too)",
+        "Deposits above 1.5 lakh a year earn no interest and no deduction",
+        "The rate is revised every quarter, so projections are estimates"
+      ],
+      "related": [
+        "fd",
+        "ssy"
+      ]
+    },
+    {
+      "id": "ppf-vs-fd",
+      "category": "savings",
+      "instrument": "PPF vs FD",
+      "title": "PPF vs FD: same safety, very different tax",
+      "oneLine": "Both are government-backed. The difference is tax and lock-in, and tax decides the winner.",
+      "how": [
+        "FD interest is taxed at your slab every year, even if you do not withdraw it. At a 30% slab, a 7% FD gives about 4.9% after tax.",
+        "PPF is exempt at all three stages — deposit, interest and maturity. At 7.1%, you keep the full 7.1%.",
+        "The price is lock-in: PPF runs 15 years with partial withdrawal from year 7. FD can be broken anytime, usually with a small rate penalty.",
+        "So: money you may need soon goes to an FD. Money for 10+ years goes to PPF, especially in the 20–30% slab."
+      ],
+      "numbers": {
+        "text": "₹1 lakh for 5 years: FD at 7% becomes ₹1.40 lakh before tax, about ₹1.29 lakh after 30% tax. PPF at 7.1% becomes ₹1.41 lakh, fully tax-free — and it keeps compounding for 15 years.",
+        "toolId": "ppf"
+      },
+      "suits": [
+        "You are in the 20% or 30% slab",
+        "You have money you will not touch for 10+ years"
+      ],
+      "notSuits": [
+        "You may need the money within 5 years",
+        "You have already used your ₹1.5 lakh 80C limit and want liquidity"
+      ],
+      "watch": [
+        "PPF deposits above ₹1.5 lakh a year earn no interest",
+        "FD TDS applies above the bank threshold even if you are below the taxable limit — claim it back",
+        "Both rates change; do not lock based on today's rate alone"
+      ],
+      "related": [
+        "ppf",
+        "fd"
+      ]
+    },
+    {
+      "id": "ppf-withdrawal",
+      "category": "savings",
+      "instrument": "PPF withdrawal",
+      "title": "PPF: loan from year 3, partial withdrawal from year 7",
+      "oneLine": "PPF is locked for 15 years, but you can borrow against it early and withdraw part of it later.",
+      "how": [
+        "From the 3rd financial year you can take a loan against your PPF balance, up to 25% of the balance at the end of the 2nd year.",
+        "From the 7th year you can make one partial withdrawal per year, up to 50% of the balance at the end of the 4th year.",
+        "The account matures after 15 years. You can extend it in 5-year blocks, with or without fresh deposits.",
+        "Interest is calculated on the lowest balance between the 5th and the last day of each month — so depositing before the 5th earns more."
+      ],
+      "numbers": {
+        "text": "Depositing ₹1.5 lakh a year for 4 years at 7.1% builds roughly ₹6.8 lakh. From year 7 you can withdraw up to half of that — about ₹3.4 lakh.",
+        "toolId": "ppf"
+      },
+      "suits": [
+        "You need money for a house or education in year 7+",
+        "You want liquidity inside a long lock-in"
+      ],
+      "notSuits": [
+        "You need the full amount before 15 years"
+      ],
+      "watch": [
+        "Deposits after the 5th of the month lose that month's interest",
+        "A partial withdrawal is once per year",
+        "Premature closure has conditions and a penalty"
+      ],
+      "related": [
+        "ppf",
+        "ppf-vs-fd"
+      ]
+    },
+    {
+      "id": "prepayment",
+      "category": "loans",
+      "instrument": "Loan prepayment",
+      "title": "Prepayment: the safest high return you can get",
+      "oneLine": "Every rupee you prepay saves interest at your loan rate, guaranteed — which usually beats a fixed deposit.",
+      "how": [
+        "When you prepay, the amount goes straight to the principal, so future interest is calculated on a smaller balance.",
+        "You can choose to reduce the EMI or keep the EMI and cut the tenure. Cutting the tenure saves much more interest.",
+        "The earlier you prepay, the bigger the saving, because early EMIs are mostly interest.",
+        "Compare the loan rate with what your money would earn after tax elsewhere. If the loan costs 9% and an FD pays 5% after tax, prepaying is better."
+      ],
+      "numbers": {
+        "text": "On a 20 lakh loan at 9% for 20 years, paying 5,000 extra every month can save about 10.7 lakh in interest and close the loan around 8 years early.",
+        "toolId": "prepayment-savings"
+      },
+      "suits": [
+        "Loans above 8% interest",
+        "You have spare cash and no better use for it",
+        "You want a guaranteed saving"
+      ],
+      "notSuits": [
+        "You have no emergency fund yet",
+        "The loan rate is lower than your post-tax investment return"
+      ],
+      "watch": [
+        "Some loans charge a prepayment fee",
+        "Keep the emergency fund intact first",
+        "Tell the bank to reduce tenure, not EMI, if you want maximum saving"
+      ],
+      "related": [
+        "emi",
+        "home-loan-tax"
+      ]
+    },
+    {
+      "id": "rd",
+      "category": "savings",
+      "instrument": "Recurring Deposit",
+      "title": "RD: a fixed deposit built month by month",
+      "oneLine": "You commit to depositing a fixed amount every month, and the bank pays it back with interest at the end of the term.",
+      "how": [
+        "Tenure ranges from 6 months to 10 years. Each monthly instalment earns interest for the time it stays in the account.",
+        "The rate is fixed at the start, like an FD. Interest is taxable at your slab.",
+        "Missing an instalment usually attracts a small penalty. Most banks let you set an auto-debit so you never miss one.",
+        "An RD is the easiest way to build the habit of saving a fixed amount from salary."
+      ],
+      "numbers": {
+        "text": "5,000 a month for 5 years at 7% builds about 3.6 lakh, of which 3 lakh is your own money.",
+        "toolId": "rd"
+      },
+      "suits": [
+        "Salaried savers building a habit",
+        "A goal 1 to 5 years away",
+        "You do not have a lump sum to start"
+      ],
+      "notSuits": [
+        "You already have a lump sum ready",
+        "You want tax-free returns"
+      ],
+      "watch": [
+        "Interest is taxable every year, even if you receive it at maturity",
+        "Compare with a SIP if your horizon is over 5 years"
+      ],
+      "related": [
+        "fd",
+        "ppf"
+      ]
+    },
+    {
+      "id": "retirement-corpus",
+      "category": "retirement",
+      "instrument": "Retirement corpus",
+      "title": "How much corpus do you actually need?",
+      "oneLine": "Corpus = annual expenses at retirement, divided by a real return you can rely on, adjusted for inflation.",
+      "how": [
+        "Start with today monthly expenses, add inflation until retirement, then multiply by the number of years you will need income.",
+        "The safe rule of thumb is 25 to 30 times your annual expenses, which assumes a 4% withdrawal rate.",
+        "The gap between your expenses and your corpus is what your SIP must fill. Start early and the monthly number shrinks dramatically.",
+        "Medical inflation runs higher than headline inflation, so keep a separate buffer."
+      ],
+      "numbers": {
+        "text": "35,000 monthly expenses today, 6% inflation and 31 years to retirement needs a corpus of about 6.6 crore.",
+        "toolId": "retirement"
+      },
+      "suits": [
+        "Anyone with 10+ years to retirement",
+        "Checking whether your SIP is enough",
+        "Planning a FIRE number"
+      ],
+      "notSuits": [
+        "Using a single return assumption for 30 years without review",
+        "Ignoring health cover"
+      ],
+      "watch": [
+        "Post-retirement return matters as much as the corpus",
+        "Review every 3 years",
+        "Keep 2 years of expenses liquid in retirement"
+      ],
+      "related": [
+        "nps",
+        "eps"
+      ]
+    },
+    {
+      "id": "salary-negotiation",
+      "category": "salary",
+      "instrument": "Salary negotiation",
+      "title": "Negotiate fixed pay, not CTC",
+      "oneLine": "CTC includes employer PF and gratuity. Variable pay may never arrive. Ask for fixed.",
+      "how": [
+        "Get the full breakdown in writing before you accept: basic, HRA, special allowance, variable, joining bonus, employer PF and gratuity.",
+        "A high CTC with 20% variable can pay much less every month than a lower CTC that is all fixed. Compare in-hand, not the headline.",
+        "Ask for a higher fixed component instead of a bigger variable. Fixed pay also raises PF and gratuity, which are computed on basic.",
+        "Joining bonuses are one-time. Do not treat them as part of your monthly budget or your home-loan eligibility."
+      ],
+      "numbers": {
+        "text": "₹18 lakh CTC with 20% variable versus ₹16 lakh all-fixed: monthly in-hand can differ by ₹15,000+, and the variable may pay zero if targets are missed.",
+        "toolId": "ctc-inhand"
+      },
+      "suits": [
+        "You have an offer in hand",
+        "You are switching jobs for a hike"
+      ],
+      "notSuits": [
+        "You are a freelancer negotiating project rates"
+      ],
+      "watch": [
+        "Verbal promises mean nothing without a letter",
+        "A hike on CTC can be smaller on fixed pay",
+        "Notice-period buyout terms matter"
+      ],
+      "related": [
+        "ctc",
+        "salary-structure"
+      ]
+    },
+    {
+      "id": "salary-structure",
+      "category": "salary",
+      "instrument": "Salary structure",
+      "title": "Salary structure: why CTC is not your salary",
+      "oneLine": "CTC includes the employer's PF and gratuity — money you never see in your bank account this month.",
+      "how": [
+        "CTC = gross salary + employer PF + gratuity + insurance premiums. Your in-hand is gross minus employee PF, professional tax, TDS and any salary components paid later.",
+        "Basic is usually 40–50% of CTC. A higher basic means more PF (good for retirement, less cash now) and more HRA exemption if you rent.",
+        "Variable pay and joining bonuses are usually conditional. Treat them as zero when planning a monthly budget or a home loan EMI.",
+        "When comparing offers, compare in-hand and total fixed pay — not CTC. A ₹2 lakh higher CTC with a big variable component can pay less every month."
+      ],
+      "numbers": {
+        "text": "₹12 lakh CTC with 40% basic: in-hand is roughly ₹85,000–90,000 a month after PF and tax. The gap of ₹10,000+ is PF, gratuity and insurance — savings, not loss.",
+        "toolId": "ctc-inhand"
+      },
+      "suits": [
+        "You are comparing two job offers",
+        "You are planning a home loan on your salary"
+      ],
+      "notSuits": [
+        "You are a freelancer or business owner — income works differently"
+      ],
+      "watch": [
+        "Gratuity is paid only after 5 years of service",
+        "A high basic reduces take-home but raises retirement savings",
+        "Reimbursements are tax-free only with bills"
+      ],
+      "related": [
+        "ctc",
+        "epf"
+      ]
+    },
+    {
+      "id": "scss",
+      "category": "savings",
+      "instrument": "Senior Citizens Savings Scheme",
+      "title": "SCSS: quarterly income for 60+",
+      "oneLine": "A five-year deposit for people aged 60 and above that pays interest every quarter, with a 80C benefit.",
+      "how": [
+        "Anyone aged 60 or above can open one, and early retirees between 55 and 60 can open with retirement benefits. The deposit limit is 30 lakh.",
+        "Interest is paid every quarter at a fixed rate and is fully taxable at your slab. TDS applies above the threshold.",
+        "The term is 5 years and can be extended once for 3 more years.",
+        "The deposit qualifies under Section 80C in the year you open it, if you use the old regime."
+      ],
+      "numbers": {
+        "text": "10,00,000 at 8.2% pays about 20,500 every quarter, and that interest is taxed at your slab.",
+        "toolId": "scss"
+      },
+      "suits": [
+        "A retiree who wants regular income",
+        "You want the highest small-savings rate",
+        "You have a lump sum after retirement"
+      ],
+      "notSuits": [
+        "You are below 60 and not an early retiree",
+        "You do not need regular payouts"
+      ],
+      "watch": [
+        "Premature closure has a penalty in the first year",
+        "Interest is taxable, so plan TDS",
+        "Only one account per person"
+      ],
+      "related": [
+        "mis",
+        "ppf"
+      ]
+    },
+    {
+      "id": "sip",
+      "category": "invest",
+      "instrument": "SIP",
+      "title": "SIP: investing a fixed amount every month",
+      "oneLine": "A fixed monthly investment into a mutual fund, which averages your purchase price over time.",
+      "how": [
+        "You choose a fund and an amount, and it is debited on a fixed date each month. You get units at that day's NAV.",
+        "When prices fall you buy more units, and when they rise you buy fewer. Over time this averages your cost.",
+        "A SIP is a method, not a product. What you own is still a mutual fund, with market risk.",
+        "Gains are taxed as capital gains: equity LTCG above 1.25 lakh at 12.5% after one year, and 20% STCG within a year."
+      ],
+      "numbers": {
+        "text": "10,000 a month at an assumed 12% becomes about 23 lakh in 10 years, of which 12 lakh is your money.",
+        "toolId": "sip"
+      },
+      "suits": [
+        "Salaried investors building a corpus",
+        "Long horizons of 7 years or more",
+        "Anyone who wants to avoid timing the market"
+      ],
+      "notSuits": [
+        "Money needed within 2 to 3 years",
+        "Anyone who cannot tolerate a fall in value"
+      ],
+      "watch": [
+        "A 12% return is an assumption, not a promise",
+        "Step up the amount as income rises",
+        "Review the fund, not just the return"
+      ],
+      "related": [
+        "lumpsum",
+        "ppf"
+      ]
+    },
+    {
+      "id": "sip-vs-lumpsum",
+      "category": "invest",
+      "instrument": "SIP vs lumpsum",
+      "title": "SIP vs lumpsum: which one actually wins",
+      "oneLine": "SIP averages your buying price. Lumpsum wins only if the market rises and you can hold through a fall.",
+      "how": [
+        "A SIP invests a fixed amount every month. You buy more units when prices are low and fewer when they are high, so your average cost smooths out.",
+        "A lumpsum invests everything on one day. If the market rises from there, it wins — because all the money stays invested for the full period.",
+        "The comparison is often unfair: a ₹12 lakh lumpsum and a ₹10,000 monthly SIP both put in ₹12 lakh, but the lumpsum money is invested for years longer.",
+        "If you have a large amount and are nervous about timing, an STP moves it from a debt fund into equity over 6–12 months — the middle path."
+      ],
+      "numbers": {
+        "text": "₹12 lakh invested at once at 12% for 10 years grows to about ₹37 lakh. ₹10,000 a month for the same 10 years grows to about ₹23 lakh — the same money, invested later.",
+        "toolId": "lumpsum"
+      },
+      "suits": [
+        "You received a bonus or maturity amount",
+        "You want to remove timing decisions"
+      ],
+      "notSuits": [
+        "You have no emergency fund yet — build that first"
+      ],
+      "watch": [
+        "A SIP in a falling market still shows a loss for months",
+        "Stopping the SIP during a crash locks in the loss",
+        "Past SIP returns are not a promise"
+      ],
+      "related": [
+        "sip",
+        "lumpsum"
+      ]
+    },
+    {
+      "id": "ssy",
+      "category": "savings",
+      "instrument": "Sukanya Samriddhi Yojana",
+      "title": "SSY: a daughter savings account",
+      "oneLine": "A government scheme for a girl child under 10, with the highest small-savings rate and fully tax-free returns.",
+      "how": [
+        "The account is opened for a girl below 10 years. Deposits run for 15 years, and the account matures 21 years after opening.",
+        "You can deposit 250 to 1.5 lakh a year. Interest compounds annually and is fully exempt, along with the deposit and maturity amount.",
+        "Up to 50% can be withdrawn for higher education once the girl turns 18. The account can be closed early for marriage after 18.",
+        "One account per girl, and a family can open for up to two girls (three in the case of twins)."
+      ],
+      "numbers": {
+        "text": "1,00,000 a year for 15 years at 8.2% becomes roughly 48 lakh at the 21-year mark, entirely tax-free.",
+        "toolId": "ssy"
+      },
+      "suits": [
+        "A daughter under 10 years old",
+        "A 15 to 21 year horizon",
+        "You want the safest option with the best rate"
+      ],
+      "notSuits": [
+        "The girl is already above 10",
+        "You need money before 15 years"
+      ],
+      "watch": [
+        "Deposits after 15 years do not earn the scheme rate",
+        "Rate is revised quarterly",
+        "Keep the birth certificate and guardian documents safe"
+      ],
+      "related": [
+        "ppf",
+        "nsc"
+      ]
+    },
+    {
+      "id": "stepup-sip",
+      "category": "invest",
+      "instrument": "Step-up SIP",
+      "title": "Step-up SIP: raise your investment with your salary",
+      "oneLine": "Increase your SIP by a fixed percentage every year instead of keeping it flat for a decade.",
+      "how": [
+        "A ₹10,000 SIP stepped up 10% every year invests far more over 20 years than a flat ₹10,000, because your income usually rises too.",
+        "The step-up happens automatically on a chosen date. Set it at 5–10% — enough to matter, small enough that you do not stop it in a tight month.",
+        "This is the single easiest fix for people whose SIP has not changed in five years while their salary has doubled.",
+        "Keep the step-up below your expected annual raise, so a bad year does not force you to pause the SIP entirely."
+      ],
+      "numbers": {
+        "text": "₹10,000 a month at 12% for 20 years: flat SIP gives about ₹99 lakh. A 10% yearly step-up gives about ₹2.5 crore for the same starting amount.",
+        "toolId": "stepup-sip"
+      },
+      "suits": [
+        "Your income rises every year",
+        "Your SIP amount has not changed in 3+ years"
+      ],
+      "notSuits": [
+        "Your income is irregular or falling",
+        "You have not yet built an emergency fund"
+      ],
+      "watch": [
+        "A step-up you cannot sustain is worse than a smaller flat SIP",
+        "Review the step-up every year, not every five",
+        "Do not step up by borrowing"
+      ],
+      "related": [
+        "sip",
+        "inflation"
+      ]
+    },
+    {
+      "id": "swp",
+      "category": "invest",
+      "instrument": "SWP",
+      "title": "SWP: turning a corpus into a monthly income",
+      "oneLine": "A systematic withdrawal plan sells a fixed amount from your fund every month, instead of paying you interest.",
+      "how": [
+        "You invest a lump sum and set a monthly withdrawal. Units are sold each month to fund it, so the balance keeps changing with the market.",
+        "A safe withdrawal rate for a long retirement is usually considered 4–6% a year. Withdrawing 10% a year from a volatile fund can empty it during a bad market phase.",
+        "The sequence of returns matters: two portfolios with the same average return can end very differently depending on whether the bad years come first.",
+        "Each withdrawal may trigger capital gains tax. Equity gains above ₹1.25 lakh a year are taxed at 12.5% long-term, so plan withdrawals across financial years."
+      ],
+      "numbers": {
+        "text": "₹50 lakh at 9% with ₹30,000 a month withdrawn lasts about 22 years if returns are steady. Two bad years at the start can cut that by 4–5 years.",
+        "toolId": "swp"
+      },
+      "suits": [
+        "You have a corpus and need regular income",
+        "You want control over how much you withdraw each month"
+      ],
+      "notSuits": [
+        "You need a guaranteed fixed income — an annuity does that better"
+      ],
+      "watch": [
+        "Withdrawing too fast in a falling market locks in losses",
+        "Tax applies to each withdrawal, not just the profit",
+        "Do not confuse SWP with a pension"
+      ],
+      "related": [
+        "retirement-corpus",
+        "debt-funds"
+      ]
+    },
+    {
+      "id": "tax-notice",
+      "category": "tax",
+      "instrument": "Tax notice",
+      "title": "Got an income tax notice? Read it before you panic",
+      "oneLine": "Most notices are information mismatches, not accusations — reply within the deadline with proof.",
+      "how": [
+        "Check the notice type first. A 143(1) intimation is usually a small mismatch; 139(9) means your return was defective; 148 is a reassessment and needs professional help.",
+        "Open the e-proceedings tab on the income tax portal and see exactly what is being asked. The deadline is written there — usually 15–30 days.",
+        "Common causes: interest income not reported, TDS mismatch with Form 26AS/AIS, or a deduction claimed without proof.",
+        "Reply with documents, not explanations. Form 16, bank interest certificates, rent receipts and the deduction proofs usually close a mismatch notice."
+      ],
+      "numbers": {
+        "text": "A ₹50,000 TDS mismatch is often closed by uploading Form 16 and the bank interest certificate — no tax, just proof.",
+        "toolId": "income-tax"
+      },
+      "suits": [
+        "You received any notice on the portal",
+        "Your AIS shows income you did not report"
+      ],
+      "notSuits": [
+        "You have ignored it for months — get help quickly"
+      ],
+      "watch": [
+        "Do not ignore a notice; penalties grow",
+        "Reply only on the portal, not to random emails",
+        "Keep the acknowledgement of every submission"
+      ],
+      "related": [
+        "itr-filing",
+        "advance-tax"
+      ]
+    },
+    {
+      "id": "tax-regime",
+      "category": "tax",
+      "instrument": "Old vs New Tax Regime",
+      "title": "Old vs new regime: the 2026 reality",
+      "oneLine": "The new regime is the default and gives lower rates but almost no deductions. Most deductions like 80C only help in the old regime.",
+      "how": [
+        "Under the new regime you get lower slab rates and a higher basic exemption, but you give up most deductions, including 80C, 80D and HRA.",
+        "Under the old regime the rates are higher, but you can subtract 80C, 80D, HRA and home loan interest before tax is calculated.",
+        "Because the new regime is the default, \"invest 1.5 lakh in ELSS to save tax\" is no longer good advice for most salaried people. PPF and ELSS are still fine as savings, just not as a tax move.",
+        "The old regime can still win if your deductions are large, usually from high rent or a big home loan interest bill. It is a calculation, not a default."
+      ],
+      "numbers": {
+        "text": "Run your own income and deductions in the Income Tax tool, once under each regime, and compare the tax.",
+        "toolId": "income-tax"
+      },
+      "suits": [
+        "Checking which regime is cheaper for you this year",
+        "Salaried users with HRA or home loan interest",
+        "Anyone told to \"invest for tax saving\""
+      ],
+      "notSuits": [
+        "Do not copy someone else's choice: it depends on your numbers",
+        "Do not skip deductions you actually have"
+      ],
+      "watch": [
+        "Slabs and rebate limits change every Budget",
+        "Employer NPS contribution is deductible in both regimes",
+        "Keep proofs if you claim deductions"
+      ],
+      "related": [
+        "ppf",
+        "sip"
+      ]
+    },
+    {
+      "id": "tax-saver-fd",
+      "category": "savings",
+      "instrument": "Tax saver FD",
+      "title": "Tax saver FD: 80C deduction with a 5-year lock",
+      "oneLine": "A fixed deposit that gives a Section 80C deduction — but the interest is still taxed, and the money is locked for 5 years.",
+      "how": [
+        "You get a deduction up to ₹1.5 lakh under 80C in the old regime. The FD runs 5 years and cannot be broken early, not even with a penalty.",
+        "Interest is taxable at your slab every year, and TDS applies. So the effective return at a 30% slab is roughly the rate minus 30%.",
+        "Compare with ELSS: same 80C benefit, 3-year lock-in, market-linked returns, and gains taxed at 12.5% above ₹1.25 lakh. ELSS usually wins over 5+ years, but with market risk.",
+        "If you are on the new regime, there is no 80C benefit — a normal FD or a debt fund makes more sense."
+      ],
+      "numbers": {
+        "text": "₹1.5 lakh at 7% for 5 years: maturity ≈ ₹2.10 lakh, interest ₹60,000. At a 30% slab, tax on interest is about ₹18,000, so the post-tax value is roughly ₹1.92 lakh — about 5% a year.",
+        "toolId": "tax-saver-fd"
+      },
+      "suits": [
+        "You are on the old regime and have unused 80C limit",
+        "You want zero market risk with a tax benefit"
+      ],
+      "notSuits": [
+        "You are on the new regime",
+        "You may need the money within 5 years"
+      ],
+      "watch": [
+        "The 5-year lock is absolute",
+        "Interest is taxed every year, not at maturity",
+        "Do not buy it only for the deduction — compare the post-tax return"
+      ],
+      "related": [
+        "elss",
+        "fd"
+      ]
+    },
+    {
+      "id": "term-insurance",
+      "category": "basics",
+      "instrument": "Term insurance",
+      "title": "Term insurance: pure protection, nothing else",
+      "oneLine": "A large cover for a small premium. If you die during the term, your family gets the money. No maturity value.",
+      "how": [
+        "A 30-year-old non-smoker can get about ₹1 crore of cover for roughly ₹10,000–15,000 a year for 30 years. The premium is low because there is no investment component.",
+        "Cover should be 10–15 times your annual income plus your outstanding loans. If you earn ₹12 lakh and have a ₹40 lakh home loan, you need about ₹1.5–2 crore.",
+        "Buy it early: the premium is locked at your age and health at purchase. Buying at 40 instead of 30 can cost two to three times more for the same cover.",
+        "Declare everything honestly — smoking, health history, other policies. A claim can be rejected years later if the proposal form was wrong."
+      ],
+      "numbers": {
+        "text": "₹1 crore cover for a 30-year-old, 30-year term, costs roughly ₹12,000 a year — about 1% of the cover. The same cover at 45 can cost ₹35,000–45,000 a year.",
+        "toolId": "goal-planner"
+      },
+      "suits": [
+        "You have dependents who rely on your income",
+        "You have a home loan or other large liabilities"
+      ],
+      "notSuits": [
+        "Nobody depends on your income and you have no debt",
+        "You are looking for savings or investment — that is a different product"
+      ],
+      "watch": [
+        "ULIP and endowment plans mix insurance with investment and usually do both poorly",
+        "A rider that doubles the premium is rarely worth it",
+        "Claim settlement ratio alone does not tell you about a company's service"
+      ],
+      "related": [
+        "health-insurance",
+        "emergency-fund"
+      ]
+    },
+    {
+      "id": "upi-safety",
+      "category": "basics",
+      "instrument": "UPI safety",
+      "title": "UPI safety: the five rules that stop most frauds",
+      "oneLine": "Almost every UPI fraud works because the victim approved a request. Approving is never required to receive money.",
+      "how": [
+        "Rule one: you never need to enter a PIN or approve a request to receive money. Any request to \"receive\" a payment is a fraud.",
+        "Rule two: a QR code is only for paying. Scanning a QR to receive a refund is a fraud pattern, not a feature.",
+        "Rule three: nobody from a bank, UPI app, police or government will ask for your PIN, OTP or screen share. Not ever.",
+        "Rule four: keep a separate UPI ID or bank account for online payments, with a small balance. Rule five: if money leaves wrongly, report in the app within 24 hours and call 1930 — the sooner you report, the better the chance of a freeze."
+      ],
+      "numbers": {
+        "text": "RBI data shows the average fraud amount on UPI is in the tens of thousands, and recovery falls sharply after the first 24 hours.",
+        "toolId": null
+      },
+      "suits": [
+        "Anyone using UPI daily",
+        "You pay strangers on marketplaces or social media"
+      ],
+      "notSuits": [],
+      "watch": [
+        "\"Collect request\" from an unknown ID is a payment request, not a refund",
+        "Screen-sharing apps during a \"bank call\" give the fraudster your phone",
+        "A missed call from a bank number proves nothing — numbers can be spoofed"
+      ],
+      "related": [
+        "credit-card-basics",
+        "emergency-fund"
+      ]
+    },
+    {
+      "id": "xirr",
+      "category": "invest",
+      "instrument": "XIRR",
+      "title": "XIRR: the honest return number",
+      "oneLine": "XIRR gives one annual return for money invested on many different dates, like a SIP.",
+      "how": [
+        "CAGR works for a single lump sum. For SIPs, each instalment stays invested for a different length of time, so CAGR cannot be applied directly.",
+        "XIRR solves for the annual rate that makes all your cash flows add up to the current value.",
+        "It is the only fair way to compare a SIP with an FD or a lumpsum investment.",
+        "A SIP of 10,000 for 10 years totalling 12 lakh that becomes 23 lakh has an XIRR of about 12%, not 92%."
+      ],
+      "numbers": {
+        "text": "Use the CAGR / XIRR tool to convert a total gain into an annual rate you can compare with any other option.",
+        "toolId": "cagr-xirr"
+      },
+      "suits": [
+        "Comparing SIP returns with FDs",
+        "Reviewing a portfolio with many purchases",
+        "Checking a fund fact sheet claim"
+      ],
+      "notSuits": [
+        "Comparing two investments over different periods without annualising",
+        "Using absolute returns for multi-year holdings"
+      ],
+      "watch": [
+        "XIRR assumes reinvestment at the same rate",
+        "Include all cash flows, including withdrawals",
+        "Tax reduces the real number"
+      ],
+      "related": [
+        "sip",
+        "lumpsum"
+      ]
+    }
+  ]
+}

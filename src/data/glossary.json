@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-13",
+  "items": [
+    {
+      "term": "Advance tax",
+      "text": "Tax paid in instalments during the year instead of a lump sum at the end."
+    },
+    {
+      "term": "Amortisation",
+      "text": "A month-by-month table showing how much of each EMI is interest and how much reduces the principal."
+    },
+    {
+      "term": "Annualised return",
+      "text": "The average return per year, expressed as a percentage."
+    },
+    {
+      "term": "APR",
+      "text": "Annual percentage rate — the true yearly cost of a loan including fees."
+    },
+    {
+      "term": "Asset allocation",
+      "text": "How your money is split between equity, debt, gold and cash."
+    },
+    {
+      "term": "AUM",
+      "text": "Assets under management — the total money a fund manages."
+    },
+    {
+      "term": "CAGR",
+      "text": "Compound annual growth rate — the steady yearly rate that turns a start value into an end value."
+    },
+    {
+      "term": "Capital gain",
+      "text": "Profit from selling an asset for more than you paid."
+    },
+    {
+      "term": "Cess",
+      "text": "An extra charge on tax, used for specific purposes like health and education."
+    },
+    {
+      "term": "CGST",
+      "text": "Central GST — the central government share of GST on intra-state sales."
+    },
+    {
+      "term": "CIBIL score",
+      "text": "A 300-900 credit score that lenders use to judge how safely they can lend to you."
+    },
+    {
+      "term": "Compound interest",
+      "text": "Interest earned on interest, so the balance grows faster than with simple interest."
+    },
+    {
+      "term": "Corpus",
+      "text": "The total accumulated amount, usually for retirement or a long-term goal."
+    },
+    {
+      "term": "Deduction",
+      "text": "An amount subtracted from income before tax is calculated."
+    },
+    {
+      "term": "Demat account",
+      "text": "An account that holds shares and securities in electronic form."
+    },
+    {
+      "term": "ELSS",
+      "text": "Equity linked savings scheme — a mutual fund with a 3-year lock-in and 80C benefit."
+    },
+    {
+      "term": "EMI",
+      "text": "Equated monthly instalment — the fixed amount you pay on a loan each month."
+    },
+    {
+      "term": "EPF",
+      "text": "Employees Provident Fund — retirement savings built from employee and employer contributions."
+    },
+    {
+      "term": "EPS",
+      "text": "Employees Pension Scheme — the pension part of your PF, paid monthly after retirement."
+    },
+    {
+      "term": "Exemption",
+      "text": "Income that is excluded from tax, such as HRA within limits."
+    },
+    {
+      "term": "FD",
+      "text": "Fixed deposit — money locked with a bank for a fixed term at a fixed rate."
+    },
+    {
+      "term": "FOIR",
+      "text": "Fixed obligation to income ratio — how much of your income goes to EMIs. Lenders usually cap it near 50%."
+    },
+    {
+      "term": "FIRE",
+      "text": "Financial independence, retire early — a corpus large enough to live without a salary."
+    },
+    {
+      "term": "Gratuity",
+      "text": "A lump sum paid by an employer after 5+ years of continuous service."
+    },
+    {
+      "term": "GST",
+      "text": "Goods and services tax — the indirect tax on most goods and services in India."
+    },
+    {
+      "term": "HRA",
+      "text": "House rent allowance — part of salary that can be tax-exempt if you pay rent."
+    },
+    {
+      "term": "IGST",
+      "text": "Integrated GST — charged on inter-state sales and imports."
+    },
+    {
+      "term": "Inflation",
+      "text": "The rate at which prices rise, which reduces what your money can buy."
+    },
+    {
+      "term": "ITR",
+      "text": "Income tax return — the annual form where you declare income and tax paid."
+    },
+    {
+      "term": "KVP",
+      "text": "Kisan Vikas Patra — a post office scheme where the deposit doubles over a fixed period."
+    },
+    {
+      "term": "Lakh",
+      "text": "One hundred thousand. Written as 1,00,000 in the Indian number system."
+    },
+    {
+      "term": "Liquidity",
+      "text": "How quickly you can turn something into cash without losing value."
+    },
+    {
+      "term": "LTCG",
+      "text": "Long-term capital gains — profit on an asset held longer than the specified period."
+    },
+    {
+      "term": "Maturity",
+      "text": "The date a deposit or policy ends and the money is paid out."
+    },
+    {
+      "term": "MIS",
+      "text": "Monthly income scheme — a post office deposit that pays interest every month."
+    },
+    {
+      "term": "Mutual fund",
+      "text": "A pool of money from many investors, managed professionally."
+    },
+    {
+      "term": "NAV",
+      "text": "Net asset value — the per-unit price of a mutual fund."
+    },
+    {
+      "term": "NPS",
+      "text": "National Pension System — a retirement scheme with market-linked returns and extra tax benefits."
+    },
+    {
+      "term": "NSC",
+      "text": "National Savings Certificate — a 5-year post office savings instrument."
+    },
+    {
+      "term": "PPF",
+      "text": "Public Provident Fund — a 15-year government savings scheme with tax-free interest."
+    },
+    {
+      "term": "Prepayment",
+      "text": "Paying extra towards a loan to reduce interest and finish it sooner."
+    },
+    {
+      "term": "Principal",
+      "text": "The original amount borrowed or invested, before interest."
+    },
+    {
+      "term": "RD",
+      "text": "Recurring deposit — a fixed amount deposited every month for a fixed term."
+    },
+    {
+      "term": "Rebate",
+      "text": "A reduction in tax after it is calculated, such as the 87A rebate."
+    },
+    {
+      "term": "SCSS",
+      "text": "Senior Citizens Savings Scheme — a 5-year deposit for people aged 60 and above."
+    },
+    {
+      "term": "SIP",
+      "text": "Systematic investment plan — investing a fixed amount in a mutual fund every month."
+    },
+    {
+      "term": "STCG",
+      "text": "Short-term capital gains — profit on an asset held for less than the specified period."
+    },
+    {
+      "term": "SSY",
+      "text": "Sukanya Samriddhi Yojana — a savings scheme for a girl child, maturing at 21 years."
+    },
+    {
+      "term": "Surcharge",
+      "text": "An extra charge on tax for very high incomes."
+    },
+    {
+      "term": "SWP",
+      "text": "Systematic withdrawal plan — taking a fixed amount from your corpus every month."
+    },
+    {
+      "term": "TDS",
+      "text": "Tax deducted at source — tax cut by the payer before money reaches you."
+    },
+    {
+      "term": "Tenure",
+      "text": "The length of a loan or deposit."
+    },
+    {
+      "term": "XIRR",
+      "text": "A single annual return figure for cash flows that happen on different dates."
+    },
+    {
+      "term": "Yield",
+      "text": "The income an investment produces, usually expressed as a percentage per year."
+    }
+  ]
+}

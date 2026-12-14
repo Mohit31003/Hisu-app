@@ -1,0 +1,117 @@
+{
+  "version": 2,
+  "updatedOn": "2026-12-13",
+  "items": [
+    {
+      "id": "first-salary",
+      "title": "Your first salary",
+      "sub": "Salary in hand — what next",
+      "color": "#0f766e",
+      "articles": [
+        "emergency-fund",
+        "budget-50-30-20",
+        "salary-structure",
+        "salary-negotiation",
+        "epf",
+        "sip"
+      ]
+    },
+    {
+      "id": "tax-basics",
+      "title": "Understanding tax",
+      "sub": "Regime, 80C, HRA, notices",
+      "color": "#be123c",
+      "articles": [
+        "tax-regime",
+        "hra-rules",
+        "elss",
+        "advance-tax",
+        "itr-filing",
+        "tax-notice"
+      ]
+    },
+    {
+      "id": "before-loan",
+      "title": "Before you take a loan",
+      "sub": "EMI, eligibility, credit score",
+      "color": "#b45309",
+      "articles": [
+        "emi",
+        "loan-eligibility",
+        "credit-score",
+        "home-loan-process",
+        "prepayment"
+      ]
+    },
+    {
+      "id": "retirement",
+      "title": "Retirement planning",
+      "sub": "Corpus, NPS, FIRE, withdrawals",
+      "color": "#6d28d9",
+      "articles": [
+        "retirement-corpus",
+        "nps-vs-ppf",
+        "nps-details",
+        "fire-number",
+        "swp",
+        "inflation"
+      ]
+    },
+    {
+      "id": "safe-saving",
+      "title": "Start with safe savings",
+      "sub": "FD, RD, PPF and ladders",
+      "color": "#2563eb",
+      "articles": [
+        "fd",
+        "rd",
+        "ppf-vs-fd",
+        "tax-saver-fd",
+        "fd-laddering",
+        "ppf-withdrawal"
+      ]
+    },
+    {
+      "id": "safety-net",
+      "title": "Build your safety net",
+      "sub": "Emergency fund, insurance, frauds",
+      "color": "#059669",
+      "articles": [
+        "emergency-fund",
+        "term-insurance",
+        "health-insurance",
+        "insurance-claim",
+        "upi-safety",
+        "credit-card-fraud"
+      ]
+    },
+    {
+      "id": "investing-basics",
+      "title": "Investing basics",
+      "sub": "Fund types, SIP, index, debt",
+      "color": "#4f46e5",
+      "articles": [
+        "mutual-fund-types",
+        "index-funds",
+        "sip",
+        "sip-vs-lumpsum",
+        "debt-funds",
+        "lumpsum"
+      ]
+    },
+    {
+      "id": "get-out-of-debt",
+      "title": "Get out of debt",
+      "sub": "Cards, payoff order, prepayment",
+      "color": "#dc2626",
+      "articles": [
+        "credit-card-basics",
+        "debt-payoff",
+        "emi",
+        "prepayment",
+        "loan-transfer",
+        "investment-scams"
+      ]
+    }
+  ]
+}
