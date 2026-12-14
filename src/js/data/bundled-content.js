@@ -4381,6 +4381,13 @@ window.FHLearnPaths = [
 ];
 window.FHNotices = [
   {
+    "id": "hello",
+    "kind": "update",
+    "title": "HELLO",
+    "body": "Hello Ek test Notice",
+    "date": "2026-12-14"
+  },
+  {
     "id": "repo-2026-12",
     "kind": "rate",
     "title": "Repo rate unchanged this cycle",
