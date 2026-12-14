@@ -4403,6 +4403,14 @@ window.FHLearnPaths = [
 ];
 window.FHNotices = [
   {
+    "id": "demo-notice",
+    "kind": "update",
+    "title": "demo notice",
+    "body": "demo hai ek check karo",
+    "date": "2026-12-14",
+    "link": null
+  },
+  {
     "id": "repo-2026-12",
     "kind": "rate",
     "title": "Repo rate unchanged this cycle",
