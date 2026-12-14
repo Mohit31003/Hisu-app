@@ -1,6 +1,14 @@
 /* js/engine/offers.js — affiliate offers: load, rules, click tracking (no personal data) */
 window.FHOffers = (() => {
-  const URL = './affiliate.json';
+  const URL_LOCAL = './affiliate.json';
+  const URL_PAGES = 'https://mohit31003.github.io/Hisu-app/src/affiliate.json';
+
+  // APK (Capacitor) apne andar se chalti hai — wahan local copy purani hoti hai
+  function url() {
+    const h = location.hostname;
+    if (location.protocol === 'https:' && (h === 'localhost' || h === '127.0.0.1')) return URL_PAGES;
+    return URL_LOCAL;
+  }
   const DAY = 86400000;
   const DISMISS_DAYS = 30;
   const REPEAT_DAYS = 7;      // ek surface par itne din me ek baar
@@ -42,7 +50,7 @@ window.FHOffers = (() => {
     // file:// par fetch support nahi — chupchap bundled fallback
     if (location.protocol === 'file:') return false;
     try {
-      const res = await fetch(URL + '?t=' + Date.now(), { cache: 'no-store' });
+      const res = await fetch(url() + '?t=' + Date.now(), { cache: 'no-store' });
       if (!res.ok) return false;
       const json = await res.json();
       if (json && Array.isArray(json.offers)) {
