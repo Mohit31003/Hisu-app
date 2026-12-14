@@ -4110,6 +4110,10 @@ window.FHGlossary = [
     "text": "An account that holds shares and securities in electronic form."
   },
   {
+    "term": "demo",
+    "text": "his is a demo menaing"
+  },
+  {
     "term": "ELSS",
     "text": "Equity linked savings scheme — a mutual fund with a 3-year lock-in and 80C benefit."
   },
@@ -4134,12 +4138,12 @@ window.FHGlossary = [
     "text": "Fixed deposit — money locked with a bank for a fixed term at a fixed rate."
   },
   {
-    "term": "FOIR",
-    "text": "Fixed obligation to income ratio — how much of your income goes to EMIs. Lenders usually cap it near 50%."
-  },
-  {
     "term": "FIRE",
     "text": "Financial independence, retire early — a corpus large enough to live without a salary."
+  },
+  {
+    "term": "FOIR",
+    "text": "Fixed obligation to income ratio — how much of your income goes to EMIs. Lenders usually cap it near 50%."
   },
   {
     "term": "Gratuity",
@@ -4234,12 +4238,12 @@ window.FHGlossary = [
     "text": "Systematic investment plan — investing a fixed amount in a mutual fund every month."
   },
   {
-    "term": "STCG",
-    "text": "Short-term capital gains — profit on an asset held for less than the specified period."
-  },
-  {
     "term": "SSY",
     "text": "Sukanya Samriddhi Yojana — a savings scheme for a girl child, maturing at 21 years."
+  },
+  {
+    "term": "STCG",
+    "text": "Short-term capital gains — profit on an asset held for less than the specified period."
   },
   {
     "term": "Surcharge",
