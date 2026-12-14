@@ -812,13 +812,13 @@ window.FHLearnContent = {
     },
     {
       "id": "hello-world",
-      "category": "loans",
+      "category": "tax",
       "instrument": "hello world",
       "title": "hello world",
       "oneLine": "one line",
       "how": [
-        "line 1",
-        "line2"
+        "line",
+        "line 2"
       ]
     },
     {
