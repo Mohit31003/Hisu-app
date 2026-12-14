@@ -137,6 +137,8 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   // rates.json ko kabhi cache nahi karna — warna purana rate dikhta rahega
   if (event.request.url.indexOf('rates.json') !== -1) return;
+  // content JSON (data/*.json) hamesha network se — warna naya article nahi dikhta
+  if (event.request.url.indexOf('/data/') !== -1) return;
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
