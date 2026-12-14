@@ -29,17 +29,6 @@
       "active": true
     },
     {
-      "id": "ab-hoga-asli-maza",
-      "surfaces": [
-        "article"
-      ],
-      "format": "block",
-      "title": "Ab hoga asli maza",
-      "url": "Https://google com",
-      "priority": 3,
-      "active": false
-    },
-    {
       "id": "ab-maza-ayega-na-bidu",
       "surfaces": [
         "home",
