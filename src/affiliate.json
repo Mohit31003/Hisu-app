@@ -14,7 +14,7 @@
       "sub": "Partner rates, updated weekly",
       "url": "https://example.com/fd?sub=fd_calc",
       "priority": 10,
-      "active": false
+      "active": true
     },
     {
       "id": "cards-sample",
