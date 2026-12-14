@@ -39,6 +39,19 @@
       "url": "Https://google com",
       "priority": 5,
       "active": true
+    },
+    {
+      "id": "ab-hoga-asli-maza",
+      "surfaces": [
+        "home",
+        "article",
+        "tool:fd"
+      ],
+      "format": "line",
+      "title": "Ab hoga asli maza",
+      "url": "Https://google com",
+      "priority": 2,
+      "active": true
     }
   ]
 }
