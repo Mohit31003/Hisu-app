@@ -509,7 +509,20 @@ async function renderNotices() {
       draw();
     });
 
-    $('nPub').addEventListener('click', () => publish('content/notices.json', data, 'notices', $('nMsg')));
+    $('nPub').addEventListener('click', () => {
+      // form me kuch likha hai to publish se pehle list me add kar do
+      const t = $('nTitle').value.trim();
+      if (t) {
+        const item = {
+          id: slug(t), kind: $('nKind').value, title: t,
+          body: $('nBody').value.trim(), date: $('nDate').value, link: $('nLink').value.trim() || null
+        };
+        const exists = data.items.findIndex((x) => x.id === item.id);
+        if (exists >= 0) data.items[exists] = item; else data.items.unshift(item);
+      }
+      data.updatedOn = new Date().toISOString().slice(0, 10);
+      publish('content/notices.json', data, 'notices', $('nMsg'));
+    });
   };
   draw();
 }
@@ -628,6 +641,13 @@ async function renderGlossary() {
       draw();
     });
     $('gPub').addEventListener('click', () => {
+      const term = $('gTerm').value.trim();
+      if (term) {
+        const item = { term, text: $('gText').value.trim() };
+        const i = data.items.findIndex((x) => x.term === term);
+        if (i >= 0) data.items[i] = item; else data.items.push(item);
+        data.items.sort((a, b) => a.term.localeCompare(b.term));
+      }
       data.updatedOn = new Date().toISOString().slice(0, 10);
       publish('content/glossary.json', data, 'glossary', $('gMsg'));
     });
@@ -688,6 +708,14 @@ async function renderOffers() {
       draw();
     });
     $('oPub').addEventListener('click', () => {
+      const ot = $('oTitle').value.trim();
+      const ou = $('oUrl').value.trim();
+      if (ot && ou) {
+        data.offers.push({
+          id: slug(ot), surfaces: $('oSurf').value.split(',').map((x) => x.trim()).filter(Boolean),
+          format: $('oFormat').value, title: ot, url: ou, priority: 5, active: false
+        });
+      }
       data.updatedOn = new Date().toISOString().slice(0, 10);
       publish('content/affiliate.json', data, 'offers', $('oMsg'));
     });
