@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#10b981" />
+<title>HISU Admin</title>
+<style>
+  :root { --bg:#f4f7f6; --surface:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --accent:#10b981; --accent-strong:#0f766e; --danger:#be123c; --warn:#b45309; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; padding-bottom:90px; }
+  header { position:sticky; top:0; z-index:20; background:var(--surface); border-bottom:1px solid var(--border); padding:10px 14px; }
+  .head-row { display:flex; align-items:center; gap:10px; }
+  .logo { width:32px; height:32px; border-radius:9px; background:var(--accent); color:#fff; display:grid; place-items:center; font-weight:800; font-size:.9rem; flex:0 0 auto; }
+  header h1 { font-size:.92rem; margin:0; }
+  header p { margin:0; font-size:.66rem; color:var(--muted); }
+  .status { margin-left:auto; font-size:.62rem; font-weight:800; padding:4px 8px; border-radius:999px; background:#fef3c7; color:#92400e; white-space:nowrap; }
+  .status.on { background:#d1fae5; color:#065f46; }
+  nav { position:sticky; top:53px; z-index:15; display:flex; gap:6px; overflow-x:auto; padding:8px 12px; background:var(--surface); border-bottom:1px solid var(--border); }
+  nav button { flex:0 0 auto; padding:8px 12px; border-radius:999px; border:1px solid var(--border); background:#fff; font-family:inherit; font-size:.76rem; font-weight:750; cursor:pointer; }
+  nav button.on { background:var(--accent-strong); border-color:var(--accent-strong); color:#fff; }
+  main { max-width:560px; margin:0 auto; padding:12px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:14px; margin-bottom:12px; }
+  .card h2 { font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:0 0 10px; }
+  label { display:block; margin-bottom:10px; }
+  label span { display:block; font-size:.7rem; font-weight:700; color:var(--muted); margin-bottom:4px; }
+  input, select, textarea { width:100%; padding:10px 11px; border:1px solid var(--border); border-radius:10px; font-family:inherit; font-size:.86rem; background:#fff; color:var(--text); }
+  textarea { min-height:52px; resize:vertical; }
+  input:focus, textarea:focus, select:focus { outline:2px solid var(--accent); outline-offset:1px; }
+  .row { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .row3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; }
+  .btns { display:flex; gap:8px; flex-wrap:wrap; }
+  button.act { padding:11px 14px; border-radius:11px; border:1px solid var(--border); background:#fff; font-family:inherit; font-size:.8rem; font-weight:750; cursor:pointer; }
+  button.act.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button.act.small { padding:7px 10px; font-size:.72rem; }
+  button.act:disabled { opacity:.5; cursor:default; }
+  .msg { font-size:.74rem; margin-top:8px; line-height:1.5; min-height:1em; }
+  .msg.ok { color:var(--accent-strong); font-weight:700; }
+  .msg.err { color:var(--danger); font-weight:700; }
+  .hint { font-size:.68rem; color:var(--muted); line-height:1.55; }
+  .item { border:1px solid var(--border); border-radius:11px; padding:9px 10px; margin-bottom:7px; display:flex; gap:8px; align-items:center; }
+  .item-main { flex:1; min-width:0; }
+  .item-title { font-size:.8rem; font-weight:750; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .item-sub { font-size:.66rem; color:var(--muted); }
+  .chip { display:inline-block; font-size:.64rem; font-weight:750; padding:2px 7px; border-radius:999px; background:#e8f2ee; color:var(--accent-strong); margin:2px 4px 2px 0; }
+  .chip button { border:0; background:transparent; color:var(--danger); font-weight:800; cursor:pointer; padding:0 0 0 3px; }
+  .hidden { display:none; }
+  .quiz { border:1px solid var(--border); border-radius:10px; padding:9px; margin-bottom:8px; }
+  .quiz h3 { font-size:.66rem; margin:0 0 6px; color:var(--muted); text-transform:uppercase; }
+  .pv { border:1px solid var(--border); border-radius:12px; padding:12px; }
+  .pv-cat { font-size:.6rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--accent-strong); }
+  .pv-title { font-size:.98rem; font-weight:800; margin:4px 0 6px; line-height:1.3; }
+  .pv-one { font-size:.78rem; color:var(--muted); line-height:1.5; margin-bottom:8px; }
+  .pv-line { font-size:.78rem; line-height:1.5; margin-bottom:5px; padding-left:12px; position:relative; }
+  .pv-line:before { content:"•"; position:absolute; left:0; color:var(--accent); }
+  .pv-num { font-size:.76rem; background:#f1f7f4; border-radius:9px; padding:8px 10px; margin-top:8px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="head-row">
+    <div class="logo">₹</div>
+    <div>
+      <h1>HISU Admin</h1>
+      <p>Content publish karo — bina app release</p>
+    </div>
+    <span class="status" id="status">Demo mode</span>
+  </div>
+</header>
+
+<nav id="tabs">
+  <button data-tab="articles" class="on">Articles</button>
+  <button data-tab="rates">Rates</button>
+  <button data-tab="notices">Notices</button>
+  <button data-tab="paths">Paths</button>
+  <button data-tab="glossary">Glossary</button>
+  <button data-tab="offers">Offers</button>
+  <button data-tab="token">Token</button>
+</nav>
+
+<main>
+  <div id="view"></div>
+</main>
+
+<script>
+/* ---------------- config ---------------- */
+const REPO = 'Mohit31003/Hisu-app';
+const API = 'https://api.github.com/repos/' + REPO + '/contents/';
+const $ = (id) => document.getElementById(id);
+const view = $('view');
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
+const b64e = (s) => btoa(unescape(encodeURIComponent(s)));
+const b64d = (s) => decodeURIComponent(escape(atob(s.replace(/\n/g, ''))));
+
+let token = localStorage.getItem('hisu_admin_token') || '';
+let tab = 'articles';
+const cache = {};   // path -> { data, sha }
+
+/* ---------------- github helpers ---------------- */
+function headers() {
+  return { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' };
+}
+
+async function ghGet(path) {
+  if (cache[path]) return cache[path];
+  const res = await fetch(API + path, { headers: headers() });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(res.status + ' ' + (await res.text()).slice(0, 80));
+  const j = await res.json();
+  if (Array.isArray(j)) { cache[path] = { list: j }; return cache[path]; }
+  const data = JSON.parse(b64d(j.content));
+  cache[path] = { data, sha: j.sha };
+  return cache[path];
+}
+
+async function ghPut(path, obj, message) {
+  let sha = cache[path] ? cache[path].sha : null;
+  if (!sha) {
+    const res = await fetch(API + path, { headers: headers() });
+    if (res.ok) { const j = await res.json(); sha = j.sha; }
+  }
+  const body = { message: message || 'content update', content: b64e(JSON.stringify(obj, null, 2) + '\n') };
+  if (sha) body.sha = sha;
+  const res = await fetch(API + path, { method: 'PUT', headers: headers(), body: JSON.stringify(body) });
+  if (!res.ok) {
+    const e = await res.json().catch(() => ({}));
+    throw new Error(res.status + ' ' + (e.message || 'failed'));
+  }
+  const j = await res.json();
+  cache[path] = { data: obj, sha: j.content ? j.content.sha : null };
+}
+
+/* ---------------- publish helper ---------------- */
+async function publish(path, obj, label, msgEl) {
+  if (!token) {
+    const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = path.split('/').pop();
+    a.click();
+    msgEl.className = 'msg ok';
+    msgEl.textContent = 'DEMO: ' + path.split('/').pop() + ' download ho gaya. Token daaloge to seedha publish hoga.';
+    return;
+  }
+  msgEl.className = 'msg';
+  msgEl.textContent = 'Publishing…';
+  try {
+    await ghPut(path, obj, 'content: ' + label);
+    msgEl.className = 'msg ok';
+    msgEl.textContent = 'Published. GitHub Action 1-2 minute me live kar degi.';
+  } catch (e) {
+    msgEl.className = 'msg err';
+    msgEl.textContent = 'Publish fail: ' + e.message;
+  }
+}
+
+/* ---------------- tab switching ---------------- */
+$('tabs').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-tab]');
+  if (!b) return;
+  tab = b.dataset.tab;
+  document.querySelectorAll('#tabs button').forEach((x) => x.classList.toggle('on', x === b));
+  render();
+});
+
+function setStatus() {
+  const el = $('status');
+  el.textContent = token ? 'Connected' : 'Demo mode';
+  el.className = 'status' + (token ? ' on' : '');
+}
+
+function render() {
+  setStatus();
+  const map = { articles: renderArticles, rates: renderRates, notices: renderNotices, paths: renderPaths, glossary: renderGlossary, offers: renderOffers, token: renderToken };
+  (map[tab] || renderArticles)();
+}
+
+/* ---------------- TOKEN ---------------- */
+function renderToken() {
+  view.innerHTML = `
+    <div class="card">
+      <h2>GitHub token</h2>
+      <label><span>Fine-grained token (sirf Hisu-app, Contents: Read &amp; Write)</span>
+        <input id="tk" type="password" value="${token}" placeholder="github_pat_..." autocomplete="off" /></label>
+      <div class="btns">
+        <button class="act primary" id="tkSave">Save</button>
+        <button class="act" id="tkClear">Clear</button>
+      </div>
+      <div class="msg" id="tkMsg"></div>
+      <div class="hint" style="margin-top:10px;">
+        Token khaali = demo mode (sirf JSON download hoga). Token daalne par seedha GitHub par commit hoga.
+        Token sirf is phone me save hota hai.
+      </div>
+    </div>`;
+  $('tkSave').addEventListener('click', () => {
+    token = $('tk').value.trim();
+    localStorage.setItem('hisu_admin_token', token);
+    Object.keys(cache).forEach((k) => delete cache[k]);
+    $('tkMsg').className = 'msg ok';
+    $('tkMsg').textContent = token ? 'Token saved.' : 'Token cleared — demo mode.';
+    setStatus();
+  });
+  $('tkClear').addEventListener('click', () => {
+    token = '';
+    $('tk').value = '';
+    localStorage.removeItem('hisu_admin_token');
+    Object.keys(cache).forEach((k) => delete cache[k]);
+    $('tkMsg').className = 'msg';
+    $('tkMsg').textContent = 'Token cleared — demo mode.';
+    setStatus();
+  });
+}
+
+/* ---------------- ARTICLES ---------------- */
+function renderArticles() {
+  view.innerHTML = `
+    <div class="card">
+      <h2>Load existing article</h2>
+      <div class="btns">
+        <select id="pick" style="flex:1"><option value="">— select —</option></select>
+        <button class="act" id="loadBtn">Load</button>
+      </div>
+      <div class="msg hint" id="loadMsg">${token ? '' : 'Load karne ke liye token chahiye.'}</div>
+    </div>
+
+    <div class="card">
+      <h2>Article</h2>
+      <label><span>Title</span><input id="aTitle" placeholder="SIP vs lumpsum: which one wins" /></label>
+      <div class="row">
+        <label><span>Category</span>
+          <select id="aCat">
+            <option value="savings">Savings</option><option value="invest">Invest</option>
+            <option value="tax">Tax</option><option value="loans">Loans</option>
+            <option value="salary">Salary</option><option value="retirement">Retirement</option>
+            <option value="basics">Basics</option>
+          </select></label>
+        <label><span>ID</span><input id="aId" placeholder="auto" /></label>
+      </div>
+      <label><span>One line</span><textarea id="aOne"></textarea></label>
+      <label><span>Line 1</span><textarea id="aL1"></textarea></label>
+      <label><span>Line 2</span><textarea id="aL2"></textarea></label>
+      <label><span>Line 3 (optional)</span><textarea id="aL3"></textarea></label>
+      <label><span>Numbers line</span><textarea id="aNum"></textarea></label>
+      <label><span>Linked tool id (optional)</span><input id="aTool" placeholder="sip" /></label>
+      <label><span>Good for (comma)</span><input id="aSuits" /></label>
+      <label><span>Not for (comma)</span><input id="aNot" /></label>
+      <label><span>Watch out (comma)</span><input id="aWatch" /></label>
+      <label><span>Read next (ids, comma)</span><input id="aRel" /></label>
+    </div>
+
+    <div class="card">
+      <h2>Quiz (3 questions)</h2>
+      <div id="quizWrap"></div>
+    </div>
+
+    <div class="card">
+      <h2>Preview &amp; publish</h2>
+      <div class="btns" style="margin-bottom:8px;">
+        <button class="act" id="aPrev">Preview</button>
+        <button class="act primary" id="aPub">Publish article</button>
+      </div>
+      <div class="msg" id="aMsg"></div>
+      <div id="aPv" class="hidden" style="margin-top:10px;"></div>
+    </div>`;
+
+  const qw = $('quizWrap');
+  for (let i = 0; i < 3; i += 1) {
+    const d = document.createElement('div');
+    d.className = 'quiz';
+    d.innerHTML = `<h3>Question ${i + 1}</h3>
+      <input data-q="${i}" data-k="q" placeholder="Sawaal" />
+      <div style="height:6px"></div>
+      <input data-q="${i}" data-k="opts" placeholder="Option A, Option B, Option C" />
+      <div style="height:6px"></div>
+      <div class="row">
+        <input data-q="${i}" data-k="a" type="number" min="1" max="3" value="1" />
+        <input data-q="${i}" data-k="why" placeholder="Kyun sahi hai" />
+      </div>`;
+    qw.appendChild(d);
+  }
+
+  $('aTitle').addEventListener('input', () => { if (!$('aId').dataset.t) $('aId').value = slug($('aTitle').value); });
+  $('aId').addEventListener('input', (e) => { e.target.dataset.t = '1'; });
+
+  // load list
+  if (token) {
+    ghGet('content/articles').then((r) => {
+      if (!r || !r.list) return;
+      const sel = $('pick');
+      r.list.filter((x) => x.type === 'dir').map((x) => x.name).sort().forEach((n) => {
+        const o = document.createElement('option');
+        o.value = n; o.textContent = n; sel.appendChild(o);
+      });
+    }).catch((e) => { $('loadMsg').textContent = 'List fail: ' + e.message; });
+  }
+
+  $('loadBtn').addEventListener('click', async () => {
+    const id = $('pick').value;
+    if (!id) return;
+    try {
+      const a = await ghGet('content/articles/' + id + '/article.json');
+      if (!a) { $('loadMsg').textContent = 'Article nahi mila.'; return; }
+      const art = a.data;
+      $('aTitle').value = art.title || '';
+      $('aCat').value = art.category || 'basics';
+      $('aId').value = art.id || id;
+      $('aId').dataset.t = '1';
+      $('aOne').value = art.oneLine || '';
+      $('aL1').value = (art.how || [])[0] || '';
+      $('aL2').value = (art.how || [])[1] || '';
+      $('aL3').value = (art.how || [])[2] || '';
+      $('aNum').value = art.numbers ? art.numbers.text : '';
+      $('aTool').value = art.numbers && art.numbers.toolId ? art.numbers.toolId : '';
+      $('aSuits').value = (art.suits || []).join(', ');
+      $('aNot').value = (art.notSuits || []).join(', ');
+      $('aWatch').value = (art.watch || []).join(', ');
+      $('aRel').value = (art.related || []).join(', ');
+      const q = await ghGet('content/articles/' + id + '/quiz.json').catch(() => null);
+      for (let i = 0; i < 3; i += 1) {
+        const src = q && q.data ? q.data[i] : null;
+        document.querySelector(`[data-q="${i}"][data-k="q"]`).value = src ? src.q : '';
+        document.querySelector(`[data-q="${i}"][data-k="opts"]`).value = src ? (src.options || []).join(', ') : '';
+        document.querySelector(`[data-q="${i}"][data-k="a"]`).value = src ? Number(src.a) + 1 : 1;
+        document.querySelector(`[data-q="${i}"][data-k="why"]`).value = src ? src.why || '' : '';
+      }
+      $('loadMsg').className = 'msg ok';
+      $('loadMsg').textContent = 'Loaded: ' + id;
+    } catch (e) {
+      $('loadMsg').className = 'msg err';
+      $('loadMsg').textContent = 'Load fail: ' + e.message;
+    }
+  });
+
+  function collectArticle() {
+    const id = ($('aId').value || slug($('aTitle').value)).trim();
+    const article = {
+      id,
+      category: $('aCat').value,
+      instrument: $('aTitle').value.trim(),
+      title: $('aTitle').value.trim(),
+      oneLine: $('aOne').value.trim(),
+      how: [$('aL1').value.trim(), $('aL2').value.trim(), $('aL3').value.trim()].filter(Boolean)
+    };
+    const num = $('aNum').value.trim();
+    if (num) article.numbers = { text: num, toolId: $('aTool').value.trim() || null };
+    const parts = [['suits', $('aSuits')], ['notSuits', $('aNot')], ['watch', $('aWatch')], ['related', $('aRel')]];
+    parts.forEach(([k, el]) => {
+      const arr = el.value.split(',').map((x) => x.trim()).filter(Boolean);
+      if (arr.length) article[k] = arr;
+    });
+    const quiz = [];
+    for (let i = 0; i < 3; i += 1) {
+      const q = document.querySelector(`[data-q="${i}"][data-k="q"]`).value.trim();
+      if (!q) continue;
+      const opts = document.querySelector(`[data-q="${i}"][data-k="opts"]`).value.split(',').map((x) => x.trim()).filter(Boolean);
+      const a = Number(document.querySelector(`[data-q="${i}"][data-k="a"]`).value) - 1;
+      quiz.push({ q, options: opts, a: Math.max(0, Math.min(opts.length - 1, a)), why: document.querySelector(`[data-q="${i}"][data-k="why"]`).value.trim() });
+    }
+    const errs = [];
+    if (!article.title) errs.push('Title chahiye');
+    if (!article.oneLine) errs.push('One line chahiye');
+    if (article.how.length < 2) errs.push('2 lines chahiye');
+    return { article, quiz, errs };
+  }
+
+  $('aPrev').addEventListener('click', () => {
+    const { article, quiz, errs } = collectArticle();
+    if (errs.length) { $('aMsg').className = 'msg err'; $('aMsg').textContent = errs.join(' · '); return; }
+    $('aMsg').className = 'msg ok'; $('aMsg').textContent = 'Preview ready.';
+    $('aPv').classList.remove('hidden');
+    $('aPv').innerHTML = `<div class="pv">
+      <div class="pv-cat">${article.category}</div>
+      <div class="pv-title">${article.title}</div>
+      <div class="pv-one">${article.oneLine}</div>
+      ${article.how.map((l) => `<div class="pv-line">${l}</div>`).join('')}
+      ${article.numbers ? `<div class="pv-num">${article.numbers.text}</div>` : ''}
+      <div class="hint" style="margin-top:8px;">Quiz: ${quiz.length} question(s)</div></div>`;
+  });
+
+  $('aPub').addEventListener('click', async () => {
+    const { article, quiz, errs } = collectArticle();
+    if (errs.length) { $('aMsg').className = 'msg err'; $('aMsg').textContent = errs.join(' · '); return; }
+    if (!token) {
+      const blob = new Blob([JSON.stringify(article, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = article.id + '-article.json'; a.click();
+      $('aMsg').className = 'msg ok'; $('aMsg').textContent = 'DEMO: JSON download ho gaya.';
+      return;
+    }
+    $('aMsg').className = 'msg'; $('aMsg').textContent = 'Publishing…';
+    try {
+      await ghPut('content/articles/' + article.id + '/article.json', article, 'article ' + article.id);
+      if (quiz.length) await ghPut('content/articles/' + article.id + '/quiz.json', quiz, 'quiz ' + article.id);
+      $('aMsg').className = 'msg ok';
+      $('aMsg').textContent = 'Published: ' + article.id + '. Action 1-2 minute me live kar degi.';
+    } catch (e) {
+      $('aMsg').className = 'msg err'; $('aMsg').textContent = 'Publish fail: ' + e.message;
+    }
+  });
+}
+
+/* ---------------- RATES ---------------- */
+async function renderRates() {
+  view.innerHTML = `<div class="card"><h2>Rates</h2><div class="hint">Loading…</div></div>`;
+  let rates = null;
+  if (token) {
+    try { const r = await ghGet('content/rates.json'); rates = r ? r.data : null; } catch (e) {}
+  }
+  if (!rates) {
+    rates = { version: 3, updatedOn: new Date().toISOString().slice(0, 10), source: 'Finance Ministry (small savings)', savings: {
+      ppf: { rate: 7.1, limit: 150000, years: 15 }, ssy: { rate: 8.2, limit: 150000, years: 21 },
+      scss: { rate: 8.2, limit: 3000000, years: 5 }, nsc: { rate: 7.7, years: 5 },
+      kvp: { rate: 7.5 }, mis: { rate: 7.4, limit: 900000, years: 5 } } };
+  }
+  const keys = Object.keys(rates.savings || {});
+  view.innerHTML = `
+    <div class="card">
+      <h2>Small savings rates</h2>
+      <label><span>Updated on</span><input id="rDate" type="date" value="${rates.updatedOn || ''}" /></label>
+      <label><span>Source note</span><input id="rSrc" value="${rates.source || ''}" /></label>
+      ${keys.map((k) => `
+        <div class="row3" style="margin-bottom:8px;">
+          <label style="margin:0"><span>${k.toUpperCase()} rate %</span><input data-r="${k}" data-f="rate" type="number" step="0.05" value="${rates.savings[k].rate}" /></label>
+          <label style="margin:0"><span>Limit ₹</span><input data-r="${k}" data-f="limit" type="number" value="${rates.savings[k].limit || ''}" /></label>
+          <label style="margin:0"><span>Years</span><input data-r="${k}" data-f="years" type="number" value="${rates.savings[k].years || ''}" /></label>
+        </div>`).join('')}
+      <div class="btns" style="margin-top:10px;">
+        <button class="act primary" id="rPub">Publish rates</button>
+      </div>
+      <div class="msg" id="rMsg"></div>
+      <div class="hint" style="margin-top:8px;">Govt rates quarterly badalte hain. Number badalne se pehle official source check karo.</div>
+    </div>`;
+  $('rPub').addEventListener('click', () => {
+    const out = JSON.parse(JSON.stringify(rates));
+    out.updatedOn = $('rDate').value || out.updatedOn;
+    out.source = $('rSrc').value.trim();
+    keys.forEach((k) => {
+      const rate = document.querySelector(`[data-r="${k}"][data-f="rate"]`).value;
+      const limit = document.querySelector(`[data-r="${k}"][data-f="limit"]`).value;
+      const years = document.querySelector(`[data-r="${k}"][data-f="years"]`).value;
+      out.savings[k].rate = Number(rate) || out.savings[k].rate;
+      if (limit) out.savings[k].limit = Number(limit);
+      if (years) out.savings[k].years = Number(years);
+    });
+    publish('content/rates.json', out, 'rates', $('rMsg'));
+  });
+}
+
+/* ---------------- NOTICES ---------------- */
+async function renderNotices() {
+  view.innerHTML = `<div class="card"><h2>Notices</h2><div class="hint">Loading…</div></div>`;
+  let data = { version: 1, updatedOn: new Date().toISOString().slice(0, 10), items: [] };
+  if (token) {
+    try { const r = await ghGet('content/notices.json'); if (r) data = r.data; } catch (e) {}
+  }
+  const draw = () => {
+    view.innerHTML = `
+      <div class="card">
+        <h2>Existing notices</h2>
+        ${data.items.length ? data.items.map((n, i) => `
+          <div class="item">
+            <div class="item-main">
+              <div class="item-title">${n.title}</div>
+              <div class="item-sub">${n.kind} · ${n.date}</div>
+            </div>
+            <button class="act small" data-edit="${i}">Edit</button>
+          </div>`).join('') : '<div class="hint">Koi notice nahi.' + (token ? '' : ' Token daalo to existing list dikhegi.') + '</div>'}
+      </div>
+
+      <div class="card">
+        <h2 id="nHead">New notice</h2>
+        <label><span>Title</span><input id="nTitle" /></label>
+        <label><span>Body</span><textarea id="nBody"></textarea></label>
+        <div class="row">
+          <label><span>Kind</span>
+            <select id="nKind">
+              <option value="rate">rate</option><option value="deadline">deadline</option>
+              <option value="tip">tip</option><option value="update">update</option>
+            </select></label>
+          <label><span>Date</span><input id="nDate" type="date" value="${new Date().toISOString().slice(0, 10)}" /></label>
+        </div>
+        <label><span>Link (optional)</span><input id="nLink" placeholder="rates / learn-dates" /></label>
+        <div class="btns">
+          <button class="act" id="nAdd">Add to list</button>
+          <button class="act primary" id="nPub">Publish notices</button>
+        </div>
+        <div class="msg" id="nMsg"></div>
+      </div>`;
+
+    let editing = -1;
+    document.querySelectorAll('[data-edit]').forEach((b) => {
+      b.addEventListener('click', () => {
+        editing = Number(b.dataset.edit);
+        const n = data.items[editing];
+        $('nTitle').value = n.title; $('nBody').value = n.body; $('nKind').value = n.kind;
+        $('nDate').value = n.date; $('nLink').value = n.link || '';
+        $('nHead').textContent = 'Edit notice';
+      });
+    });
+
+    $('nAdd').addEventListener('click', () => {
+      const title = $('nTitle').value.trim();
+      if (!title) { $('nMsg').className = 'msg err'; $('nMsg').textContent = 'Title chahiye'; return; }
+      const item = {
+        id: slug(title), kind: $('nKind').value, title,
+        body: $('nBody').value.trim(), date: $('nDate').value, link: $('nLink').value.trim() || null
+      };
+      if (editing >= 0) data.items[editing] = item; else data.items.unshift(item);
+      data.updatedOn = new Date().toISOString().slice(0, 10);
+      draw();
+    });
+
+    $('nPub').addEventListener('click', () => publish('content/notices.json', data, 'notices', $('nMsg')));
+  };
+  draw();
+}
+
+/* ---------------- PATHS ---------------- */
+async function renderPaths() {
+  view.innerHTML = `<div class="card"><h2>Paths</h2><div class="hint">Loading…</div></div>`;
+  let data = { version: 2, updatedOn: new Date().toISOString().slice(0, 10), items: [] };
+  if (token) {
+    try { const r = await ghGet('content/paths.json'); if (r) data = r.data; } catch (e) {}
+  }
+  const draw = () => {
+    view.innerHTML = `
+      <div class="card">
+        <h2>Paths</h2>
+        ${data.items.map((p, i) => `
+          <div class="item" style="display:block">
+            <div class="item-title">${p.title} <span class="item-sub">(${p.articles.length})</span></div>
+            <div style="margin-top:4px;">${p.articles.map((a) => `<span class="chip">${a}<button data-rm="${i}" data-a="${a}">×</button></span>`).join('')}</div>
+          </div>`).join('') || '<div class="hint">Koi path nahi.' + (token ? '' : ' Token daalo to existing paths dikhenge.') + '</div>'}
+      </div>
+
+      <div class="card">
+        <h2>Article add karo</h2>
+        <div class="row">
+          <label><span>Path</span><select id="pSel">${data.items.map((p, i) => `<option value="${i}">${p.title}</option>`).join('')}</select></label>
+          <label><span>Article id</span><input id="pArt" placeholder="sip" /></label>
+        </div>
+        <div class="btns">
+          <button class="act" id="pAdd">Add</button>
+          <button class="act primary" id="pPub">Publish paths</button>
+        </div>
+        <div class="msg" id="pMsg"></div>
+      </div>
+
+      <div class="card">
+        <h2>Naya path</h2>
+        <label><span>Title</span><input id="npTitle" /></label>
+        <label><span>Sub</span><input id="npSub" /></label>
+        <div class="btns"><button class="act" id="npAdd">Create</button></div>
+      </div>`;
+
+    document.querySelectorAll('[data-rm]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const i = Number(b.dataset.rm);
+        data.items[i].articles = data.items[i].articles.filter((x) => x !== b.dataset.a);
+        draw();
+      });
+    });
+
+    $('pAdd').addEventListener('click', () => {
+      const i = Number($('pSel').value);
+      const id = $('pArt').value.trim();
+      if (!id) return;
+      if (!data.items[i].articles.includes(id)) data.items[i].articles.push(id);
+      draw();
+    });
+
+    $('npAdd').addEventListener('click', () => {
+      const t = $('npTitle').value.trim();
+      if (!t) return;
+      data.items.push({ id: slug(t), title: t, sub: $('npSub').value.trim(), color: '#0f766e', articles: [] });
+      draw();
+    });
+
+    $('pPub').addEventListener('click', () => {
+      data.updatedOn = new Date().toISOString().slice(0, 10);
+      publish('content/paths.json', data, 'paths', $('pMsg'));
+    });
+  };
+  draw();
+}
+
+/* ---------------- GLOSSARY ---------------- */
+async function renderGlossary() {
+  view.innerHTML = `<div class="card"><h2>Glossary</h2><div class="hint">Loading…</div></div>`;
+  let data = { version: 1, updatedOn: new Date().toISOString().slice(0, 10), items: [] };
+  if (token) {
+    try { const r = await ghGet('content/glossary.json'); if (r) data = r.data; } catch (e) {}
+  }
+  const draw = () => {
+    view.innerHTML = `
+      <div class="card">
+        <h2>Terms (${data.items.length})${token ? "" : " · demo"}</h2>
+        <div style="max-height:260px;overflow:auto;">
+          ${data.items.map((g, i) => `<div class="item"><div class="item-main">
+            <div class="item-title">${g.term}</div><div class="item-sub">${(g.text || '').slice(0, 60)}…</div>
+          </div><button class="act small" data-g="${i}">Edit</button></div>`).join('')}
+        </div>
+      </div>
+      <div class="card">
+        <h2 id="gHead">Naya term</h2>
+        <label><span>Term</span><input id="gTerm" /></label>
+        <label><span>Meaning</span><textarea id="gText"></textarea></label>
+        <div class="btns">
+          <button class="act" id="gAdd">Add to list</button>
+          <button class="act primary" id="gPub">Publish glossary</button>
+        </div>
+        <div class="msg" id="gMsg"></div>
+      </div>`;
+    let editing = -1;
+    document.querySelectorAll('[data-g]').forEach((b) => {
+      b.addEventListener('click', () => {
+        editing = Number(b.dataset.g);
+        $('gTerm').value = data.items[editing].term;
+        $('gText').value = data.items[editing].text || '';
+        $('gHead').textContent = 'Edit term';
+      });
+    });
+    $('gAdd').addEventListener('click', () => {
+      const term = $('gTerm').value.trim();
+      if (!term) return;
+      const item = { term, text: $('gText').value.trim() };
+      if (editing >= 0) data.items[editing] = item; else data.items.push(item);
+      data.items.sort((a, b) => a.term.localeCompare(b.term));
+      draw();
+    });
+    $('gPub').addEventListener('click', () => {
+      data.updatedOn = new Date().toISOString().slice(0, 10);
+      publish('content/glossary.json', data, 'glossary', $('gMsg'));
+    });
+  };
+  draw();
+}
+
+/* ---------------- OFFERS ---------------- */
+async function renderOffers() {
+  view.innerHTML = `<div class="card"><h2>Offers</h2><div class="hint">Loading…</div></div>`;
+  let data = { updatedOn: new Date().toISOString().slice(0, 10), disclosure: 'HISU may earn a commission from some links. It never changes our ranking.', offers: [] };
+  if (token) {
+    try { const r = await ghGet('content/affiliate.json'); if (r) data = r.data; } catch (e) {}
+  }
+  const draw = () => {
+    view.innerHTML = `
+      <div class="card">
+        <h2>Offers (${data.offers.length})</h2>
+        ${data.offers.map((o, i) => `
+          <div class="item" style="display:block">
+            <div class="item-title">${o.title}</div>
+            <div class="item-sub">${o.id} · ${o.format} · ${(o.surfaces || []).join(', ')}</div>
+            <div class="btns" style="margin-top:6px;">
+              <button class="act small" data-og="${i}">${o.active ? 'Turn off' : 'Turn on'}</button>
+              <span class="chip" style="background:${o.active ? '#d1fae5' : '#fee2e2'};color:${o.active ? '#065f46' : '#991b1b'}">${o.active ? 'ACTIVE' : 'OFF'}</span>
+            </div>
+          </div>`).join('') || '<div class="hint">Koi offer nahi.' + (token ? '' : ' Token daalo to existing offers dikhenge.') + '</div>'}
+      </div>
+      <div class="card">
+        <h2>Naya offer</h2>
+        <label><span>Title</span><input id="oTitle" /></label>
+        <label><span>URL (affiliate link)</span><input id="oUrl" placeholder="https://..." /></label>
+        <div class="row">
+          <label><span>Format</span><select id="oFormat"><option>block</option><option>line</option><option>cta</option></select></label>
+          <label><span>Surfaces (comma)</span><input id="oSurf" placeholder="tool:fd, compare" /></label>
+        </div>
+        <div class="btns">
+          <button class="act" id="oAdd">Add to list</button>
+          <button class="act primary" id="oPub">Publish offers</button>
+        </div>
+        <div class="msg" id="oMsg"></div>
+      </div>`;
+    document.querySelectorAll('[data-og]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const i = Number(b.dataset.og);
+        data.offers[i].active = !data.offers[i].active;
+        draw();
+      });
+    });
+    $('oAdd').addEventListener('click', () => {
+      const t = $('oTitle').value.trim();
+      const u = $('oUrl').value.trim();
+      if (!t || !u) return;
+      data.offers.push({
+        id: slug(t), surfaces: $('oSurf').value.split(',').map((x) => x.trim()).filter(Boolean),
+        format: $('oFormat').value, title: t, url: u, priority: 5, active: false
+      });
+      draw();
+    });
+    $('oPub').addEventListener('click', () => {
+      data.updatedOn = new Date().toISOString().slice(0, 10);
+      publish('content/affiliate.json', data, 'offers', $('oMsg'));
+    });
+  };
+  draw();
+}
+
+render();
+</script>
+</body>
+</html>
