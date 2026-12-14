@@ -38,6 +38,18 @@
       "url": "Https://google com",
       "priority": 3,
       "active": false
+    },
+    {
+      "id": "ab-maza-ayega-na-bidu",
+      "surfaces": [
+        "home",
+        "tool:rd"
+      ],
+      "format": "block",
+      "title": "ab maza ayega na bidu",
+      "url": "Https://google com",
+      "priority": 5,
+      "active": true
     }
   ]
 }
