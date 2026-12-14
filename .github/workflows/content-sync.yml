@@ -1,0 +1,38 @@
+name: Sync content
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - 'content/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Rebuild JSON from content/
+        run: |
+          node scripts/build-content.mjs
+          node scripts/verify.mjs
+
+      - name: Commit generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data src/js/data/bundled-content.js
+          if git diff --staged --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "chore: rebuild content [skip ci]"
+            git push
+          fi
