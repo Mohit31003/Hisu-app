@@ -29,15 +29,16 @@
       "active": true
     },
     {
-      "id": "ab-hoga-asli-maza",
+      "id": "ab-maza-ayega-na-bidu",
       "surfaces": [
-        "article"
+        "home",
+        "tool:rd"
       ],
       "format": "block",
-      "title": "Ab hoga asli maza",
+      "title": "ab maza ayega na bidu",
       "url": "Https://google com",
-      "priority": 3,
-      "active": false
+      "priority": 5,
+      "active": true
     }
   ]
 }
