@@ -66,44 +66,18 @@ window.FHOffers = (() => {
     return (data().offers || []).filter((o) => o && o.active !== false && o.url);
   }
 
-  // surface ke liye offers: rules lagakar max 1
+  // surface ke liye offers — koi time limit nahi, koi dismiss nahi.
+  // Admin panel se hi control hota hai (active + surfaces + priority).
   function forSurface(surface) {
-    // is session me pehle chuna hua offer wahi rahega (re-render par gayab na ho)
-    if (sessionPick[surface]) {
-      const s = state();
-      const d = (s.dismissed || {})[sessionPick[surface].id];
-      if (d && (Date.now() - d) < DISMISS_DAYS * DAY) return [];
-      return [sessionPick[surface]];
-    }
     if (!enabled()) return [];
-    const s = state();
-    const dismissed = s.dismissed || {};
-    const lastShown = s.lastShown || {};
-    const now = Date.now();
-
-    if (lastShown[surface] && (now - lastShown[surface]) < REPEAT_DAYS * DAY) return [];
-
-    const list = allActive().filter((o) => {
-      const surfaces = o.surfaces || [];
-      if (surfaces.indexOf(surface) === -1) return false;
-      const d = dismissed[o.id];
-      if (d && (now - d) < DISMISS_DAYS * DAY) return false;
-      return true;
-    }).sort((a, b) => (b.priority || 0) - (a.priority || 0));
-
-    return list.slice(0, MAX_PER_SURFACE);
+    return allActive()
+      .filter((o) => (o.surfaces || []).indexOf(surface) !== -1)
+      .sort((a, b) => (b.priority || 0) - (a.priority || 0))
+      .slice(0, 1);
   }
 
-  function pick(surface, offer) {
-    if (offer) sessionPick[surface] = offer;
-  }
-
-  function markShown(surface) {
-    const s = state();
-    s.lastShown = s.lastShown || {};
-    s.lastShown[surface] = Date.now();
-    saveState(s);
-  }
+  function pick() {}
+  function markShown() {}
 
   function dismiss(id) {
     const s = state();
