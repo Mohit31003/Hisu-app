@@ -2070,17 +2070,6 @@ window.FHLearnContent = {
       ]
     },
     {
-      "id": "test-article-from-admin",
-      "category": "savings",
-      "instrument": "test article from admin",
-      "title": "test article from admin",
-      "oneLine": "ye test hain",
-      "how": [
-        "line one",
-        "line two"
-      ]
-    },
-    {
       "id": "upi-safety",
       "category": "basics",
       "instrument": "UPI safety",
