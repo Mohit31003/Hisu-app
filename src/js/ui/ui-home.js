@@ -66,7 +66,7 @@ window.FHUIHome = (() => {
     }).join('');
   }
 
-  function render(container, { tools, filterQuery, onOpenTool, onOpenCompare, onOpenToolsSheet }) {
+  function render(container, { tools, filterQuery, onOpenTool, onOpenCompare, onOpenToolsSheet, onOpenBankRates }) {
     const q = (filterQuery || '').trim().toLowerCase();
     const ordered = [...tools].sort((a, b) => (a.rank || 999) - (b.rank || 999));
 
@@ -174,6 +174,11 @@ window.FHUIHome = (() => {
           <span class="entry-title">Compare</span>
           <span class="entry-sub">2–3 instruments side by side</span>
         </button>
+        <button type="button" class="entry-card" id="entryBankRates" style="--box-color:#b45309;--box-soft:#fdf3e6;">
+          <span class="entry-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 10h18"/><path d="M5 10V21h14V10"/><path d="M12 3 3 8h18z"/><path d="M9 14v4M15 14v4"/></svg></span>
+          <span class="entry-title">Bank rates</span>
+          <span class="entry-sub">FD rates, 12 banks</span>
+        </button>
         <button type="button" class="entry-card" id="entryAllTools" style="--box-color:#0f766e;--box-soft:#e6f4f1;">
           <span class="entry-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></span>
           <span class="entry-title">All tools</span>
@@ -186,6 +191,8 @@ window.FHUIHome = (() => {
 
     const ec = container.querySelector('#entryCompare');
     if (ec) ec.addEventListener('click', () => { if (onOpenCompare) onOpenCompare(); });
+    const eb = container.querySelector('#entryBankRates');
+    if (eb) eb.addEventListener('click', () => { if (onOpenBankRates) onOpenBankRates(); });
     const ea = container.querySelector('#entryAllTools');
     if (ea) ea.addEventListener('click', () => { if (onOpenToolsSheet) onOpenToolsSheet(); });
 

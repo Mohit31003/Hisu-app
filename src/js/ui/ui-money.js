@@ -102,7 +102,8 @@ window.FHUIMoney = (() => {
     const {
       onOpenTool, onNotify, onAddHolding, onEditNumbers,
       onOpenArticle, onOpenHoldings, onOpenPlans, onOpenReading,
-      onOpenFavourites, onOpenGoals, onOpenNetWorth, onOpenData, onOpenLoans, onOpenReminders
+      onOpenFavourites, onOpenGoals, onOpenNetWorth, onOpenData, onOpenLoans, onOpenReminders,
+      onOpenBankRates, onGoTab
     } = opts;
 
     const tools = window.FHRegistry || [];
@@ -170,6 +171,22 @@ window.FHUIMoney = (() => {
         `;
       })()}
 
+      ${(() => {
+        const list = window.FHInsights ? window.FHInsights.top(2) : [];
+        if (!list.length) return '';
+        return `
+          <div class="insight-card">
+            <div class="insight-head">Aapke liye</div>
+            ${list.map((x, i) => `
+              <div class="insight-row tone-${x.tone}">
+                <div class="insight-title">${x.title}</div>
+                <div class="insight-body">${x.body}</div>
+                <button type="button" class="insight-act" data-insight="${i}">${x.action.label} ›</button>
+              </div>
+            `).join('')}
+          </div>`;
+      })()}
+
       ${empty ? `
         <div class="calc-card">
           <div class="empty-title">Your dashboard is empty</div>
@@ -179,38 +196,53 @@ window.FHUIMoney = (() => {
         </div>
       ` : ''}
 
-      <div class="home-grid">
-        <button type="button" class="home-box" data-page="holdings" style="--box-color:#0f766e;--box-soft:#e6f4f1;">
-          <span class="home-box-icon">${ICONS_HOME.holdings}</span>
-          <span class="home-box-title">Holdings</span>
-          <span class="home-box-value">${holdings.length ? money(sum.currentValue) : 'Add one'}</span>
-          <span class="home-box-foot">${holdings.length} item${holdings.length === 1 ? '' : 's'} · invested ${money(sum.invested)}</span>
-        </button>
+      <button type="button" class="home-box mymoney-box" data-page="mymoney">
+        <span class="home-box-icon">${ICONS_HOME.holdings}</span>
+        <span class="home-box-title">My money</span>
+        <span class="home-box-value">${holdings.length ? money(sum.currentValue) : 'Start here'}</span>
+        <span class="home-box-foot">Holdings ${holdings.length} · Budget ${budget.rate === null ? '—' : Math.round(budget.rate) + '%'} · Goals ${goals.length} · EMI ${money(emiTotal)}</span>
+      </button>
 
-        <button type="button" class="home-box" data-page="numbers" style="--box-color:#2563eb;--box-soft:#eef3fa;">
-          <span class="home-box-icon">${ICONS_HOME.budget}</span>
-          <span class="home-box-title">Budget</span>
-          <span class="home-box-value">${budget.rate === null ? 'Add budget' : money(budget.savings)}</span>
-          <span class="home-box-foot">${budget.rate === null
-            ? 'income + expenses'
-            : (budget.savings < 0 ? Math.abs(Math.round(budget.rate)) + '% over budget' : Math.round(budget.rate) + '% saved · in ' + money(budget.income))}</span>
-        </button>
-
-        <button type="button" class="home-box" data-page="goals" style="--box-color:#4f46e5;--box-soft:#eef0fd;">
-          <span class="home-box-icon">${ICONS_HOME.goals}</span>
-          <span class="home-box-title">Goals</span>
-          <span class="home-box-value">${goals.length ? Math.round(avgProgress) + '% done' : 'Add a goal'}</span>
-          <span class="home-box-foot">${goals.length} goal${goals.length === 1 ? '' : 's'}</span>
-          <span class="home-box-bar"><span style="width:${avgProgress.toFixed(1)}%"></span></span>
-        </button>
-
-        <button type="button" class="home-box" data-page="loans" style="--box-color:#b45309;--box-soft:#fdf3e6;">
-          <span class="home-box-icon">${ICONS_HOME.loans}</span>
-          <span class="home-box-title">Loans</span>
-          <span class="home-box-value">${liabilities.length ? money(emiTotal) + '/mo' : 'Add loan'}</span>
-          <span class="home-box-foot">${liabilities.length} loan${liabilities.length === 1 ? '' : 's'} · EMI</span>
-        </button>
-      </div>
+      ${(() => {
+        const sets = window.FHRateSets || {};
+        const banks = (window.FHBankRates && window.FHBankRates.banks) || [];
+        const bestBank = banks.reduce((m, b) => Math.max(m, Number(b.rates && b.rates['3y']) || 0), 0);
+        const topOf = (id) => {
+          const d = sets[id];
+          if (!d || !d.items || !d.items.length) return null;
+          const asc = d.sortDir === 'asc';
+          return d.items.slice().sort((a, b) => {
+            const x = Number(a.score) || 0;
+            const y = Number(b.score) || 0;
+            return asc ? x - y : y - x;
+          })[0];
+        };
+        const cards = topOf('credit-cards');
+        const loans = topOf('home-loans');
+        const savings = topOf('savings-accounts');
+        const ins = topOf('insurance');
+        const boxes = [
+          { id: 'bank-rates', icon: '🏦', title: 'Bank FD rates', sub: bestBank ? 'Best ' + bestBank + '% · 3 yr' : 'Rates dekho', color: '#0f766e', soft: '#e6f4f1' },
+          { id: 'credit-cards', icon: '💳', title: 'Credit cards', sub: cards ? cards.highlight + ' · ' + cards.name : 'Compare cards', color: '#2563eb', soft: '#eef3fa' },
+          { id: 'home-loans', icon: '🏠', title: 'Home loans', sub: loans ? 'Best ' + loans.highlight : 'Rates dekho', color: '#b45309', soft: '#fdf3e6' },
+          { id: 'savings-accounts', icon: '💰', title: 'Savings a/c', sub: savings ? 'Best ' + savings.highlight : 'Rates dekho', color: '#4f46e5', soft: '#eef0fd' },
+          { id: 'insurance', icon: '🛡️', title: 'Health insurance', sub: ins ? ins.highlight : 'Plans dekho', color: '#be123c', soft: '#fdeef1' }
+        ];
+        return `
+          <div class="home-section-head">
+            <span class="home-section-title">Rates &amp; picks</span>
+          </div>
+          <div class="home-grid">
+            ${boxes.map((b) => `
+              <button type="button" class="home-box" data-rates="${b.id}" style="--box-color:${b.color};--box-soft:${b.soft};">
+                <span class="home-box-icon" style="font-size:1.1rem;">${b.icon}</span>
+                <span class="home-box-title">${b.title}</span>
+                <span class="home-box-value" style="font-size:.8rem;">${b.sub}</span>
+              </button>
+            `).join('')}
+          </div>
+        `;
+      })()}
 
       ${rem.all.length ? `
         <div class="home-section-head">
@@ -268,6 +300,28 @@ window.FHUIMoney = (() => {
       </div>
     `;
 
+    const insightList = window.FHInsights ? window.FHInsights.top(2) : [];
+    container.querySelectorAll('[data-insight]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const x = insightList[Number(b.dataset.insight)];
+        if (!x) return;
+        const a = x.action || {};
+        if (a.type === 'tool' && a.id) return onOpenTool(a.id);
+        if (a.type === 'bankRates') return onOpenBankRates ? onOpenBankRates() : null;
+        if (a.type === 'category' && opts.onOpenLearnCategory) return opts.onOpenLearnCategory(a.id);
+        if (a.type === 'page') {
+          const pg = a.page;
+          if (pg === 'holdings') return onOpenHoldings();
+          if (pg === 'numbers' || pg === 'numbers-form') return onEditNumbers();
+          if (pg === 'goals') return onOpenGoals();
+          if (pg === 'loans') return onOpenLoans();
+          if (pg === 'networth') return onOpenNetWorth();
+          if (pg === 'tools') return onGoTab ? onGoTab('tools') : null;
+          if (pg === 'learn') return onGoTab ? onGoTab('more') : null;
+        }
+      });
+    });
+
     container.querySelectorAll('[data-page]').forEach((el) => {
       el.addEventListener('click', () => {
         const pg = el.dataset.page;
@@ -280,6 +334,15 @@ window.FHUIMoney = (() => {
         else if (pg === 'favourites') onOpenFavourites();
         else if (pg === 'reading') onOpenReading();
         else if (pg === 'reminders') onOpenReminders();
+        else if (pg === 'mymoney' && opts.onOpenMyMoney) opts.onOpenMyMoney();
+        else if (pg === 'bank-rates' && onOpenBankRates) onOpenBankRates();
+      });
+    });
+
+    container.querySelectorAll('[data-rates]').forEach((el) => {
+      el.addEventListener('click', () => {
+        if (opts.onOpenRates) opts.onOpenRates(el.dataset.rates);
+        else if (el.dataset.rates === 'bank-rates' && onOpenBankRates) onOpenBankRates();
       });
     });
 
@@ -575,5 +638,76 @@ window.FHUIMoney = (() => {
     });
   }
 
-  return { render, holdings, plans, reading, data };
+
+  // ---------- My money (holdings + budget + goals + loans ek jagah) ----------
+  function mymoney(container, opts) {
+    const { onBack, onOpenHoldings, onEditNumbers, onOpenGoals, onOpenLoans, onOpenNetWorth } = opts;
+    const holdings = window.FHStore.instruments();
+    const liabilities = window.FHStore.liabilities();
+    const goals = window.FHStore.goals();
+    const sum = window.FHInstruments.summary(holdings);
+    const nw = window.FHNetWorth.compute(holdings, liabilities);
+    const budget = window.FHBudget.totals();
+    const goalRows = goals.map((g) => window.FHGoals.compute(g, holdings));
+    const avg = goalRows.length ? goalRows.reduce((s, r) => s + r.progress, 0) / goalRows.length : 0;
+    const emi = window.FHLoans.emiTotal(liabilities);
+    const hidden = window.FHStore.moneyHidden();
+    const mask = (v) => (hidden ? '••••••' : money(v));
+
+    container.innerHTML = `
+      <div class="calc-card">
+        <div class="calc-header">
+          <div class="calc-title-group">
+            <button type="button" id="mmBack" class="back-btn" aria-label="Back">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <h2 class="calc-title">My money</h2>
+          </div>
+        </div>
+
+        <div class="home-grid">
+          <button type="button" class="home-box" id="mmHoldings" style="--box-color:#0f766e;--box-soft:#e6f4f1;">
+            <span class="home-box-title">Holdings</span>
+            <span class="home-box-value">${holdings.length ? mask(sum.currentValue) : 'Add one'}</span>
+            <span class="home-box-foot">${holdings.length} item${holdings.length === 1 ? '' : 's'} · invested ${mask(sum.invested)}</span>
+          </button>
+
+          <button type="button" class="home-box" id="mmBudget" style="--box-color:#2563eb;--box-soft:#eef3fa;">
+            <span class="home-box-title">Budget</span>
+            <span class="home-box-value">${budget.rate === null ? 'Add budget' : mask(budget.savings)}</span>
+            <span class="home-box-foot">${budget.rate === null ? 'income + expenses' : Math.round(budget.rate) + '% saved · in ' + mask(budget.income)}</span>
+          </button>
+
+          <button type="button" class="home-box" id="mmGoals" style="--box-color:#4f46e5;--box-soft:#eef0fd;">
+            <span class="home-box-title">Goals</span>
+            <span class="home-box-value">${goals.length ? Math.round(avg) + '% done' : 'Add a goal'}</span>
+            <span class="home-box-foot">${goals.length} goal${goals.length === 1 ? '' : 's'}</span>
+          </button>
+
+          <button type="button" class="home-box" id="mmLoans" style="--box-color:#b45309;--box-soft:#fdf3e6;">
+            <span class="home-box-title">Loans</span>
+            <span class="home-box-value">${liabilities.length ? mask(emi) + '/mo' : 'Add loan'}</span>
+            <span class="home-box-foot">${liabilities.length} loan${liabilities.length === 1 ? '' : 's'} · EMI</span>
+          </button>
+        </div>
+
+        <div class="mm-break">
+          <div class="mm-row"><span>Assets</span><strong>${mask(nw.assetsTotal)}</strong></div>
+          <div class="mm-row"><span>Loans</span><strong>${mask(nw.debtTotal)}</strong></div>
+          <div class="mm-row total"><span>Net worth</span><strong>${mask(nw.netWorth)}</strong></div>
+        </div>
+
+        <button type="button" class="secondary-btn full-width" id="mmNet" style="margin-top:10px;">Net worth detail</button>
+      </div>
+    `;
+
+    container.querySelector('#mmBack').addEventListener('click', onBack);
+    container.querySelector('#mmHoldings').addEventListener('click', onOpenHoldings);
+    container.querySelector('#mmBudget').addEventListener('click', onEditNumbers);
+    container.querySelector('#mmGoals').addEventListener('click', onOpenGoals);
+    container.querySelector('#mmLoans').addEventListener('click', onOpenLoans);
+    container.querySelector('#mmNet').addEventListener('click', onOpenNetWorth);
+  }
+
+  return { render, holdings, plans, reading, data, mymoney };
 })();
