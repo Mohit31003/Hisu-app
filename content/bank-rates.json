@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-15",
+  "note": "Indicative FD rates for general citizens under ₹3 crore. Rates change often — confirm with the bank before opening a deposit.",
+  "banks": [
+    { "id": "hdfc", "name": "HDFC Bank", "type": "Private", "minDeposit": 5000, "rates": { "1y": 6.60, "2y": 7.00, "3y": 7.00, "5y": 7.00 }, "url": "" },
+    { "id": "icici", "name": "ICICI Bank", "type": "Private", "minDeposit": 10000, "rates": { "1y": 6.70, "2y": 7.00, "3y": 7.00, "5y": 7.00 }, "url": "" },
+    { "id": "sbi", "name": "State Bank of India", "type": "Public", "minDeposit": 1000, "rates": { "1y": 6.50, "2y": 6.75, "3y": 6.75, "5y": 6.50 }, "url": "" },
+    { "id": "axis", "name": "Axis Bank", "type": "Private", "minDeposit": 5000, "rates": { "1y": 6.70, "2y": 7.00, "3y": 7.10, "5y": 7.00 }, "url": "" },
+    { "id": "kotak", "name": "Kotak Mahindra Bank", "type": "Private", "minDeposit": 5000, "rates": { "1y": 6.90, "2y": 7.00, "3y": 7.00, "5y": 6.90 }, "url": "" },
+    { "id": "bob", "name": "Bank of Baroda", "type": "Public", "minDeposit": 1000, "rates": { "1y": 6.85, "2y": 7.00, "3y": 7.00, "5y": 6.50 }, "url": "" },
+    { "id": "pnb", "name": "Punjab National Bank", "type": "Public", "minDeposit": 1000, "rates": { "1y": 6.80, "2y": 6.85, "3y": 6.85, "5y": 6.50 }, "url": "" },
+    { "id": "idfc", "name": "IDFC FIRST Bank", "type": "Private", "minDeposit": 10000, "rates": { "1y": 7.25, "2y": 7.50, "3y": 7.50, "5y": 7.25 }, "url": "" },
+    { "id": "yes", "name": "YES Bank", "type": "Private", "minDeposit": 10000, "rates": { "1y": 7.25, "2y": 7.50, "3y": 7.75, "5y": 7.25 }, "url": "" },
+    { "id": "indusind", "name": "IndusInd Bank", "type": "Private", "minDeposit": 10000, "rates": { "1y": 7.25, "2y": 7.50, "3y": 7.50, "5y": 7.25 }, "url": "" },
+    { "id": "federal", "name": "Federal Bank", "type": "Private", "minDeposit": 1000, "rates": { "1y": 6.80, "2y": 7.00, "3y": 7.00, "5y": 6.60 }, "url": "" },
+    { "id": "bandhan", "name": "Bandhan Bank", "type": "Private", "minDeposit": 1000, "rates": { "1y": 7.50, "2y": 7.75, "3y": 7.75, "5y": 7.25 }, "url": "" }
+  ]
+}

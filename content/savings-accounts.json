@@ -1,0 +1,15 @@
+{
+  "id": "savings-accounts",
+  "title": "Savings accounts",
+  "updatedOn": "2026-12-15",
+  "note": "Rates on balances up to ₹1 lakh unless stated. Minimum balance rules apply.",
+  "ctaLabel": "Open account",
+  "items": [
+    { "id": "idfc-savings", "name": "IDFC FIRST Bank", "sub": "Up to ₹1L · zero balance option", "highlight": "7.25%", "score": 7.25, "details": [{ "label": "Min balance", "value": "₹0" }, { "label": "Above ₹1L", "value": "7.75%" }], "url": "" },
+    { "id": "yes-savings", "name": "YES Bank", "sub": "Savings plus", "highlight": "7.25%", "score": 7.25, "details": [{ "label": "Min balance", "value": "₹10,000" }, { "label": "Above ₹1L", "value": "7.25%" }], "url": "" },
+    { "id": "kotak-savings", "name": "Kotak 811", "sub": "Digital savings", "highlight": "7.00%", "score": 7, "details": [{ "label": "Min balance", "value": "₹0" }, { "label": "Above ₹5L", "value": "6.00%" }], "url": "" },
+    { "id": "hdfc-savings", "name": "HDFC Bank", "sub": "Regular savings", "highlight": "3.00%", "score": 3, "details": [{ "label": "Min balance", "value": "₹10,000" }, { "label": "Above ₹50L", "value": "3.50%" }], "url": "" },
+    { "id": "sbi-savings", "name": "State Bank of India", "sub": "Regular savings", "highlight": "2.70%", "score": 2.7, "details": [{ "label": "Min balance", "value": "₹3,000" }, { "label": "Above ₹10L", "value": "3.00%" }], "url": "" },
+    { "id": "postoffice-savings", "name": "Post Office Savings", "sub": "Government scheme", "highlight": "4.00%", "score": 4, "details": [{ "label": "Min balance", "value": "₹500" }, { "label": "Limit", "value": "No cap" }], "url": "" }
+  ]
+}

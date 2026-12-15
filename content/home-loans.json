@@ -1,0 +1,118 @@
+{
+  "id": "home-loans",
+  "title": "Home loans",
+  "updatedOn": "2026-12-15",
+  "note": "Rates are indicative for salaried borrowers \u2014 your final rate depends on credit score and property.",
+  "ctaLabel": "Check rate",
+  "items": [
+    {
+      "id": "sbi-home",
+      "name": "State Bank of India",
+      "sub": "Floating \u00b7 EBLR linked",
+      "highlight": "8.25%",
+      "score": 8.25,
+      "details": [
+        {
+          "label": "Processing fee",
+          "value": "0.35%"
+        },
+        {
+          "label": "Max tenure",
+          "value": "30 years"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "hdfc-home",
+      "name": "HDFC Bank",
+      "sub": "Floating \u00b7 repo linked",
+      "highlight": "8.35%",
+      "score": 8.35,
+      "details": [
+        {
+          "label": "Processing fee",
+          "value": "\u20b93,000 + GST"
+        },
+        {
+          "label": "Max tenure",
+          "value": "30 years"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "icici-home",
+      "name": "ICICI Bank",
+      "sub": "Floating",
+      "highlight": "8.40%",
+      "score": 8.4,
+      "details": [
+        {
+          "label": "Processing fee",
+          "value": "0.5%"
+        },
+        {
+          "label": "Max tenure",
+          "value": "30 years"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "bob-home",
+      "name": "Bank of Baroda",
+      "sub": "Floating",
+      "highlight": "8.15%",
+      "score": 8.15,
+      "details": [
+        {
+          "label": "Processing fee",
+          "value": "\u20b98,500"
+        },
+        {
+          "label": "Max tenure",
+          "value": "30 years"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "lic-hfl",
+      "name": "LIC HFL",
+      "sub": "Floating",
+      "highlight": "8.50%",
+      "score": 8.5,
+      "details": [
+        {
+          "label": "Processing fee",
+          "value": "0.25%"
+        },
+        {
+          "label": "Max tenure",
+          "value": "30 years"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "axis-home",
+      "name": "Axis Bank",
+      "sub": "Floating",
+      "highlight": "8.60%",
+      "score": 8.6,
+      "details": [
+        {
+          "label": "Processing fee",
+          "value": "1%"
+        },
+        {
+          "label": "Max tenure",
+          "value": "30 years"
+        }
+      ],
+      "url": ""
+    }
+  ],
+  "sortDir": "asc"
+}
