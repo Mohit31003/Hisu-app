@@ -34,6 +34,9 @@ for (const id of RATE_SETS) {
   catch (e) { problems.push(id + '.json: missing'); }
 }
 
+let news = { items: [] };
+try { news = await readJson(path.join(CONTENT, 'news.json')); } catch (e) { /* optional */ }
+
 let bankRates = null;
 try { bankRates = await readJson(path.join(CONTENT, 'bank-rates.json')); } catch (e) { problems.push('bank-rates.json: missing'); }
 
@@ -109,6 +112,7 @@ const liveNotices = (notices.items || []).filter((n) => !n.expiresOn || n.expire
 await writeJson(path.join(SRC, 'data', 'notices.json'), { version: notices.version || 1, updatedOn: notices.updatedOn || today, items: liveNotices });
 
 if (bankRates) await writeJson(path.join(SRC, 'data', 'bank-rates.json'), bankRates);
+await writeJson(path.join(SRC, 'data', 'news.json'), news);
 for (const id of RATE_SETS) {
   if (rateSets[id]) await writeJson(path.join(SRC, 'data', id + '.json'), rateSets[id]);
 }
@@ -130,6 +134,7 @@ window.FHLearnPaths = ${JSON.stringify(paths.items, null, 2)};
 window.FHNotices = ${JSON.stringify(liveNotices, null, 2)};
 window.FHBankRates = ${JSON.stringify(bankRates || { banks: [] }, null, 2)};
 window.FHRateSets = ${JSON.stringify(rateSets, null, 2)};
+window.FHNews = ${JSON.stringify(news, null, 2)};
 `;
 await writeFile(path.join(SRC, 'js', 'data', 'bundled-content.js'), bundled);
 
