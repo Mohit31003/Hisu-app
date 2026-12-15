@@ -1,5 +1,5 @@
 /* sw.js */
-const CACHE_NAME = 'hisu-cache-v63';
+const CACHE_NAME = 'hisu-cache-v64';
 
 const ASSETS = [
   './',
@@ -23,6 +23,7 @@ const ASSETS = [
   './data/glossary.json',
   './data/home-loans.json',
   './data/insurance.json',
+  './data/news.json',
   './data/notices.json',
   './data/paths.json',
   './data/quizzes.json',
@@ -111,6 +112,7 @@ const ASSETS = [
   './js/ui/ui-loans.js',
   './js/ui/ui-money.js',
   './js/ui/ui-networth.js',
+  './js/ui/ui-news.js',
   './js/ui/ui-notice.js',
   './js/ui/ui-numbers-form.js',
   './js/ui/ui-offer.js',
