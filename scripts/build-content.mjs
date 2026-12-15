@@ -27,6 +27,15 @@ const categories = await readJson(path.join(CONTENT, 'categories.json'));
 const glossary = await readJson(path.join(CONTENT, 'glossary.json'));
 const paths = await readJson(path.join(CONTENT, 'paths.json'));
 const notices = await readJson(path.join(CONTENT, 'notices.json'));
+const RATE_SETS = ['credit-cards', 'home-loans', 'savings-accounts', 'insurance'];
+const rateSets = {};
+for (const id of RATE_SETS) {
+  try { rateSets[id] = await readJson(path.join(CONTENT, id + '.json')); }
+  catch (e) { problems.push(id + '.json: missing'); }
+}
+
+let bankRates = null;
+try { bankRates = await readJson(path.join(CONTENT, 'bank-rates.json')); } catch (e) { problems.push('bank-rates.json: missing'); }
 
 const dirs = (await readdir(path.join(CONTENT, 'articles'), { withFileTypes: true }))
   .filter((d) => d.isDirectory())
@@ -99,6 +108,11 @@ await writeJson(path.join(SRC, 'data', 'paths.json'), { version: paths.version |
 const liveNotices = (notices.items || []).filter((n) => !n.expiresOn || n.expiresOn >= today);
 await writeJson(path.join(SRC, 'data', 'notices.json'), { version: notices.version || 1, updatedOn: notices.updatedOn || today, items: liveNotices });
 
+if (bankRates) await writeJson(path.join(SRC, 'data', 'bank-rates.json'), bankRates);
+for (const id of RATE_SETS) {
+  if (rateSets[id]) await writeJson(path.join(SRC, 'data', id + '.json'), rateSets[id]);
+}
+
 // rates + affiliate
 for (const f of ['rates.json', 'affiliate.json']) {
   try {
@@ -114,6 +128,8 @@ window.FHQuizData = ${JSON.stringify(quizzes, null, 2)};
 window.FHGlossary = ${JSON.stringify(glossary.items, null, 2)};
 window.FHLearnPaths = ${JSON.stringify(paths.items, null, 2)};
 window.FHNotices = ${JSON.stringify(liveNotices, null, 2)};
+window.FHBankRates = ${JSON.stringify(bankRates || { banks: [] }, null, 2)};
+window.FHRateSets = ${JSON.stringify(rateSets, null, 2)};
 `;
 await writeFile(path.join(SRC, 'js', 'data', 'bundled-content.js'), bundled);
 
