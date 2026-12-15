@@ -150,6 +150,14 @@ const loadPaths = () => loadJsonFile('src/data/paths.json', PAGES_DATA + 'paths.
 const loadNotices = () => loadJsonFile('src/data/notices.json', PAGES_DATA + 'notices.json', 'notices');
 const loadRates = () => loadJsonFile('src/rates.json', PAGES_ROOT + 'src/rates.json', 'rates');
 const loadOffers = () => loadJsonFile('src/affiliate.json', PAGES_ROOT + 'src/affiliate.json', 'offers');
+const loadBankRates = () => loadJsonFile('src/data/bank-rates.json', PAGES_DATA + 'bank-rates.json', 'bankRates');
+const RATE_SETS = [
+  { id: 'credit-cards', title: 'Credit cards' },
+  { id: 'home-loans', title: 'Home loans' },
+  { id: 'savings-accounts', title: 'Savings accounts' },
+  { id: 'insurance', title: 'Health insurance' }
+];
+const loadRateSet = (id) => loadJsonFile('src/data/' + id + '.json', PAGES_DATA + id + '.json', 'set_' + id);
 
 /* ---------------------- publish helper ---------------------- */
 async function save(repoPath, obj, label, msgEl) {
@@ -193,6 +201,8 @@ routes.home = async () => {
       <button class="box" data-go="paths"><span class="ic">🧭</span><span class="t">Paths</span><span class="s" id="cPaths">loading…</span></button>
       <button class="box" data-go="glossary"><span class="ic">📖</span><span class="t">Glossary</span><span class="s" id="cGlossary">loading…</span></button>
       <button class="box" data-go="offers"><span class="ic">🏷️</span><span class="t">Offers</span><span class="s" id="cOffers">loading…</span></button>
+      <button class="box" data-go="banks"><span class="ic">🏦</span><span class="t">Bank rates</span><span class="s" id="cBanks">loading…</span></button>
+      <button class="box" data-go="ratesets"><span class="ic">🏷️</span><span class="t">Rates &amp; picks</span><span class="s">Cards, loans, insurance</span></button>
     </div>
 
     <h2 class="sec">Tools</h2>
@@ -214,6 +224,7 @@ routes.home = async () => {
   loadPaths().then((d) => set('cPaths', d.items.length + ' paths')).catch(() => set('cPaths', '—'));
   loadGlossary().then((d) => set('cGlossary', d.items.length + ' terms')).catch(() => set('cGlossary', '—'));
   loadOffers().then((d) => set('cOffers', (d.offers || []).length + ' offers')).catch(() => set('cOffers', '—'));
+  loadBankRates().then((d) => set('cBanks', (d.banks || []).length + ' banks')).catch(() => set('cBanks', '—'));
 };
 
 /* ---------------------- SETTINGS ---------------------- */
@@ -764,6 +775,110 @@ routes.offers = async () => {
     });
   };
   draw();
+};
+
+
+/* ---------------------- BANK RATES ---------------------- */
+routes.banks = async () => {
+  app.innerHTML = `<button class="back" data-go="home">← Home</button><div class="card"><div class="empty">Loading…</div></div>`;
+  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
+  let data;
+  try { data = await loadBankRates(); } catch (e) { app.innerHTML = '<div class="card">Load fail</div>'; return; }
+  const days = (d) => Math.floor((Date.now() - new Date(d + 'T00:00:00').getTime()) / 86400000);
+  const age = data.updatedOn ? days(data.updatedOn) : 999;
+
+  app.innerHTML = `
+    <button class="back" data-go="home">← Home</button>
+    <div class="card">
+      <label><span>Updated on</span><input id="bDate" type="date" value="${esc(data.updatedOn || today())}" /></label>
+      <div class="msg ${age > 30 ? 'err' : 'ok'}">${age > 30 ? '⚠️ ' + age + ' din purana — rates update karo' : 'Updated ' + age + ' din pehle'}</div>
+      <div class="hint" style="margin-top:6px;">Har bank: 1/2/3/5 saal ka rate + affiliate link (khaali chhod do to "Open" button nahi dikhega).</div>
+    </div>
+    ${(data.banks || []).map((b, i) => `
+      <div class="card">
+        <div class="item-t">${esc(b.name)} <span class="chip">${esc(b.type || '')}</span></div>
+        <div class="row3" style="margin-top:8px;">
+          ${['1y', '2y', '3y', '5y'].map((k) => `<label style="margin:0"><span>${k.replace('y', ' yr')}</span><input data-b="${i}" data-k="${k}" type="number" step="0.05" value="${b.rates[k] || ''}" /></label>`).join('')}
+        </div>
+        <label style="margin-top:8px;"><span>Affiliate link</span><input data-b="${i}" data-k="url" value="${esc(b.url || '')}" placeholder="https://..." /></label>
+      </div>`).join('')}
+    <div class="card">
+      <div class="btns"><button class="btn primary" id="bSave">Publish bank rates</button></div>
+      <div class="msg" id="msg"></div>
+    </div>`;
+
+  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
+  $('bSave').addEventListener('click', async () => {
+    const out = JSON.parse(JSON.stringify(data));
+    out.updatedOn = $('bDate').value || today();
+    out.banks.forEach((b, i) => {
+      ['1y', '2y', '3y', '5y'].forEach((k) => {
+        const el = document.querySelector(`[data-b="${i}"][data-k="${k}"]`);
+        if (el && el.value !== '') b.rates[k] = Number(el.value);
+      });
+      const u = document.querySelector(`[data-b="${i}"][data-k="url"]`);
+      if (u) b.url = u.value.trim();
+    });
+    const ok = await save('content/bank-rates.json', out, 'bank rates', $('msg'));
+    if (ok) delete cache.bankRates;
+  });
+};
+
+
+/* ---------------------- RATE SETS (cards / loans / savings / insurance) ---------------------- */
+routes.ratesets = async () => {
+  app.innerHTML = `<button class="back" data-go="home">← Home</button>
+    <div class="card">
+      ${RATE_SETS.map((s) => `<button class="btn" style="width:100%;margin-bottom:8px;text-align:left;" data-set="${s.id}">${s.title} ›</button>`).join('')}
+    </div>`;
+  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
+  app.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', () => go('rateset', b.dataset.set)));
+};
+
+routes.rateset = async (setId) => {
+  app.innerHTML = `<button class="back" data-go="ratesets">← Rates & picks</button><div class="card"><div class="empty">Loading…</div></div>`;
+  app.querySelector('[data-go]').addEventListener('click', () => go('ratesets'));
+  let data;
+  try { data = await loadRateSet(setId); } catch (e) { app.innerHTML = '<div class="card">Load fail</div>'; return; }
+
+  app.innerHTML = `
+    <button class="back" data-go="ratesets">← Rates & picks</button>
+    <div class="card">
+      <div class="item-t" style="margin-bottom:6px;">${esc(data.title || setId)}</div>
+      <label><span>Updated on</span><input id="rsDate" type="date" value="${esc(data.updatedOn || today())}" /></label>
+      <label><span>Note (app me dikhta hai)</span><textarea id="rsNote">${esc(data.note || '')}</textarea></label>
+      <label><span>Button label</span><input id="rsCta" value="${esc(data.ctaLabel || 'Open')}" /></label>
+      <div class="btns"><button class="btn primary" id="rsSave">Publish</button></div>
+      <div class="msg" id="msg"></div>
+    </div>
+    ${(data.items || []).map((it, i) => `
+      <div class="card">
+        <div class="item-t">${esc(it.name)}</div>
+        <div class="item-s" style="margin:2px 0 8px;">${esc(it.sub || '')}</div>
+        <div class="row">
+          <label style="margin:0"><span>Highlight</span><input data-i="${i}" data-k="highlight" value="${esc(it.highlight || '')}" /></label>
+          <label style="margin:0"><span>Score (sort)</span><input data-i="${i}" data-k="score" type="number" step="0.05" value="${esc(it.score || '')}" /></label>
+        </div>
+        <label style="margin-top:8px;"><span>Affiliate link</span><input data-i="${i}" data-k="url" value="${esc(it.url || '')}" placeholder="https://..." /></label>
+      </div>`).join('')}`;
+
+  app.querySelector('[data-go]').addEventListener('click', () => go('ratesets'));
+  $('rsSave').addEventListener('click', async () => {
+    const out = JSON.parse(JSON.stringify(data));
+    out.updatedOn = $('rsDate').value || today();
+    out.note = $('rsNote').value.trim();
+    out.ctaLabel = $('rsCta').value.trim() || 'Open';
+    (out.items || []).forEach((it, i) => {
+      const h = document.querySelector(`[data-i="${i}"][data-k="highlight"]`);
+      const s = document.querySelector(`[data-i="${i}"][data-k="score"]`);
+      const u = document.querySelector(`[data-i="${i}"][data-k="url"]`);
+      if (h) it.highlight = h.value.trim();
+      if (s) it.score = Number(s.value) || 0;
+      if (u) it.url = u.value.trim();
+    });
+    const ok = await save('content/' + setId + '.json', out, setId, $('msg'));
+    if (ok) delete cache['set_' + setId];
+  });
 };
 
 /* ---------------------- BACKUP ---------------------- */
