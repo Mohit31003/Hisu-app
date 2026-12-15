@@ -1,5 +1,5 @@
 {
-  "updatedOn": "2026-12-11",
+  "updatedOn": "2026-12-15",
   "disclosure": "HISU may earn a commission from some links. It never changes our ranking.",
   "offers": [
     {
@@ -26,6 +26,31 @@
       "title": "Compare credit cards",
       "url": "https://example.com/cards?sub=compare",
       "priority": 5,
+      "active": false
+    },
+    {
+      "id": "ab-maza-ayega-na-bidu",
+      "surfaces": [
+        "home",
+        "tool:rd"
+      ],
+      "format": "block",
+      "title": "ab maza ayega na bidu",
+      "url": "Https://google com",
+      "priority": 5,
+      "active": false
+    },
+    {
+      "id": "ab-hoga-asli-maza",
+      "surfaces": [
+        "home",
+        "article",
+        "tool:fd"
+      ],
+      "format": "line",
+      "title": "Ab hoga asli maza",
+      "url": "Https://google com",
+      "priority": 2,
       "active": false
     }
   ]
