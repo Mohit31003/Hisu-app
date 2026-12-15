@@ -6,6 +6,15 @@ window.FHUINews = (() => {
     return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
 
+  // summary me kabhi kabhi HTML aa jata hai — hata do
+  function plain(s) {
+    return String(s || '')
+      .replace(/<[^>]*>/g, ' ')
+      .replace(/<[^>]*$/, ' ')
+      .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&')
+      .replace(/\s+/g, ' ').trim();
+  }
+
   function items() {
     const d = window.FHNews || { items: [] };
     return (d.items || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
@@ -23,12 +32,12 @@ window.FHUINews = (() => {
             <h2 class="calc-title">News</h2>
           </div>
         </div>
-        <div class="nw-note">Finance news jo aapke paise se judi hai. Source link par poori khabar khulegi.</div>
+        <div class="nw-note">Finance news that affects your money. Open the source link for the full story.</div>
         <div class="nw-list">
           ${list.map((n) => `
             <a class="nw-row" href="${esc(n.url || '#')}" target="_blank" rel="noopener">
               <div class="nw-title">${esc(n.title)}</div>
-              ${n.summary ? `<div class="nw-sum">${esc(n.summary)}</div>` : ''}
+              ${n.summary ? `<div class="nw-sum">${esc(plain(n.summary))}</div>` : ''}
               <div class="nw-meta">${esc(n.source || '')}${n.date ? ' · ' + esc(n.date) : ''}</div>
             </a>
           `).join('') || '<div class="nw-empty">Abhi koi news nahi. Roz 8 AM aur 6 PM par update hoti hai.</div>'}

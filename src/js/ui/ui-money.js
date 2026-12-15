@@ -175,19 +175,19 @@ window.FHUIMoney = (() => {
         const list = window.FHInsights ? window.FHInsights.top(2) : [];
         if (!list.length) return '';
         return `
-          <div class="insight-card">
-            <div class="insight-head">Aapke liye</div>
+          <div class="tip-card">
+            <div class="tip-head">For you</div>
             ${list.map((x, i) => `
-              <div class="insight-row tone-${x.tone}">
-                <div class="insight-title">${x.title}</div>
-                <div class="insight-body">${x.body}</div>
-                <button type="button" class="insight-act" data-insight="${i}">${x.action.label} ›</button>
+              <div class="tip-row tone-${x.tone}">
+                <div class="tip-title">${x.title}</div>
+                <div class="tip-body">${x.body}</div>
+                <button type="button" class="tip-act" data-insight="${i}">${x.action.label} ›</button>
               </div>
             `).join('')}
           </div>`;
       })()}
 
-      ${empty ? `
+      ${empty && !(window.FHInsights && window.FHInsights.top(1).length) ? `
         <div class="calc-card">
           <div class="empty-title">Your dashboard is empty</div>
           <div class="empty-text" style="margin:6px 0 12px;">Two steps and this becomes your money dashboard.</div>
@@ -244,20 +244,6 @@ window.FHUIMoney = (() => {
         `;
       })()}
 
-      ${rem.all.length ? `
-        <div class="home-section-head">
-          <span class="home-section-title">Coming up</span>
-          <button type="button" class="home-section-link" data-page="reminders">View all</button>
-        </div>
-        <button type="button" class="rem-strip" data-page="reminders">
-          ${rem.all.slice(0, 2).map((i) => `
-            <span class="rem-strip-row">
-              <span class="rem-strip-title">${i.title}</span>
-              <span class="rem-strip-days ${i.days <= 7 ? 'soon' : ''}">${i.days === 0 ? 'today' : i.days + 'd'}</span>
-            </span>
-          `).join('')}
-        </button>
-      ` : ''}
 
       ${(() => {
         const list = window.FHUINews ? window.FHUINews.items().slice(0, 3) : [];
@@ -294,18 +280,6 @@ window.FHUIMoney = (() => {
         }).join('')}
       </div>
 
-      ${suggestArticle ? `
-        <div class="home-section-head">
-          <span class="home-section-title">Learn</span>
-          <button type="button" class="home-section-link" id="openLearn">All articles</button>
-        </div>
-        <button type="button" class="rem-strip" data-article="${suggestArticle.id}">
-          <span class="rem-strip-row">
-            <span class="rem-strip-title">${suggestArticle.title}</span>
-            <span class="rem-strip-days">${isNewArticle ? '<span class="new-dot" style="position:static;display:inline-block;margin-right:4px;"></span>New' : (suggestArticle.instrument || 'Read')}</span>
-          </span>
-        </button>
-      ` : ''}
 
 
       <div class="home-section-head">
