@@ -30,6 +30,16 @@ const NOISE = [
 ];
 const NON_FINANCE = ['movie', 'film', 'song', 'match', 'tournament', 'election rally'];
 
+// HTML tags + entities hatao (Google News description me <a> aata hai)
+function plain(s) {
+  return String(s || '')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/<[^>]*$/, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'")
+    .replace(/\s+/g, ' ').trim();
+}
+
 function strip(s) {
   return String(s || '')
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
@@ -120,7 +130,7 @@ for (const f of cfg.feeds || []) {
     fresh.push({
       id: 'n-' + ts(it.pub) + '-' + key.split(' ').slice(0, 3).join('-').slice(0, 30),
       title: cleanTitle(it.title),
-      summary: it.desc.slice(0, 220),
+      summary: plain(it.desc).slice(0, 220),
       source: sourceOf(it.title) || f.name,
       url: it.link,
       date: it.pub ? new Date(it.pub).toISOString().slice(0, 10) : today,
