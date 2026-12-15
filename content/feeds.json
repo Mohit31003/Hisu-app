@@ -1,0 +1,22 @@
+{
+  "updatedOn": "2026-12-15",
+  "note": "Digest ke liye feeds. Google News query-feeds targeted results dete hain; RBI official feed rate circulars ke liye.",
+  "feeds": [
+    { "id": "gn-repo", "name": "Google News · repo rate", "url": "https://news.google.com/rss/search?q=RBI+repo+rate+when:7d&hl=en-IN&gl=IN&ceid=IN:en" },
+    { "id": "gn-ppf", "name": "Google News · PPF / small savings", "url": "https://news.google.com/rss/search?q=PPF+OR+%22small+savings%22+interest+rate+when:14d&hl=en-IN&gl=IN&ceid=IN:en" },
+    { "id": "gn-tax", "name": "Google News · income tax rules", "url": "https://news.google.com/rss/search?q=income+tax+new+rule+India+when:7d&hl=en-IN&gl=IN&ceid=IN:en" },
+    { "id": "gn-mf", "name": "Google News · SEBI / mutual funds", "url": "https://news.google.com/rss/search?q=SEBI+mutual+fund+rule+when:7d&hl=en-IN&gl=IN&ceid=IN:en" },
+    { "id": "gn-card", "name": "Google News · cards / UPI", "url": "https://news.google.com/rss/search?q=credit+card+OR+UPI+new+rule+India+when:7d&hl=en-IN&gl=IN&ceid=IN:en" },
+    { "id": "rbi", "name": "RBI press releases", "url": "https://www.rbi.org.in/pressreleases_rss.xml" }
+  ],
+  "keywords": [
+    "repo rate", "interest rate", "ppf", "small savings", "nsc", "ssy", "scss",
+    "income tax", "tds", "gst", "mutual fund", "sip", "insurance", "irdai",
+    "upi", "credit card", "home loan", "personal loan", "emi", "nps", "epf",
+    "deadline", "due date", "slab", "deduction", "pension", "rbi"
+  ],
+  "exclude": [
+    "money market operations", "statement of position", "auction", "tender",
+    "recruitment", "result of the", "defaulter", "recovery certificate"
+  ]
+}
