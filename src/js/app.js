@@ -414,6 +414,34 @@
         return;
       }
 
+      if (state.page === 'mymoney') {
+        window.FHUIMoney.mymoney(els.mainView, {
+          onBack: () => { state.page = null; state.tab = 'money'; render(); },
+          onOpenHoldings: () => { state.page = 'holdings'; render(); },
+          onEditNumbers: () => { state.page = 'numbers-form'; render(); },
+          onOpenGoals: () => { state.page = 'goals'; render(); },
+          onOpenLoans: () => { state.page = 'loans'; render(); },
+          onOpenNetWorth: () => { state.page = 'networth'; render(); }
+        });
+        return;
+      }
+
+      if (state.page === 'rates') {
+        window.FHUIRates.render(els.mainView, {
+          setId: state.rateSetId || 'credit-cards',
+          onBack: () => { state.page = null; state.tab = 'money'; render(); }
+        });
+        return;
+      }
+
+      if (state.page === 'bank-rates') {
+        window.FHUIBankRates.render(els.mainView, {
+          onBack: () => { state.page = null; state.tab = 'tools'; render(); },
+          onNotify: showToast
+        });
+        return;
+      }
+
       if (state.page === 'reading') {
         window.FHUIMoney.reading(els.mainView, {
           onBack: () => { state.page = null; state.tab = 'money'; render(); },
@@ -558,6 +586,9 @@
           onOpenReminders: () => { state.page = 'reminders'; render(); },
           onOpenAboutYou: () => { state.page = 'about-you'; render(); },
           onGoTab: (tab) => { state.page = null; state.tab = tab; render(); },
+          onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); },
+          onOpenMyMoney: () => { state.activeToolId = null; state.page = 'mymoney'; render(); },
+          onOpenRates: (id) => { state.activeToolId = null; state.rateSetId = id; state.page = 'rates'; render(); },
           onOpenToolsSheet: () => { if (window.FHUIToolsSheet) window.FHUIToolsSheet.open(openTool); },
           onEditNumbers: () => { state.page = 'numbers-form'; render(); },
           onOpenArticle: (id) => { state.articleId = id; state.learnCatId = null; state.page = 'learn-article'; render(); },
@@ -598,6 +629,7 @@
         filterQuery: state.searchQuery,
         onOpenTool: openTool,
         onOpenCompare: () => { state.tab = 'tax'; render(); },
+        onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); },
         onOpenToolsSheet: () => { if (window.FHUIToolsSheet) window.FHUIToolsSheet.open(openTool); }
       });
     }
