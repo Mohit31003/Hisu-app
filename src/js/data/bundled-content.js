@@ -4134,12 +4134,12 @@ window.FHGlossary = [
     "text": "Fixed deposit — money locked with a bank for a fixed term at a fixed rate."
   },
   {
-    "term": "FIRE",
-    "text": "Financial independence, retire early — a corpus large enough to live without a salary."
-  },
-  {
     "term": "FOIR",
     "text": "Fixed obligation to income ratio — how much of your income goes to EMIs. Lenders usually cap it near 50%."
+  },
+  {
+    "term": "FIRE",
+    "text": "Financial independence, retire early — a corpus large enough to live without a salary."
   },
   {
     "term": "Gratuity",
@@ -4234,12 +4234,12 @@ window.FHGlossary = [
     "text": "Systematic investment plan — investing a fixed amount in a mutual fund every month."
   },
   {
-    "term": "SSY",
-    "text": "Sukanya Samriddhi Yojana — a savings scheme for a girl child, maturing at 21 years."
-  },
-  {
     "term": "STCG",
     "text": "Short-term capital gains — profit on an asset held for less than the specified period."
+  },
+  {
+    "term": "SSY",
+    "text": "Sukanya Samriddhi Yojana — a savings scheme for a girl child, maturing at 21 years."
   },
   {
     "term": "Surcharge",
@@ -4397,3 +4397,619 @@ window.FHNotices = [
     "link": "learn-dates"
   }
 ];
+window.FHBankRates = {
+  "version": 1,
+  "updatedOn": "2026-12-15",
+  "note": "Indicative FD rates for general citizens under ₹3 crore. Rates change often — confirm with the bank before opening a deposit.",
+  "banks": [
+    {
+      "id": "hdfc",
+      "name": "HDFC Bank",
+      "type": "Private",
+      "minDeposit": 5000,
+      "rates": {
+        "1y": 6.6,
+        "2y": 7,
+        "3y": 7,
+        "5y": 7
+      },
+      "url": ""
+    },
+    {
+      "id": "icici",
+      "name": "ICICI Bank",
+      "type": "Private",
+      "minDeposit": 10000,
+      "rates": {
+        "1y": 6.7,
+        "2y": 7,
+        "3y": 7,
+        "5y": 7
+      },
+      "url": ""
+    },
+    {
+      "id": "sbi",
+      "name": "State Bank of India",
+      "type": "Public",
+      "minDeposit": 1000,
+      "rates": {
+        "1y": 6.5,
+        "2y": 6.75,
+        "3y": 6.75,
+        "5y": 6.5
+      },
+      "url": ""
+    },
+    {
+      "id": "axis",
+      "name": "Axis Bank",
+      "type": "Private",
+      "minDeposit": 5000,
+      "rates": {
+        "1y": 6.7,
+        "2y": 7,
+        "3y": 7.1,
+        "5y": 7
+      },
+      "url": ""
+    },
+    {
+      "id": "kotak",
+      "name": "Kotak Mahindra Bank",
+      "type": "Private",
+      "minDeposit": 5000,
+      "rates": {
+        "1y": 6.9,
+        "2y": 7,
+        "3y": 7,
+        "5y": 6.9
+      },
+      "url": ""
+    },
+    {
+      "id": "bob",
+      "name": "Bank of Baroda",
+      "type": "Public",
+      "minDeposit": 1000,
+      "rates": {
+        "1y": 6.85,
+        "2y": 7,
+        "3y": 7,
+        "5y": 6.5
+      },
+      "url": ""
+    },
+    {
+      "id": "pnb",
+      "name": "Punjab National Bank",
+      "type": "Public",
+      "minDeposit": 1000,
+      "rates": {
+        "1y": 6.8,
+        "2y": 6.85,
+        "3y": 6.85,
+        "5y": 6.5
+      },
+      "url": ""
+    },
+    {
+      "id": "idfc",
+      "name": "IDFC FIRST Bank",
+      "type": "Private",
+      "minDeposit": 10000,
+      "rates": {
+        "1y": 7.25,
+        "2y": 7.5,
+        "3y": 7.5,
+        "5y": 7.25
+      },
+      "url": ""
+    },
+    {
+      "id": "yes",
+      "name": "YES Bank",
+      "type": "Private",
+      "minDeposit": 10000,
+      "rates": {
+        "1y": 7.25,
+        "2y": 7.5,
+        "3y": 7.75,
+        "5y": 7.25
+      },
+      "url": ""
+    },
+    {
+      "id": "indusind",
+      "name": "IndusInd Bank",
+      "type": "Private",
+      "minDeposit": 10000,
+      "rates": {
+        "1y": 7.25,
+        "2y": 7.5,
+        "3y": 7.5,
+        "5y": 7.25
+      },
+      "url": ""
+    },
+    {
+      "id": "federal",
+      "name": "Federal Bank",
+      "type": "Private",
+      "minDeposit": 1000,
+      "rates": {
+        "1y": 6.8,
+        "2y": 7,
+        "3y": 7,
+        "5y": 6.6
+      },
+      "url": ""
+    },
+    {
+      "id": "bandhan",
+      "name": "Bandhan Bank",
+      "type": "Private",
+      "minDeposit": 1000,
+      "rates": {
+        "1y": 7.5,
+        "2y": 7.75,
+        "3y": 7.75,
+        "5y": 7.25
+      },
+      "url": ""
+    }
+  ]
+};
+window.FHRateSets = {
+  "credit-cards": {
+    "id": "credit-cards",
+    "title": "Credit cards",
+    "updatedOn": "2026-12-15",
+    "note": "Fees and benefits change often — confirm with the issuer before applying.",
+    "ctaLabel": "Apply",
+    "items": [
+      {
+        "id": "hdfc-millennia",
+        "name": "HDFC Millennia",
+        "sub": "Cashback on online spends",
+        "highlight": "5% cashback",
+        "score": 5,
+        "details": [
+          {
+            "label": "Annual fee",
+            "value": "₹1,000"
+          },
+          {
+            "label": "Waiver",
+            "value": "₹1L spend"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "sbi-cashback",
+        "name": "SBI Cashback Card",
+        "sub": "Flat cashback, no categories",
+        "highlight": "5% online",
+        "score": 5,
+        "details": [
+          {
+            "label": "Annual fee",
+            "value": "₹999"
+          },
+          {
+            "label": "Waiver",
+            "value": "₹2L spend"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "axis-ace",
+        "name": "Axis ACE",
+        "sub": "Utility + offline rewards",
+        "highlight": "4% bills",
+        "score": 4,
+        "details": [
+          {
+            "label": "Annual fee",
+            "value": "₹499"
+          },
+          {
+            "label": "Waiver",
+            "value": "₹5L spend"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "icici-amazon",
+        "name": "ICICI Amazon Pay",
+        "sub": "Amazon spends",
+        "highlight": "5% Amazon",
+        "score": 4.5,
+        "details": [
+          {
+            "label": "Annual fee",
+            "value": "Nil"
+          },
+          {
+            "label": "Note",
+            "value": "Prime only"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "hdfc-infinia",
+        "name": "HDFC Infinia",
+        "sub": "Lounge + high value",
+        "highlight": "10 pts/₹150",
+        "score": 3,
+        "details": [
+          {
+            "label": "Annual fee",
+            "value": "₹12,500"
+          },
+          {
+            "label": "Waiver",
+            "value": "₹10L spend"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "kotak-league",
+        "name": "Kotak League",
+        "sub": "Mid-range rewards",
+        "highlight": "4 pts/₹150",
+        "score": 3.5,
+        "details": [
+          {
+            "label": "Annual fee",
+            "value": "₹1,499"
+          },
+          {
+            "label": "Waiver",
+            "value": "₹2L spend"
+          }
+        ],
+        "url": ""
+      }
+    ]
+  },
+  "home-loans": {
+    "id": "home-loans",
+    "title": "Home loans",
+    "updatedOn": "2026-12-15",
+    "note": "Rates are indicative for salaried borrowers — your final rate depends on credit score and property.",
+    "ctaLabel": "Check rate",
+    "items": [
+      {
+        "id": "sbi-home",
+        "name": "State Bank of India",
+        "sub": "Floating · EBLR linked",
+        "highlight": "8.25%",
+        "score": 8.25,
+        "details": [
+          {
+            "label": "Processing fee",
+            "value": "0.35%"
+          },
+          {
+            "label": "Max tenure",
+            "value": "30 years"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "hdfc-home",
+        "name": "HDFC Bank",
+        "sub": "Floating · repo linked",
+        "highlight": "8.35%",
+        "score": 8.35,
+        "details": [
+          {
+            "label": "Processing fee",
+            "value": "₹3,000 + GST"
+          },
+          {
+            "label": "Max tenure",
+            "value": "30 years"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "icici-home",
+        "name": "ICICI Bank",
+        "sub": "Floating",
+        "highlight": "8.40%",
+        "score": 8.4,
+        "details": [
+          {
+            "label": "Processing fee",
+            "value": "0.5%"
+          },
+          {
+            "label": "Max tenure",
+            "value": "30 years"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "bob-home",
+        "name": "Bank of Baroda",
+        "sub": "Floating",
+        "highlight": "8.15%",
+        "score": 8.15,
+        "details": [
+          {
+            "label": "Processing fee",
+            "value": "₹8,500"
+          },
+          {
+            "label": "Max tenure",
+            "value": "30 years"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "lic-hfl",
+        "name": "LIC HFL",
+        "sub": "Floating",
+        "highlight": "8.50%",
+        "score": 8.5,
+        "details": [
+          {
+            "label": "Processing fee",
+            "value": "0.25%"
+          },
+          {
+            "label": "Max tenure",
+            "value": "30 years"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "axis-home",
+        "name": "Axis Bank",
+        "sub": "Floating",
+        "highlight": "8.60%",
+        "score": 8.6,
+        "details": [
+          {
+            "label": "Processing fee",
+            "value": "1%"
+          },
+          {
+            "label": "Max tenure",
+            "value": "30 years"
+          }
+        ],
+        "url": ""
+      }
+    ],
+    "sortDir": "asc"
+  },
+  "savings-accounts": {
+    "id": "savings-accounts",
+    "title": "Savings accounts",
+    "updatedOn": "2026-12-15",
+    "note": "Rates on balances up to ₹1 lakh unless stated. Minimum balance rules apply.",
+    "ctaLabel": "Open account",
+    "items": [
+      {
+        "id": "idfc-savings",
+        "name": "IDFC FIRST Bank",
+        "sub": "Up to ₹1L · zero balance option",
+        "highlight": "7.25%",
+        "score": 7.25,
+        "details": [
+          {
+            "label": "Min balance",
+            "value": "₹0"
+          },
+          {
+            "label": "Above ₹1L",
+            "value": "7.75%"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "yes-savings",
+        "name": "YES Bank",
+        "sub": "Savings plus",
+        "highlight": "7.25%",
+        "score": 7.25,
+        "details": [
+          {
+            "label": "Min balance",
+            "value": "₹10,000"
+          },
+          {
+            "label": "Above ₹1L",
+            "value": "7.25%"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "kotak-savings",
+        "name": "Kotak 811",
+        "sub": "Digital savings",
+        "highlight": "7.00%",
+        "score": 7,
+        "details": [
+          {
+            "label": "Min balance",
+            "value": "₹0"
+          },
+          {
+            "label": "Above ₹5L",
+            "value": "6.00%"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "hdfc-savings",
+        "name": "HDFC Bank",
+        "sub": "Regular savings",
+        "highlight": "3.00%",
+        "score": 3,
+        "details": [
+          {
+            "label": "Min balance",
+            "value": "₹10,000"
+          },
+          {
+            "label": "Above ₹50L",
+            "value": "3.50%"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "sbi-savings",
+        "name": "State Bank of India",
+        "sub": "Regular savings",
+        "highlight": "2.70%",
+        "score": 2.7,
+        "details": [
+          {
+            "label": "Min balance",
+            "value": "₹3,000"
+          },
+          {
+            "label": "Above ₹10L",
+            "value": "3.00%"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "postoffice-savings",
+        "name": "Post Office Savings",
+        "sub": "Government scheme",
+        "highlight": "4.00%",
+        "score": 4,
+        "details": [
+          {
+            "label": "Min balance",
+            "value": "₹500"
+          },
+          {
+            "label": "Limit",
+            "value": "No cap"
+          }
+        ],
+        "url": ""
+      }
+    ]
+  },
+  "insurance": {
+    "id": "insurance",
+    "title": "Health insurance",
+    "updatedOn": "2026-12-15",
+    "note": "Premiums are indicative for a 30-year-old individual, ₹10 lakh cover. Confirm with the insurer.",
+    "ctaLabel": "See plan",
+    "items": [
+      {
+        "id": "niva-bupa",
+        "name": "Niva Bupa ReAssure",
+        "sub": "₹10L · no room rent cap",
+        "highlight": "₹9,800/yr",
+        "score": 4.6,
+        "details": [
+          {
+            "label": "Waiting",
+            "value": "3 years"
+          },
+          {
+            "label": "Restore",
+            "value": "Unlimited"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "star-health",
+        "name": "Star Health Family",
+        "sub": "₹10L · family floater",
+        "highlight": "₹11,200/yr",
+        "score": 4.4,
+        "details": [
+          {
+            "label": "Waiting",
+            "value": "3 years"
+          },
+          {
+            "label": "Restore",
+            "value": "Once a year"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "hdfc-ergo",
+        "name": "HDFC ERGO Optima",
+        "sub": "₹10L · no sub-limits",
+        "highlight": "₹10,400/yr",
+        "score": 4.5,
+        "details": [
+          {
+            "label": "Waiting",
+            "value": "3 years"
+          },
+          {
+            "label": "Restore",
+            "value": "Unlimited"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "icici-lombard",
+        "name": "ICICI Lombard Health",
+        "sub": "₹10L · cashless network",
+        "highlight": "₹10,900/yr",
+        "score": 4.3,
+        "details": [
+          {
+            "label": "Waiting",
+            "value": "4 years"
+          },
+          {
+            "label": "Restore",
+            "value": "Once a year"
+          }
+        ],
+        "url": ""
+      },
+      {
+        "id": "care-health",
+        "name": "Care Health Care",
+        "sub": "₹10L · day care cover",
+        "highlight": "₹9,200/yr",
+        "score": 4.2,
+        "details": [
+          {
+            "label": "Waiting",
+            "value": "3 years"
+          },
+          {
+            "label": "Restore",
+            "value": "Unlimited"
+          }
+        ],
+        "url": ""
+      }
+    ]
+  }
+};
