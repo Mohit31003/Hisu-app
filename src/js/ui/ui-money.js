@@ -152,24 +152,6 @@ window.FHUIMoney = (() => {
         </div>
       </div>
 
-      ${(function () {
-        const cards = window.FHCoach ? window.FHCoach.build() : [];
-        if (!cards.length) return '';
-        return `
-          <div class="coach-wrap">
-            ${cards.map((c) => `
-              <div class="coach-card ${c.tone}" data-coach="${c.id}">
-                <div class="coach-main">
-                  <div class="coach-title">${c.title}</div>
-                  <div class="coach-body">${c.body}</div>
-                  <button type="button" class="coach-action" data-coach-go="${c.page}">${c.action}</button>
-                </div>
-                <button type="button" class="coach-close" aria-label="Dismiss suggestion" data-coach-x="${c.id}" aria-label="Dismiss">✕</button>
-              </div>
-            `).join('')}
-          </div>
-        `;
-      })()}
 
       ${(() => {
         const list = window.FHInsights ? window.FHInsights.top(2) : [];
@@ -361,23 +343,7 @@ window.FHUIMoney = (() => {
       render(container, opts);
     });
 
-    container.querySelectorAll('[data-coach-x]').forEach((el) => {
-      el.addEventListener('click', (e) => {
-        e.stopPropagation();
-        window.FHStore.dismissCoach(el.dataset.coachX);
-        render(container, opts);
-      });
-    });
 
-    container.querySelectorAll('[data-coach-go]').forEach((el) => {
-      el.addEventListener('click', () => {
-        const pg = el.dataset.coachGo;
-        if (pg === 'numbers-form') onEditNumbers();
-        else if (pg === 'goals') onOpenGoals();
-        else if (pg === 'loans') onOpenLoans();
-        else if (pg === 'holdings') onOpenHoldings();
-      });
-    });
 
     const sh = container.querySelector('#startHolding');
     if (sh) sh.addEventListener('click', onAddHolding);
