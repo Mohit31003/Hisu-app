@@ -33,8 +33,8 @@ window.FHInsights = (() => {
     if (!holdings.length && !goals.length && !income && !liabilities.length) {
       out.push({
         id: 'start', tone: 'info', pri: 100,
-        title: 'Apna pehla step lo',
-        body: 'Income, expenses aur ek goal daalo — uske baad app aapko aapke hi numbers ke hisaab se tips degi.',
+        title: 'Take your first step',
+        body: 'Add your income, expenses and one goal — after that the app gives tips based on your own numbers.',
         action: { label: 'Add my numbers', type: 'page', page: 'numbers-form' }
       });
       return out;
@@ -50,8 +50,8 @@ window.FHInsights = (() => {
         const gap = need - cash;
         out.push({
           id: 'emergency', tone: 'high', pri: 90,
-          title: 'Emergency fund ' + (cash > 0 ? 'kam hai' : 'nahi hai'),
-          body: '6 mahine ke kharche = ' + money(need) + '. Abhi ' + money(cash) + ' hai — ' + money(gap) + ' ki kami hai.',
+          title: 'Emergency fund ' + (cash > 0 ? 'is short' : 'is missing'),
+          body: 'Six months of expenses is ' + money(need) + '. You have ' + money(cash) + ' — a gap of ' + money(gap) + '.',
           action: { label: 'Emergency fund plan', type: 'tool', id: 'emergency-fund' }
         });
       }
@@ -67,9 +67,9 @@ window.FHInsights = (() => {
       const worst = costly.slice().sort((a, b) => (Number(b.rate) || 0) - (Number(a.rate) || 0))[0];
       out.push({
         id: 'costly-debt', tone: 'high', pri: 88,
-        title: 'Sabse pehle ' + (worst.name || 'card') + ' clear karo',
-        body: (Number(worst.rate) || 0) + '% saalana — kisi bhi investment se zyada mehnga. Isse pehle SIP badhane ka fayda kam hai.',
-        action: { label: 'Loans dekho', type: 'page', page: 'loans' }
+        title: 'Clear ' + (worst.name || 'your card') + ' first',
+        body: (Number(worst.rate) || 0) + '% a year — costlier than any investment return. Raising a SIP before this helps little.',
+        action: { label: 'See loans', type: 'page', page: 'loans' }
       });
     }
 
@@ -80,7 +80,7 @@ window.FHInsights = (() => {
       out.push({
         id: 'emi-load', tone: 'warn', pri: 80,
         title: 'EMI income ka ' + Math.round(emiRatio * 100) + '%',
-        body: '40% se zyada EMI ka matlab koi bhi naya loan mushkil hoga aur bachat dab jayegi.',
+        body: 'Above 40% makes a new loan harder to get and squeezes your savings.',
         action: { label: 'Loans & EMIs', type: 'page', page: 'loans' }
       });
     }
@@ -90,16 +90,16 @@ window.FHInsights = (() => {
       if (budget.rate < 20) {
         out.push({
           id: 'low-savings', tone: 'warn', pri: 70,
-          title: 'Bachat sirf ' + Math.round(budget.rate) + '%',
-          body: '20% se kam bachat par goal time par poore nahi honge. Ek chhota auto-transfer ' + money(Math.max(500, Math.round(income * 0.05 / 500) * 500)) + ' se shuru karo.',
-          action: { label: 'Budget kholo', type: 'page', page: 'numbers' }
+          title: 'Savings are only ' + Math.round(budget.rate) + '%',
+          body: 'Below 20% means goals will not finish on time. Start with a small auto-transfer of ' + money(Math.max(500, Math.round(income * 0.05 / 500) * 500)) + '.',
+          action: { label: 'Open budget', type: 'page', page: 'numbers' }
         });
       } else if (budget.rate >= 30) {
         out.push({
           id: 'good-savings', tone: 'good', pri: 40,
-          title: 'Bachat ' + Math.round(budget.rate) + '% — badhiya',
-          body: 'Is surplus ko idle na rakho: goal ke hisaab se SIP ya FD me daalo.',
-          action: { label: 'Tools dekho', type: 'page', page: 'tools' }
+          title: 'Savings at ' + Math.round(budget.rate) + '% — good',
+          body: 'Do not leave the surplus idle — put it into a SIP or FD that matches a goal.',
+          action: { label: 'See tools', type: 'page', page: 'tools' }
         });
       }
     }
@@ -118,9 +118,9 @@ window.FHInsights = (() => {
       const b = behind[0];
       out.push({
         id: 'goal-behind', tone: 'warn', pri: 75,
-        title: '"' + (b.g.name || 'Goal') + '" schedule se peeche',
-        body: 'Target ka ' + Math.round(b.r.progress) + '% hua, hona chahiye tha ' + Math.round(b.r.progress + b.gap) + '%. Monthly ' + money(b.r.monthly) + ' se poora hoga.',
-        action: { label: 'Goals kholo', type: 'page', page: 'goals' }
+        title: '"' + (b.g.name || 'Goal') + '" is behind schedule',
+        body: 'You are at ' + Math.round(b.r.progress) + '%, on track needs ' + Math.round(b.r.progress + b.gap) + '%. Monthly ' + money(b.r.monthly) + ' closes the gap.',
+        action: { label: 'Open goals', type: 'page', page: 'goals' }
       });
     }
 
@@ -135,9 +135,9 @@ window.FHInsights = (() => {
           const extra = Math.round(amt * ((bestRate - r) / 100));
           out.push({
             id: 'fd-rate-' + f.id, tone: 'tip', pri: 60,
-            title: (f.nickname || 'Aapka FD') + ' ' + r + '% par hai',
-            body: '3-saal ka best rate ' + bestRate + '% hai. Same paisa wahan ' + money(extra) + '/saal zyada deta.',
-            action: { label: 'Bank rates dekho', type: 'bankRates' }
+            title: (f.nickname || 'Your FD') + ' earns ' + r + '%',
+            body: 'The best 3-year rate is ' + bestRate + '%. The same money earns ' + money(extra) + ' more a year there.',
+            action: { label: 'See bank rates', type: 'bankRates' }
           });
         }
       });
@@ -156,9 +156,9 @@ window.FHInsights = (() => {
         if (pct > cap + 15) {
           out.push({
             id: 'equity-high', tone: 'warn', pri: 65,
-            title: 'Equity ' + Math.round(pct) + '% — thoda zyada',
-            body: 'Aapki age ke liye ' + cap + '% tak theek mana jata hai. Market 30% gire to portfolio bhi utna girega.',
-            action: { label: 'Portfolio dekho', type: 'page', page: 'holdings' }
+            title: 'Equity at ' + Math.round(pct) + '% — a bit high',
+            body: 'For your age about ' + cap + '% is the usual limit. A 30% market fall would hit your portfolio just as hard.',
+            action: { label: 'See portfolio', type: 'page', page: 'holdings' }
           });
         }
       }
@@ -184,7 +184,7 @@ window.FHInsights = (() => {
       out.push({
         id: 'weak-topic', tone: 'info', pri: 50,
         title: (cat ? cat.title : weak.c) + ' me ' + Math.round(weak.pct) + '%',
-        body: '2-3 articles padhne se yahi score 80%+ ho jata hai — paisa samajhna aasan ho jayega.',
+        body: 'Reading 2-3 articles takes this past 80% and makes the money side easier.',
         action: { label: 'Revise ' + (cat ? cat.title : weak.c), type: 'category', id: weak.c }
       });
     }
@@ -193,8 +193,8 @@ window.FHInsights = (() => {
     if (monthlyNeed > 0 && cash > monthlyNeed * 6 && !holdings.some((h) => ['mf', 'stock', 'etf'].indexOf(h.type) !== -1)) {
       out.push({
         id: 'idle-cash', tone: 'tip', pri: 55,
-        title: 'Paisa idle baitha hai',
-        body: money(cash) + ' cash/FD me hai, par ek bhi market investment nahi. 5+ saal ke goal ke liye ek index fund SIP sochо.',
+        title: 'Your money is sitting idle',
+        body: money(cash) + ' is in cash or FDs, with no market investment. For a 5+ year goal an index fund SIP is worth a look.',
         action: { label: 'SIP calculator', type: 'tool', id: 'sip' }
       });
     }
@@ -203,9 +203,9 @@ window.FHInsights = (() => {
     if (!goals.length && income > 0) {
       out.push({
         id: 'no-goals', tone: 'info', pri: 45,
-        title: 'Ek bhi goal nahi',
-        body: 'Goal ke bina bachat ka koi lakshya nahi. Retirement ya emergency fund ka goal banao — app monthly amount nikal degi.',
-        action: { label: 'Goal banao', type: 'page', page: 'goals' }
+        title: 'No goals yet',
+        body: 'Savings without a goal have no direction. Create a retirement or emergency fund goal — the app works out the monthly amount.',
+        action: { label: 'Create a goal', type: 'page', page: 'goals' }
       });
     }
 
@@ -213,9 +213,9 @@ window.FHInsights = (() => {
     if (articles.length && reading.length < 5) {
       out.push({
         id: 'start-reading', tone: 'info', pri: 30,
-        title: 'Learn me ' + (articles.length - reading.length) + ' articles bache hain',
-        body: 'Roz 5 minute — 10 articles padhne par paisa samajhna kaafi aasan ho jata hai.',
-        action: { label: 'Learn kholo', type: 'page', page: 'learn' }
+        title: (articles.length - reading.length) + ' articles left in Learn',
+        body: 'Five minutes a day — ten articles make the money side much easier to follow.',
+        action: { label: 'Open Learn', type: 'page', page: 'learn' }
       });
     }
 
