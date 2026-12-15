@@ -1,5 +1,5 @@
 /* sw.js */
-const CACHE_NAME = 'hisu-cache-v65';
+const CACHE_NAME = 'hisu-cache-v66';
 
 const ASSETS = [
   './',
@@ -85,7 +85,6 @@ const ASSETS = [
   './js/engine/achievements.js',
   './js/engine/bills.js',
   './js/engine/budget.js',
-  './js/engine/coach.js',
   './js/engine/compare.js',
   './js/engine/goals.js',
   './js/engine/insights.js',
