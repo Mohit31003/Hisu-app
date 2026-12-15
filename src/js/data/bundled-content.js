@@ -4557,19 +4557,6 @@ window.FHBankRates = {
         "5y": 7.25
       },
       "url": ""
-    },
-    {
-      "id": "Sample",
-      "name": "Sample bank",
-      "type": "Public",
-      "minDeposit": 100000,
-      "rates": {
-        "1y": 7.5,
-        "2y": 7.75,
-        "3y": 7.75,
-        "5y": 7.25
-      },
-      "url": ""
     }
   ]
 };
