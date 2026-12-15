@@ -4478,7 +4478,7 @@ window.FHBankRates = {
         "3y": 7,
         "5y": 6.5
       },
-      "url": ""
+      "url": "goolgle.com"
     },
     {
       "id": "pnb",
