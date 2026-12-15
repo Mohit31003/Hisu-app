@@ -1,5 +1,5 @@
 /* sw.js */
-const CACHE_NAME = 'hisu-cache-v60';
+const CACHE_NAME = 'hisu-cache-v63';
 
 const ASSETS = [
   './',
@@ -18,10 +18,15 @@ const ASSETS = [
   './css/layout.css',
   './css/tokens.css',
   './data/articles.json',
+  './data/bank-rates.json',
+  './data/credit-cards.json',
   './data/glossary.json',
+  './data/home-loans.json',
+  './data/insurance.json',
   './data/notices.json',
   './data/paths.json',
   './data/quizzes.json',
+  './data/savings-accounts.json',
   './index.html',
   './js/app.js',
   './js/calc/advance-tax.js',
@@ -82,6 +87,7 @@ const ASSETS = [
   './js/engine/coach.js',
   './js/engine/compare.js',
   './js/engine/goals.js',
+  './js/engine/insights.js',
   './js/engine/instruments.js',
   './js/engine/loans.js',
   './js/engine/networth.js',
@@ -91,6 +97,7 @@ const ASSETS = [
   './js/ui/ui-about-you.js',
   './js/ui/ui-about.js',
   './js/ui/ui-badge-toast.js',
+  './js/ui/ui-bank-rates.js',
   './js/ui/ui-bills.js',
   './js/ui/ui-calculator.js',
   './js/ui/ui-compare.js',
@@ -111,6 +118,7 @@ const ASSETS = [
   './js/ui/ui-portfolio.js',
   './js/ui/ui-profile-edit.js',
   './js/ui/ui-quiz-hub.js',
+  './js/ui/ui-rates.js',
   './js/ui/ui-reminders.js',
   './js/ui/ui-search.js',
   './js/ui/ui-settings.js',
