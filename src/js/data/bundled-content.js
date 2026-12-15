@@ -4381,6 +4381,13 @@ window.FHLearnPaths = [
 ];
 window.FHNotices = [
   {
+    "id": "krishna-marraige",
+    "kind": "tip",
+    "title": "Krishna marraige",
+    "body": "Mere bhanje krisha ke liye ek sunder ladki ki jarurat hai",
+    "date": "2026-12-15"
+  },
+  {
     "id": "repo-2026-12",
     "kind": "rate",
     "title": "Repo rate unchanged this cycle",
