@@ -1725,3 +1725,36 @@ input[type="range"]::-moz-range-thumb {
 }
 .home-section-link { padding: 0 6px; }
 .coach-close, .offer-close { padding: 0; }
+
+/* ---------- Bank rates ---------- */
+.br-head { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; }
+.br-updated { font-size: .68rem; font-weight: 700; color: var(--muted); }
+.br-best { font-size: .8rem; margin-top: 3px; color: var(--text); }
+.br-best strong { color: var(--accent-strong); font-size: .95rem; }
+.br-sort { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 8px; }
+.br-chip { flex: 0 0 auto; padding: 7px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); font-family: inherit; font-size: .74rem; font-weight: 750; color: var(--muted); cursor: pointer; }
+.br-chip.on { background: var(--accent-strong); border-color: var(--accent-strong); color: #fff; }
+.br-list { display: flex; flex-direction: column; gap: 6px; }
+.br-row { display: flex; align-items: center; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+.br-main { flex: 1; min-width: 0; }
+.br-name { font-size: .82rem; font-weight: 750; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.br-sub { font-size: .66rem; color: var(--muted); margin-top: 1px; }
+.br-rate { font-size: 1rem; font-weight: 800; color: var(--accent-strong); font-variant-numeric: tabular-nums; }
+.br-go { padding: 6px 10px; border-radius: 9px; border: 1px solid var(--accent); background: var(--accent); color: #fff; font-family: inherit; font-size: .72rem; font-weight: 800; cursor: pointer; }
+.br-na { font-size: .72rem; color: var(--muted); }
+.br-empty { font-size: .78rem; color: var(--muted); text-align: center; padding: 16px 0; }
+
+/* ---------- Rates list + My money ---------- */
+.mymoney-box { width: 100%; }
+.mm-break { margin-top: 12px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+.mm-row { display: flex; justify-content: space-between; font-size: .78rem; color: var(--muted); padding: 3px 0; }
+.mm-row strong { color: var(--text); font-weight: 800; }
+.mm-row.total { border-top: 1px solid var(--border); margin-top: 4px; padding-top: 6px; font-weight: 800; }
+.mm-row.total strong { color: var(--accent-strong); }
+
+.rt-row { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin-bottom: 6px; }
+.rt-top { display: flex; align-items: flex-start; gap: 10px; }
+.rt-details { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.rt-chip { font-size: .66rem; color: var(--muted); background: var(--surface-2); border-radius: 8px; padding: 3px 7px; }
+.rt-chip strong { color: var(--text); font-weight: 750; }
+.rt-go { margin-top: 8px; }
