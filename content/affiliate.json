@@ -26,7 +26,7 @@
       "title": "Compare credit cards",
       "url": "https://example.com/cards?sub=compare",
       "priority": 5,
-      "active": true
+      "active": false
     },
     {
       "id": "ab-maza-ayega-na-bidu",
