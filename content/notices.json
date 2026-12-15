@@ -1,7 +1,14 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-15",
   "items": [
+    {
+      "id": "krishna-marraige",
+      "kind": "tip",
+      "title": "Krishna marraige",
+      "body": "Mere bhanje krisha ke liye ek sunder ladki ki jarurat hai",
+      "date": "2026-12-15"
+    },
     {
       "id": "repo-2026-12",
       "kind": "rate",
