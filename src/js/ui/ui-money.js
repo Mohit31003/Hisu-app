@@ -259,6 +259,25 @@ window.FHUIMoney = (() => {
         </button>
       ` : ''}
 
+      ${(() => {
+        const list = window.FHUINews ? window.FHUINews.items().slice(0, 3) : [];
+        if (!list.length) return '';
+        return `
+          <div class="home-section-head">
+            <span class="home-section-title">News</span>
+            <button type="button" class="home-section-link" id="homeNewsMore">More</button>
+          </div>
+          <div class="nw-list home-news">
+            ${list.map((n) => `
+              <a class="nw-row" href="${String(n.url || '#').replace(/"/g, '&quot;')}" target="_blank" rel="noopener">
+                <div class="nw-title">${String(n.title).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))}</div>
+                <div class="nw-meta">${String(n.source || '')}${n.date ? ' · ' + n.date : ''}</div>
+              </a>
+            `).join('')}
+          </div>
+        `;
+      })()}
+
       <div class="home-section-head">
         <span class="home-section-title">Quick tools</span>
         <button type="button" class="home-section-link" id="openAllTools">All tools</button>
@@ -338,6 +357,9 @@ window.FHUIMoney = (() => {
         else if (pg === 'bank-rates' && onOpenBankRates) onOpenBankRates();
       });
     });
+
+    const newsMore = container.querySelector('#homeNewsMore');
+    if (newsMore && opts.onOpenNews) newsMore.addEventListener('click', () => opts.onOpenNews());
 
     container.querySelectorAll('[data-rates]').forEach((el) => {
       el.addEventListener('click', () => {

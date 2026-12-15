@@ -1,0 +1,43 @@
+/* js/ui/ui-news.js — news list (Home ke 3 latest + poora screen) */
+window.FHUINews = (() => {
+  const BACK = `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>`;
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function items() {
+    const d = window.FHNews || { items: [] };
+    return (d.items || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  }
+
+  function render(container, opts) {
+    const { onBack } = opts || {};
+    const list = items();
+
+    container.innerHTML = `
+      <div class="calc-card">
+        <div class="calc-header">
+          <div class="calc-title-group">
+            <button type="button" id="nwBack" class="back-btn" aria-label="Back">${BACK}</button>
+            <h2 class="calc-title">News</h2>
+          </div>
+        </div>
+        <div class="nw-note">Finance news jo aapke paise se judi hai. Source link par poori khabar khulegi.</div>
+        <div class="nw-list">
+          ${list.map((n) => `
+            <a class="nw-row" href="${esc(n.url || '#')}" target="_blank" rel="noopener">
+              <div class="nw-title">${esc(n.title)}</div>
+              ${n.summary ? `<div class="nw-sum">${esc(n.summary)}</div>` : ''}
+              <div class="nw-meta">${esc(n.source || '')}${n.date ? ' · ' + esc(n.date) : ''}</div>
+            </a>
+          `).join('') || '<div class="nw-empty">Abhi koi news nahi. Roz 8 AM aur 6 PM par update hoti hai.</div>'}
+        </div>
+      </div>
+    `;
+
+    container.querySelector('#nwBack').addEventListener('click', onBack);
+  }
+
+  return { render, items };
+})();
