@@ -341,8 +341,13 @@ window.FHUIMoney = (() => {
 
     container.querySelectorAll('[data-rates]').forEach((el) => {
       el.addEventListener('click', () => {
-        if (opts.onOpenRates) opts.onOpenRates(el.dataset.rates);
-        else if (el.dataset.rates === 'bank-rates' && onOpenBankRates) onOpenBankRates();
+        const id = el.dataset.rates;
+        // bank-rates ka apna screen hai (tenure sort), baaki generic screen
+        if (id === 'bank-rates') {
+          if (onOpenBankRates) return onOpenBankRates();
+          return;
+        }
+        if (opts.onOpenRates) return opts.onOpenRates(id);
       });
     });
 
