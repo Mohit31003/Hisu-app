@@ -1,0 +1,117 @@
+{
+  "id": "credit-cards",
+  "title": "Credit cards",
+  "updatedOn": "2026-12-15",
+  "note": "Fees and benefits change often — confirm with the issuer before applying.",
+  "ctaLabel": "Apply",
+  "items": [
+    {
+      "id": "hdfc-millennia",
+      "name": "HDFC Millennia",
+      "sub": "Cashback on online spends",
+      "highlight": "5% cashback",
+      "score": 5,
+      "details": [
+        {
+          "label": "Annual fee",
+          "value": "₹1,000"
+        },
+        {
+          "label": "Waiver",
+          "value": "₹1L spend"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "sbi-cashback",
+      "name": "SBI Cashback Card",
+      "sub": "Flat cashback, no categories",
+      "highlight": "5% online",
+      "score": 5,
+      "details": [
+        {
+          "label": "Annual fee",
+          "value": "₹999"
+        },
+        {
+          "label": "Waiver",
+          "value": "₹2L spend"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "axis-ace",
+      "name": "Axis ACE",
+      "sub": "Utility + offline rewards",
+      "highlight": "4% bills",
+      "score": 4,
+      "details": [
+        {
+          "label": "Annual fee",
+          "value": "₹499"
+        },
+        {
+          "label": "Waiver",
+          "value": "₹5L spend"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "icici-amazon",
+      "name": "ICICI Amazon Pay",
+      "sub": "Amazon spends",
+      "highlight": "5% Amazon",
+      "score": 4.5,
+      "details": [
+        {
+          "label": "Annual fee",
+          "value": "Nil"
+        },
+        {
+          "label": "Note",
+          "value": "Prime only"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "hdfc-infinia",
+      "name": "HDFC Infinia",
+      "sub": "Lounge + high value",
+      "highlight": "10 pts/₹150",
+      "score": 3,
+      "details": [
+        {
+          "label": "Annual fee",
+          "value": "₹12,500"
+        },
+        {
+          "label": "Waiver",
+          "value": "₹10L spend"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "kotak-league",
+      "name": "Kotak League",
+      "sub": "Mid-range rewards",
+      "highlight": "4 pts/₹150",
+      "score": 3.5,
+      "details": [
+        {
+          "label": "Annual fee",
+          "value": "₹1,499"
+        },
+        {
+          "label": "Waiver",
+          "value": "₹2L spend"
+        }
+      ],
+      "url": ""
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "insurance",
+  "title": "Health insurance",
+  "updatedOn": "2026-12-15",
+  "note": "Premiums are indicative for a 30-year-old individual, ₹10 lakh cover. Confirm with the insurer.",
+  "ctaLabel": "See plan",
+  "items": [
+    {
+      "id": "niva-bupa",
+      "name": "Niva Bupa ReAssure",
+      "sub": "₹10L · no room rent cap",
+      "highlight": "₹9,800/yr",
+      "score": 4.6,
+      "details": [
+        {
+          "label": "Waiting",
+          "value": "3 years"
+        },
+        {
+          "label": "Restore",
+          "value": "Unlimited"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "star-health",
+      "name": "Star Health Family",
+      "sub": "₹10L · family floater",
+      "highlight": "₹11,200/yr",
+      "score": 4.4,
+      "details": [
+        {
+          "label": "Waiting",
+          "value": "3 years"
+        },
+        {
+          "label": "Restore",
+          "value": "Once a year"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "hdfc-ergo",
+      "name": "HDFC ERGO Optima",
+      "sub": "₹10L · no sub-limits",
+      "highlight": "₹10,400/yr",
+      "score": 4.5,
+      "details": [
+        {
+          "label": "Waiting",
+          "value": "3 years"
+        },
+        {
+          "label": "Restore",
+          "value": "Unlimited"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "icici-lombard",
+      "name": "ICICI Lombard Health",
+      "sub": "₹10L · cashless network",
+      "highlight": "₹10,900/yr",
+      "score": 4.3,
+      "details": [
+        {
+          "label": "Waiting",
+          "value": "4 years"
+        },
+        {
+          "label": "Restore",
+          "value": "Once a year"
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "care-health",
+      "name": "Care Health Care",
+      "sub": "₹10L · day care cover",
+      "highlight": "₹9,200/yr",
+      "score": 4.2,
+      "details": [
+        {
+          "label": "Waiting",
+          "value": "3 years"
+        },
+        {
+          "label": "Restore",
+          "value": "Unlimited"
+        }
+      ],
+      "url": ""
+    }
+  ]
+}
