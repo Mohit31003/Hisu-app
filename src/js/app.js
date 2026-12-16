@@ -761,7 +761,11 @@
       else if (state.page) { state.page = null; render(); }
     });
 
-    if ('serviceWorker' in navigator) {
+    // Service worker sirf browser/PWA build ke liye hai. APK (Capacitor) me
+    // files already phone ke andar bundled hain, to SW ka koi fayda nahi —
+    // ulta purani cached copy chalti rehti hai aur naya code lagta hi nahi.
+    const isNativeApp = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+    if ('serviceWorker' in navigator && !isNativeApp) {
       window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
     }
 
