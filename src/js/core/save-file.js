@@ -29,26 +29,34 @@ window.FHSaveFile = (() => {
       webDownload(name, blob);
       return { ok: true, where: 'download' };
     }
+
+    // 1) cache me likho, phir share sheet kholo — user khud jagah chunta hai
+    //    (Android 11+ par Documents folder app ke andar chala jata hai)
     try {
-      const { Filesystem } = window.Capacitor.Plugins;
+      const { Filesystem, Share } = window.Capacitor.Plugins;
       const b64 = await blobToBase64(blob);
-      // directory enum string ke roop me (Plugin object par enum nahi hota)
-      const res = await Filesystem.writeFile({
-        path: 'HISU/' + name,
+      const w = await Filesystem.writeFile({
+        path: name,
         data: b64,
-        directory: 'DOCUMENTS',
+        directory: 'CACHE',
         recursive: true
       });
-      return { ok: true, where: 'documents', uri: res && res.uri };
+      await Share.share({ title: name, url: w.uri, dialogTitle: 'Save or share' });
+      return { ok: true, where: 'share' };
     } catch (e) {
-      // fallback: cache me likh ke share sheet kholo
+      // 2) share fail — Documents me likhne ki koshish
       try {
-        const { Filesystem, Share } = window.Capacitor.Plugins;
+        const { Filesystem } = window.Capacitor.Plugins;
         const b64 = await blobToBase64(blob);
-        const w = await Filesystem.writeFile({ path: name, data: b64, directory: 'CACHE', recursive: true });
-        await Share.share({ title: 'HISU', url: w.uri, dialogTitle: 'Save or share' });
-        return { ok: true, where: 'share' };
+        const res = await Filesystem.writeFile({
+          path: 'HISU/' + name,
+          data: b64,
+          directory: 'DOCUMENTS',
+          recursive: true
+        });
+        return { ok: true, where: 'documents', uri: res && res.uri };
       } catch (e2) {
+        // 3) last resort — browser download
         try { webDownload(name, blob); return { ok: true, where: 'download' }; }
         catch (e3) { return { ok: false, error: String((e2 && e2.message) || e) }; }
       }
