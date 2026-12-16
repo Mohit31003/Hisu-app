@@ -794,7 +794,7 @@
 
     // phone notifications (native only, user ne on kiya ho)
     if (window.FHNotify) {
-      try { await window.FHNotify.init(); } catch (e) {}
+      try { await window.FHNotify.autoInit(); } catch (e) {}
     }
   }
 
