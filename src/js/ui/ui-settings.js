@@ -19,10 +19,6 @@ window.FHUISettings = (() => {
           <span class="drawer-row-value">${theme === 'dark' ? 'On' : 'Off'}</span>
         </button>
 
-        <button type="button" class="drawer-row" id="setTestNotify" style="margin-top:8px;">
-          <span class="drawer-row-label">Send test notification</span>
-          <span class="drawer-row-value">›</span>
-        </button>
         <button type="button" class="drawer-row" id="setClear" style="margin-top:8px;">
           <span class="drawer-row-label">Clear all saved data</span>
           <span class="drawer-row-value">›</span>
@@ -34,17 +30,6 @@ window.FHUISettings = (() => {
 
     container.querySelector('#setBack').addEventListener('click', onBack);
 
-    const testBtn = container.querySelector('#setTestNotify');
-    if (testBtn) testBtn.addEventListener('click', async () => {
-      if (!window.FHNotify) return;
-      const r = await window.FHNotify.test();
-      if (onNotify) {
-        if (r && r.ok) onNotify('Test notification in 5 seconds');
-        else if (r && r.reason === 'permission') onNotify('Allow notifications first');
-        else if (r && r.reason === 'not-native') onNotify('Works in the phone app only');
-        else onNotify('Could not send test');
-      }
-    });
 
     const t = container.querySelector('#setTheme');
     t.addEventListener('click', () => {
