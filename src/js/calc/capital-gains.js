@@ -23,6 +23,10 @@ window.FHRegisterTool({
     { key: 'buyPrice', label: 'Buy / Cost Price (₹)', min: 0, max: 100000000, step: 10000, default: 200000 },
     { key: 'sellPrice', label: 'Sell / Sale Value (₹)', min: 0, max: 100000000, step: 10000, default: 350000 },
     { key: 'holdingMonths', label: 'How long did you hold it? (months)', min: 1, max: 360, step: 1, default: 18, hint: 'Equity: 12 months se zyada = LTCG. Property/Gold: 24 months se zyada = LTCG.' },
+    { key: 'slab', label: 'Your Tax Slab % (for debt funds)', type: 'select', default: '30', options: [
+      { value: '0', label: '0%' }, { value: '5', label: '5%' }, { value: '10', label: '10%' },
+      { value: '15', label: '15%' }, { value: '20', label: '20%' }, { value: '30', label: '30%' }
+    ], hint: 'Debt fund gains are taxed at your slab rate' },
     { key: 'asset', label: 'Asset Type', type: 'select', default: 'equity', hint: 'LTCG up to 1.25 lakh is tax-free on equity', options: [
       { value: 'equity', label: 'Shares / Equity Mutual Fund' },
       { value: 'property', label: 'Property / Real Estate' },
@@ -42,9 +46,10 @@ window.FHRegisterTool({
     const isStcg = asset === 'debt' ? true : months < longTermMonths;
 
     let rate, exemption;
-    if (isStcg) { rate = asset === 'debt' ? 0.30 : 0.20; exemption = 0; }
+    const slabRate = Math.max(0, Math.min(30, Number(v.slab) || 30)) / 100;
+    if (asset === 'debt') { rate = slabRate; exemption = 0; }
+    else if (isStcg) { rate = 0.20; exemption = 0; }
     else if (asset === 'equity') { rate = 0.125; exemption = 125000; }
-    else if (asset === 'debt') { rate = 0.30; exemption = 0; }
     else { rate = 0.125; exemption = 0; }
 
     const taxableGain = gain > 0 ? Math.max(0, gain - exemption) : 0;
