@@ -44,7 +44,24 @@ window.FHInsights = (() => {
     const cash = holdings
       .filter((h) => ['cash', 'savings', 'fd', 'rd'].indexOf(h.type) !== -1)
       .reduce((s, h) => s + (safe(() => window.FHInstruments.compute(h, today).currentValue, 0) || 0), 0);
-    if (monthlyNeed > 0) {
+    // agar user ka apna Emergency fund goal hai to usi ke numbers dikhao (duplicate na ho)
+    const emergencyGoal = goals.filter((g) => String(g.type || '').toLowerCase() === 'emergency'
+      || /emergency/i.test(String(g.name || '')))[0];
+    const emergencyGoalRow = emergencyGoal ? safe(() => window.FHGoals.compute(emergencyGoal, holdings, today), null) : null;
+
+    if (emergencyGoalRow) {
+      // goal hai — uski progress bolo, apna alag 6-month number na banao
+      if (!emergencyGoalRow.done && emergencyGoalRow.progress < 100) {
+        const left = emergencyGoalRow.remaining;
+        out.push({
+          id: 'emergency-goal', tone: emergencyGoalRow.progress < 50 ? 'high' : 'warn', pri: 90,
+          title: (emergencyGoal.name || 'Emergency fund') + ' — ' + Math.round(emergencyGoalRow.progress) + '% done',
+          body: money(emergencyGoalRow.saved) + ' of ' + money(emergencyGoalRow.target) + '. ' + money(left) + ' left'
+            + (emergencyGoalRow.monthly > 0 ? ' — about ' + money(emergencyGoalRow.monthly) + ' a month to finish on time.' : '.'),
+          action: { label: 'Open goal', type: 'page', page: 'goals' }
+        });
+      }
+    } else if (monthlyNeed > 0) {
       const need = monthlyNeed * 6;
       if (cash < need) {
         const gap = need - cash;
@@ -109,6 +126,7 @@ window.FHInsights = (() => {
     goals.forEach((g) => {
       const r = safe(() => window.FHGoals.compute(g, holdings, today), null);
       if (!r || r.done) return;
+      if (String(g.type || '').toLowerCase() === 'emergency' || /emergency/i.test(String(g.name || ''))) return;   // upar cover ho gaya
       const totalMonths = months(new Date(g.startDate || today), new Date((g.targetDate || '') + 'T00:00:00'));
       const elapsed = months(new Date(g.startDate || today), today);
       const expected = totalMonths > 0 ? (elapsed / totalMonths) * 100 : 0;
