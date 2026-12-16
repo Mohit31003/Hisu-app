@@ -165,7 +165,7 @@ window.FHUICompare = (() => {
       if (offerSlot && window.FHUIOffer) window.FHUIOffer.mount(offerSlot, 'compare', 'cta');
 
       const csvBtn = resultWrap.querySelector('#cmpCsv');
-      if (csvBtn) csvBtn.addEventListener('click', () => {
+      if (csvBtn) csvBtn.addEventListener('click', async () => {
         const labels = res.rows.map((r) => r.label);
         const num = (v) => Math.round(Number(v) || 0);
         const rows = [
@@ -188,12 +188,11 @@ window.FHUICompare = (() => {
         const esc = (s) => '"' + String(s === undefined || s === null ? '' : s).replace(/"/g, '""') + '"';
         const csv = rows.map((r) => r.map(esc).join(',')).join('\n');
         const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8;' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'hisu-compare-' + new Date().toISOString().slice(0, 10) + '.csv';
-        a.click();
-        URL.revokeObjectURL(url);
+        const name = 'hisu-compare-' + new Date().toISOString().slice(0, 10) + '.csv';
+        const saved = window.FHSaveFile
+          ? await window.FHSaveFile.save(name, blob)
+          : (function () { const u = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = u; a.download = name; a.click(); URL.revokeObjectURL(u); return { ok: true }; })();
+        if (typeof onNotify === 'function') onNotify(saved && saved.ok ? 'CSV saved' : 'CSV save failed');
       });
     }
 

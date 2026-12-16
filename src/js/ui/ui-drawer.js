@@ -13,10 +13,6 @@ window.FHUIDrawer = (() => {
 
       <div class="drawer-block">
         <div class="drawer-block-title">Settings</div>
-        <button type="button" class="drawer-row" id="drawerTheme">
-          <span class="drawer-row-label">Dark mode</span>
-          <span class="drawer-row-value">${theme === 'dark' ? 'On' : 'Off'}</span>
-        </button>
         <button type="button" class="drawer-row" data-page="settings">
           <span class="drawer-row-label">All settings</span>
           <span class="drawer-row-value">›</span>
@@ -25,10 +21,6 @@ window.FHUIDrawer = (() => {
 
       <div class="drawer-block">
         <div class="drawer-block-title">About</div>
-        <button type="button" class="drawer-row" data-page="onboarding">
-          <span class="drawer-row-label">View intro again</span>
-          <span class="drawer-row-value">›</span>
-        </button>
         <button type="button" class="drawer-row" data-page="about">
           <span class="drawer-row-label">Privacy &amp; Disclaimer</span>
           <span class="drawer-row-value">›</span>
@@ -37,7 +29,7 @@ window.FHUIDrawer = (() => {
           <span class="drawer-row-label">Share app</span>
           <span class="drawer-row-value">›</span>
         </button>
-        <div class="drawer-version">${window.FHAppInfo ? window.FHAppInfo.line().replace(/ · [0-9]{2} [A-Za-z]{3} [0-9]{4}$/, '') : 'HISU'}</div>
+        <div class="drawer-version">HISU by Fixbit Studio</div>
       </div>
     `;
 
@@ -61,22 +53,16 @@ window.FHUIDrawer = (() => {
     });
 
 
-    const themeBtn = container.querySelector('#drawerTheme');
-    if (themeBtn) themeBtn.addEventListener('click', () => {
-      const now = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      window.FHStore.setTheme(now);
-      window.FHStore.applyTheme(now);
-      themeBtn.querySelector('.drawer-row-value').textContent = now === 'dark' ? 'On' : 'Off';
-      if (onNotify) onNotify(now === 'dark' ? 'Dark mode on' : 'Light mode on');
-    });
 
     const shareBtn = container.querySelector('#drawerShare');
     if (shareBtn) shareBtn.addEventListener('click', async () => {
-      const text = 'HISU — 39 offline finance calculators for India.';
-      try {
-        if (navigator.share) await navigator.share({ title: 'HISU', text });
-        else if (onNotify) onNotify('Sharing not supported here');
-      } catch (e) {}
+      const text = 'HISU — Paisa ka Pooraa Hisaab. Free, offline, no ads.\nhttps://mohit31003.github.io/Hisu-app/src/index.html';
+      const r = window.FHSaveFile ? await window.FHSaveFile.shareText(text, 'HISU') : { ok: false };
+      if (onNotify) {
+        if (r && r.ok) onNotify(r.where === 'clipboard' ? 'Link copied — paste it to share' : 'Share ready');
+        else if (r && r.cancelled) { /* user ne band kiya */ }
+        else onNotify('Could not share');
+      }
     });
   }
 

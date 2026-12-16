@@ -43,7 +43,7 @@ window.FHUIBankRates = (() => {
               <div class="br-rate">${b.rates[sortBy] ? b.rates[sortBy] + '%' : '—'}</div>
               ${b.url ? `<button type="button" class="br-go" data-open="${b.id}">Open ›</button>` : '<span class="br-na">—</span>'}
             </div>
-          `).join('') || '<div class="br-empty">Rates load nahi hue. Internet check karke app dobara kholo.</div>'}
+          `).join('') || '<div class="br-empty">Could not load rates. Check your connection and reopen the app.</div>'}
         </div>
 
         <div class="rate-note" style="margin-top:12px;">

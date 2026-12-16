@@ -428,7 +428,7 @@ window.FHUICalculator = (() => {
 
       const csvBtn = resultCard.querySelector('#csvBtn');
       if (csvBtn) {
-        csvBtn.addEventListener('click', () => {
+        csvBtn.addEventListener('click', async () => {
           const rows = [
             ['HISU — Paisa ka Pooraa Hisaab'],
             ['Offline Indian money app · hisu.app'],
@@ -474,13 +474,13 @@ window.FHUICalculator = (() => {
           const esc = (s) => '"' + String(s === undefined || s === null ? '' : s).replace(/"/g, '""') + '"';
           const csv = rows.map((r) => r.map(esc).join(',')).join('\n');
           const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8;' });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a');
-          a.href = url;
-          a.download = 'hisu-' + tool.id + '-' + new Date().toISOString().slice(0, 10) + '.csv';
-          a.click();
-          URL.revokeObjectURL(url);
-          if (typeof onNotify === 'function') onNotify('CSV saved');
+          const name = 'hisu-' + tool.id + '-' + new Date().toISOString().slice(0, 10) + '.csv';
+          const res = window.FHSaveFile
+            ? await window.FHSaveFile.save(name, blob)
+            : (function () { const u = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = u; a.download = name; a.click(); URL.revokeObjectURL(u); return { ok: true }; })();
+          if (typeof onNotify === 'function') {
+            onNotify(res && res.ok ? (res.where === 'documents' ? 'CSV saved in Documents/HISU' : 'CSV downloaded') : 'CSV could not be saved');
+          }
         });
       }
 
@@ -501,13 +501,14 @@ window.FHUICalculator = (() => {
               return;
             } catch {}
           }
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a');
-          a.href = url;
-          a.download = `hisu-${tool.id}.png`;
-          a.click();
-          URL.revokeObjectURL(url);
-          if (typeof onNotify === 'function') onNotify('Result image saved');
+          const name = 'hisu-' + tool.id + '.png';
+          const res = window.FHSaveFile
+            ? await window.FHSaveFile.shareFile(name, blob, 'image/png', tool.name + ' — HISU')
+            : (function () { const u = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = u; a.download = name; a.click(); URL.revokeObjectURL(u); return { ok: true }; })();
+          if (typeof onNotify === 'function') {
+            if (res && res.cancelled) return;
+            onNotify(res && res.ok ? (res.where === 'documents' ? 'Image saved in Documents/HISU' : 'Result image ready') : 'Image could not be saved');
+          }
         });
       }
     }

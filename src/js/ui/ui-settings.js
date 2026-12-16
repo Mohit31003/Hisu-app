@@ -2,7 +2,7 @@
 window.FHUISettings = (() => {
   const BACK = `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>`;
 
-  function render(container, { onBack, onNotify }) {
+  function render(container, { onBack, onNotify, onOpenPage }) {
     const theme = document.documentElement.getAttribute('data-theme') || 'light';
 
     container.innerHTML = `
@@ -24,6 +24,14 @@ window.FHUISettings = (() => {
           <span class="drawer-row-value">${window.FHOffers && window.FHOffers.enabled() ? 'On' : 'Off'}</span>
         </button>
 
+        <button type="button" class="drawer-row" id="setNotify" style="margin-top:8px;">
+          <span class="drawer-row-label">Phone notifications</span>
+          <span class="drawer-row-value">${window.FHNotify && window.FHNotify.enabled() ? 'On' : 'Off'}</span>
+        </button>
+        <button type="button" class="drawer-row" id="setIntro" style="margin-top:8px;">
+          <span class="drawer-row-label">View intro again</span>
+          <span class="drawer-row-value">›</span>
+        </button>
         <button type="button" class="drawer-row" id="setClear" style="margin-top:8px;">
           <span class="drawer-row-label">Clear all saved data</span>
           <span class="drawer-row-value">›</span>

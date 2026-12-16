@@ -47,7 +47,7 @@ window.FHUIRates = (() => {
                 </div>` : ''}
               ${it.url ? `<button type="button" class="br-go rt-go" data-open="${it.id}">${d.ctaLabel || 'Open'} ›</button>` : ''}
             </div>
-          `).join('') || '<div class="br-empty">Data load nahi hua. Internet check karke app dobara kholo.</div>'}
+          `).join('') || '<div class="br-empty">Could not load data. Check your connection and reopen the app.</div>'}
         </div>
 
         <div class="rate-note" style="margin-top:12px;">
