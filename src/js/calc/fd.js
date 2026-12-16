@@ -21,7 +21,9 @@ window.FHRegisterTool({
   fields: [
     { key: 'principal', label: 'Deposit Amount (₹)', min: 5000, max: 10000000, step: 5000, default: 100000 },
     { key: 'rate', label: 'Interest Rate (% p.a.)', min: 1, max: 15, step: 0.25, default: 7.25 },
-    { key: 'years', label: 'Tenure (Years)', min: 1, max: 20, step: 1, default: 3 },
+    { key: 'years', label: 'Tenure — Years', min: 0, max: 20, step: 1, default: 3 },
+    { key: 'months', label: 'Tenure — Months', min: 0, max: 11, step: 1, default: 0 },
+    { key: 'days', label: 'Tenure — Days', min: 0, max: 30, step: 1, default: 0 },
     { key: 'senior', label: 'Senior Citizen (+0.50%)', type: 'toggle', default: false },
     { key: 'payout', label: 'Interest Option', type: 'select', default: 'cumulative', options: [
       { value: 'cumulative', label: 'Cumulative (paid at maturity)' },
@@ -31,7 +33,14 @@ window.FHRegisterTool({
   calc(v) {
     const principal = Math.max(0, Number(v.principal) || 0);
     const rate = Math.max(0, Number(v.rate) || 0);
-    const years = Math.max(1, Number(v.years) || 1);
+    // years + months + days ko saal me badlo
+    const yearsRaw = (Number(v.years) || 0) + (Number(v.months) || 0) / 12 + (Number(v.days) || 0) / 365;
+    const years = Math.max(1 / 365, yearsRaw || 1);
+    const tenureText = [
+      Number(v.years) ? Number(v.years) + 'y' : '',
+      Number(v.months) ? Number(v.months) + 'm' : '',
+      Number(v.days) ? Number(v.days) + 'd' : ''
+    ].filter(Boolean).join(' ') || (Math.round(years * 12) + 'm');
 
     const effRate = rate + (v.senior ? 0.5 : 0);
     const isPayout = v.payout === 'monthly';
@@ -57,7 +66,7 @@ window.FHRegisterTool({
       ]),
       copyText: [
         `HISU — FD Calculator`,
-        `Deposit: ${f.money(principal)} | Rate: ${effRate}%${v.senior ? ' (senior citizen)' : ''} | Tenure: ${years} yrs`,
+        `Deposit: ${f.money(principal)} | Rate: ${effRate}%${v.senior ? ' (senior citizen)' : ''} | Tenure: ${tenureText}`,
         `Total Interest: ${f.money(totalInterest)}`,
         isPayout ? `Monthly payout: ${f.money(monthlyInterest)}` : `Maturity Amount: ${f.money(maturity)}`
       ].join('\n')
