@@ -22,7 +22,7 @@ window.FHRegisterTool({
   ],
   fields: [
     { key: 'yearly', label: 'Yearly Deposit (₹)', min: 250, max: 150000, step: 500, default: 100000 },
-    { key: 'childAge', label: "Daughter’s Current Age (years)", min: 0, max: 10, step: 1, default: 1, hint: 'Deposits allowed until maturity at 21 years' },
+    { key: 'childAge', label: "Daughter’s Current Age (years)", min: 0, max: 10, step: 1, default: 1, hint: 'Deposits for 15 years; the account matures at 21 years' },
     { key: 'rate', label: 'SSY Rate (%)', locked: true, source: 'savings.ssy.rate', default: 8.2 }
   ],
   calc(v) {
