@@ -40,7 +40,7 @@ window.FHRegisterTool({
       heroValue: f.money(doubledAmount),
       metrics: [
         { label: 'Initial Deposit', value: f.money(deposit) },
-        { label: 'Approx. Duration', value: `${monthsToDouble} months` }
+        { label: 'Maturity period', value: '115 months (9 yr 7 mo)' }
       ],
       chartHTML: window.FHCharts.donutSVG([
         { label: 'Initial', value: deposit, color: '#10b981' },
