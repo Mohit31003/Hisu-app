@@ -572,21 +572,39 @@ window.FHUIMoney = (() => {
           <span class="drawer-row-value">›</span>
         </button>
 
-        <div class="rate-note">Export creates one JSON file with holdings, goals, loans, budget and saved articles. Import restores it on this phone.</div>
+        <div class="rate-note">Export creates one JSON file (hisu-backup-YYYY-MM-DD.json) with holdings, goals, loans, budget and saved articles. Import restores it on this phone.</div>
       </div>
     `;
 
     container.querySelector('#dataBack').addEventListener('click', onBack);
 
-    container.querySelector('#exportAll').addEventListener('click', () => {
+    container.querySelector('#exportAll').addEventListener('click', async () => {
       try {
-        const blob = new Blob([window.FHStore.exportAll()], { type: 'application/json' });
+        const json = window.FHStore.exportAll();
+        const blob = new Blob([json], { type: 'application/json' });
+        const name = 'hisu-backup-' + new Date().toISOString().slice(0, 10) + '.json';
+
+        if (window.FHSaveFile) {
+          const res = await window.FHSaveFile.save(name, blob);
+          if (onNotify) {
+            if (res && res.ok) {
+              onNotify(res.where === 'documents' ? 'Backup saved in Documents/HISU' :
+                (res.where === 'share' ? 'Backup ready — save it' : 'Backup downloaded'));
+            } else {
+              onNotify('Backup could not be saved');
+            }
+          }
+          return;
+        }
+
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
-        a.href = url; a.download = 'hisu-backup.json'; a.click();
+        a.href = url; a.download = name; a.click();
         URL.revokeObjectURL(url);
         if (onNotify) onNotify('Backup exported');
-      } catch (e) { if (onNotify) onNotify('Export not supported here'); }
+      } catch (e) {
+        if (onNotify) onNotify('Export not supported here');
+      }
     });
 
     const fileInput = container.querySelector('#importFile');
