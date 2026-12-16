@@ -163,7 +163,11 @@ window.FHUIMoney = (() => {
               <div class="tip-row tone-${x.tone}">
                 <div class="tip-title">${x.title}</div>
                 <div class="tip-body">${x.body}</div>
-                <button type="button" class="tip-act" data-insight="${i}">${x.action.label} ›</button>
+                ${x.why ? `<div class="tip-why">${x.why}</div>` : ''}
+                <div class="tip-actions">
+                  <button type="button" class="tip-act" data-insight="${i}">${x.action.label} ›</button>
+                  <button type="button" class="tip-snooze" data-snooze="${x.id}">Snooze</button>
+                </div>
               </div>
             `).join('')}
           </div>`;
@@ -276,6 +280,13 @@ window.FHUIMoney = (() => {
     `;
 
     const insightList = window.FHInsights ? window.FHInsights.top(2) : [];
+    container.querySelectorAll('[data-snooze]').forEach((b) => {
+      b.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (window.FHInsights && window.FHInsights.snooze) window.FHInsights.snooze(b.dataset.snooze);
+        render(container, opts);
+      });
+    });
     container.querySelectorAll('[data-insight]').forEach((b) => {
       b.addEventListener('click', () => {
         const x = insightList[Number(b.dataset.insight)];
