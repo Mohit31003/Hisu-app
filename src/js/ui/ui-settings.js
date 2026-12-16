@@ -19,19 +19,6 @@ window.FHUISettings = (() => {
           <span class="drawer-row-value">${theme === 'dark' ? 'On' : 'Off'}</span>
         </button>
 
-        <button type="button" class="drawer-row" id="setOffers" style="margin-top:8px;">
-          <span class="drawer-row-label">Show partner offers</span>
-          <span class="drawer-row-value">${window.FHOffers && window.FHOffers.enabled() ? 'On' : 'Off'}</span>
-        </button>
-
-        <button type="button" class="drawer-row" id="setNotify" style="margin-top:8px;">
-          <span class="drawer-row-label">Phone notifications</span>
-          <span class="drawer-row-value">${window.FHNotify && window.FHNotify.enabled() ? 'On' : 'Off'}</span>
-        </button>
-        <button type="button" class="drawer-row" id="setIntro" style="margin-top:8px;">
-          <span class="drawer-row-label">View intro again</span>
-          <span class="drawer-row-value">›</span>
-        </button>
         <button type="button" class="drawer-row" id="setClear" style="margin-top:8px;">
           <span class="drawer-row-label">Clear all saved data</span>
           <span class="drawer-row-value">›</span>
@@ -42,14 +29,6 @@ window.FHUISettings = (() => {
     `;
 
     container.querySelector('#setBack').addEventListener('click', onBack);
-
-    const offBtn = container.querySelector('#setOffers');
-    if (offBtn) offBtn.addEventListener('click', () => {
-      const now = !(window.FHOffers && window.FHOffers.enabled());
-      if (window.FHOffers) window.FHOffers.setEnabled(now);
-      offBtn.querySelector('.drawer-row-value').textContent = now ? 'On' : 'Off';
-      if (onNotify) onNotify(now ? 'Partner offers on' : 'Partner offers off');
-    });
 
     const t = container.querySelector('#setTheme');
     t.addEventListener('click', () => {
