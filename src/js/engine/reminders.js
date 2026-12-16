@@ -90,7 +90,46 @@ window.FHReminders = (() => {
       });
     });
 
-    // 5) tax dates
+    // 5) bills (due date, unpaid)
+    if (window.FHBills && window.FHBills.items) {
+      try {
+        window.FHBills.items(today).forEach((c) => {
+          if (c.status === 'paid') return;
+          const d = Number(c.daysLeft);
+          if (!isFinite(d) || d < 0 || d > 365) return;
+          const amt = Number(c.amount) || 0;
+          items.push({
+            kind: 'bill',
+            title: (c.bill && c.bill.name ? c.bill.name : 'Bill') + ' due',
+            sub: amt > 0 ? window.FHFormat.money(amt) : 'Amount pending',
+            date: c.dueDate,
+            days: d
+          });
+        });
+      } catch (e) {}
+    }
+
+    // 6) recurring deposits (RD) — monthly installment
+    holdings.forEach((h) => {
+      const t2 = window.FHInstruments.typeOf(h.type);
+      if (t2.kind !== 'recurring') return;
+      const start = new Date((h.startDate || '') + 'T00:00:00');
+      if (isNaN(start.getTime())) return;
+      const day = Math.min(28, Math.max(1, start.getDate()));
+      let next = new Date(today.getFullYear(), today.getMonth(), day);
+      if (next < startOfDay(today)) next = new Date(today.getFullYear(), today.getMonth() + 1, day);
+      const d = daysUntil(next, today);
+      if (d > 365) return;
+      items.push({
+        kind: 'installment',
+        title: (h.nickname || t2.label) + ' monthly deposit',
+        sub: window.FHFormat.money(Number(h.amount) || 0),
+        date: next,
+        days: d
+      });
+    });
+
+    // 7) tax dates
     const year = today.getFullYear();
     [year, year + 1].forEach((y) => {
       TAX_DATES.forEach((t) => {
