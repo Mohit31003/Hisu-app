@@ -703,13 +703,14 @@
       window.FHUINotice.refreshDot();
       window.FHUINotice.renderBell({
         onOpenNotice: (n) => {
+          state.activeToolId = null;   // tool ke andar se bell kholne par tool band ho
           if (n.link === 'rates') { state.page = 'learn-rates'; state.tab = 'more'; }
           else if (n.link === 'learn-dates') { state.page = 'learn-dates'; state.tab = 'more'; }
           else { state.page = 'notices'; }
           render();
         },
-        onSeeAll: () => { state.page = 'notices'; render(); },
-        onOpenReminders: () => { state.page = 'reminders'; state.tab = 'money'; render(); }
+        onSeeAll: () => { state.activeToolId = null; state.page = 'notices'; render(); },
+        onOpenReminders: () => { state.activeToolId = null; state.page = 'reminders'; state.tab = 'money'; render(); }
       });
     }
 
