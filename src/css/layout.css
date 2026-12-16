@@ -1781,3 +1781,6 @@ input[type="range"]::-moz-range-thumb {
 .tip-row.tone-high .tip-title { color: #b91c1c; }
 .tip-row.tone-warn .tip-title { color: #b45309; }
 .tip-row.tone-good .tip-title { color: var(--accent-strong); }
+
+/* ---------- About footer ---------- */
+.about-foot { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--border); font-size: .76rem; font-weight: 800; color: var(--accent-strong); letter-spacing: .02em; }
