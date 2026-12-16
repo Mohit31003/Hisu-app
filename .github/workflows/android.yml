@@ -3,11 +3,6 @@ name: Build demo APK
 on:
   push:
     branches: [main, master]
-    paths:
-      - 'src/**'
-      - 'capacitor.config.json'
-      - 'package.json'
-      - '.github/workflows/android.yml'
   workflow_dispatch:
 
 jobs:
@@ -42,11 +37,62 @@ jobs:
       - name: Sync web assets
         run: npx cap sync android
 
+      - name: Add notification permissions
+        working-directory: android
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          f = pathlib.Path('app/src/main/AndroidManifest.xml')
+          s = f.read_text()
+          perms = [
+              'android.permission.POST_NOTIFICATIONS',
+              'android.permission.SCHEDULE_EXACT_ALARM',
+              'android.permission.RECEIVE_BOOT_COMPLETED',
+              'android.permission.VIBRATE',
+          ]
+          add = ''.join('    <uses-permission android:name="%s" />\n' % x for x in perms if x not in s)
+          if add:
+              s = s.replace('<application', add + '\n    <application', 1)
+              f.write_text(s)
+              print('permissions added')
+          else:
+              print('permissions already present')
+          print(s[:900])
+          PY
+
+      - name: Add Maven Central mirror
+        working-directory: android
+        run: |
+          python3 - <<'PY'
+          import re, pathlib
+          mirror = 'maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }'
+          for name in ('build.gradle', 'app/build.gradle'):
+              f = pathlib.Path(name)
+              if not f.exists():
+                  continue
+              s = f.read_text()
+              if 'maven-central.storage-download' in s:
+                  continue
+              s = re.sub(r'(repositories\s*\{)', r'\1\n        ' + mirror.replace('\\', '\\\\'), s, count=1)
+              f.write_text(s)
+              print('patched', name)
+          PY
+
       - name: Build debug APK
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          for i in 1 2 3; do
+            echo "Gradle attempt $i"
+            if ./gradlew assembleDebug --no-daemon; then
+              echo "BUILD OK"
+              exit 0
+            fi
+            echo "Attempt $i failed — 45s baad dobara"
+            sleep 45
+          done
+          echo "Teen attempt fail hue"
+          exit 1
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
