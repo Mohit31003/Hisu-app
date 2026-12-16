@@ -32,34 +32,86 @@ window.FHNotify = (() => {
     return isNaN(d) ? null : d;
   }
 
-  // reminders se notification schedule karo (bill due, EMI, maturity)
+  // reminder se English notification text
+  function textFor(item, daysLeft) {
+    const when = daysLeft === 0 ? 'today' : (daysLeft === 1 ? 'tomorrow' : 'in ' + daysLeft + ' days');
+    const sub = item.sub ? ' (' + item.sub + ')' : '';
+    return {
+      title: item.title + ' — ' + when,
+      body: 'Open HISU to check the details' + sub + '.'
+    };
+  }
+
+  // 3 din pehle se, roz ek baar, 9 AM — max 3 per din
   async function schedule() {
     const p = plugin();
     if (!p || !enabled()) return { scheduled: 0 };
     const list = (window.FHReminders && window.FHReminders.build) ? window.FHReminders.build() : [];
     const now = Date.now();
-    const pending = [];
+    const jobs = [];
+    const perDay = {};
 
-    list.forEach((item, i) => {
-      const when = at9am(item.date || item.dueDate || '');
-      if (!when || when.getTime() < now) return;
-      pending.push({
-        id: ID_BASE + i,
-        title: item.title || 'HISU reminder',
-        body: item.body || 'A payment or deadline is coming up. Open HISU to check.',
-        schedule: { at: when, allowWhileIdle: true },
-        smallIcon: 'ic_stat_icon_config_sample',
-        channelId: 'hisu-reminders'
-      });
+    list.forEach((item) => {
+      const due = item.date ? new Date(item.date) : null;
+      if (!due || isNaN(due.getTime())) return;
+      const daysLeft = Number(item.days);
+      if (!isFinite(daysLeft) || daysLeft < 0) return;
+      // due se 3 din pehle se due date tak, har din 9 AM
+      const startOffset = Math.min(3, daysLeft);
+      for (let off = startOffset; off >= 0; off -= 1) {
+        const when = at9am(new Date(due.getTime() - off * 86400000).toISOString().slice(0, 10));
+        if (!when || when.getTime() < now + 60000) continue;
+        const dayKey = when.toISOString().slice(0, 10);
+        if ((perDay[dayKey] || 0) >= 3) continue;   // ek din me max 3
+        perDay[dayKey] = (perDay[dayKey] || 0) + 1;
+        const tx = textFor(item, off);
+        jobs.push({
+          id: ID_BASE + jobs.length,
+          title: tx.title,
+          body: tx.body,
+          schedule: { at: when, allowWhileIdle: true },
+          channelId: 'hisu-reminders',
+          smallIcon: 'ic_stat_icon_config_sample'
+        });
+      }
     });
 
-    try { await p.cancel({ notifications: pending.map((x) => ({ id: x.id })) }); } catch (e) {}
-    if (!pending.length) return { scheduled: 0 };
+    // purane cancel karo, naye lagao
     try {
-      await p.schedule({ notifications: pending.slice(0, 20) });
-      return { scheduled: Math.min(pending.length, 20) };
+      const pending = await p.getPending();
+      if (pending && pending.notifications && pending.notifications.length) {
+        await p.cancel({ notifications: pending.notifications.map((n) => ({ id: n.id })) });
+      }
+    } catch (e) {}
+
+    if (!jobs.length) return { scheduled: 0 };
+    try {
+      await p.schedule({ notifications: jobs.slice(0, 60) });
+      return { scheduled: Math.min(jobs.length, 60) };
     } catch (e) {
       return { scheduled: 0, error: String(e && e.message || e) };
+    }
+  }
+
+  // Settings se test notification (5 second me)
+  async function test() {
+    const p = plugin();
+    if (!p) return { ok: false, reason: 'not-native' };
+    const perm = await requestPermission();
+    if (!perm.granted) return { ok: false, reason: 'permission' };
+    try {
+      await p.schedule({
+        notifications: [{
+          id: ID_BASE + 900,
+          title: 'HISU test notification',
+          body: 'Reminders work. You will get one alert a day, 3 days before a due date.',
+          schedule: { at: new Date(Date.now() + 5000), allowWhileIdle: true },
+          channelId: 'hisu-reminders'
+        }]
+      });
+      return { ok: true };
+    } catch (e) {
+      return { ok: false, reason: String(e && e.message || e) };
     }
   }
 
@@ -70,8 +122,12 @@ window.FHNotify = (() => {
     try { asked = localStorage.getItem('fh_notify_asked') === '1'; } catch (e) {}
     if (!asked) {
       const perm = await requestPermission();
+      if (!perm.granted) {
+        // deny hua to flag set nahi karte — agli baar dobara poochenge
+        setEnabled(false);
+        return { ok: false, reason: 'permission' };
+      }
       try { localStorage.setItem('fh_notify_asked', '1'); } catch (e) {}
-      if (!perm.granted) { setEnabled(false); return { ok: false, reason: 'permission' }; }
       setEnabled(true);
       return await schedule();
     }
@@ -100,5 +156,5 @@ window.FHNotify = (() => {
     return { ok: true };
   }
 
-  return { init, autoInit, enable, disable, enabled, schedule, requestPermission, isNative };
+  return { init, autoInit, enable, disable, enabled, schedule, test, requestPermission, isNative };
 })();
