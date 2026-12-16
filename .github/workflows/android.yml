@@ -37,6 +37,21 @@ jobs:
       - name: Sync web assets
         run: npx cap sync android
 
+      - name: Set app icon
+        run: |
+          set -e
+          RES=android/app/src/main/res
+          SRC=src/assets/icons
+          copy() { if [ -f "$SRC/$1" ]; then cp "$SRC/$1" "$RES/$2/ic_launcher.png"; cp "$SRC/$1" "$RES/$2/ic_launcher_round.png"; echo "icon -> $2"; else echo "missing $SRC/$1"; fi; }
+          copy icon-48.png  mipmap-mdpi
+          copy icon-72.png  mipmap-hdpi
+          copy icon-96.png  mipmap-xhdpi
+          copy icon-144.png mipmap-xxhdpi
+          copy icon-192.png mipmap-xxxhdpi
+          # adaptive icon xml hatao warna default Capacitor icon dikhta hai
+          rm -f "$RES"/mipmap-anydpi-v26/ic_launcher.xml "$RES"/mipmap-anydpi-v26/ic_launcher_round.xml
+          ls -la "$RES"/mipmap-xxxhdpi/ | head -5
+
       - name: Add notification permissions
         working-directory: android
         run: |
