@@ -1301,27 +1301,6 @@ input[type="range"]::-moz-range-thumb {
 .ob-snap-row strong { color: var(--text); font-weight: 800; font-variant-numeric: tabular-nums; }
 
 /* ---------- Coach cards ---------- */
-.coach-wrap { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
-.coach-card {
-  position: relative; display: flex; gap: 10px;
-  background: var(--surface); border: 1px solid var(--border);
-  border-left: 3px solid var(--accent); border-radius: var(--r-card);
-  padding: 13px 34px 13px 13px; box-shadow: var(--shadow-card);
-}
-.coach-card.warn { border-left-color: #d97706; }
-.coach-card.good { border-left-color: #059669; }
-.coach-main { flex: 1; min-width: 0; }
-.coach-title { font-size: .88rem; font-weight: 800; color: var(--text); line-height: 1.3; }
-.coach-body { font-size: .78rem; color: var(--muted); margin-top: 4px; line-height: 1.5; }
-.coach-action {
-  margin-top: 9px; padding: 7px 12px; border-radius: 10px;
-  background: var(--accent-soft); border: 0; color: var(--accent-strong);
-  font-family: inherit; font-size: .76rem; font-weight: 800; cursor: pointer;
-}
-.coach-close {
-  position: absolute; top: 9px; right: 9px; background: transparent; border: 0;
-  color: var(--muted); font-size: .8rem; cursor: pointer; padding: 4px;
-}
 
 
 /* hero eye + side */
@@ -1724,7 +1703,6 @@ input[type="range"]::-moz-range-thumb {
   display: inline-flex; align-items: center; justify-content: center;
 }
 .home-section-link { padding: 0 6px; }
-.coach-close, .offer-close { padding: 0; }
 
 /* ---------- Bank rates ---------- */
 .br-head { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin-bottom: 10px; }
