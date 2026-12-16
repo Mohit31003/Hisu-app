@@ -149,7 +149,15 @@ window.FHReminders = (() => {
     }
 
     items.sort((a, b) => a.days - b.days);
-    return items;
+    // duplicate hatao (same title + same date)
+    const seen = new Set();
+    const unique = items.filter((it) => {
+      const key = it.title + '|' + (it.date ? new Date(it.date).toISOString().slice(0, 10) : '');
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+    return unique;
   }
 
   function summary(now, withinDays) {
