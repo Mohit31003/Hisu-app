@@ -30,19 +30,28 @@ window.FHSaveFile = (() => {
       return { ok: true, where: 'download' };
     }
     try {
-      const { Filesystem, Directory, Encoding } = window.Capacitor.Plugins;
+      const { Filesystem } = window.Capacitor.Plugins;
       const b64 = await blobToBase64(blob);
+      // directory enum string ke roop me (Plugin object par enum nahi hota)
       const res = await Filesystem.writeFile({
         path: 'HISU/' + name,
         data: b64,
-        directory: Directory.Documents,
+        directory: 'DOCUMENTS',
         recursive: true
       });
       return { ok: true, where: 'documents', uri: res && res.uri };
     } catch (e) {
-      // Filesystem fail — kam se kam download try karo
-      try { webDownload(name, blob); return { ok: true, where: 'download' }; }
-      catch (e2) { return { ok: false, error: String(e && e.message || e) }; }
+      // fallback: cache me likh ke share sheet kholo
+      try {
+        const { Filesystem, Share } = window.Capacitor.Plugins;
+        const b64 = await blobToBase64(blob);
+        const w = await Filesystem.writeFile({ path: name, data: b64, directory: 'CACHE', recursive: true });
+        await Share.share({ title: 'HISU', url: w.uri, dialogTitle: 'Save or share' });
+        return { ok: true, where: 'share' };
+      } catch (e2) {
+        try { webDownload(name, blob); return { ok: true, where: 'download' }; }
+        catch (e3) { return { ok: false, error: String((e2 && e2.message) || e) }; }
+      }
     }
   }
 
@@ -51,18 +60,17 @@ window.FHSaveFile = (() => {
     const file = new File([blob], name, { type: mime });
     if (isNative()) {
       try {
-        const { Share, Filesystem, Directory } = window.Capacitor.Plugins;
+        const { Share, Filesystem } = window.Capacitor.Plugins;
         const b64 = await blobToBase64(blob);
         const w = await Filesystem.writeFile({
-          path: 'HISU/' + name,
+          path: name,
           data: b64,
-          directory: Directory.Cache,
+          directory: 'CACHE',
           recursive: true
         });
         await Share.share({ title: title || 'HISU', url: w.uri, dialogTitle: title || 'HISU' });
         return { ok: true, where: 'share' };
       } catch (e) {
-        // share fail — file save kar do
         return await save(name, blob);
       }
     }

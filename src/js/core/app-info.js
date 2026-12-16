@@ -1,14 +1,20 @@
-/* js/core/app-info.js — single source for version, build and date shown in the app */
+/* js/core/app-info.js — single source for app name, version and build */
 window.FHAppInfo = {
   name: 'HISU',
+  studio: 'Fixbit Studio',
   version: '1.0',
-  build: 8,
-  updatedOn: '2026-12-13',
+  build: 9,
+  updatedOn: '2026-12-16',
   get tools() { return (window.FHRegistry || []).length; },
   get articles() { return (window.FHLearnContent && window.FHLearnContent.articles || []).length; },
-  line(extra) {
+  // app me dikhne wali line
+  line() {
+    return this.name + ' by ' + this.studio;
+  },
+  // technical detail (about screen ke liye)
+  detail() {
     const d = new Date(this.updatedOn + 'T00:00:00');
     const nice = d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
-    return [this.name + ' ' + this.version, 'build ' + this.build, this.tools + ' tools', nice].join(' · ') + (extra || '');
+    return ['build ' + this.build, this.tools + ' tools', nice].join(' · ');
   }
 };
