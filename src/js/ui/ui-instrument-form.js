@@ -184,8 +184,11 @@ window.FHUIInstrumentForm = (() => {
             <div class="form-grid">
               <label class="form-field"><span>Interest rate (% p.a.)</span>
                 <input id="fRate" type="number" step="0.05" value="${v('rate', t.defaultRate)}" ${rateLocked ? 'readonly' : ''} /></label>
-              <label class="form-field"><span>Tenure (years)</span>
-                <input id="fTenure" type="number" step="1" value="${v('tenureYears', t.tenureYears)}" ${(t.kind === 'yearly' || t.kind === 'payout') ? 'readonly' : ''} /></label>
+              <label class="form-field"><span>Tenure — years</span>
+                <input id="fTenure" type="number" step="1" min="0" value="${Math.floor(Number(v('tenureYears', t.tenureYears)) || 0)}" ${(t.kind === 'yearly' || t.kind === 'payout') ? 'readonly' : ''} /></label>
+              <label class="form-field"><span>Tenure — months</span>
+                <input id="fTenureMonths" type="number" step="1" min="0" max="11"
+                  value="${Math.round(((Number(v('tenureYears', t.tenureYears)) || 0) % 1) * 12)}" ${(t.kind === 'yearly' || t.kind === 'payout') ? 'readonly' : ''} /></label>
             </div>
             <label class="form-field"><span>Start date</span>
               <input id="fStart" type="date" value="${v('startDate', today)}" /></label>
@@ -225,7 +228,13 @@ window.FHUIInstrumentForm = (() => {
         return {
           amount: num('fAmount', 0),
           rate: num('fRate', t.defaultRate || 0),
-          tenure: num('fTenure', t.tenureYears || 0),
+          tenure: (function () {
+            const y = num('fTenure', t.tenureYears || 0);
+            const mEl = container.querySelector('#fTenureMonths');
+            const m = mEl ? (Number(mEl.value) || 0) : 0;
+            const total = y + m / 12;
+            return total > 0 ? total : (t.tenureYears || 0);
+          })(),
           qty: num('fQty', 0),
           avgPrice: num('fAvg', 0),
           currentPrice: num('fCurPrice', 0),
