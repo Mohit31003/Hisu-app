@@ -63,6 +63,21 @@ window.FHNotify = (() => {
     }
   }
 
+  // pehli baar app khulne par permission maango, phir apne aap on
+  async function autoInit() {
+    if (!isNative()) return { ok: false, reason: 'web' };
+    let asked = false;
+    try { asked = localStorage.getItem('fh_notify_asked') === '1'; } catch (e) {}
+    if (!asked) {
+      const perm = await requestPermission();
+      try { localStorage.setItem('fh_notify_asked', '1'); } catch (e) {}
+      if (!perm.granted) { setEnabled(false); return { ok: false, reason: 'permission' }; }
+      setEnabled(true);
+      return await schedule();
+    }
+    return await init();
+  }
+
   async function init() {
     if (!isNative()) return { ok: false, reason: 'web' };
     if (!enabled()) return { ok: true, scheduled: 0 };
@@ -85,5 +100,5 @@ window.FHNotify = (() => {
     return { ok: true };
   }
 
-  return { init, enable, disable, enabled, schedule, requestPermission, isNative };
+  return { init, autoInit, enable, disable, enabled, schedule, requestPermission, isNative };
 })();
