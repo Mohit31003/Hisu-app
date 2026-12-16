@@ -4,7 +4,8 @@ window.FHUICompare = (() => {
 
   function money(v) { return window.FHFormat.money(v); }
 
-  function render(container) {
+  function render(container, opts) {
+    const { onNotify } = opts || {};
     const types = window.FHCompare.TYPES;
     let options = [
       { type: 'fd', amount: 100000, rate: window.FHCompare.defaultRate(window.FHCompare.typeOf('fd')), years: 5 },
@@ -192,7 +193,10 @@ window.FHUICompare = (() => {
         const saved = window.FHSaveFile
           ? await window.FHSaveFile.save(name, blob)
           : (function () { const u = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = u; a.download = name; a.click(); URL.revokeObjectURL(u); return { ok: true }; })();
-        if (typeof onNotify === 'function') onNotify(saved && saved.ok ? 'CSV saved' : 'CSV save failed');
+        if (typeof onNotify === 'function') {
+          if (saved && saved.ok) onNotify(saved.where === 'documents' ? 'CSV saved in Documents/HISU' : (saved.where === 'share' ? 'CSV ready to save' : 'CSV downloaded'));
+          else onNotify('CSV could not be saved');
+        }
       });
     }
 

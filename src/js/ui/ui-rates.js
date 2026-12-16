@@ -51,8 +51,8 @@ window.FHUIRates = (() => {
         </div>
 
         <div class="rate-note" style="margin-top:12px;">
-          ${d.note || 'Numbers indicative hain — provider ki site par confirm karo.'}
-          ${items.some((x) => x.url) ? ' Kuch links partner links hain: inse account khulne par HISU ko commission mil sakta hai — ranking par asar nahi padta.' : ''}
+          ${d.note || 'Numbers are indicative — confirm with the provider before you apply.'}
+          ${items.some((x) => x.url) ? ' Some links are partner links: HISU may earn a commission if you open an account through them. Ranking is not affected.' : ''}
         </div>
       </div>
     `;

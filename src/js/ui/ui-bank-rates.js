@@ -47,8 +47,8 @@ window.FHUIBankRates = (() => {
         </div>
 
         <div class="rate-note" style="margin-top:12px;">
-          ${d.note || 'Rates indicative hain — bank ki site par confirm karo.'}
-          ${banks.some((b) => b.url) ? ' Kuch links partner links hain: inse account khulne par HISU ko commission mil sakta hai — ranking par asar nahi padta.' : ''}
+          ${d.note || 'Rates are indicative — confirm with the bank before you open a deposit.'}
+          ${banks.some((b) => b.url) ? ' Some links are partner links: HISU may earn a commission if you open an account through them. Ranking is not affected.' : ''}
         </div>
       </div>
     `;

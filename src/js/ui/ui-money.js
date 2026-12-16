@@ -204,10 +204,10 @@ window.FHUIMoney = (() => {
         const savings = topOf('savings-accounts');
         const ins = topOf('insurance');
         const boxes = [
-          { id: 'bank-rates', icon: '🏦', title: 'Bank FD rates', sub: bestBank ? 'Best ' + bestBank + '% · 3 yr' : 'Rates dekho', color: '#0f766e', soft: '#e6f4f1' },
+          { id: 'bank-rates', icon: '🏦', title: 'Bank FD rates', sub: bestBank ? 'Best ' + bestBank + '% · 3 yr' : 'See rates', color: '#0f766e', soft: '#e6f4f1' },
           { id: 'credit-cards', icon: '💳', title: 'Credit cards', sub: cards ? cards.highlight + ' · ' + cards.name : 'Compare cards', color: '#2563eb', soft: '#eef3fa' },
-          { id: 'home-loans', icon: '🏠', title: 'Home loans', sub: loans ? 'Best ' + loans.highlight : 'Rates dekho', color: '#b45309', soft: '#fdf3e6' },
-          { id: 'savings-accounts', icon: '💰', title: 'Savings a/c', sub: savings ? 'Best ' + savings.highlight : 'Rates dekho', color: '#4f46e5', soft: '#eef0fd' },
+          { id: 'home-loans', icon: '🏠', title: 'Home loans', sub: loans ? 'Best ' + loans.highlight : 'See rates', color: '#b45309', soft: '#fdf3e6' },
+          { id: 'savings-accounts', icon: '💰', title: 'Savings a/c', sub: savings ? 'Best ' + savings.highlight : 'See rates', color: '#4f46e5', soft: '#eef0fd' },
           { id: 'insurance', icon: '🛡️', title: 'Health insurance', sub: ins ? ins.highlight : 'Plans dekho', color: '#be123c', soft: '#fdeef1' }
         ];
         return `

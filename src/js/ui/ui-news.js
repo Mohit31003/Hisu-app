@@ -40,7 +40,7 @@ window.FHUINews = (() => {
               ${n.summary ? `<div class="nw-sum">${esc(plain(n.summary))}</div>` : ''}
               <div class="nw-meta">${esc(n.source || '')}${n.date ? ' · ' + esc(n.date) : ''}</div>
             </a>
-          `).join('') || '<div class="nw-empty">Abhi koi news nahi. Roz 8 AM aur 6 PM par update hoti hai.</div>'}
+          `).join('') || '<div class="nw-empty">No news yet. It refreshes at 8 AM and 6 PM every day.</div>'}
         </div>
       </div>
     `;
