@@ -2,7 +2,7 @@
   "name": "hisu",
   "version": "1.0.0",
   "private": true,
-  "description": "HISU — Paisa ka Pooraa Hisaab",
+  "description": "HISU \u2014 Paisa ka Pooraa Hisaab",
   "scripts": {
     "build:content": "node scripts/build-content.mjs",
     "verify": "node scripts/verify.mjs",
@@ -14,6 +14,10 @@
   },
   "dependencies": {
     "@capacitor/core": "^6.2.0",
-    "@capacitor/android": "^6.2.0"
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/local-notifications": "^6.0.0",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/share": "^6.0.0",
+    "@capacitor/app": "^6.0.0"
   }
 }
