@@ -57,10 +57,11 @@ window.FHRegisterTool({
     let baseTax = 0;
 
     if (mode === 'new') {
-      const rebateLimit = R ? R.get('tax.newRegimeRebateLimit', 700000) : 700000;
+      const rebateLimit = R ? R.get('tax.newRegimeRebateLimit', 1200000) : 1200000;
       const slabs = (R && R.get('tax.newRegimeSlabs', null)) || [
-        { upto: 300000, rate: 0 }, { upto: 700000, rate: 5 }, { upto: 1000000, rate: 10 },
-        { upto: 1200000, rate: 15 }, { upto: 1500000, rate: 20 }, { upto: null, rate: 30 }
+        { upto: 400000, rate: 0 }, { upto: 800000, rate: 5 }, { upto: 1200000, rate: 10 },
+        { upto: 1600000, rate: 15 }, { upto: 2000000, rate: 20 }, { upto: 2400000, rate: 25 },
+        { upto: null, rate: 30 }
       ];
       baseTax = taxable <= rebateLimit ? 0 : slabTax(taxable, slabs, 0);
     } else {
@@ -74,8 +75,21 @@ window.FHRegisterTool({
       baseTax = taxable <= rebateLimit ? 0 : slabTax(taxable, slabs, exemption);
     }
 
-    const cess = baseTax * cessPct;
-    const totalTax = baseTax + cess;
+    // surcharge (income ke hisaab se, new regime me max 25%)
+    const surchargeSlabs = (R && R.get('tax.surcharge', null)) || [
+      { above: 5000000, rate: 10 }, { above: 10000000, rate: 15 },
+      { above: 20000000, rate: 25 }, { above: 50000000, rate: 37 }
+    ];
+    const surchargeCap = mode === 'new'
+      ? (R ? R.get('tax.surchargeCapNewRegime', 25) : 25)
+      : 37;
+    let surchargeRate = 0;
+    surchargeSlabs.forEach((s) => { if (income > s.above) surchargeRate = s.rate; });
+    surchargeRate = Math.min(surchargeRate, surchargeCap);
+    const surcharge = baseTax * (surchargeRate / 100);
+
+    const cess = (baseTax + surcharge) * cessPct;
+    const totalTax = baseTax + surcharge + cess;
     const netIncome = Math.max(0, income - totalTax);
 
     const f = window.FHFormat;
@@ -84,6 +98,7 @@ window.FHRegisterTool({
       heroValue: f.money(totalTax),
       metrics: [
         { label: 'Taxable Income', value: f.money(taxable) },
+        ...(surchargeRate > 0 ? [{ label: 'Surcharge (' + surchargeRate + '%)', value: f.money(surcharge) }] : []),
         { label: 'Net Take-Home', value: f.money(netIncome) }
       ],
       chartHTML: window.FHCharts.donutSVG([
