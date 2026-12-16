@@ -161,6 +161,48 @@
 
     let lastNavKey = '';
 
+    // ---------- Android back button (history-based) ----------
+    const navHistory = [];
+    let navSnapshot = null;
+    let suppressPush = false;
+
+    function snap() {
+      return {
+        tab: state.tab, page: state.page, activeToolId: state.activeToolId,
+        articleId: state.articleId, learnCatId: state.learnCatId,
+        rateSetId: state.rateSetId, guideId: state.guideId,
+        editInstrumentId: state.editInstrumentId
+      };
+    }
+
+    function pushNav() {
+      const s = snap();
+      if (navSnapshot && JSON.stringify(navSnapshot) === JSON.stringify(s)) return;
+      if (navSnapshot) {
+        navHistory.push(navSnapshot);
+        try { history.pushState({ hisu: navHistory.length }, ''); } catch (e) {}
+      }
+      navSnapshot = s;
+    }
+
+    function goBackInApp() {
+      if (!navHistory.length) return false;
+      const prev = navHistory.pop();
+      suppressPush = true;
+      Object.assign(state, prev);
+      navSnapshot = prev;
+      render();
+      suppressPush = false;
+      return true;
+    }
+
+    window.addEventListener('popstate', () => {
+      if (goBackInApp()) {
+        // app ke andar hi rahe — browser ko wapas push karo
+        try { history.pushState({ hisu: navHistory.length }, ''); } catch (e) {}
+      }
+    });
+
     function render() {
       renderScreen();
       mountOffers();
@@ -194,6 +236,7 @@
       const navChanged = navKey !== lastNavKey;
       lastNavKey = navKey;
       if (navChanged) {
+        if (!suppressPush) pushNav();
         window.scrollTo(0, 0);
         document.documentElement.scrollTop = 0;
         document.body.scrollTop = 0;
@@ -748,6 +791,11 @@
     }
 
     initApp();
+
+    // phone notifications (native only, user ne on kiya ho)
+    if (window.FHNotify) {
+      try { await window.FHNotify.init(); } catch (e) {}
+    }
   }
 
   boot();
