@@ -1,5 +1,5 @@
 /* sw.js */
-const CACHE_NAME = 'hisu-cache-v69';
+const CACHE_NAME = 'hisu-cache-v70';
 
 const ASSETS = [
   './',
