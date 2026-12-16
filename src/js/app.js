@@ -658,7 +658,7 @@
       }
 
       if (state.tab === 'tax') {
-        window.FHUICompare.render(els.mainView);
+        window.FHUICompare.render(els.mainView, { onNotify: showToast });
         return;
       }
 
@@ -795,6 +795,12 @@
     // phone notifications (native only, user ne on kiya ho)
     if (window.FHNotify) {
       try { await window.FHNotify.autoInit(); } catch (e) {}
+      // app wapas foreground me aaye to reminders dobara set karo
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') {
+          try { window.FHNotify.schedule(); } catch (e) {}
+        }
+      });
     }
   }
 
