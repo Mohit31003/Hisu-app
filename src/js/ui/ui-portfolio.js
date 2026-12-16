@@ -300,10 +300,10 @@ window.FHUIProfolio = (() => {
       });
 
       const exp = container.querySelector('#pfExport');
-      if (exp) exp.addEventListener('click', exportCsv);
+      if (exp) exp.addEventListener('click', () => exportCsv(onNotify));
     }
 
-    function exportCsv() {
+    async function exportCsv(onNotify) {
       const holdings = window.FHStore.instruments();
       const rows = [['Name', 'Type', 'Invested', 'Current value', 'Gain', 'Gain %']];
       holdings.forEach((h) => {
@@ -314,10 +314,25 @@ window.FHUIProfolio = (() => {
       const esc = (s) => '"' + String(s === undefined || s === null ? '' : s).replace(/"/g, '""') + '"';
       const csv = rows.map((r) => r.map(esc).join(',')).join('\n');
       const blob = new Blob(['\ufeff' + csv], { type: 'text/csv;charset=utf-8;' });
+      const name = 'hisu-portfolio-' + new Date().toISOString().slice(0, 10) + '.csv';
+
+      if (window.FHSaveFile) {
+        const res = await window.FHSaveFile.save(name, blob);
+        if (typeof onNotify === 'function') {
+          if (res && res.ok) {
+            onNotify(res.where === 'documents' ? 'Portfolio saved in Documents/HISU' :
+              (res.where === 'share' ? 'Portfolio ready — choose where to save' : 'Portfolio downloaded'));
+          } else {
+            onNotify('Portfolio could not be saved');
+          }
+        }
+        return;
+      }
+
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = 'hisu-portfolio-' + new Date().toISOString().slice(0, 10) + '.csv';
+      a.download = name;
       a.click();
       URL.revokeObjectURL(url);
     }
