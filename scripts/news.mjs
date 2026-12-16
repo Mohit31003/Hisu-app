@@ -86,6 +86,29 @@ async function get(url) {
 function cleanTitle(t) {
   return String(t).replace(/\s+-\s+[^-]{2,40}$/, '').trim();
 }
+const STOP = new Set(['the','a','an','of','for','and','to','in','on','with','by','from','as','at','is','are','be','will','after','before','over','amid','into','its','it','this','that','new','says','said','may','can','how','why','what','when','who','india','indian']);
+
+function stem(w) {
+  return String(w).replace(/(ies)$/, 'y').replace(/(ses|shes|ches|xes)$/, 's')
+    .replace(/(ing|ed|es|s)$/, '');
+}
+
+function tokens(s) {
+  return new Set(String(s || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/)
+    .filter((w) => w.length > 2 && !STOP.has(w))
+    .map(stem));
+}
+
+// do titles kitne milte-julte hain (0 = alag, 1 = same)
+function similarity(a, b) {
+  const A = tokens(a);
+  const B = tokens(b);
+  if (!A.size || !B.size) return 0;
+  let inter = 0;
+  A.forEach((w) => { if (B.has(w)) inter += 1; });
+  return inter / Math.min(A.size, B.size);
+}
+
 function norm(t) {
   return cleanTitle(t).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 }
@@ -99,12 +122,27 @@ function ts(pub) {
 }
 
 const mustRe = MUST_HAVE;
+const TITLE_MUST = [
+  'sebi', 'rbi', 'repo rate', 'interest rate', 'fd rate', 'fixed deposit', 'ppf', 'nps', 'epf',
+  'gst', 'income tax', 'tds', 'itr', 'mutual fund', 'sip', 'credit card', 'upi', 'home loan',
+  'personal loan', 'insurance', 'irdai', 'small savings', 'pension', 'tax slab', 'deduction',
+  'bank', 'deposit', 'loan', 'tax'
+];
+const JUNK = [
+  'exam', 'admission', 'result', 'registration', 'vacancy', 'recruitment', 'syllabus',
+  'counselling', 'board exam', 'merit list', 'answer key', 'hall ticket', 'gujcet', 'neet', 'jee',
+  'minister', 'shri', 'smt', 'justice', 'award', 'ceremony', 'inaugurat', 'condole', 'tribute'
+];
+
 const isGood = (it) => {
+  const title = it.title.toLowerCase();
   const hay = (it.title + ' ' + it.desc).toLowerCase();
-  if (!mustRe.some((k) => hay.includes(k))) return false;          // finance keyword chahiye
-  if (NOISE.some((k) => hay.includes(k))) return false;            // noise hatao
-  if (NON_FINANCE.some((k) => hay.includes(k))) return false;      // entertainment hatao
-  if (it.title.length < 25) return false;                          // bahut chhota
+  if (!mustRe.some((k) => hay.includes(k))) return false;           // koi finance term
+  if (!TITLE_MUST.some((k) => title.includes(k))) return false;     // title me finance term
+  if (NOISE.some((k) => hay.includes(k))) return false;             // noise hatao
+  if (NON_FINANCE.some((k) => hay.includes(k))) return false;       // entertainment hatao
+  if (JUNK.some((k) => title.includes(k))) return false;            // exam/admission hatao
+  if (it.title.length < 25) return false;
   return true;
 };
 
@@ -112,7 +150,20 @@ const isGood = (it) => {
 let store = { version: 1, updatedOn: today, items: [] };
 try { store = JSON.parse(await readFile(NEWS_FILE, 'utf8')); } catch (e) {}
 const existing = Array.isArray(store.items) ? store.items : [];
+// ek topic par din me max 2 news (SEBI/RBI ki same khabar 4 sources se na aaye)
+const TOPICS = ['sebi', 'rbi', 'repo rate', 'ppf', 'nps', 'epf', 'gst', 'income tax', 'tds',
+  'mutual fund', 'upi', 'credit card', 'home loan', 'insurance', 'fd', 'tax'];
+function topicOf(title) {
+  const s = String(title || '').toLowerCase();
+  const hit = TOPICS.find((k) => s.includes(k));
+  return hit || 'other';
+}
+const topicCount = {};
+existing.forEach((x) => { const k = topicOf(x.title); topicCount[k] = (topicCount[k] || 0) + 1; });
+const MAX_PER_TOPIC = 2;
+
 const existingKeys = new Set(existing.map((x) => norm(x.title)));
+const keptTitles = new Set(existing.map((x) => x.title));
 
 // ---------- fetch ----------
 const fresh = [];
@@ -126,11 +177,34 @@ for (const f of cfg.feeds || []) {
     if (!isGood(it)) continue;
     const key = norm(it.title);
     if (existingKeys.has(key)) continue;
+    // same story doosre source se? similarity se pakdo
+    const dup = [...keptTitles].some((t2) => {
+      if (similarity(t2, it.title) >= 0.55) return true;
+      // topic overlap: 2+ important words same = same story
+      const A = tokens(t2);
+      const B = tokens(it.title);
+      let shared = 0;
+      B.forEach((w) => { if (A.has(w) && w.length > 4) shared += 1; });
+      return shared >= 2;
+    });
+    if (dup) continue;
+    const topic = topicOf(it.title);
+    if ((topicCount[topic] || 0) >= MAX_PER_TOPIC) continue;   // ek topic par max 2
     existingKeys.add(key);
+    keptTitles.add(it.title);
+    topicCount[topic] = (topicCount[topic] || 0) + 1;
     fresh.push({
       id: 'n-' + ts(it.pub) + '-' + key.split(' ').slice(0, 3).join('-').slice(0, 30),
       title: cleanTitle(it.title),
-      summary: plain(it.desc).slice(0, 220),
+      summary: (function () {
+        let s = plain(it.desc);
+        const src = sourceOf(it.title);
+        if (src) s = s.replace(new RegExp('\\s*' + src.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*$', 'i'), '');
+        s = s.trim();
+        // summary agar title hi hai to khaali chhod do
+        if (similarity(s, it.title) >= 0.6) return '';
+        return s.slice(0, 200);
+      })(),
       source: sourceOf(it.title) || f.name,
       url: it.link,
       date: it.pub ? new Date(it.pub).toISOString().slice(0, 10) : today,
