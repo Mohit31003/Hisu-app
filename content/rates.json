@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "updatedOn": "2026-12-15",
-  "source": "Finance Ministry (small savings) — verify before use",
+  "updatedOn": "2026-12-16",
+  "source": "Finance Ministry (small savings) \u2014 verify before use",
   "savings": {
     "ppf": {
       "rate": 7.1,
@@ -35,7 +35,7 @@
       "years": 5
     },
     "fd": {
-      "rate": 6.5
+      "rate": 7.25
     },
     "rd": {
       "rate": 7
@@ -45,27 +45,31 @@
     "fy": "2026-27",
     "cess": 4,
     "limit80c": 150000,
-    "newRegimeRebateLimit": 700000,
+    "newRegimeRebateLimit": 1200000,
     "newRegimeSlabs": [
       {
-        "upto": 300000,
+        "upto": 400000,
         "rate": 0
       },
       {
-        "upto": 700000,
+        "upto": 800000,
         "rate": 5
       },
       {
-        "upto": 1000000,
+        "upto": 1200000,
         "rate": 10
       },
       {
-        "upto": 1200000,
+        "upto": 1600000,
         "rate": 15
       },
       {
-        "upto": 1500000,
+        "upto": 2000000,
         "rate": 20
+      },
+      {
+        "upto": 2400000,
+        "rate": 25
       },
       {
         "upto": null,
@@ -91,7 +95,29 @@
       "60to80": 300000,
       "above80": 500000
     },
-    "rebate87aLimit": 500000
+    "rebate87aLimit": 500000,
+    "rebate87aMax": 60000,
+    "standardDeductionNew": 75000,
+    "standardDeductionOld": 50000,
+    "surcharge": [
+      {
+        "above": 5000000,
+        "rate": 10
+      },
+      {
+        "above": 10000000,
+        "rate": 15
+      },
+      {
+        "above": 20000000,
+        "rate": 25
+      },
+      {
+        "above": 50000000,
+        "rate": 37
+      }
+    ],
+    "surchargeCapNewRegime": 25
   },
   "retirement": {
     "epsSalaryCap": 15000,
