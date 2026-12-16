@@ -1,7 +1,7 @@
 {
   "version": 3,
   "updatedOn": "2026-12-16",
-  "source": "Finance Ministry (small savings) \u2014 verify before use",
+  "source": "Finance Ministry (small savings) — verify before use",
   "savings": {
     "ppf": {
       "rate": 7.1,
@@ -35,7 +35,7 @@
       "years": 5
     },
     "fd": {
-      "rate": 7.25
+      "rate": 6.5
     },
     "rd": {
       "rate": 7
