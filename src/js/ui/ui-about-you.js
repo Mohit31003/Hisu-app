@@ -53,7 +53,7 @@ window.FHUIAboutYou = (() => {
         </div>
 
         <div class="learn-profile">
-          <div class="lp-row"><span>Articles read</span><strong>${st.read} of ${st.articles}</strong></div>
+          <div class="lp-row"><span>Lessons read</span><strong>${st.read} of ${st.articles}</strong></div>
           ${st.streak > 1 ? `<div class="lp-row"><span>Reading streak</span><strong>${st.streak} days</strong></div>` : ''}
           ${st.best && st.done > 1 ? `<div class="lp-row"><span>Strongest</span><strong>${catName(st.best.cat)} · ${st.best.score}/${st.best.max}</strong></div>` : ''}
           ${st.weakest && st.done > 1 && st.weakest.pct < 70 ? `<div class="lp-row warn"><span>Needs work</span><strong>${catName(st.weakest.cat)} · ${st.weakest.score}/${st.weakest.max}</strong></div>` : ''}
@@ -82,6 +82,12 @@ window.FHUIAboutYou = (() => {
           `).join('')}
         ` : ''}
 
+        <div class="about-links">
+          <button type="button" class="pa-btn" id="aySettings">Settings</button>
+          <button type="button" class="pa-btn" id="ayPrivacy">Privacy &amp; disclaimer</button>
+          <button type="button" class="pa-btn" id="ayShare">Share app</button>
+        </div>
+
         <div class="rate-note" style="margin-top:12px;">Everything stays on this phone — no login, no server.</div>
       </div>
     `;
@@ -90,6 +96,21 @@ window.FHUIAboutYou = (() => {
     container.querySelector('#ayEdit').addEventListener('click', onEditProfile);
     container.querySelector('#ayStartQuiz').addEventListener('click', onStartQuiz);
     container.querySelector('#aySaved').addEventListener('click', onSavedArticles);
+
+    const setBtn = container.querySelector('#aySettings');
+    if (setBtn) setBtn.addEventListener('click', () => { if (typeof onOpenSettings === 'function') onOpenSettings(); });
+
+    const privBtn = container.querySelector('#ayPrivacy');
+    if (privBtn) privBtn.addEventListener('click', () => { if (typeof onOpenPrivacy === 'function') onOpenPrivacy(); });
+
+    const shareBtn = container.querySelector('#ayShare');
+    if (shareBtn) shareBtn.addEventListener('click', async () => {
+      const url = location.origin + location.pathname;
+      try {
+        if (navigator.share) await navigator.share({ title: 'HISU', text: 'Personal finance app', url });
+        else { await navigator.clipboard.writeText(url); if (typeof onNotify === 'function') onNotify('Link copied'); }
+      } catch (e) {}
+    });
 
     const weakBtn = container.querySelector('#ayWeak');
     if (weakBtn && st.weakest) weakBtn.addEventListener('click', () => onOpenCategory(st.weakest.cat));

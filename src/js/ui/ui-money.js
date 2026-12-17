@@ -81,7 +81,7 @@ window.FHUIMoney = (() => {
     Retirement: ['#6d28d9', '#f0eefb']
   };
 
-  const QUICK_IDS = ['fd', 'sip', 'ppf', 'emi', 'income-tax', 'retirement', 'emergency-fund', 'goal-planner'];
+  const QUICK_IDS = ['fd', 'sip', 'ppf', 'loan-emi', 'income-tax', 'retirement', 'emergency-fund', 'goal-planner'];
 
   function ring(pct) {
     const r = 30;
@@ -203,6 +203,22 @@ window.FHUIMoney = (() => {
           </div>`;
       })()}
 
+      <div class="home-section-head">
+        <span class="home-section-title">Quick tools</span>
+        <button type="button" class="home-section-link" id="openAllTools">All tools</button>
+      </div>
+      <div class="quick-tools">
+        ${quick.map((t) => {
+          const col = CAT_COLOR[t.category] || ['#0f766e', '#e6f4f1'];
+          return `
+            <button type="button" class="quick-tool" data-tool="${t.id}" style="--qt-bg:${col[1]};--qt-fg:${col[0]};">
+              <span class="quick-tool-box">${t.iconSVG}</span>
+              <span class="quick-tool-name">${t.shortLabel || t.name}</span>
+            </button>
+          `;
+        }).join('')}
+      </div>
+
       ${window.FHUIArticles ? window.FHUIArticles.homeSection(4) : ''}
 
       ${empty && !(window.FHInsights && window.FHInsights.top(1).length) ? `
@@ -214,46 +230,7 @@ window.FHUIMoney = (() => {
         </div>
       ` : ''}
 
-      ${(() => {
-        const sets = window.FHRateSets || {};
-        const banks = (window.FHBankRates && window.FHBankRates.banks) || [];
-        const bestBank = banks.reduce((m, b) => Math.max(m, Number(b.rates && b.rates['3y']) || 0), 0);
-        const topOf = (id) => {
-          const d = sets[id];
-          if (!d || !d.items || !d.items.length) return null;
-          const asc = d.sortDir === 'asc';
-          return d.items.slice().sort((a, b) => {
-            const x = Number(a.score) || 0;
-            const y = Number(b.score) || 0;
-            return asc ? x - y : y - x;
-          })[0];
-        };
-        const cards = topOf('credit-cards');
-        const loans = topOf('home-loans');
-        const savings = topOf('savings-accounts');
-        const ins = topOf('insurance');
-        const boxes = [
-          { id: 'bank-rates', icon: '🏦', title: 'Bank FD rates', sub: bestBank ? 'Best ' + bestBank + '% · 3 yr' : 'See rates', color: '#0f766e', soft: '#e6f4f1' },
-          { id: 'credit-cards', icon: '💳', title: 'Credit cards', sub: cards ? cards.highlight + ' · ' + cards.name : 'Compare cards', color: '#2563eb', soft: '#eef3fa' },
-          { id: 'home-loans', icon: '🏠', title: 'Home loans', sub: loans ? 'Best ' + loans.highlight : 'See rates', color: '#b45309', soft: '#fdf3e6' },
-          { id: 'savings-accounts', icon: '💰', title: 'Savings a/c', sub: savings ? 'Best ' + savings.highlight : 'See rates', color: '#4f46e5', soft: '#eef0fd' },
-          { id: 'insurance', icon: '🛡️', title: 'Health insurance', sub: ins ? ins.highlight : 'Plans dekho', color: '#be123c', soft: '#fdeef1' }
-        ];
-        return `
-          <div class="home-section-head">
-            <span class="home-section-title">Rates &amp; picks</span>
-          </div>
-          <div class="home-grid">
-            ${boxes.map((b) => `
-              <button type="button" class="home-box" data-rates="${b.id}" style="--box-color:${b.color};--box-soft:${b.soft};">
-                <span class="home-box-icon" style="font-size:1.1rem;">${b.icon}</span>
-                <span class="home-box-title">${b.title}</span>
-                <span class="home-box-value" style="font-size:.8rem;">${b.sub}</span>
-              </button>
-            `).join('')}
-          </div>
-        `;
-      })()}
+      
 
 
       ${(() => {
@@ -275,21 +252,6 @@ window.FHUIMoney = (() => {
         `;
       })()}
 
-      <div class="home-section-head">
-        <span class="home-section-title">Quick tools</span>
-        <button type="button" class="home-section-link" id="openAllTools">All tools</button>
-      </div>
-      <div class="quick-tools">
-        ${quick.map((t) => {
-          const col = CAT_COLOR[t.category] || ['#0f766e', '#e6f4f1'];
-          return `
-            <button type="button" class="quick-tool" data-tool="${t.id}" style="--qt-bg:${col[1]};--qt-fg:${col[0]};">
-              <span class="quick-tool-box">${t.iconSVG}</span>
-              <span class="quick-tool-name">${t.shortLabel || t.name}</span>
-            </button>
-          `;
-        }).join('')}
-      </div>
 
 
 

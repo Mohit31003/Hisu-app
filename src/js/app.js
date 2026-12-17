@@ -68,12 +68,15 @@
     }
 
     function setDrawer(open) {
+      // drawer hata diya gaya hai - kuch na karo
+      if (!els.drawer || !els.backdrop) return;
       els.drawer.classList.toggle('closed', !open);
       els.backdrop.classList.toggle('hidden', !open);
       if (open) renderDrawer();
     }
 
     function renderDrawer() {
+      if (!els.drawerBody || !window.FHUIDrawer) return;
       window.FHUIDrawer.render(els.drawerBody, {
         onOpenTool: (id) => openTool(id),
         onOpenFavourites: () => { state.page = 'favourites'; state.activeToolId = null; state.tab = 'tools'; render(); },
@@ -336,6 +339,9 @@
           onEditProfile: () => { state.page = 'profile-edit'; render(); },
           onStartQuiz: () => { state.page = 'quiz-hub'; render(); },
           onSavedArticles: () => { state.page = 'reading'; render(); },
+          onOpenSettings: () => { state.page = 'settings'; render(); },
+          onOpenPrivacy: () => { state.page = 'about'; render(); },
+          onNotify: showToast,
           onOpenCategory: (id) => { state.page = 'learn-cat'; state.learnCatId = id; state.tab = 'more'; render(); },
           onOpenArticle: (id) => { state.articleId = id; state.focusQuiz = true; state.page = 'learn-article'; state.tab = 'more'; render(); }
         });
@@ -724,6 +730,13 @@
 
     if (window.FHUIToolsSheet) {
       window.FHUIToolsSheet.init();
+
+      const cmpBtn = document.getElementById('sheetCompare');
+      if (cmpBtn) cmpBtn.addEventListener('click', () => {
+        if (window.FHUIToolsSheet) window.FHUIToolsSheet.close();
+        state.tab = 'tax'; state.page = null; state.activeToolId = null;
+        render();
+      });
     }
 
     if (window.FHUINotice) {
@@ -805,7 +818,6 @@
       window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
     }
 
-    setDrawer(false);
     render();
   }
 

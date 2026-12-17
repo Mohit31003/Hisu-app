@@ -20,34 +20,11 @@
       <div class="splash-tag">Paisa ka Pooraa Hisaab</div>
     </div>
   </div>
-  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
-
-  <aside id="sideDrawer" class="drawer closed" aria-label="App Menu">
-    <div class="drawer-header">
-      <div class="brand-lockup">
-        <span class="hisu-logo" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none">
-            <rect width="32" height="32" rx="9" fill="#10b981"/>
-            <path d="M9.5 8.5V23.5M16.5 8.5V23.5M9.5 16H16.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
-            <path d="M19.5 10.5H24.5M19.5 14H24.5M19.5 10.5C22.2 10.5 23.2 11.7 23.2 14C23.2 16.3 22.2 17.5 19.5 17.5L24.2 22.5" stroke="#ecfdf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        <div>
-          <div class="drawer-title">HISU</div>
-          <div class="drawer-sub">Paisa ka Pooraa Hisaab</div>
-        </div>
-      </div>
-      <button id="closeDrawerBtn" class="icon-btn" type="button" aria-label="Close menu">✕</button>
-    </div>
-    <div id="drawerBody" class="drawer-body"></div>
-  </aside>
 
   <div class="app-shell">
     <header class="topbar">
-      <button id="menuBtn" class="icon-btn" type="button" aria-label="Open menu">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <path d="M4 7h16M4 12h16M4 17h16"/>
-        </svg>
+      <button id="menuBtn" class="topbar-avatar" type="button" aria-label="Profile">
+        <span id="avatarInitial">M</span>
       </button>
 
       <div class="topbar-brand">
@@ -65,11 +42,6 @@
       </div>
 
       <div class="topbar-actions">
-      <button id="aboutYouBtn" class="icon-btn" type="button" aria-label="About you">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="8" r="3.6"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/>
-        </svg>
-      </button>
       <div class="bell-wrap">
         <button id="bellBtn" class="icon-btn" type="button" aria-label="Notifications" aria-expanded="false">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -193,6 +165,11 @@
         <input id="sheetSearch" class="search-input" type="search" placeholder="Search all tools — PPF, EMI, GST..." autocomplete="off" />
         <button id="sheetClose" class="icon-btn" type="button" aria-label="Close">✕</button>
       </div>
+      <button id="sheetCompare" class="sheet-entry" type="button">
+        <span class="sheet-entry-title">Compare tools</span>
+        <span class="sheet-entry-sub">Side by side, with your own numbers</span>
+        <span class="sheet-entry-arrow">›</span>
+      </button>
       <div id="sheetBody" class="sheet-body"></div>
     </div>
   </div>
