@@ -47,55 +47,84 @@ window.FHUIAboutYou = (() => {
           </div>
         </div>
 
-        <div class="profile-actions">
-          <button type="button" class="pa-btn primary" id="ayStartQuiz">Start quiz</button>
-          <button type="button" class="pa-btn" id="aySaved">Saved (${savedCount})</button>
+        <div class="ay-stats">
+          <div class="ay-stat"><div class="ay-stat-v">${st.read}</div><div class="ay-stat-l">Lessons</div></div>
+          <div class="ay-stat"><div class="ay-stat-v">${st.done}</div><div class="ay-stat-l">Quizzes</div></div>
+          <div class="ay-stat"><div class="ay-stat-v">${earned}</div><div class="ay-stat-l">Badges</div></div>
         </div>
 
-        <div class="learn-profile">
-          <div class="lp-row"><span>Lessons read</span><strong>${st.read} of ${st.articles}</strong></div>
-          ${st.streak > 1 ? `<div class="lp-row"><span>Reading streak</span><strong>${st.streak} days</strong></div>` : ''}
-          ${st.best && st.done > 1 ? `<div class="lp-row"><span>Strongest</span><strong>${catName(st.best.cat)} · ${st.best.score}/${st.best.max}</strong></div>` : ''}
-          ${st.weakest && st.done > 1 && st.weakest.pct < 70 ? `<div class="lp-row warn"><span>Needs work</span><strong>${catName(st.weakest.cat)} · ${st.weakest.score}/${st.weakest.max}</strong></div>` : ''}
-          ${st.weakest && st.done > 1 && st.weakest.pct < 70 && typeof onOpenCategory === 'function' ? `<button type="button" id="ayWeak" class="secondary-btn full-width" style="margin-top:10px;">Revise ${catName(st.weakest.cat)}</button>` : ''}
-        </div>
+        <button type="button" class="ay-row" id="aySaved">
+          <span class="ay-ic">🔖</span>
+          <span class="ay-main"><span class="ay-title">Saved</span><span class="ay-sub">${savedCount} articles and lessons</span></span>
+          <span class="ay-arrow">›</span>
+        </button>
 
-        ${bd.length ? `
-          <div class="bd-head">Badges · ${earned} of ${bd.length}</div>
-          <div class="bd-grid">
-            ${bd.map((b) => `
-              <div class="bd ${b.earned ? 'on' : ''}" title="${b.desc}">
-                <span class="bd-dot">${b.earned ? '✓' : '·'}</span>
-                <span class="bd-title">${b.title}</span>
-              </div>
-            `).join('')}
-          </div>
-        ` : ''}
+        <button type="button" class="ay-row" id="ayFav">
+          <span class="ay-ic">⭐</span>
+          <span class="ay-main"><span class="ay-title">Favourite tools</span><span class="ay-sub">Your starred calculators</span></span>
+          <span class="ay-arrow">›</span>
+        </button>
 
-        ${hist.length ? `
-          <div class="bd-head">Recent quizzes</div>
-          ${hist.map((x) => `
-            <button type="button" class="hist-row" data-article="${x.id}">
-              <span class="hist-title">${x.title.length > 34 ? x.title.slice(0, 32) + '…' : x.title}</span>
-              <span class="hist-score">${x.score}/${x.total}</span>
-            </button>
-          `).join('')}
-        ` : ''}
+        <button type="button" class="ay-row" id="ayLearn">
+          <span class="ay-ic">📚</span>
+          <span class="ay-main">
+            <span class="ay-title">Learning</span>
+            <span class="ay-sub">${st.read} of ${st.articles} lessons</span>
+            <span class="ay-bar"><i style="width:${st.articles ? Math.round((st.read / st.articles) * 100) : 0}%"></i></span>
+          </span>
+          <span class="ay-arrow">›</span>
+        </button>
 
-        <div class="about-links">
-          <button type="button" class="pa-btn" id="aySettings">Settings</button>
-          <button type="button" class="pa-btn" id="ayPrivacy">Privacy &amp; disclaimer</button>
-          <button type="button" class="pa-btn" id="ayShare">Share app</button>
-        </div>
+        <button type="button" class="ay-row" id="ayBadges">
+          <span class="ay-ic">🏅</span>
+          <span class="ay-main"><span class="ay-title">Badges</span><span class="ay-sub">${earned} of ${bd.length} earned</span></span>
+          <span class="ay-arrow">›</span>
+        </button>
 
-        <div class="rate-note" style="margin-top:12px;">Everything stays on this phone — no login, no server.</div>
+        <button type="button" class="ay-row" id="ayQuiz">
+          <span class="ay-ic">📝</span>
+          <span class="ay-main"><span class="ay-title">Quiz</span><span class="ay-sub">${st.done ? st.done + ' done' + (st.pct ? ' · ' + st.pct + '%' : '') : 'Start your first quiz'}</span></span>
+          <span class="ay-arrow">›</span>
+        </button>
+
+        <div class="ay-section">Settings</div>
+        <button type="button" class="ay-row" id="aySettings">
+          <span class="ay-ic">⚙️</span>
+          <span class="ay-main"><span class="ay-title">Settings</span><span class="ay-sub">Dark mode, data and backup</span></span>
+          <span class="ay-arrow">›</span>
+        </button>
+        <button type="button" class="ay-row" id="ayPrivacy">
+          <span class="ay-ic">🛡️</span>
+          <span class="ay-main"><span class="ay-title">Privacy policy</span><span class="ay-sub">How your data is handled</span></span>
+          <span class="ay-arrow">›</span>
+        </button>
+        <button type="button" class="ay-row" id="ayShare">
+          <span class="ay-ic">↗</span>
+          <span class="ay-main"><span class="ay-title">Share app</span><span class="ay-sub">Send HISU to a friend</span></span>
+          <span class="ay-arrow">›</span>
+        </button>
+
+        <p class="ay-footer">HISU by Fixbit Studio</p>
       </div>
     `;
 
     container.querySelector('#ayBack').addEventListener('click', onBack);
     container.querySelector('#ayEdit').addEventListener('click', onEditProfile);
-    container.querySelector('#ayStartQuiz').addEventListener('click', onStartQuiz);
+    const sq = container.querySelector('#ayStartQuiz');
+    if (sq) sq.addEventListener('click', onStartQuiz);
     container.querySelector('#aySaved').addEventListener('click', onSavedArticles);
+
+    const favBtn = container.querySelector('#ayFav');
+    if (favBtn) favBtn.addEventListener('click', () => { if (typeof onOpenFavourites === 'function') onOpenFavourites(); });
+
+    const learnBtn = container.querySelector('#ayLearn');
+    if (learnBtn) learnBtn.addEventListener('click', () => { if (typeof onOpenLearning === 'function') onOpenLearning(); });
+
+    const badgesBtn = container.querySelector('#ayBadges');
+    if (badgesBtn) badgesBtn.addEventListener('click', () => { if (typeof onStartQuiz === 'function') onStartQuiz(); });
+
+    const quizBtn = container.querySelector('#ayQuiz');
+    if (quizBtn) quizBtn.addEventListener('click', () => { if (typeof onStartQuiz === 'function') onStartQuiz(); });
 
     const setBtn = container.querySelector('#aySettings');
     if (setBtn) setBtn.addEventListener('click', () => { if (typeof onOpenSettings === 'function') onOpenSettings(); });

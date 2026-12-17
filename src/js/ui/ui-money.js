@@ -300,6 +300,7 @@ window.FHUIMoney = (() => {
         else if (pg === 'reminders') onOpenReminders();
         else if (pg === 'mymoney' && opts.onOpenMyMoney) opts.onOpenMyMoney();
         else if (pg === 'bank-rates' && onOpenBankRates) onOpenBankRates();
+        else if (pg === 'learn') { if (opts.onGoTab) opts.onGoTab('more'); }
       });
     });
 

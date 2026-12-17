@@ -111,8 +111,17 @@ window.FHUIRatesBoard = (() => {
           <span class="row-arrow">›</span>
         </div>`).join('')}` : ''}
 
+      <button type="button" id="rbBankRates" class="more-row" style="margin-top:6px;">
+        <span class="bank-logo">12</span>
+        <span class="more-name">All bank FD rates</span>
+        <span class="row-arrow">›</span>
+      </button>
+
       <p class="rate-note" style="text-align:center;padding:8px 0;">Ranked by rate only. HISU may earn a commission when you apply.</p>
     `;
+
+    const bankBtn = container.querySelector('#rbBankRates');
+    if (bankBtn) bankBtn.addEventListener('click', () => { if (o.onOpenBankRates) o.onOpenBankRates(); });
 
     container.querySelectorAll('[data-cat]').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.cat; render(container, opts); }));
     container.querySelectorAll('[data-detail]').forEach((b) => b.addEventListener('click', () => { if (o.onNotify) o.onNotify('Full details coming soon'); }));

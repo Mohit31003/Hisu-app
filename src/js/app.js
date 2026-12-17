@@ -340,6 +340,8 @@
           onStartQuiz: () => { state.page = 'quiz-hub'; render(); },
           onSavedArticles: () => { state.page = 'reading'; render(); },
           onOpenSettings: () => { state.page = 'settings'; render(); },
+          onOpenLearning: () => { state.page = null; state.tab = 'more'; render(); },
+          onOpenFavourites: () => { state.page = 'favourites'; state.tab = 'tools'; render(); },
           onOpenPrivacy: () => { state.page = 'about'; render(); },
           onNotify: showToast,
           onOpenCategory: (id) => { state.page = 'learn-cat'; state.learnCatId = id; state.tab = 'more'; render(); },
@@ -677,7 +679,7 @@
       }
 
       if (state.tab === 'rates') {
-        window.FHUIRatesBoard.render(els.mainView, { onNotify: showToast });
+        window.FHUIRatesBoard.render(els.mainView, { onNotify: showToast, onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); } });
         return;
       }
 
