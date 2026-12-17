@@ -157,7 +157,7 @@ window.FHUILearn = (() => {
     container.innerHTML = `
       <div class="page-head">
         <h1 class="page-title">Learn</h1>
-        <p class="page-sub">Every instrument explained, in plain English</p>
+        <p class="page-sub">Clear, practical lessons on Indian personal finance</p>
       </div>
 
       <div class="learn-progress">
