@@ -457,6 +457,24 @@
         return;
       }
 
+      if (state.page === 'articles') {
+        window.FHUIArticles.list(els.mainView, {
+          onBack: () => { state.page = null; state.tab = 'money'; render(); },
+          onOpen: (id) => { state.articlePickId = id; state.page = 'article-page'; render(); }
+        });
+        return;
+      }
+
+      if (state.page === 'article-page') {
+        window.FHUIArticles.page(els.mainView, {
+          id: state.articlePickId,
+          onBack: () => { state.page = 'articles'; render(); },
+          onOpen: (id) => { state.articlePickId = id; render(); },
+          onNotify: showToast
+        });
+        return;
+      }
+
       if (state.page === 'news') {
         window.FHUINews.render(els.mainView, {
           onBack: () => { state.page = null; state.tab = 'money'; render(); }
@@ -639,6 +657,8 @@
           onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); },
           onOpenMyMoney: () => { state.activeToolId = null; state.page = 'mymoney'; render(); },
           onOpenNews: () => { state.activeToolId = null; state.page = 'news'; render(); },
+          onOpenPicks: () => { state.activeToolId = null; state.page = 'articles'; render(); },
+          onOpenPick: (id) => { state.activeToolId = null; state.articlePickId = id; state.page = 'article-page'; render(); },
           onOpenRates: (id) => { state.activeToolId = null; state.rateSetId = id; state.page = 'rates'; render(); },
           onOpenToolsSheet: () => { if (window.FHUIToolsSheet) window.FHUIToolsSheet.open(openTool); },
           onEditNumbers: () => { state.page = 'numbers-form'; render(); },
