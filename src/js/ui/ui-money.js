@@ -150,7 +150,33 @@ window.FHUIMoney = (() => {
             </button>
           </div>
         </div>
+
+        <div class="hero-mm">
+          <button type="button" class="hero-mm-head" data-page="mymoney">
+            <span>My money</span><span class="hero-mm-arrow">›</span>
+          </button>
+          <div class="hero-mm-row">
+            <button type="button" class="hero-mm-item" data-page="holdings">
+              <span class="hero-mm-val">${holdings.length}</span>
+              <span class="hero-mm-lbl">Holdings</span>
+            </button>
+            <button type="button" class="hero-mm-item" data-page="numbers">
+              <span class="hero-mm-val">${budget.rate === null ? '—' : Math.round(budget.rate) + '%'}</span>
+              <span class="hero-mm-lbl">Budget</span>
+            </button>
+            <button type="button" class="hero-mm-item" data-page="goals">
+              <span class="hero-mm-val">${goals.length}</span>
+              <span class="hero-mm-lbl">Goals</span>
+            </button>
+            <button type="button" class="hero-mm-item" data-page="loans">
+              <span class="hero-mm-val">${liabilities.length ? money(emiTotal) : '₹0'}</span>
+              <span class="hero-mm-lbl">EMI</span>
+            </button>
+          </div>
+        </div>
       </div>
+
+      ${window.FHUIArticles ? window.FHUIArticles.homeSection(4) : ''}
 
 
       ${(() => {
@@ -181,13 +207,6 @@ window.FHUIMoney = (() => {
           <button type="button" class="secondary-btn full-width" id="startBudget" style="margin-top:8px;">2. Set up your budget</button>
         </div>
       ` : ''}
-
-      <button type="button" class="home-box mymoney-box" data-page="mymoney">
-        <span class="home-box-icon">${ICONS_HOME.holdings}</span>
-        <span class="home-box-title">My money</span>
-        <span class="home-box-value">${holdings.length ? money(sum.currentValue) : 'Start here'}</span>
-        <span class="home-box-foot">Holdings ${holdings.length} · Budget ${budget.rate === null ? '—' : Math.round(budget.rate) + '%'} · Goals ${goals.length} · EMI ${money(emiTotal)}</span>
-      </button>
 
       ${(() => {
         const sets = window.FHRateSets || {};
@@ -322,6 +341,16 @@ window.FHUIMoney = (() => {
         else if (pg === 'reminders') onOpenReminders();
         else if (pg === 'mymoney' && opts.onOpenMyMoney) opts.onOpenMyMoney();
         else if (pg === 'bank-rates' && onOpenBankRates) onOpenBankRates();
+      });
+    });
+
+    const artSeeAll = container.querySelector('#artSeeAll');
+    if (artSeeAll && opts.onOpenPicks) artSeeAll.addEventListener('click', () => opts.onOpenPicks());
+    container.querySelectorAll('[data-art]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const list = window.FHUIArticles ? window.FHUIArticles.all() : [];
+        const a = list[Number(b.dataset.art)];
+        if (a && opts.onOpenPick) opts.onOpenPick(a.id);
       });
     });
 
