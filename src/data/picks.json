@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-17",
+  "items": [
+    {
+      "id": "international-travel-card",
+      "title": "Best international travel cards in India for 2026",
+      "tag": "DEALS",
+      "cover": "",
+      "coverEmoji": "✈️",
+      "coverTint": "#2563eb",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "A card with zero forex markup can save you 2-3.5% on every foreign spend. Here is what actually matters before you apply for one.",
+      "sections": [
+        {
+          "h": "What forex markup really costs",
+          "p": "Most Indian cards add a 3.5% markup on every international transaction, plus GST on that markup. On a Rs 1 lakh trip that is roughly Rs 4,000 gone before you buy anything. A zero-markup card removes that line entirely."
+        },
+        {
+          "h": "What to check before applying",
+          "p": "Look at four things: the forex markup (should be 0%), the annual fee and its waiver, lounge access (domestic and international are counted separately), and the reward rate on the currencies you actually spend."
+        },
+        {
+          "h": "Do not ignore the fine print",
+          "p": "Some cards charge a fee on ATM withdrawals abroad even with zero markup. Others cap the zero-markup benefit to a monthly spend limit. Read the MITC document before you activate the card for a trip."
+        },
+        {
+          "h": "How to use it well",
+          "p": "Pay in the local currency, never in rupees, when the machine offers a choice. Always pick the card's own network conversion instead of the merchant's dynamic conversion — that is where the extra 3-5% hides."
+        }
+      ],
+      "takeaway": "Zero forex markup plus a fee waiver is the combination worth chasing — the lounge list comes after that.",
+      "cta": {
+        "label": "Compare travel cards",
+        "url": "",
+        "partner": true
+      },
+      "related": [
+        "zero-forex-cards",
+        "budgeting-basics"
+      ]
+    },
+    {
+      "id": "zero-forex-cards",
+      "title": "Zero forex markup cards: 5 checks before you apply",
+      "tag": "DEALS",
+      "cover": "",
+      "coverEmoji": "💳",
+      "coverTint": "#0f766e",
+      "author": "HISU Team",
+      "readMinutes": 3,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "Zero markup is the headline. The real cost sits in fees, caps and the way the card converts currency.",
+      "sections": [
+        {
+          "h": "Check the annual fee and waiver",
+          "p": "A Rs 5,000 fee with zero markup can cost more than a Rs 500 fee with 1.5% markup if you spend under Rs 3 lakh a year. Work out your yearly foreign spend first."
+        },
+        {
+          "h": "Check the monthly cap",
+          "p": "Several cards give zero markup only up to a limit, say Rs 1 lakh a month. Beyond that the standard 3.5% returns silently."
+        },
+        {
+          "h": "Check the conversion network",
+          "p": "Cards settle through Visa, Mastercard, RuPay or Amex. Some networks convert through USD first, which adds a hidden spread on non-USD spends."
+        },
+        {
+          "h": "Check the ATM and cash fee",
+          "p": "Cash withdrawals abroad often carry a flat fee plus interest from day one. Use the card for spends, and carry a small cash buffer separately."
+        },
+        {
+          "h": "Check the reward currency",
+          "p": "Points that convert to airline miles are worth more than points locked to a single hotel chain. Look at the transfer partners list, not just the points number."
+        }
+      ],
+      "takeaway": "Compare on total yearly cost, not on the headline markup number.",
+      "cta": {
+        "label": "See card rates",
+        "url": "",
+        "partner": true
+      },
+      "related": [
+        "international-travel-card",
+        "net-worth-2026"
+      ]
+    },
+    {
+      "id": "net-worth-2026",
+      "title": "How to grow your net worth in 2026",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "📈",
+      "coverTint": "#4f46e5",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "Net worth is what you own minus what you owe. Growing it is less about timing the market and more about a system that runs without you.",
+      "sections": [
+        {
+          "h": "Start with a clear picture",
+          "p": "List everything you own and everything you owe in one place, including small subscriptions and pending card dues. Most people underestimate expenses and overestimate savings until they write it down."
+        },
+        {
+          "h": "Fix the expensive debt first",
+          "p": "A credit card at 36-42% costs more than any investment can return. Clearing it is the highest guaranteed return available to you, before any SIP."
+        },
+        {
+          "h": "Automate a monthly amount",
+          "p": "Pick a number you can hold for 12 months without stress and set it on auto-debit on salary day. Consistency beats size in the first five years."
+        },
+        {
+          "h": "Review quarterly, not daily",
+          "p": "Check your net worth once a quarter. Rebalance if one asset crosses 40% of the total. Daily checking adds anxiety, not returns."
+        }
+      ],
+      "takeaway": "Automate the saving, review the portfolio quarterly, and let compounding do the boring work.",
+      "cta": {
+        "label": "Open SIP calculator",
+        "url": "",
+        "partner": false
+      },
+      "related": [
+        "budgeting-basics",
+        "zero-forex-cards"
+      ]
+    },
+    {
+      "id": "budgeting-basics",
+      "title": "5 budgeting habits that actually stick",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "🧮",
+      "coverTint": "#b45309",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "Budgets fail when they are built on willpower. These five habits work because they remove the daily decision.",
+      "sections": [
+        {
+          "h": "Pay yourself on salary day",
+          "p": "Move your savings out within 24 hours of the salary landing. What stays in the account becomes spending money, and that is fine."
+        },
+        {
+          "h": "Track only the big three",
+          "p": "Rent, food and transport are usually 60% of spending. Track those three for a month and you already know where the money goes."
+        },
+        {
+          "h": "Use one card for expenses",
+          "p": "A single card or UPI account for all spending gives you one number to check at month end, instead of five apps."
+        },
+        {
+          "h": "Set a weekly, not monthly, limit",
+          "p": "A monthly limit is easy to overshoot in week one. A weekly limit forces a correction while there is still time."
+        },
+        {
+          "h": "Review for ten minutes on Sunday",
+          "p": "Look at last week, adjust next week. Ten minutes weekly beats a two-hour monthly review that never happens."
+        }
+      ],
+      "takeaway": "Automate the saving, simplify the tracking, and review weekly.",
+      "cta": {
+        "label": "Open budget planner",
+        "url": "",
+        "partner": false
+      },
+      "related": [
+        "net-worth-2026",
+        "international-travel-card"
+      ]
+    }
+  ]
+}
