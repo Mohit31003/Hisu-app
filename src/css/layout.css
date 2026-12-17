@@ -1919,3 +1919,26 @@ input[type="range"]::-moz-range-thumb {
 .ay-section { font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
   color: var(--muted, #6b7c7a); margin: 16px 0 4px; }
 .ay-footer { text-align: center; font-size: 11px; color: var(--muted, #6b7c7a); margin: 16px 0 4px; }
+
+/* Badges page */
+.bd-count { font-size: 11px; font-weight: 800; color: #0b5d56; background: #e6f4f1; padding: 4px 10px; border-radius: 999px; }
+.bd-hero { background: linear-gradient(150deg, #0f766e, #0b5d56); border-radius: 16px; padding: 14px; color: #fff; margin: 10px 0 14px; }
+.bd-hero-top { display: flex; align-items: center; justify-content: space-between; }
+.bd-hero-num { font-size: 26px; font-weight: 800; }
+.bd-hero-num span { font-size: 14px; opacity: .8; font-weight: 700; }
+.bd-hero-lv { font-size: 10.5px; font-weight: 800; background: rgba(255,255,255,.18); padding: 4px 10px; border-radius: 999px; }
+.bd-hero-bar { height: 6px; border-radius: 999px; background: rgba(255,255,255,.25); margin: 10px 0 6px; overflow: hidden; }
+.bd-hero-bar i { display: block; height: 100%; background: #fff; border-radius: 999px; }
+.bd-hero-sub { font-size: 11px; opacity: .85; }
+
+.bd-cards { display: flex; flex-direction: column; gap: 8px; }
+.bd-card { display: flex; align-items: center; gap: 11px; padding: 11px 12px; border-radius: 14px;
+  border: 1px solid var(--border, #e2eae8); background: #f7faf9; opacity: .72; }
+.bd-card.on { background: #fff; border-color: #bfe3dc; opacity: 1; box-shadow: 0 3px 12px rgba(15,118,110,.07); }
+.bd-card-ic { width: 38px; height: 38px; border-radius: 12px; background: #e2eae8; display: flex;
+  align-items: center; justify-content: center; font-size: 17px; flex: 0 0 38px; }
+.bd-card.on .bd-card-ic { background: #e6f4f1; }
+.bd-card-body { flex: 1; min-width: 0; }
+.bd-card-title { font-size: 13px; font-weight: 800; color: var(--text, #12211f); }
+.bd-card-desc { font-size: 11px; color: var(--muted, #6b7c7a); margin-top: 1px; }
+.bd-card-tick { color: #0f766e; font-weight: 800; font-size: 15px; }

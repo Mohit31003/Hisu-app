@@ -648,7 +648,7 @@
       if (state.page === 'favourites') {
         window.FHUIFavourites.render(els.mainView, {
           onOpenTool: (id) => openTool(id),
-          onBack: () => { state.page = null; render(); }
+          onBack: () => { state.page = 'about-you'; render(); }
         });
         return;
       }

@@ -41,10 +41,7 @@ window.FHUIAboutYou = (() => {
           <div class="ph-avatar">${initials(p.name)}</div>
           <div class="ph-body">
             <div class="ph-name">${p.name ? p.name : 'Your profile'}</div>
-            <div class="ph-sub">
-              ${lv ? `<span class="ph-level">${lv.label}</span>` : ''}
-              ${st.done ? `<span class="ph-dot">·</span> ${st.done} quiz${st.done === 1 ? '' : 'zes'}${st.pct ? ' · ' + st.pct + '%' : ''}` : '<span class="ph-dot">·</span> no quiz yet'}
-            </div>
+            ${lv ? `<div class="ph-sub"><span class="ph-level">${lv.label}</span></div>` : ''}
           </div>
         </div>
 
@@ -150,10 +147,20 @@ window.FHUIAboutYou = (() => {
     });
   }
 
+  const BADGE_ICON = {
+    'first-quiz': '🎯', perfect: '💯', 'five-quizzes': '🔥',
+    'reader-10': '📖', 'reader-25': '📚', 'streak-3': '📅',
+    'savings-strong': '💰', 'tax-strong': '🧾',
+    'all-quizzes': '🏆', 'expert-level': '🎓'
+  };
+
   function badges(container, opts) {
     const o = opts || {};
     const bd = window.FHAchievements ? window.FHAchievements.badges() : [];
     const earned = bd.filter((b) => b.earned).length;
+    const pct = bd.length ? Math.round((earned / bd.length) * 100) : 0;
+    const lv = window.FHAchievements ? window.FHAchievements.level() : null;
+
     container.innerHTML = `
       <div class="calc-card">
         <div class="calc-header">
@@ -161,20 +168,33 @@ window.FHUIAboutYou = (() => {
             <button type="button" id="bdBack" class="back-btn" aria-label="Back">${BACK}</button>
             <h2 class="calc-title">Badges</h2>
           </div>
-          <span class="rate-badge">${earned} of ${bd.length}</span>
+          <span class="bd-count">${earned} of ${bd.length}</span>
         </div>
-        <div class="ay-badge-list">
+
+        <div class="bd-hero">
+          <div class="bd-hero-top">
+            <span class="bd-hero-num">${earned}<span>/${bd.length}</span></span>
+            ${lv ? `<span class="bd-hero-lv">${lv.label}</span>` : ''}
+          </div>
+          <div class="bd-hero-bar"><i style="width:${pct}%"></i></div>
+          <div class="bd-hero-sub">${earned ? pct + '% complete - keep going' : 'Finish your first quiz to unlock a badge'}</div>
+        </div>
+
+        <div class="bd-cards">
           ${bd.map((b) => `
-            <div class="ay-badge ${b.earned ? 'on' : ''}">
-              <span class="ay-badge-dot">${b.earned ? '✓' : '·'}</span>
-              <span class="ay-badge-main">
-                <span class="ay-badge-title">${b.title}</span>
-                <span class="ay-badge-desc">${b.desc || ''}</span>
-              </span>
+            <div class="bd-card ${b.earned ? 'on' : ''}">
+              <div class="bd-card-ic">${b.earned ? (BADGE_ICON[b.id] || '🏅') : '🔒'}</div>
+              <div class="bd-card-body">
+                <div class="bd-card-title">${b.title}</div>
+                <div class="bd-card-desc">${b.desc || ''}</div>
+              </div>
+              ${b.earned ? '<span class="bd-card-tick">✓</span>' : ''}
             </div>`).join('')}
         </div>
+
         <p class="ay-footer">HISU by Fixbit Studio</p>
       </div>`;
+
     const back = container.querySelector('#bdBack');
     if (back) back.addEventListener('click', () => { if (typeof o.onBack === 'function') o.onBack(); });
   }
