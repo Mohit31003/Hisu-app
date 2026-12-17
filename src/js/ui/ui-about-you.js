@@ -9,7 +9,8 @@ window.FHUIAboutYou = (() => {
   }
 
   function render(container, opts) {
-    const { onBack, onEditProfile, onStartQuiz, onSavedArticles, onOpenCategory, onOpenArticle } = opts;
+    const { onBack, onEditProfile, onStartQuiz, onSavedArticles, onOpenCategory, onOpenArticle,
+      onOpenSettings, onOpenLearning, onOpenFavourites, onOpenPrivacy, onOpenBadges, onNotify } = opts;
     const p = window.FHStore.profile();
     const st = window.FHQuiz && window.FHQuiz.stats ? window.FHQuiz.stats() : { read: 0, articles: 0, done: 0, pct: 0, streak: 0, best: null, weakest: null };
     const lv = window.FHAchievements ? window.FHAchievements.level() : null;
@@ -121,7 +122,7 @@ window.FHUIAboutYou = (() => {
     if (learnBtn) learnBtn.addEventListener('click', () => { if (typeof onOpenLearning === 'function') onOpenLearning(); });
 
     const badgesBtn = container.querySelector('#ayBadges');
-    if (badgesBtn) badgesBtn.addEventListener('click', () => { if (typeof onStartQuiz === 'function') onStartQuiz(); });
+    if (badgesBtn) badgesBtn.addEventListener('click', () => { if (typeof onOpenBadges === 'function') onOpenBadges(); });
 
     const quizBtn = container.querySelector('#ayQuiz');
     if (quizBtn) quizBtn.addEventListener('click', () => { if (typeof onStartQuiz === 'function') onStartQuiz(); });
@@ -149,5 +150,34 @@ window.FHUIAboutYou = (() => {
     });
   }
 
-  return { render };
+  function badges(container, opts) {
+    const o = opts || {};
+    const bd = window.FHAchievements ? window.FHAchievements.badges() : [];
+    const earned = bd.filter((b) => b.earned).length;
+    container.innerHTML = `
+      <div class="calc-card">
+        <div class="calc-header">
+          <div class="calc-title-group">
+            <button type="button" id="bdBack" class="back-btn" aria-label="Back">${BACK}</button>
+            <h2 class="calc-title">Badges</h2>
+          </div>
+          <span class="rate-badge">${earned} of ${bd.length}</span>
+        </div>
+        <div class="ay-badge-list">
+          ${bd.map((b) => `
+            <div class="ay-badge ${b.earned ? 'on' : ''}">
+              <span class="ay-badge-dot">${b.earned ? '✓' : '·'}</span>
+              <span class="ay-badge-main">
+                <span class="ay-badge-title">${b.title}</span>
+                <span class="ay-badge-desc">${b.desc || ''}</span>
+              </span>
+            </div>`).join('')}
+        </div>
+        <p class="ay-footer">HISU by Fixbit Studio</p>
+      </div>`;
+    const back = container.querySelector('#bdBack');
+    if (back) back.addEventListener('click', () => { if (typeof o.onBack === 'function') o.onBack(); });
+  }
+
+  return { render, badges };
 })();

@@ -332,6 +332,13 @@
         return;
       }
 
+      if (state.page === 'badges') {
+        window.FHUIAboutYou.badges(els.mainView, {
+          onBack: () => { state.page = 'about-you'; render(); }
+        });
+        return;
+      }
+
       if (state.page === 'about-you') {
         window.FHUIAboutYou.render(els.mainView, {
           onBack: () => { state.page = null; render(); },
@@ -343,6 +350,7 @@
           onOpenLearning: () => { state.page = null; state.tab = 'more'; render(); },
           onOpenFavourites: () => { state.page = 'favourites'; state.tab = 'tools'; render(); },
           onOpenPrivacy: () => { state.page = 'about'; render(); },
+          onOpenBadges: () => { state.page = 'badges'; render(); },
           onNotify: showToast,
           onOpenCategory: (id) => { state.page = 'learn-cat'; state.learnCatId = id; state.tab = 'more'; render(); },
           onOpenArticle: (id) => { state.articleId = id; state.focusQuiz = true; state.page = 'learn-article'; state.tab = 'more'; render(); }
@@ -521,7 +529,7 @@
 
       if (state.page === 'reading') {
         window.FHUIMoney.reading(els.mainView, {
-          onBack: () => { state.page = null; state.tab = 'money'; render(); },
+          onBack: () => { state.page = 'about-you'; render(); },
           onOpenArticle: (id) => { state.articleId = id; state.learnCatId = null; state.page = 'learn-article'; render(); },
           onOpenPick: (id) => { state.articlePickId = id; state.page = 'article-page'; render(); }
         });
