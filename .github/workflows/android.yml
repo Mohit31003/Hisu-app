@@ -1,8 +1,7 @@
 name: Build demo APK
 
 on:
-  push:
-    branches: [main, master]
+  # APK sirf manually banta hai - koi push (admin/rates/news/article) build nahi karayega
   workflow_dispatch:
 
 jobs:
@@ -48,7 +47,6 @@ jobs:
           copy icon-96.png  mipmap-xhdpi
           copy icon-144.png mipmap-xxhdpi
           copy icon-192.png mipmap-xxxhdpi
-          # adaptive icon xml hatao warna default Capacitor icon dikhta hai
           rm -f "$RES"/mipmap-anydpi-v26/ic_launcher.xml "$RES"/mipmap-anydpi-v26/ic_launcher_round.xml
           ls -la "$RES"/mipmap-xxxhdpi/ | head -5
 
