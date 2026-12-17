@@ -34,6 +34,11 @@ window.FHUISearch = (() => {
       norm(a.title).includes(q) || norm(a.oneLine).includes(q) || norm(a.instrument).includes(q)
     ).slice(0, 6);
 
+    const picks = ((window.FHPicks || {}).items || []).filter((a) =>
+      norm(a.title).includes(q) || norm(a.intro).includes(q) || norm(a.tag).includes(q) ||
+      norm((a.sections || []).map((s) => (s.h || '') + ' ' + (s.p || '')).join(' ')).includes(q)
+    ).slice(0, 6);
+
     const gloss = (window.FHGlossary || []).filter((g) =>
       norm(g.term).includes(q) || norm(g.meaning).includes(q)
     ).slice(0, 6);
@@ -42,7 +47,7 @@ window.FHUISearch = (() => {
     const goals = (window.FHStore.goals() || []).filter((g) => norm(g.name).includes(q)).slice(0, 5);
     const loans = (window.FHStore.liabilities() || []).filter((l) => norm(l.name).includes(q)).slice(0, 5);
 
-    const total = tools.length + pages.length + articles.length + gloss.length + holdings.length + goals.length + loans.length;
+    const total = tools.length + pages.length + articles.length + picks.length + gloss.length + holdings.length + goals.length + loans.length;
 
     if (!total) {
       container.innerHTML = `
@@ -82,7 +87,8 @@ window.FHUISearch = (() => {
         ...goals.map((g) => row(g.name, 'Goal', `data-goal="${g.id}"`)),
         ...loans.map((l) => row(l.name, 'Loan', `data-loan="${l.id}"`))
       ])}
-      ${block('Articles', articles.map((a) => row(a.title, a.instrument, `data-article="${a.id}"`)))}
+      ${block('Smart Picks', picks.map((a) => row(a.title, (a.tag || 'GUIDE') + ' · ' + (a.readMinutes || 4) + ' min', `data-pick="${a.id}"`)))}
+      ${block('Learn articles', articles.map((a) => row(a.title, a.instrument, `data-article="${a.id}"`)))}
       ${block('Glossary', gloss.map((g) => row(g.term, g.meaning ? g.meaning.slice(0, 70) : 'Term', `data-gloss="${g.term}"`)))}
     `;
 
@@ -90,6 +96,9 @@ window.FHUISearch = (() => {
     container.querySelectorAll('[data-page]').forEach((el) => el.addEventListener('click', () => opts.onOpenPage(el.dataset.page)));
     container.querySelectorAll('[data-article]').forEach((el) => el.addEventListener('click', () => opts.onOpenArticle(el.dataset.article)));
     container.querySelectorAll('[data-gloss]').forEach((el) => el.addEventListener('click', () => opts.onOpenPage('glossary')));
+    container.querySelectorAll('[data-pick]').forEach((el) => el.addEventListener('click', () => {
+      if (opts.onOpenPick) opts.onOpenPick(el.dataset.pick);
+    }));
     container.querySelectorAll('[data-holding]').forEach((el) => el.addEventListener('click', () => opts.onOpenPage('holdings')));
     container.querySelectorAll('[data-goal]').forEach((el) => el.addEventListener('click', () => opts.onOpenPage('goals')));
     container.querySelectorAll('[data-loan]').forEach((el) => el.addEventListener('click', () => opts.onOpenPage('loans')));
