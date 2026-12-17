@@ -56,6 +56,7 @@ window.FHUIArticles = (() => {
           <div class="art-small-title">${esc(a.title)}</div>
           <div class="art-meta">${esc(a.author || 'HISU Team')} · ${esc(a.readMinutes || 4)} min</div>
         </div>
+        ${isSaved(a.id) ? '<span class="art-saved-dot" aria-label="Saved">' + BOOKMARK + '</span>' : ''}
       </button>`;
   }
 
@@ -68,7 +69,7 @@ window.FHUIArticles = (() => {
     const [first, ...rest] = show;
     return `
       <div class="home-section-head">
-        <span class="home-section-title">Smart Picks</span>
+        <span class="home-section-title">Guides &amp; deals</span>
         <button type="button" class="home-section-link" id="artSeeAll">See all</button>
       </div>
       ${bigCard(first, 0)}
@@ -93,14 +94,14 @@ window.FHUIArticles = (() => {
           <div class="calc-header">
             <div class="calc-title-group">
               <button type="button" id="artBack" class="back-btn" aria-label="Back">${BACK}</button>
-              <h2 class="calc-title">Smart Picks</h2>
+              <h2 class="calc-title">Guides &amp; deals</h2>
             </div>
           </div>
           <div class="art-chips">
             ${tags.map((t) => `<button type="button" class="art-chip ${t === activeTag ? 'on' : ''}" data-tag="${esc(t)}">${esc(t === 'ALL' ? 'All' : t)}</button>`).join('')}
           </div>
           <div class="art-list">
-            ${slice.map((a) => smallCard(a, items.indexOf(a))).join('') || '<div class="nw-empty">No articles yet.</div>'}
+            ${slice.map((a) => smallCard(a, items.indexOf(a))).join('') || `<div class="nw-empty">No articles yet.</div>`}
           </div>
           ${filtered.length > shown ? '<button type="button" class="secondary-btn full-width" id="artMore" style="margin-top:10px;">Load more</button>' : ''}
         </div>`;
