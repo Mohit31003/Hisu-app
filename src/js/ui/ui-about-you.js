@@ -16,7 +16,10 @@ window.FHUIAboutYou = (() => {
     const bd = window.FHAchievements ? window.FHAchievements.badges() : [];
     const hist = window.FHAchievements ? window.FHAchievements.history(3) : [];
     const earned = bd.filter((b) => b.earned).length;
-    const savedCount = window.FHStore.reading ? window.FHStore.reading().length : 0;
+    const readCount = window.FHStore.reading ? window.FHStore.reading().length : 0;
+    let pickCount = 0;
+    try { pickCount = (JSON.parse(localStorage.getItem('fh_saved_articles') || '[]') || []).length; } catch (e) {}
+    const savedCount = readCount + pickCount;
 
     const catName = (c) => {
       const cat = ((window.FHLearnContent && window.FHLearnContent.categories) || []).filter((x) => x.id === c)[0];
