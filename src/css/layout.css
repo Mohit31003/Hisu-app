@@ -1767,3 +1767,60 @@ input[type="range"]::-moz-range-thumb {
 .tip-why { font-size: .66rem; color: var(--muted); opacity: .85; margin-top: 4px; font-style: italic; }
 .tip-actions { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
 .tip-snooze { background: none; border: 0; padding: 6px 2px; font-family: inherit; font-size: .7rem; font-weight: 700; color: var(--muted); cursor: pointer; text-decoration: underline; }
+
+/* ---------- Hero: My money strip ---------- */
+.hero-mm { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.18); }
+.hero-mm-head { display: flex; align-items: center; justify-content: space-between; width: 100%; background: none; border: 0; padding: 0 0 8px; font-family: inherit; font-size: .72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: rgba(255,255,255,.85); cursor: pointer; }
+.hero-mm-arrow { font-size: 1rem; line-height: 1; }
+.hero-mm-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.hero-mm-item { background: rgba(255,255,255,.12); border: 0; border-radius: 12px; padding: 9px 4px 8px; font-family: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.hero-mm-item:active { background: rgba(255,255,255,.22); }
+.hero-mm-val { font-size: .86rem; font-weight: 800; color: #fff; }
+.hero-mm-lbl { font-size: .6rem; font-weight: 700; letter-spacing: .03em; color: rgba(255,255,255,.75); }
+
+/* ---------- Articles ---------- */
+.art-tag { display: inline-block; font-size: .56rem; font-weight: 800; letter-spacing: .08em; padding: 3px 7px; border-radius: 6px; background: var(--accent-soft); color: var(--accent-strong); margin-bottom: 6px; }
+.art-tag.sm { font-size: .52rem; padding: 2px 6px; margin-bottom: 4px; }
+.art-meta { font-size: .64rem; color: var(--muted); margin-top: 4px; }
+
+.art-big { display: block; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; padding: 0; font-family: inherit; cursor: pointer; margin-bottom: 8px; }
+.art-big-cover { height: 132px; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; }
+.art-big-body { padding: 10px 12px 12px; }
+.art-big-title { font-size: .95rem; font-weight: 800; color: var(--text); line-height: 1.3; }
+
+.art-small-list { display: flex; flex-direction: column; gap: 8px; }
+.art-small { display: flex; gap: 10px; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 8px; font-family: inherit; cursor: pointer; align-items: center; }
+.art-small-cover { width: 76px; height: 62px; flex: 0 0 76px; border-radius: 10px; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+.art-small-body { min-width: 0; }
+.art-small-title { font-size: .8rem; font-weight: 750; color: var(--text); line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.art-cover-emoji span { font-size: 2rem; }
+
+.art-list { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.art-chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; }
+.art-chip { flex: 0 0 auto; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); font-family: inherit; font-size: .7rem; font-weight: 750; color: var(--muted); cursor: pointer; }
+.art-chip.on { background: var(--accent-strong); border-color: var(--accent-strong); color: #fff; }
+
+/* article page */
+.art-page { padding-bottom: 70px; }
+.art-topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.art-topbar-actions { display: flex; gap: 8px; }
+.art-icon-btn { width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-family: inherit; font-size: .95rem; color: var(--text); cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.art-icon-btn.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-strong); }
+.art-icon-btn svg { width: 17px; height: 17px; }
+.art-hero { height: 170px; border-radius: 14px; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; margin-bottom: 12px; }
+.art-title { font-size: 1.4rem; font-weight: 800; color: var(--text); line-height: 1.25; margin: 4px 0 6px; }
+.art-intro { font-size: .84rem; color: var(--muted); line-height: 1.6; margin: 12px 0; }
+.art-h2 { font-size: .95rem; font-weight: 800; color: var(--text); margin: 18px 0 6px; padding-left: 9px; border-left: 3px solid var(--accent); }
+.art-p { font-size: .84rem; color: var(--text); line-height: 1.7; margin: 0 0 4px; }
+.art-takeaway { margin: 16px 0; padding: 11px 12px; border-radius: 12px; background: var(--accent-soft); border: 1px solid var(--accent); display: flex; flex-direction: column; gap: 3px; }
+.art-takeaway strong { font-size: .7rem; letter-spacing: .05em; text-transform: uppercase; color: var(--accent-strong); }
+.art-takeaway span { font-size: .8rem; color: var(--text); line-height: 1.5; }
+.art-cta { margin: 16px 0; padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-2); }
+.art-partner { font-size: .56rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.art-cta-btn { display: block; width: 100%; margin-top: 6px; padding: 11px; border-radius: 10px; border: 0; background: var(--accent-strong); color: #fff; font-family: inherit; font-size: .84rem; font-weight: 800; cursor: pointer; }
+.art-disclosure { font-size: .62rem; color: var(--muted); line-height: 1.45; margin-top: 6px; }
+.art-related-title { font-size: .68rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px; }
+
+.art-sticky { position: fixed; left: 0; right: 0; bottom: 58px; display: flex; gap: 8px; padding: 8px 14px; background: var(--surface); border-top: 1px solid var(--border); z-index: 40; }
+.art-sticky-btn { flex: 1; padding: 11px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); font-family: inherit; font-size: .82rem; font-weight: 800; color: var(--text); cursor: pointer; }
+.art-sticky-btn.primary { background: var(--accent-strong); border-color: var(--accent-strong); color: #fff; }
