@@ -176,7 +176,6 @@ window.FHUIMoney = (() => {
         </div>
       </div>
 
-      ${window.FHUIArticles ? window.FHUIArticles.homeSection(4) : ''}
 
 
       ${(() => {
@@ -198,6 +197,8 @@ window.FHUIMoney = (() => {
             `).join('')}
           </div>`;
       })()}
+
+      ${window.FHUIArticles ? window.FHUIArticles.homeSection(4) : ''}
 
       ${empty && !(window.FHInsights && window.FHInsights.top(1).length) ? `
         <div class="calc-card">
@@ -543,33 +544,74 @@ window.FHUIMoney = (() => {
   /* ---------------- saved reading page ---------------- */
   function reading(container, opts) {
     const articles = (window.FHLearnContent || { articles: [] }).articles;
-    const saved = window.FHStore.reading().map((id) => articles.filter((a) => a.id === id)[0]).filter(Boolean);
+    const read = window.FHStore.reading().map((id) => articles.filter((a) => a.id === id)[0]).filter(Boolean);
+
+    // Smart Picks saved articles
+    let picks = [];
+    try {
+      const ids = JSON.parse(localStorage.getItem('fh_saved_articles') || '[]') || [];
+      const all = (window.FHPicks && window.FHPicks.items) || [];
+      picks = ids.map((id) => all.filter((a) => a.id === id)[0]).filter(Boolean);
+    } catch (e) {}
+
     container.innerHTML = `
       <div class="calc-card">
         <div class="calc-header">
           <div class="calc-title-group">
             <button type="button" id="readBack" class="back-btn" aria-label="Back">${BACK}</button>
-            <h2 class="calc-title">Saved reading</h2>
+            <h2 class="calc-title">Saved</h2>
           </div>
         </div>
-        ${saved.length ? `<div class="art-list">
-          ${saved.map((a) => `
-            <button type="button" class="art-row" data-article="${a.id}">
-              <span class="art-title">${a.title}</span>
-              <span class="art-meta">${a.instrument}</span>
-            </button>
-          `).join('')}
-        </div>` : `
+
+        ${picks.length ? `
+          <div class="home-section-head" style="margin-top:4px;">
+            <span class="home-section-title">Saved articles</span>
+            <span class="home-section-link">${picks.length}</span>
+          </div>
+          <div class="art-small-list">
+            ${picks.map((a) => `
+              <button type="button" class="art-small" data-pick="${a.id}">
+                <div class="art-small-cover art-cover-emoji" style="background:linear-gradient(135deg, ${a.coverTint || '#2563eb'}22, ${a.coverTint || '#2563eb'}44);"><span>${a.coverEmoji || '📄'}</span></div>
+                <div class="art-small-body">
+                  <span class="art-tag sm">${a.tag || 'GUIDE'}</span>
+                  <div class="art-small-title">${a.title}</div>
+                  <div class="art-meta">${a.readMinutes || 4} min read</div>
+                </div>
+              </button>
+            `).join('')}
+          </div>
+        ` : ''}
+
+        ${read.length ? `
+          <div class="home-section-head" style="margin-top:12px;">
+            <span class="home-section-title">Read in Learn</span>
+            <span class="home-section-link">${read.length}</span>
+          </div>
+          <div class="art-list">
+            ${read.map((a) => `
+              <button type="button" class="art-row" data-article="${a.id}">
+                <span class="art-title">${a.title}</span>
+                <span class="art-meta">${a.instrument}</span>
+              </button>
+            `).join('')}
+          </div>
+        ` : ''}
+
+        ${!picks.length && !read.length ? `
           <div class="empty-state">
             <div class="empty-title">Nothing saved yet</div>
-            <div class="empty-text">Open any article in Learn and tap Save article.</div>
+            <div class="empty-text">Open an article in Smart Picks and tap Save, or read a lesson in Learn.</div>
           </div>
-        `}
+        ` : ''}
       </div>
     `;
+
     container.querySelector('#readBack').addEventListener('click', opts.onBack);
     container.querySelectorAll('[data-article]').forEach((el) => {
       el.addEventListener('click', () => opts.onOpenArticle(el.dataset.article));
+    });
+    container.querySelectorAll('[data-pick]').forEach((el) => {
+      el.addEventListener('click', () => { if (opts.onOpenPick) opts.onOpenPick(el.dataset.pick); });
     });
   }
 
