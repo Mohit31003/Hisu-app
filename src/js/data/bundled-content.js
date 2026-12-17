@@ -5144,6 +5144,40 @@ window.FHPicks = {
   "updatedOn": "2026-12-17",
   "items": [
     {
+      "id": "best-credit-cards-in-2027",
+      "title": "Best Credit Cards In 2027",
+      "tag": "DEALS",
+      "cover": "https://raw.githubusercontent.com/Mohit31003/Hisu-app/main/content/picks-media/best-credit-cards-in-2027-1797494009442.jpg",
+      "coverEmoji": "📄",
+      "coverTint": "#2563eb",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "Here is the list of Best credit cards in India for 2027",
+      "sections": [
+        {
+          "h": "Here is the list of Best Credit Cards",
+          "p": "Select thee ten most Fav Credit Cards"
+        },
+        {
+          "h": "SBI Cresit card",
+          "p": "Best for Domestic "
+        },
+        {
+          "h": "Pnb Card",
+          "p": "Best for India"
+        }
+      ],
+      "takeaway": "",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
       "id": "international-travel-card",
       "title": "Best international travel cards in India for 2026",
       "tag": "DEALS",
