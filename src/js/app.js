@@ -262,6 +262,7 @@
           query: state.searchQuery,
           onOpenTool: (id) => { setSearchOpen(false); openTool(id); },
           onOpenArticle: (id) => { setSearchOpen(false); state.articleId = id; state.page = 'learn-article'; render(); },
+          onOpenPick: (id) => { setSearchOpen(false); state.articlePickId = id; state.page = 'article-page'; render(); },
           onOpenPage: (pg) => {
             setSearchOpen(false);
             state.searchQuery = '';
@@ -513,7 +514,8 @@
       if (state.page === 'reading') {
         window.FHUIMoney.reading(els.mainView, {
           onBack: () => { state.page = null; state.tab = 'money'; render(); },
-          onOpenArticle: (id) => { state.articleId = id; state.learnCatId = null; state.page = 'learn-article'; render(); }
+          onOpenArticle: (id) => { state.articleId = id; state.learnCatId = null; state.page = 'learn-article'; render(); },
+          onOpenPick: (id) => { state.articlePickId = id; state.page = 'article-page'; render(); }
         });
         return;
       }
