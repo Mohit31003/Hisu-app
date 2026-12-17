@@ -4439,7 +4439,7 @@ window.FHBankRates = {
         "3y": 6.75,
         "5y": 6.5
       },
-      "url": "Googglw. Com"
+      "url": ""
     },
     {
       "id": "axis",
@@ -5018,14 +5018,6 @@ window.FHNews = {
   "updatedOn": "2026-12-16",
   "items": [
     {
-      "id": "n-1797426360000-new-rules-from",
-      "title": "New Rules From January 1: SIM Binding, Bank Alerts, Credit Card Charges And Vehicle Transfers Explained",
-      "summary": "",
-      "source": "The Daily Jagran",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOU1MamVrYmlEanFoUEV1VlhCd1NpLTRsM0ZOUWI5NkczUU1vS1hDbTRHN0wyRE50RjVnTG5uNm5RQjlmeVlaaWluM1lZUEhRTTExalZ3VjM3b2w4eGs5N3hROVhQT2hKejJGNVJMS2RDN19VUW83ejBUeFhhMWxyc0xRNFRzY09USlFYYWtGZ2tFdk94RERPOUNoRjBuSjVuOHBWYWtnTl8yX0xHc3pYdTRzSGRGYWVxTW1sdER4elZxYnFpcm9rZ3dPTS1PZUFtQ25YcFJPblNZOUI1a0xMalhJc3RwQdIB7AFBVV95cUxPNEY4U3VwMUhSdmlicVZCdVNadGtIWjRCYkp0NWxicnBjeXktR2NhN1VLNl8zV2VLNjhoRzFQNzIzRzBLdGJGUlJfOUliU2dPTmZvR0ZKdjN6SU1NZDVQakVJcGQ1dTd3THNmRnBZaWwyMEhsUUc1dXVJX2U1X1hXNDVpS2ExMUtkTV9jV2dOaDNKTXJKNXktMFVheEdJRlFZWG5mMHZHVWZOcFFFZGJ0ZWRkYmlLZEhfU2syOG83MTBCRXpxS0k4eS1WZWxXSTVQUTNxZmpWOHhjUlhqZjhaaG4yTmg2UVlkd0s5eA?oc=5",
-      "date": "2026-12-16"
-    },
-    {
       "id": "n-1797402414000-upi-payments-making",
       "title": "UPI payments making you overspend? 5 ways to track expenses and control impulsive purchases",
       "summary": "",
@@ -5040,14 +5032,6 @@ window.FHNews = {
       "source": "Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQOHFVN3ZLWFRIQ1pHRC04LVNLdTNqQ0RDMW1pb2Uyd3Q3ZWxUMFI2aWFlcUZmOXd2d2xOUUJwR1VxeUtXbjFEajAzRWJRdXhHczdLaHBvS2gzZ1dvd05qY2syUWtaNUhSTDJVV2k1VE5TTzB3ajZFb3hnNjAxWHhXRC0xTDFGazlUZUY4ZVdKYk93eXBGeU81T2NyNDI5aGpxMTZpMTZDNlFfdUJ2UHNiQUNkVXhEUy15NDJlRGpmS2kwTHptdVJtSDh2cmh0aHk1dXpuRkVTZGtYcHgxLWtybGFPQlNxUlZfb2JhWnZ0T0JRT0RhcGNkUlJRcU1rblE?oc=5",
       "date": "2026-12-16"
-    },
-    {
-      "id": "n-1797306600000-cbdt-notifies-new",
-      "title": "CBDT Notifies New Forms 173C and 173D for Foreign Companies and Specified Data Centres Under Income Tax Rules, 2026",
-      "summary": "",
-      "source": "CAclubindia",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNWNjbUtlN1JIVUh3YTVyWWFRVHdiNXNMN2s0ZGVKTV9acHZpYmdWRU1fNEstTnVldXRFTjZ0dEc5eTlNdzNuQWlZQWNoal9VUGhGQVFFd0swZk9qTGhqenhjUlN0NmN6VTQ5Qmx6WjlMalRmZmxDUlZCSW54N2JMV3NaMUVSOVJ4OW5fRHZGM1lHMVY5NWtNRkFvTmp0Rk9jbEFFNkJPNXZOXy1UNDdfV01BZ2ZLRGRlVWVWNjdnc3lUNC1PVVJsUzBqYWZEWXZnRUlyQllGNl90aEJqWTU4aXlLV2l2RHlaRFZXbWt3?oc=5",
-      "date": "2026-12-15"
     },
     {
       "id": "n-1797344464000-mutual-fund-investors",
@@ -5136,6 +5120,184 @@ window.FHNews = {
       "source": "Livemint",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSjJWS25hMFVacmNjV1VoUkt0YWowVEhhVUN3UnhIbzY5UkN6cFRMaFlsQ19uX1l5NTVKRGs5VHQxenZCTnJvamJEME1rYlB3THlMSXlsTXE5Y0pnZGxVeTZfQ19qcVJFMG5DWXRUZVZ4N2tIWTFNZ09jSGxfbk9vRXQ5TndZUF9HSjAxeGdUVzFMMjVEMVlNX2I2NWZiOFI5TksyNXR3cmJxTjR5NEdFVWQwTnVIZjBVSHZfa0JQUm82eXJIQ1RmQzVlTmRYRlpFZ0Jta0E5d3VXdzdjYkgxZVFmMGY2M1gxUm83OUNtNWp4Y1BqREdFbWhhaGRaN093ZDdv0gGIAkFVX3lxTE1VLVdnYVpfLVVOeWNaRzg1SVFGUXlnOHdZbWVqWUFCV3hwcUVMT3pCYjRrOEU2SHJpN25YQ3FYZ0x0eUpuWXNSdVF6WnVZaVBsdUFvS0FnM3BrSFNPTXhSY0tWbGhJX2dPbmRLSmFxSHpocDVoR2JDTlgzWXlCS2l4dkpIN0k0cWtiajFOd1hoaDhxSkozWTFmbDZaeHFzX3BUbXdLSDVDTEJfTFpKUjNJZFhDWW8tWXdSdmk4aXRFLVVuWUVlRjl6Z2gtUUVDWlBTQkhyM2lwSFhFY1ZqcjFGUXItNHNkeEY2XzVzQnZhcmhzSHd1YXgzUEliRlhyXzJ6NUhJQ2FHUg?oc=5",
       "date": "2026-12-03"
+    }
+  ]
+};
+window.FHPicks = {
+  "version": 1,
+  "updatedOn": "2026-12-17",
+  "items": [
+    {
+      "id": "international-travel-card",
+      "title": "Best international travel cards in India for 2026",
+      "tag": "DEALS",
+      "cover": "",
+      "coverEmoji": "✈️",
+      "coverTint": "#2563eb",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "A card with zero forex markup can save you 2-3.5% on every foreign spend. Here is what actually matters before you apply for one.",
+      "sections": [
+        {
+          "h": "What forex markup really costs",
+          "p": "Most Indian cards add a 3.5% markup on every international transaction, plus GST on that markup. On a Rs 1 lakh trip that is roughly Rs 4,000 gone before you buy anything. A zero-markup card removes that line entirely."
+        },
+        {
+          "h": "What to check before applying",
+          "p": "Look at four things: the forex markup (should be 0%), the annual fee and its waiver, lounge access (domestic and international are counted separately), and the reward rate on the currencies you actually spend."
+        },
+        {
+          "h": "Do not ignore the fine print",
+          "p": "Some cards charge a fee on ATM withdrawals abroad even with zero markup. Others cap the zero-markup benefit to a monthly spend limit. Read the MITC document before you activate the card for a trip."
+        },
+        {
+          "h": "How to use it well",
+          "p": "Pay in the local currency, never in rupees, when the machine offers a choice. Always pick the card's own network conversion instead of the merchant's dynamic conversion — that is where the extra 3-5% hides."
+        }
+      ],
+      "takeaway": "Zero forex markup plus a fee waiver is the combination worth chasing — the lounge list comes after that.",
+      "cta": {
+        "label": "Compare travel cards",
+        "url": "",
+        "partner": true
+      },
+      "related": [
+        "zero-forex-cards",
+        "budgeting-basics"
+      ]
+    },
+    {
+      "id": "zero-forex-cards",
+      "title": "Zero forex markup cards: 5 checks before you apply",
+      "tag": "DEALS",
+      "cover": "",
+      "coverEmoji": "💳",
+      "coverTint": "#0f766e",
+      "author": "HISU Team",
+      "readMinutes": 3,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "Zero markup is the headline. The real cost sits in fees, caps and the way the card converts currency.",
+      "sections": [
+        {
+          "h": "Check the annual fee and waiver",
+          "p": "A Rs 5,000 fee with zero markup can cost more than a Rs 500 fee with 1.5% markup if you spend under Rs 3 lakh a year. Work out your yearly foreign spend first."
+        },
+        {
+          "h": "Check the monthly cap",
+          "p": "Several cards give zero markup only up to a limit, say Rs 1 lakh a month. Beyond that the standard 3.5% returns silently."
+        },
+        {
+          "h": "Check the conversion network",
+          "p": "Cards settle through Visa, Mastercard, RuPay or Amex. Some networks convert through USD first, which adds a hidden spread on non-USD spends."
+        },
+        {
+          "h": "Check the ATM and cash fee",
+          "p": "Cash withdrawals abroad often carry a flat fee plus interest from day one. Use the card for spends, and carry a small cash buffer separately."
+        },
+        {
+          "h": "Check the reward currency",
+          "p": "Points that convert to airline miles are worth more than points locked to a single hotel chain. Look at the transfer partners list, not just the points number."
+        }
+      ],
+      "takeaway": "Compare on total yearly cost, not on the headline markup number.",
+      "cta": {
+        "label": "See card rates",
+        "url": "",
+        "partner": true
+      },
+      "related": [
+        "international-travel-card",
+        "net-worth-2026"
+      ]
+    },
+    {
+      "id": "net-worth-2026",
+      "title": "How to grow your net worth in 2026",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "📈",
+      "coverTint": "#4f46e5",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "Net worth is what you own minus what you owe. Growing it is less about timing the market and more about a system that runs without you.",
+      "sections": [
+        {
+          "h": "Start with a clear picture",
+          "p": "List everything you own and everything you owe in one place, including small subscriptions and pending card dues. Most people underestimate expenses and overestimate savings until they write it down."
+        },
+        {
+          "h": "Fix the expensive debt first",
+          "p": "A credit card at 36-42% costs more than any investment can return. Clearing it is the highest guaranteed return available to you, before any SIP."
+        },
+        {
+          "h": "Automate a monthly amount",
+          "p": "Pick a number you can hold for 12 months without stress and set it on auto-debit on salary day. Consistency beats size in the first five years."
+        },
+        {
+          "h": "Review quarterly, not daily",
+          "p": "Check your net worth once a quarter. Rebalance if one asset crosses 40% of the total. Daily checking adds anxiety, not returns."
+        }
+      ],
+      "takeaway": "Automate the saving, review the portfolio quarterly, and let compounding do the boring work.",
+      "cta": {
+        "label": "Open SIP calculator",
+        "url": "",
+        "partner": false
+      },
+      "related": [
+        "budgeting-basics",
+        "zero-forex-cards"
+      ]
+    },
+    {
+      "id": "budgeting-basics",
+      "title": "5 budgeting habits that actually stick",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "🧮",
+      "coverTint": "#b45309",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "publishedOn": "2026-12-17",
+      "status": "live",
+      "intro": "Budgets fail when they are built on willpower. These five habits work because they remove the daily decision.",
+      "sections": [
+        {
+          "h": "Pay yourself on salary day",
+          "p": "Move your savings out within 24 hours of the salary landing. What stays in the account becomes spending money, and that is fine."
+        },
+        {
+          "h": "Track only the big three",
+          "p": "Rent, food and transport are usually 60% of spending. Track those three for a month and you already know where the money goes."
+        },
+        {
+          "h": "Use one card for expenses",
+          "p": "A single card or UPI account for all spending gives you one number to check at month end, instead of five apps."
+        },
+        {
+          "h": "Set a weekly, not monthly, limit",
+          "p": "A monthly limit is easy to overshoot in week one. A weekly limit forces a correction while there is still time."
+        },
+        {
+          "h": "Review for ten minutes on Sunday",
+          "p": "Look at last week, adjust next week. Ten minutes weekly beats a two-hour monthly review that never happens."
+        }
+      ],
+      "takeaway": "Automate the saving, simplify the tracking, and review weekly.",
+      "cta": {
+        "label": "Open budget planner",
+        "url": "",
+        "partner": false
+      },
+      "related": [
+        "net-worth-2026",
+        "international-travel-card"
+      ]
     }
   ]
 };
