@@ -25,8 +25,8 @@ import { join, relative, sep } from 'node:path';
 const ROOT = process.argv[2] || '.';
 
 // inhe cache nahi karna
-const SKIP_FILES = new Set(['sw.js', '.DS_Store', 'Thumbs.db']);
-const SKIP_DIRS = new Set(['node_modules', '.git', '.vscode']);
+const SKIP_FILES = new Set(['sw.js', 'README.md', '.DS_Store', 'Thumbs.db']);
+const SKIP_DIRS = new Set(['node_modules', '.git', '.vscode', 'scripts', '.github']);
 const SKIP_EXT = new Set(['.map']);
 
 function walk(dir, out = []) {
