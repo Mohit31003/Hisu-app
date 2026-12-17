@@ -211,7 +211,7 @@
     // home, tools, bills, learn, portfolio, goals par offer slot
     function mountOffers() {
       try {
-        if (!window.FHUIOffer || !window.FHOffers) return;
+        if (!false && window.FHUIOffer || !window.FHOffers) return;
         if (!window.FHOffers.enabled()) return;
         const map = {
           'money|': 'home',
@@ -227,7 +227,7 @@
         const slot = document.createElement('div');
         slot.className = 'offer-slot-page';
         els.mainView.appendChild(slot);
-        window.FHUIOffer.mount(slot, surface, 'block');
+    /* offer removed */
       } catch (e) {}
     }
 
@@ -670,6 +670,11 @@
         return;
       }
 
+      if (state.tab === 'rates') {
+        window.FHUIRatesBoard.render(els.mainView, { onNotify: showToast });
+        return;
+      }
+
       if (state.tab === 'bills') {
         window.FHUIBills.render(els.mainView, {
           onAdd: () => { state.editBillId = null; state.page = 'bill-form'; render(); },
@@ -736,12 +741,12 @@
       });
     }
 
-    els.menuBtn.addEventListener('click', () => setDrawer(true));
-    els.closeDrawerBtn.addEventListener('click', () => setDrawer(false));
-    els.backdrop.addEventListener('click', () => setDrawer(false));
+    if (els.menuBtn) els.menuBtn.addEventListener('click', () => { state.page = 'about-you'; state.activeToolId = null; render(); });
+    if (els.closeDrawerBtn) els.closeDrawerBtn.addEventListener('click', () => setDrawer(false));
+    if (els.backdrop) els.backdrop.addEventListener('click', () => setDrawer(false));
 
-    els.searchToggleBtn.addEventListener('click', () => setSearchOpen(!state.searchOpen, true));
-    els.searchInput.addEventListener('input', () => {
+    if (els.searchToggleBtn) els.searchToggleBtn.addEventListener('click', () => setSearchOpen(!state.searchOpen, true));
+    if (els.searchInput) els.searchInput.addEventListener('input', () => {
       state.searchQuery = els.searchInput.value;
       state.activeToolId = null;
       state.page = null;
@@ -753,12 +758,20 @@
       render();
     });
 
-    els.navTools.addEventListener('click', () => {
-      state.tab = 'tools'; state.page = null; state.activeToolId = null;
-      setSearchOpen(false); state.searchQuery = ''; els.searchInput.value = '';
+    const navRates = document.getElementById('navRatesBtn');
+    if (navRates) navRates.addEventListener('click', () => {
+      state.tab = 'rates'; state.page = null; state.activeToolId = null;
+      setSearchOpen(false); state.searchQuery = ''; if (els.searchInput) els.searchInput.value = '';
       render();
     });
-    els.navMoney.addEventListener('click', () => {
+
+    if (els.navTools) els.navTools.addEventListener('click', () => {
+      state.tab = 'money'; state.page = null; state.activeToolId = null;
+      setSearchOpen(false); state.searchQuery = ''; if (els.searchInput) els.searchInput.value = '';
+      render();
+      if (window.FHUIToolsSheet) window.FHUIToolsSheet.open(openTool);
+    });
+    if (els.navMoney) els.navMoney.addEventListener('click', () => {
       state.tab = 'money'; state.page = null; state.activeToolId = null;
       setSearchOpen(false); render();
     });
@@ -766,7 +779,7 @@
       state.tab = 'bills'; state.page = null; state.activeToolId = null;
       setSearchOpen(false); render();
     });
-    els.navMore.addEventListener('click', () => {
+    if (els.navMore) els.navMore.addEventListener('click', () => {
       state.tab = 'more'; state.page = null; state.activeToolId = null;
       setSearchOpen(false); render();
     });

@@ -429,7 +429,7 @@ window.FHUILearn = (() => {
     `;
 
     const artOffer = container.querySelector('#artOffer');
-    if (artOffer && window.FHUIOffer) window.FHUIOffer.mount(artOffer, 'article', 'cta');
+    /* offer removed */
 
     // quiz
     const quizSlot = container.querySelector('#quizSlot');

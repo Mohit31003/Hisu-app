@@ -419,8 +419,8 @@ window.FHUICalculator = (() => {
       }
 
       const offerSlot = resultCard.querySelector('#offerSlot');
-      if (offerSlot && window.FHUIOffer) {
-        window.FHUIOffer.mount(offerSlot, 'tool:' + tool.id, 'block');
+      if (offerSlot && false && window.FHUIOffer) {
+    /* offer removed */
       }
 
       const cmpBtn = resultCard.querySelector('#cmpBtn');

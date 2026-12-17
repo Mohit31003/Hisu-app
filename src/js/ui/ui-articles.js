@@ -69,7 +69,7 @@ window.FHUIArticles = (() => {
     const [first, ...rest] = show;
     return `
       <div class="home-section-head">
-        <span class="home-section-title">Guides &amp; deals</span>
+        <span class="home-section-title">Blog</span>
         <button type="button" class="home-section-link" id="artSeeAll">See all</button>
       </div>
       ${bigCard(first, 0)}
@@ -94,7 +94,7 @@ window.FHUIArticles = (() => {
           <div class="calc-header">
             <div class="calc-title-group">
               <button type="button" id="artBack" class="back-btn" aria-label="Back">${BACK}</button>
-              <h2 class="calc-title">Guides &amp; deals</h2>
+              <h2 class="calc-title">Blog</h2>
             </div>
           </div>
           <div class="art-chips">

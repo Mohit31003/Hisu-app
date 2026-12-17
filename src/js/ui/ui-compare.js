@@ -163,7 +163,7 @@ window.FHUICompare = (() => {
       `;
 
       const offerSlot = resultWrap.querySelector('#cmpOffer');
-      if (offerSlot && window.FHUIOffer) window.FHUIOffer.mount(offerSlot, 'compare', 'cta');
+    /* offer removed */
 
       const csvBtn = resultWrap.querySelector('#cmpCsv');
       if (csvBtn) csvBtn.addEventListener('click', async () => {

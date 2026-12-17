@@ -1824,3 +1824,11 @@ input[type="range"]::-moz-range-thumb {
 .art-sticky { position: fixed; left: 0; right: 0; bottom: 58px; display: flex; gap: 8px; padding: 8px 14px; background: var(--surface); border-top: 1px solid var(--border); z-index: 40; }
 .art-sticky-btn { flex: 1; padding: 11px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); font-family: inherit; font-size: .82rem; font-weight: 800; color: var(--text); cursor: pointer; }
 .art-sticky-btn.primary { background: var(--accent-strong); border-color: var(--accent-strong); color: #fff; }
+
+/* learn strip - hero ke bilkul neeche */
+.learn-strip { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  width: 100%; margin: 4px 0 0; padding: 9px 12px; background: var(--surface, #fff);
+  border: 1px solid var(--border, #e2eae8); border-radius: 12px; font-family: inherit;
+  font-size: 12px; color: var(--muted, #6b7c7a); cursor: pointer; text-align: left; }
+.learn-strip strong { color: var(--text, #12211f); font-weight: 800; }
+.learn-strip-arrow { color: var(--muted, #6b7c7a); font-size: 15px; }

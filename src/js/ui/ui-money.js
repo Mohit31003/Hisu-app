@@ -176,6 +176,11 @@ window.FHUIMoney = (() => {
         </div>
       </div>
 
+      <button type="button" class="learn-strip" data-page="learn">
+        <span><strong>Continue learning</strong> · ${window.FHStore.reading().length} of ${(window.FHLearnContent || { articles: [] }).articles.length} lessons</span>
+        <span class="learn-strip-arrow">›</span>
+      </button>
+
 
 
       ${(() => {
@@ -288,15 +293,6 @@ window.FHUIMoney = (() => {
 
 
 
-      <div class="home-section-head">
-        <span class="home-section-title">More</span>
-      </div>
-      <div class="quick-tools" style="grid-template-columns:repeat(4,1fr);">
-        <button type="button" class="quick-tool" data-page="networth"><span class="quick-tool-box" style="--qt-bg:#e6f4f1;--qt-fg:#0f766e;">${ICONS_HOME.networth}</span><span class="quick-tool-name">Net worth</span></button>
-        <button type="button" class="quick-tool" data-page="data"><span class="quick-tool-box" style="--qt-bg:#eef3fa;--qt-fg:#2563eb;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span><span class="quick-tool-name">Data</span></button>
-        <button type="button" class="quick-tool" data-page="favourites"><span class="quick-tool-box" style="--qt-bg:#fdf3e6;--qt-fg:#b45309;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5L2.6 9.8l6.5-.9z"/></svg></span><span class="quick-tool-name">Favourites</span></button>
-        <button type="button" class="quick-tool" data-page="reading"><span class="quick-tool-box" style="--qt-bg:#f0eefb;--qt-fg:#6d28d9;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5a2 2 0 012-2h12v18H6a2 2 0 01-2-2z"/><path d="M8 3v18"/></svg></span><span class="quick-tool-name">Reading</span></button>
-      </div>
     `;
 
     const insightList = window.FHInsights ? window.FHInsights.top(2) : [];
