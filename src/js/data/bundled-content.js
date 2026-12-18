@@ -4381,12 +4381,6 @@ window.FHLearnPaths = [
 ];
 window.FHNotices = [
   {
-    "id": "demo-notice-1797591712550",
-    "title": "demo notice",
-    "body": "check kro",
-    "publishedOn": "2026-12-18"
-  },
-  {
     "id": "repo-2026-12",
     "kind": "rate",
     "title": "Repo rate unchanged this cycle",
@@ -4683,68 +4677,40 @@ window.FHBankRates = {
       "partner": false,
       "url": "",
       "checkedOn": "2026-12-15"
-    },
-    {
-      "id": "kumar-bank",
-      "name": "kumar bank",
-      "group": "private",
-      "minDeposit": 0,
-      "fd": {
-        "1y": 5,
-        "2y": 6,
-        "3y": 7,
-        "5y": 8
-      },
-      "special": [
-        {
-          "days": 444,
-          "rate": 6.6,
-          "label": "pnb special"
-        }
-      ],
-      "seniorExtra": 0.5,
-      "savings": null,
-      "insured": true,
-      "rating": "",
-      "premature": "",
-      "taxSaver": false,
-      "partner": false,
-      "url": "",
-      "checkedOn": "2026-12-18"
     }
   ]
 };
 window.FHRateSets = {};
 window.FHGovRates = {
   "version": 3,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-16",
   "source": "Finance Ministry (small savings) — verify before use",
   "savings": {
     "ppf": {
-      "rate": 8.2,
+      "rate": 7.1,
       "limit": 150000,
       "years": 15
     },
     "ssy": {
-      "rate": 9.2,
+      "rate": 8.2,
       "limit": 150000,
       "years": 21
     },
     "scss": {
-      "rate": 9.2,
+      "rate": 8.2,
       "limit": 3000000,
       "years": 5
     },
     "nsc": {
-      "rate": 8.7,
+      "rate": 7.7,
       "years": 5
     },
     "kvp": {
-      "rate": 8.5
+      "rate": 7.5
     },
     "mis": {
-      "rate": 8.4,
-      "singleLimit": 900050,
+      "rate": 7.4,
+      "singleLimit": 900000,
       "jointLimit": 1500000,
       "years": 5
     },
@@ -4842,6 +4808,44 @@ window.FHGovRates = {
     "epsMaxPension": 7500
   }
 };
+window.FHKeyDates = [
+  {
+    "md": "06-15",
+    "date": "15 Jun",
+    "label": "Advance tax — 1st installment",
+    "pct": "15%"
+  },
+  {
+    "md": "09-15",
+    "date": "15 Sep",
+    "label": "Advance tax — 2nd installment",
+    "pct": "45%"
+  },
+  {
+    "md": "12-15",
+    "date": "15 Dec",
+    "label": "Advance tax — 3rd installment",
+    "pct": "75%"
+  },
+  {
+    "md": "03-15",
+    "date": "15 Mar",
+    "label": "Advance tax — last installment",
+    "pct": "100%"
+  },
+  {
+    "md": "07-31",
+    "date": "31 Jul",
+    "label": "ITR filing (non-audit cases)",
+    "pct": ""
+  },
+  {
+    "md": "12-31",
+    "date": "31 Dec",
+    "label": "Belated / revised ITR",
+    "pct": ""
+  }
+];
 window.FHNews = {
   "version": 1,
   "updatedOn": "2026-12-18",
@@ -5010,35 +5014,8 @@ window.FHNews = {
 };
 window.FHPicks = {
   "version": 1,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-17",
   "items": [
-    {
-      "id": "sample",
-      "title": "sample",
-      "tag": "DEALS",
-      "cover": "",
-      "coverEmoji": "📄",
-      "coverTint": "#0f766e",
-      "author": "HISU Team",
-      "readMinutes": 2,
-      "publishedOn": "2026-12-18",
-      "status": "live",
-      "intro": "hello world",
-      "sections": [
-        {
-          "h": "hello m wolda how bj",
-          "p": ""
-        }
-      ],
-      "links": [],
-      "takeaway": "",
-      "cta": {
-        "label": "",
-        "url": "",
-        "partner": false
-      },
-      "related": []
-    },
     {
       "id": "best-credit-cards-in-2027",
       "title": "Best Credit Cards In 2027",
@@ -5166,7 +5143,7 @@ window.FHPicks = {
       "cta": {
         "label": "See card rates",
         "url": "",
-        "partner": false
+        "partner": true
       },
       "related": [
         "international-travel-card",

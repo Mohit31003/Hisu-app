@@ -27,6 +27,8 @@ const categories = await readJson(path.join(CONTENT, 'categories.json'));
 const glossary = await readJson(path.join(CONTENT, 'glossary.json'));
 const paths = await readJson(path.join(CONTENT, 'paths.json'));
 const notices = await readJson(path.join(CONTENT, 'notices.json'));
+let keyDates = { items: [] };
+try { keyDates = await readJson(path.join(CONTENT, 'keydates.json')); } catch (e) { /* optional */ }
 const RATE_SETS = [];
 const rateSets = {};
 for (const id of RATE_SETS) {
@@ -112,6 +114,7 @@ await writeJson(path.join(SRC, 'data', 'quizzes.json'), { version: 1, updatedOn:
 await writeJson(path.join(SRC, 'data', 'glossary.json'), { version: glossary.version || 1, updatedOn: glossary.updatedOn || today, items: glossary.items });
 await writeJson(path.join(SRC, 'data', 'paths.json'), { version: paths.version || 1, updatedOn: paths.updatedOn || today, items: paths.items });
 const liveNotices = (notices.items || []).filter((n) => !n.expiresOn || n.expiresOn >= today);
+await writeJson(path.join(SRC, 'data', 'keydates.json'), keyDates);
 await writeJson(path.join(SRC, 'data', 'notices.json'), { version: notices.version || 1, updatedOn: notices.updatedOn || today, items: liveNotices });
 
 if (bankRates) await writeJson(path.join(SRC, 'data', 'bankrates.json'), bankRates);
@@ -141,6 +144,7 @@ window.FHNotices = ${JSON.stringify(liveNotices, null, 2)};
 window.FHBankRates = ${JSON.stringify(bankRates || { banks: [] }, null, 2)};
 window.FHRateSets = ${JSON.stringify(rateSets, null, 2)};
 window.FHGovRates = ${JSON.stringify(govtRates, null, 2)};
+window.FHKeyDates = ${JSON.stringify(keyDates.items || [], null, 2)};
 window.FHNews = ${JSON.stringify(news, null, 2)};
 window.FHPicks = ${JSON.stringify(livePicks, null, 2)};
 `;

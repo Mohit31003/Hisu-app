@@ -14,7 +14,7 @@ window.FHUILearn = (() => {
     percent: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>`
   };
 
-  const DEADLINES = [
+  const FALLBACK_DATES = [
     { md: '06-15', date: '15 Jun', label: 'Advance tax — 1st installment', pct: '15%' },
     { md: '09-15', date: '15 Sep', label: 'Advance tax — 2nd installment', pct: '45%' },
     { md: '12-15', date: '15 Dec', label: 'Advance tax — 3rd installment', pct: '75%' },
@@ -22,6 +22,11 @@ window.FHUILearn = (() => {
     { md: '07-31', date: '31 Jul', label: 'ITR filing (non-audit cases)', pct: '' },
     { md: '12-31', date: '31 Dec', label: 'Belated / revised ITR', pct: '' }
   ];
+
+  function deadlines() {
+    const remote = window.FHKeyDates;
+    return Array.isArray(remote) && remote.length ? remote : FALLBACK_DATES;
+  }
 
   function content() { return window.FHLearnContent || { categories: [], articles: [] }; }
   function articlesIn(catId) { return content().articles.filter((a) => a.category === catId); }
@@ -38,7 +43,7 @@ window.FHUILearn = (() => {
     const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
     let best = null;
     [now.getFullYear(), now.getFullYear() + 1].forEach((y) => {
-      DEADLINES.forEach((d) => {
+      deadlines().forEach((d) => {
         const parts = d.md.split('-').map(Number);
         const dt = new Date(y, parts[0] - 1, parts[1]);
         if (dt >= today) {
@@ -82,7 +87,7 @@ window.FHUILearn = (() => {
       ` : ''}
       <div class="tools-card">
         <div class="section-label">Key dates</div>
-        ${DEADLINES.map((d) => `
+        ${deadlines().map((d) => `
           <div class="deadline-row">
             <div class="deadline-date">${d.date}</div>
             <div class="deadline-label">${d.label}</div>
@@ -243,7 +248,6 @@ window.FHUILearn = (() => {
 
       <div class="learn-tools-row">
         <button type="button" class="learn-tool" data-util="gov"><span>Govt rates</span><span class="lt-count">6</span></button>
-        <button type="button" class="learn-tool" data-util="banks"><span>Bank rates</span><span class="lt-count">${(window.FHBankRates || { banks: [] }).banks.length}</span></button>
         <button type="button" class="learn-tool" data-util="glossary"><span>Glossary</span><span class="lt-count">${terms}</span></button>
         <button type="button" class="learn-tool" data-util="dates"><span>Key dates</span><span class="lt-count">6</span></button>
       </div>
@@ -608,7 +612,7 @@ window.FHUILearn = (() => {
             <div class="next-days">${next.days === 0 ? 'Today' : next.days + ' day' + (next.days === 1 ? '' : 's') + ' left'} · ${next.date}</div>
           </div>
         ` : ''}
-        ${DEADLINES.map((d) => `
+        ${deadlines().map((d) => `
           <div class="deadline-row">
             <div class="deadline-date">${d.date}</div>
             <div class="deadline-label">${d.label}</div>

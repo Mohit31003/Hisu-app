@@ -2,7 +2,7 @@
 window.FHContentSync = (() => {
   const CACHE_KEY = 'hisu_content_cache_v1';
   const REMOTE_BASE = 'https://mohit31003.github.io/Hisu-app/src/data/';
-  const FILES = ['articles', 'quizzes', 'glossary', 'paths', 'notices', 'news', 'picks', 'bank-rates', 'credit-cards', 'home-loans', 'savings-accounts', 'insurance'];
+  const FILES = ['articles', 'quizzes', 'glossary', 'paths', 'notices', 'news', 'picks', 'bankrates', 'govtrates', 'keydates'];
 
   // APK (Capacitor) me app apne andar se chalti hai — wahan ./data/ build ke waqt ka
   // purana copy hota hai. Isliye wahan remote URL se fetch karte hain.
@@ -95,9 +95,20 @@ window.FHContentSync = (() => {
       window.FHNews = json;
       return true;
     }
-    if (key === 'bank-rates') {
+    if (key === 'bankrates') {
       if (!json || !Array.isArray(json.banks)) return false;
       window.FHBankRates = json;
+      return true;
+    }
+    if (key === 'govtrates') {
+      if (!json || !json.savings) return false;
+      window.FHGovRates = json;
+      window.FHRates = json;
+      return true;
+    }
+    if (key === 'keydates') {
+      if (!Array.isArray(json.items)) return false;
+      window.FHKeyDates = json.items;
       return true;
     }
     if (key === 'notices') {

@@ -43,6 +43,12 @@
   .row3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; }
   .chip { font-size:10px; font-weight:800; padding:3px 8px; border-radius:999px; background:var(--soft); color:var(--teal-dark); }
   .chip.draft { background:#fef3c7; color:#92400e; }
+  .boxgrid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; }
+  .box { display:flex; flex-direction:column; align-items:flex-start; gap:2px; padding:14px; border-radius:14px;
+    border:1px solid var(--line); background:#fff; font-family:inherit; text-align:left; cursor:pointer; }
+  .box-ic { font-size:18px; }
+  .box-t { font-size:13.5px; font-weight:800; color:var(--ink); margin-top:4px; }
+  .box-s { font-size:11px; color:var(--muted); }
 </style>
 </head>
 <body>
@@ -160,10 +166,37 @@ const TABS = [
   { id: 'blog', label: 'Blog' },
   { id: 'news', label: 'News' },
   { id: 'notices', label: 'Notices' },
+  { id: 'dates', label: 'Key dates' },
   { id: 'system', label: 'System' }
 ];
 const tabbar = () => `<div class="tabbar">${TABS.map((t) => `<button class="tab ${t.id === tab ? 'on' : ''}" data-tab="${t.id}">${t.label}</button>`).join('')}</div>`;
 function wireTabs() { document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.tab; go(tab); })); }
+
+/* ---------------- HOME (boxes) ---------------- */
+const BOXES = [
+  { tab: 'learn', icon: '📚', title: 'Learn', sub: 'Lessons + quiz' },
+  { tab: 'gov', icon: '🏛️', title: 'Govt rates', sub: 'PPF, SSY, SCSS…' },
+  { tab: 'banks', icon: '🏦', title: 'Bank rates', sub: 'FD + savings' },
+  { tab: 'blog', icon: '📰', title: 'Blog', sub: 'Posts + media' },
+  { tab: 'news', icon: '📡', title: 'News', sub: 'Auto digest' },
+  { tab: 'notices', icon: '🔔', title: 'Notices', sub: 'Bell messages' },
+  { tab: 'dates', icon: '📅', title: 'Key dates', sub: 'Tax deadlines' },
+  { tab: 'system', icon: '⚙️', title: 'System', sub: 'Repo + token' }
+];
+
+routes.home = async () => {
+  app.innerHTML = `${tabbar()}
+    <div class="boxgrid">
+      ${BOXES.map((b) => `<button class="box" data-open="${b.tab}">
+        <span class="box-ic">${b.icon}</span>
+        <span class="box-t">${b.title}</span>
+        <span class="box-s">${b.sub}</span>
+      </button>`).join('')}
+    </div>
+    <div class="card"><div class="hint">Har box se us section ka editor khulta hai. Publish karne ke liye System tab me token daalo.</div></div>`;
+  wireTabs();
+  document.querySelectorAll('[data-open]').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.open; go(tab); }));
+};
 
 /* ---------------- LEARN ---------------- */
 routes.learn = async () => {
@@ -172,6 +205,7 @@ routes.learn = async () => {
   app.innerHTML = `${tabbar()}
     <div class="card"><h2>Lessons</h2>
       <div class="hint">${items.length} lessons · content/lessons/&lt;id&gt;/article.json</div>
+      <div class="btns" style="margin-top:8px;"><button class="btn primary" id="lNew">+ New lesson</button></div>
     </div>
     ${items.map((l) => `<div class="card">
       <div class="item" style="border:0;padding:0;">
@@ -179,7 +213,55 @@ routes.learn = async () => {
         <button class="btn" data-lesson="${esc(l.id)}">Edit</button>
       </div></div>`).join('')}`;
   wireTabs();
+  $('lNew').addEventListener('click', () => go('lessonNew'));
   document.querySelectorAll('[data-lesson]').forEach((b) => b.addEventListener('click', () => go('lessonEdit', b.dataset.lesson)));
+};
+
+routes.lessonNew = async () => {
+  app.innerHTML = `<button class="back" data-back="learn">‹ Learn</button>
+    <div class="card">
+      <h2>New lesson</h2>
+      <label><span>Title</span><input id="nlTitle" placeholder="What is a liquid fund?" /></label>
+      <label><span>Category</span><select id="nlCat"></select></label>
+      <label><span>Instrument</span><input id="nlInst" placeholder="Liquid fund" /></label>
+      <label><span>One line</span><input id="nlOne" placeholder="Short summary" /></label>
+      <label><span>How it works</span><textarea id="nlHow"></textarea></label>
+      <label><span>The numbers</span><textarea id="nlNum"></textarea></label>
+      <label><span>Good for</span><textarea id="nlSuits"></textarea></label>
+      <label><span>Not for</span><textarea id="nlNot"></textarea></label>
+      <label><span>Watch out</span><textarea id="nlWatch"></textarea></label>
+      <div class="btns"><button class="btn primary" id="nlSave">Publish lesson</button></div>
+      <div class="msg" id="nlMsg"></div>
+    </div>`;
+  document.querySelector('[data-back]').addEventListener('click', () => go('learn'));
+
+  // categories bharo
+  try {
+    const cats = await loadJson('content/categories.json', './content/categories.json', 'cats');
+    const sel = $('nlCat');
+    sel.innerHTML = (cats.items || []).map((c) => `<option value="${esc(c.id)}">${esc(c.title || c.id)}</option>`).join('');
+  } catch (e) {}
+
+  $('nlSave').addEventListener('click', async () => {
+    const title = $('nlTitle').value.trim();
+    if (!title) { $('nlMsg').className = 'msg err'; $('nlMsg').textContent = 'Title daalo'; return; }
+    const id = slug(title);
+    const body = {
+      id,
+      category: $('nlCat').value || 'basics',
+      instrument: $('nlInst').value.trim() || title,
+      title,
+      oneLine: $('nlOne').value.trim(),
+      how: $('nlHow').value.trim(),
+      numbers: $('nlNum').value.trim(),
+      suits: $('nlSuits').value.trim(),
+      notSuits: $('nlNot').value.trim(),
+      watch: $('nlWatch').value.trim(),
+      related: []
+    };
+    const ok = await save('content/lessons/' + id + '/article.json', body, 'lesson: ' + title, $('nlMsg'));
+    if (ok) { cache.lessons = null; setTimeout(() => go('learn'), 800); }
+  });
 };
 
 routes.lessonEdit = async (id) => {
@@ -575,7 +657,7 @@ routes.notices = async () => {
       <div class="msg" id="nMsg"></div>
     </div>
     ${items.map((n, i) => `<div class="card"><div class="item" style="border:0;padding:0;">
-      <div class="item-main"><div class="item-t">${esc(n.title)}</div><div class="item-s">${esc(n.body || '')}</div></div>
+      <div class="item-main"><div class="item-t">${esc(n.title || '(no title)')}</div><div class="item-s">${esc(n.body || '')}</div></div>
       <button class="btn danger" data-del-note="${i}">Delete</button>
     </div></div>`).join('')}`;
   wireTabs();
@@ -595,6 +677,69 @@ routes.notices = async () => {
   }));
 };
 
+/* ---------------- KEY DATES ---------------- */
+routes.dates = async () => {
+  const d = await loadJson('content/keydates.json', './content/keydates.json', 'dates');
+  const items = d.items || [];
+  app.innerHTML = `${tabbar()}
+    <div class="card"><h2>Key dates</h2>
+      <div class="hint">${items.length} dates · app ke Learn → Key dates me dikhte hain</div>
+    </div>
+    <div class="card">
+      ${items.map((x, i) => `<div style="margin-bottom:12px;">
+        <div class="row2">
+          <label style="margin:0"><span>Date (MM-DD)</span><input data-d="${i}" data-f="md" value="${esc(x.md || '')}" /></label>
+          <label style="margin:0"><span>Label</span><input data-d="${i}" data-f="label" value="${esc(x.label || '')}" /></label>
+        </div>
+        <div class="row2" style="margin-top:6px;">
+          <label style="margin:0"><span>Show date</span><input data-d="${i}" data-f="date" value="${esc(x.date || '')}" /></label>
+          <label style="margin:0"><span>Percent</span><input data-d="${i}" data-f="pct" value="${esc(x.pct || '')}" /></label>
+        </div>
+        <button class="btn danger" data-rmd="${i}" style="margin-top:6px;">Remove</button>
+      </div>`).join('')}
+      <div class="btns"><button class="btn" id="dAdd">+ Add date</button><button class="btn primary" id="dSave">Publish</button></div>
+      <div class="msg" id="dMsg"></div>
+    </div>`;
+  wireTabs();
+
+  const collect = () => {
+    const out = [];
+    document.querySelectorAll('[data-d]').forEach((el) => {
+      const i = Number(el.dataset.d);
+      out[i] = out[i] || {};
+      out[i][el.dataset.f] = el.value;
+    });
+    return out.filter((x) => x && (x.md || x.label));
+  };
+
+  $('dAdd').addEventListener('click', async () => {
+    const cur = collect();
+    cur.push({ md: '', date: '', label: '', pct: '' });
+    const out = JSON.parse(JSON.stringify(d));
+    out.items = cur;
+    await save('content/keydates.json', out, 'key dates', $('dMsg'));
+    cache.dates = null;
+    go('dates');
+  });
+
+  document.querySelectorAll('[data-rmd]').forEach((b) => b.addEventListener('click', async () => {
+    const cur = collect();
+    cur.splice(Number(b.dataset.rmd), 1);
+    const out = JSON.parse(JSON.stringify(d));
+    out.items = cur;
+    const ok = await save('content/keydates.json', out, 'key dates', null);
+    if (ok) { cache.dates = null; go('dates'); }
+  }));
+
+  $('dSave').addEventListener('click', async () => {
+    const out = JSON.parse(JSON.stringify(d));
+    out.items = collect();
+    out.updatedOn = today();
+    await save('content/keydates.json', out, 'key dates', $('dMsg'));
+    cache.dates = null;
+  });
+};
+
 /* ---------------- SYSTEM ---------------- */
 routes.system = async () => {
   app.innerHTML = `${tabbar()}
@@ -602,7 +747,11 @@ routes.system = async () => {
       <label><span>Repository (owner/name)</span><input id="cRepo" value="${esc(repo())}" /></label>
       <label><span>Branch</span><input id="cBranch" value="${esc(branch())}" /></label>
       <label><span>GitHub token</span><input id="cToken" type="password" value="${esc(token())}" placeholder="ghp_..." /></label>
-      <div class="btns"><button class="btn primary" id="cSave">Save</button></div>
+      <div class="btns">
+        <button class="btn primary" id="cSave">Save</button>
+        <button class="btn" id="cTest">Test connection</button>
+        <button class="btn danger" id="cReset">Reset</button>
+      </div>
       <div class="msg" id="cMsg"></div>
       <div class="hint" style="margin-top:8px;">Token ke bina admin demo mode me chalta hai (sirf padh sakte ho).</div>
     </div>
@@ -611,6 +760,42 @@ routes.system = async () => {
       <div class="msg" id="bMsg"></div>
     </div>`;
   wireTabs();
+  $('cTest').addEventListener('click', async () => {
+    const msg = $('cMsg');
+    msg.className = 'msg';
+    msg.textContent = 'Testing…';
+    const r = String($('cRepo').value || '').trim();
+    const br = String($('cBranch').value || 'main').trim();
+    const tk = String($('cToken').value || '').trim();
+    if (!r || r.indexOf('/') === -1) { msg.className = 'msg err'; msg.textContent = 'Repository "owner/name" format me likho'; return; }
+    if (!tk) { msg.className = 'msg err'; msg.textContent = 'Token daalo (bina token test nahi hota)'; return; }
+    try {
+      const res = await fetch('https://api.github.com/repos/' + r, { headers: { Authorization: 'Bearer ' + tk, Accept: 'application/vnd.github+json' } });
+      if (res.status === 401) { msg.className = 'msg err'; msg.textContent = 'Token galat ya expire (401). Naya token banao.'; return; }
+      if (res.status === 404) { msg.className = 'msg err'; msg.textContent = 'Repo nahi mila ya token me is repo ka access nahi (404). Token ke Repository access me ' + r + ' add karo.'; return; }
+      if (!res.ok) { msg.className = 'msg err'; msg.textContent = 'GitHub error ' + res.status; return; }
+      const j = await res.json();
+      const brRes = await fetch('https://api.github.com/repos/' + r + '/branches/' + br, { headers: { Authorization: 'Bearer ' + tk, Accept: 'application/vnd.github+json' } });
+      if (!brRes.ok) { msg.className = 'msg err'; msg.textContent = 'Repo mil gaya (' + j.full_name + ') par branch "' + br + '" nahi mili. Branch field check karo.'; return; }
+      msg.className = 'msg ok';
+      msg.textContent = 'Connected: ' + j.full_name + ' · branch ' + br + ' · write access ' + (j.permissions && j.permissions.push ? 'yes' : 'NO');
+    } catch (e) {
+      msg.className = 'msg err';
+      msg.textContent = 'Network/API fail: ' + e.message;
+    }
+  });
+
+  $('cReset').addEventListener('click', () => {
+    cfg = {};
+    saveCfg();
+    $('cRepo').value = 'Mohit31003/Hisu-app';
+    $('cBranch').value = 'main';
+    $('cToken').value = '';
+    $('cMsg').className = 'msg ok';
+    $('cMsg').textContent = 'Reset ho gaya — ab repo, branch aur token dobara bharo';
+    setBadge();
+  });
+
   $('cSave').addEventListener('click', () => {
     cfg.repo = $('cRepo').value.trim();
     cfg.branch = $('cBranch').value.trim() || 'main';
@@ -629,7 +814,7 @@ routes.system = async () => {
 
 /* ---------------- boot ---------------- */
 setBadge();
-go('learn');
+go('home');
 </script>
 </body>
 </html>

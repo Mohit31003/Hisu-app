@@ -1,35 +1,8 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-17",
   "note": "Guides and deal articles shown on Home. Separate from Learn.",
   "items": [
-    {
-      "id": "sample",
-      "title": "sample",
-      "tag": "DEALS",
-      "cover": "",
-      "coverEmoji": "📄",
-      "coverTint": "#0f766e",
-      "author": "HISU Team",
-      "readMinutes": 2,
-      "publishedOn": "2026-12-18",
-      "status": "live",
-      "intro": "hello world",
-      "sections": [
-        {
-          "h": "hello m wolda how bj",
-          "p": ""
-        }
-      ],
-      "links": [],
-      "takeaway": "",
-      "cta": {
-        "label": "",
-        "url": "",
-        "partner": false
-      },
-      "related": []
-    },
     {
       "id": "best-credit-cards-in-2027",
       "title": "Best Credit Cards In 2027",
@@ -157,7 +130,7 @@
       "cta": {
         "label": "See card rates",
         "url": "",
-        "partner": false
+        "partner": true
       },
       "related": [
         "international-travel-card",
