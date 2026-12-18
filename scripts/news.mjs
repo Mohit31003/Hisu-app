@@ -158,8 +158,8 @@ function topicOf(title) {
   const hit = TOPICS.find((k) => s.includes(k));
   return hit || 'other';
 }
+// cap sirf is run ke naye items par - purani news ginti me nahi
 const topicCount = {};
-existing.forEach((x) => { const k = topicOf(x.title); topicCount[k] = (topicCount[k] || 0) + 1; });
 const MAX_PER_TOPIC = 2;
 
 const existingKeys = new Set(existing.map((x) => norm(x.title)));

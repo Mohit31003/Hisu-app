@@ -51,6 +51,7 @@
       searchToggleBtn: document.getElementById('searchToggleBtn'),
       searchBarWrap: document.getElementById('searchBarWrap'),
       searchInput: document.getElementById('searchInput'),
+      navRates: document.getElementById('navRatesBtn'),
       navTools: document.getElementById('navToolsBtn'),
       navMoney: document.getElementById('navMoneyBtn'),
       navBills: document.getElementById('navBillsBtn'),
@@ -58,7 +59,7 @@
       toast: document.getElementById('toast')
     };
 
-    const NAV = { tools: els.navTools, money: els.navMoney, bills: els.navBills, more: els.navMore };
+    const NAV = { tools: els.navTools, rates: els.navRates, money: els.navMoney, bills: els.navBills, more: els.navMore };
 
     function showToast(msg) {
       els.toast.textContent = msg;
@@ -697,6 +698,14 @@
           onAdd: () => { state.editBillId = null; state.page = 'bill-form'; render(); },
           onEdit: (id) => { state.editBillId = id; state.page = 'bill-form'; render(); },
           onNotify: showToast
+        });
+        return;
+      }
+
+      if (state.tab === 'tools') {
+        window.FHUIToolsTab.render(els.mainView, {
+          onOpenTool: openTool,
+          onOpenCompare: () => { state.tab = 'tax'; state.page = null; render(); }
         });
         return;
       }

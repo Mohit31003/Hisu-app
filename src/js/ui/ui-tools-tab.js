@@ -1,0 +1,134 @@
+/* js/ui/ui-tools-tab.js — Tools tab (makeover) */
+window.FHUIToolsTab = (() => {
+  const CAT_ORDER = ['Savings', 'Investment', 'Tax', 'Loans', 'Loan', 'Retirement', 'Planning', 'Salary'];
+  const CAT_LABEL = { Loan: 'Loans', Loans: 'Loans' };
+
+  let chip = 'All';
+  let query = '';
+
+  const POPULAR = ['fd', 'sip', 'income-tax', 'loan-emi', 'ppf', 'rd'];
+
+  function tools() { return window.FHRegistry || []; }
+
+  function cats() {
+    const all = tools();
+    const seen = [];
+    CAT_ORDER.forEach((c) => {
+      const list = all.filter((t) => t.category === c);
+      if (!list.length) return;
+      const label = CAT_LABEL[c] || c;
+      if (seen.indexOf(label) === -1) seen.push(label);
+    });
+    return ['All'].concat(seen);
+  }
+
+  function catMatch(t, label) {
+    if (label === 'All') return true;
+    const c = CAT_LABEL[t.category] || t.category || '';
+    return c === label;
+  }
+
+  function filtered() {
+    const q = query.trim().toLowerCase();
+    return tools().filter((t) => {
+      if (!catMatch(t, chip)) return false;
+      if (!q) return true;
+      const hay = [t.name, t.shortLabel, t.category, (t.keywords || []).join(' ')].join(' ').toLowerCase();
+      return hay.indexOf(q) >= 0;
+    });
+  }
+
+  function bigCard(t, highlight, note) {
+    return `
+      <button type="button" class="tt-big" data-tool="${t.id}">
+        <span class="tt-big-ic">${t.iconSVG || ''}</span>
+        <span class="tt-big-title">${t.name}</span>
+        <span class="tt-big-sub">${t.subtitle || ''}</span>
+        <span class="tt-big-val">${highlight}</span>
+        <span class="tt-big-note">${note}</span>
+        <span class="tt-big-btn">Calculate <span>→</span></span>
+      </button>`;
+  }
+
+  function row(t) {
+    return `
+      <button type="button" class="tt-row" data-tool="${t.id}">
+        <span class="tt-row-ic">${t.iconSVG || ''}</span>
+        <span class="tt-row-main">
+          <span class="tt-row-title">${t.name}</span>
+          <span class="tt-row-sub">${t.subtitle || ''}</span>
+        </span>
+        <span class="tt-row-btn">Calculate ›</span>
+      </button>`;
+  }
+
+  function render(container, opts) {
+    const o = opts || {};
+    const list = filtered();
+    const popular = POPULAR.map((id) => tools().filter((t) => t.id === id)[0]).filter(Boolean).slice(0, 2);
+    const rest = list.filter((t) => popular.map((p) => p.id).indexOf(t.id) === -1);
+
+    container.innerHTML = `
+      <div class="tt-head">
+        <h1 class="tt-title">Tools</h1>
+        <p class="tt-sub">What do you want to calculate today?</p>
+      </div>
+
+      <div class="tt-search">
+        <svg class="tt-search-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="ttSearch" class="tt-search-input" type="search" placeholder="Search FD, SIP, Tax..." value="${query.replace(/"/g, '&quot;')}" />
+      </div>
+
+      <div class="tt-chips">
+        ${cats().map((c) => `<button type="button" class="tt-chip ${c === chip ? 'on' : ''}" data-chip="${c}">${c}</button>`).join('')}
+      </div>
+
+      ${!query && chip === 'All' ? `
+        <div class="tt-sec-head"><span>Popular right now</span><button type="button" class="tt-see-all" id="ttSeeAll">See all →</button></div>
+        <div class="tt-big-grid">
+          ${popular[0] ? bigCard(popular[0], '7.75%', 'Highest FD rate*') : ''}
+          ${popular[1] ? bigCard(popular[1], '₹1 Cr', 'in 15 yrs @ 12%*') : ''}
+        </div>` : ''}
+
+      <div class="tt-list">
+        ${rest.map(row).join('') || '<div class="empty-state"><div class="empty-title">Nothing found</div><div class="empty-text">Try a shorter word.</div></div>'}
+      </div>
+
+      <button type="button" class="tt-compare" id="ttCompare">
+        <span class="tt-compare-ic">⚖</span>
+        <span class="tt-compare-main">
+          <span class="tt-compare-title">Compare</span>
+          <span class="tt-compare-sub">2-3 instruments side by side</span>
+        </span>
+        <span class="tt-compare-btn">Compare Now →</span>
+      </button>
+
+      <p class="tt-note">* Indicative. Check current rates before investing.</p>
+    `;
+
+    container.querySelectorAll('[data-tool]').forEach((b) => b.addEventListener('click', () => {
+      if (o.onOpenTool) o.onOpenTool(b.dataset.tool);
+    }));
+
+    container.querySelectorAll('[data-chip]').forEach((b) => b.addEventListener('click', () => {
+      chip = b.dataset.chip;
+      render(container, opts);
+    }));
+
+    const s = container.querySelector('#ttSearch');
+    if (s) s.addEventListener('input', () => {
+      query = s.value;
+      render(container, opts);
+      const n = document.getElementById('ttSearch');
+      if (n) { n.focus(); n.setSelectionRange(n.value.length, n.value.length); }
+    });
+
+    const seeAll = container.querySelector('#ttSeeAll');
+    if (seeAll) seeAll.addEventListener('click', () => { chip = 'All'; query = ''; render(container, opts); });
+
+    const cmp = container.querySelector('#ttCompare');
+    if (cmp) cmp.addEventListener('click', () => { if (o.onOpenCompare) o.onOpenCompare(); });
+  }
+
+  return { render };
+})();
