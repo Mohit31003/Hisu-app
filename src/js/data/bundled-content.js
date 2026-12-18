@@ -4683,11 +4683,11 @@ window.FHBankRates = {
 window.FHRateSets = {};
 window.FHGovRates = {
   "version": 3,
-  "updatedOn": "2026-12-16",
+  "updatedOn": "2026-12-18",
   "source": "Finance Ministry (small savings) — verify before use",
   "savings": {
     "ppf": {
-      "rate": 7.1,
+      "rate": 10.5,
       "limit": 150000,
       "years": 15
     },
