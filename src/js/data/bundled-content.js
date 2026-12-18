@@ -4381,6 +4381,12 @@ window.FHLearnPaths = [
 ];
 window.FHNotices = [
   {
+    "id": "demo-notice-1797591712550",
+    "title": "demo notice",
+    "body": "check kro",
+    "publishedOn": "2026-12-18"
+  },
+  {
     "id": "repo-2026-12",
     "kind": "rate",
     "title": "Repo rate unchanged this cycle",
