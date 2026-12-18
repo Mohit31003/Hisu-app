@@ -128,9 +128,13 @@ window.FHUIArticles = (() => {
       return;
     }
 
-    const related = (a.related || [])
+    let related = (a.related || [])
       .map((rid) => all().filter((x) => x.id === rid)[0])
       .filter(Boolean).slice(0, 2);
+    // related khaali ho to baaki posts se bhar do (Read next hamesha dikhe)
+    if (!related.length) {
+      related = all().filter((x) => x.id !== a.id).slice(0, 2);
+    }
 
     container.innerHTML = `
       <div class="calc-card art-page">
@@ -154,6 +158,8 @@ window.FHUIArticles = (() => {
           ${(a.sections || []).map((s) => `
             <h2 class="art-h2">${esc(s.h)}</h2>
             <p class="art-p">${esc(s.p)}</p>
+            ${s.link && s.link.url ? `<a class="art-link" href="${esc(s.link.url)}" target="_blank" rel="noopener">${esc(s.link.label || 'Read more')} →</a>` : ''}
+            ${Array.isArray(s.links) && s.links.length ? `<div class="art-links">${s.links.map((l) => `<a class="art-link" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || l.url)} →</a>`).join('')}</div>` : ''}
           `).join('')}
 
           ${a.takeaway ? `<div class="art-takeaway"><strong>Key takeaway</strong><span>${esc(a.takeaway)}</span></div>` : ''}
@@ -163,6 +169,12 @@ window.FHUIArticles = (() => {
               ${a.cta.partner ? '<span class="art-partner">Partner</span>' : ''}
               <button type="button" class="art-cta-btn" id="artCta">${esc(a.cta.label)} ›</button>
               ${a.cta.partner ? '<div class="art-disclosure">HISU may earn a commission if you open a product through this link. It does not change what you pay.</div>' : ''}
+            </div>` : ''}
+
+          ${Array.isArray(a.links) && a.links.length ? `
+            <div class="art-links-box">
+              <div class="art-links-title">Useful links</div>
+              ${a.links.map((l) => `<a class="art-link" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || l.url)} →</a>`).join('')}
             </div>` : ''}
 
           ${related.length ? `
@@ -214,7 +226,12 @@ window.FHUIArticles = (() => {
       }
     });
 
-    container.querySelectorAll('[data-art]').forEach((b) => b.addEventListener('click', () => onOpen(all()[Number(b.dataset.art)].id)));
+    container.querySelectorAll('[data-art]').forEach((b) => b.addEventListener('click', () => {
+      onOpen(all()[Number(b.dataset.art)].id);
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }));
+
+    window.scrollTo({ top: 0, behavior: 'auto' });
   }
 
   return { homeSection, list, page, all, isSaved, toggleSaved };

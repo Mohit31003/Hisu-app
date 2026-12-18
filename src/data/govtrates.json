@@ -1,0 +1,127 @@
+{
+  "version": 3,
+  "updatedOn": "2026-12-16",
+  "source": "Finance Ministry (small savings) — verify before use",
+  "savings": {
+    "ppf": {
+      "rate": 7.1,
+      "limit": 150000,
+      "years": 15
+    },
+    "ssy": {
+      "rate": 8.2,
+      "limit": 150000,
+      "years": 21
+    },
+    "scss": {
+      "rate": 8.2,
+      "limit": 3000000,
+      "years": 5
+    },
+    "nsc": {
+      "rate": 7.7,
+      "years": 5
+    },
+    "kvp": {
+      "rate": 7.5
+    },
+    "mis": {
+      "rate": 7.4,
+      "singleLimit": 900000,
+      "jointLimit": 1500000,
+      "years": 5
+    },
+    "taxSaverFd": {
+      "years": 5
+    },
+    "fd": {
+      "rate": 6.5
+    },
+    "rd": {
+      "rate": 7
+    }
+  },
+  "tax": {
+    "fy": "2026-27",
+    "cess": 4,
+    "limit80c": 150000,
+    "newRegimeRebateLimit": 1200000,
+    "newRegimeSlabs": [
+      {
+        "upto": 400000,
+        "rate": 0
+      },
+      {
+        "upto": 800000,
+        "rate": 5
+      },
+      {
+        "upto": 1200000,
+        "rate": 10
+      },
+      {
+        "upto": 1600000,
+        "rate": 15
+      },
+      {
+        "upto": 2000000,
+        "rate": 20
+      },
+      {
+        "upto": 2400000,
+        "rate": 25
+      },
+      {
+        "upto": null,
+        "rate": 30
+      }
+    ],
+    "oldRegimeSlabs": [
+      {
+        "upto": 500000,
+        "rate": 5
+      },
+      {
+        "upto": 1000000,
+        "rate": 20
+      },
+      {
+        "upto": null,
+        "rate": 30
+      }
+    ],
+    "oldRegimeExemption": {
+      "below60": 250000,
+      "60to80": 300000,
+      "above80": 500000
+    },
+    "rebate87aLimit": 500000,
+    "rebate87aMax": 60000,
+    "standardDeductionNew": 75000,
+    "standardDeductionOld": 50000,
+    "surcharge": [
+      {
+        "above": 5000000,
+        "rate": 10
+      },
+      {
+        "above": 10000000,
+        "rate": 15
+      },
+      {
+        "above": 20000000,
+        "rate": 25
+      },
+      {
+        "above": 50000000,
+        "rate": 37
+      }
+    ],
+    "surchargeCapNewRegime": 25
+  },
+  "retirement": {
+    "epsSalaryCap": 15000,
+    "epsMinPension": 1000,
+    "epsMaxPension": 7500
+  }
+}

@@ -144,7 +144,7 @@ window.FHUILearn = (() => {
   }
 
   function tab(container, opts) {
-    const { onOpenCategory, onOpenArticle, onOpenGlossary, onOpenDates, onOpenRates, onOpenPath, onBack } = opts;
+    const { onOpenCategory, onOpenArticle, onOpenGlossary, onOpenDates, onOpenRates, onOpenPath, onBack, onOpenGovRates, onOpenBankRates } = opts;
     const cats = content().categories.filter((c) => articlesIn(c.id).length > 0);
     const all = content().articles;
     const readMapNow = window.FHStore.readMap ? window.FHStore.readMap() : {};
@@ -242,9 +242,10 @@ window.FHUILearn = (() => {
       </div>
 
       <div class="learn-tools-row">
+        <button type="button" class="learn-tool" data-util="gov"><span>Govt rates</span><span class="lt-count">6</span></button>
+        <button type="button" class="learn-tool" data-util="banks"><span>Bank rates</span><span class="lt-count">${(window.FHBankRates || { banks: [] }).banks.length}</span></button>
         <button type="button" class="learn-tool" data-util="glossary"><span>Glossary</span><span class="lt-count">${terms}</span></button>
         <button type="button" class="learn-tool" data-util="dates"><span>Key dates</span><span class="lt-count">6</span></button>
-        <button type="button" class="learn-tool" data-util="rates"><span>Rates</span><span class="lt-count">6</span></button>
       </div>
     `;
 
@@ -266,6 +267,8 @@ window.FHUILearn = (() => {
         if (k === 'glossary') onOpenGlossary();
         else if (k === 'dates') onOpenDates();
         else if (k === 'rates') onOpenRates();
+        else if (k === 'gov' && typeof onOpenGovRates === 'function') onOpenGovRates();
+        else if (k === 'banks' && typeof onOpenBankRates === 'function') onOpenBankRates();
       });
     });
   }

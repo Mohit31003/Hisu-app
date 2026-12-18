@@ -2132,3 +2132,26 @@ input[type="range"]::-moz-range-thumb {
 }
 /* Learn ke andar ke section labels bhi match karein */
 .page-head .back-btn { margin-bottom: 8px !important; }
+
+/* article links */
+.art-link { display: inline-flex; align-items: center; gap: 6px; margin: 6px 0 4px;
+  padding: 8px 12px; border-radius: 10px; background: #e6f4f1; color: #0b5d56;
+  font-size: 12.5px; font-weight: 800; text-decoration: none; }
+.art-links { display: flex; flex-direction: column; gap: 6px; margin: 6px 0 4px; }
+.art-links-box { margin: 16px 0; padding: 12px; border: 1px solid var(--border, #e2eae8); border-radius: 12px; background: var(--surface, #fff); }
+.art-links-title { font-size: 10.5px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted, #6b7c7a); margin-bottom: 8px; }
+.art-links-box .art-link { width: 100%; box-sizing: border-box; }
+
+/* govt rates screen */
+.gr-row { display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 11px 0; border-bottom: 1px solid var(--border, #e2eae8); }
+.gr-row:last-of-type { border-bottom: 0; }
+.gr-name { font-size: 13.5px; font-weight: 800; color: var(--text, #12211f); }
+.gr-sub { font-size: 11px; color: var(--muted, #6b7c7a); margin-top: 1px; }
+.gr-rate { font-size: 19px; font-weight: 800; color: #0f766e; }
+
+/* special tenure chip */
+.rate-special { display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  width: 100%; margin: 0 0 8px; padding: 8px 11px; border-radius: 10px;
+  border: 1px dashed #bfe3dc; background: #f2fbf9; font-family: inherit;
+  font-size: 11.5px; color: #0b5d56; cursor: pointer; text-align: left; }

@@ -1,198 +1,120 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="theme-color" content="#10b981" />
 <title>HISU Admin</title>
 <style>
-  :root { --bg:#f4f7f6; --surface:#fff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; --accent:#10b981; --accent-strong:#0f766e; --danger:#be123c; --warn:#b45309; --soft:#f1f7f4; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; padding-bottom:30px; }
-  header { position:sticky; top:0; z-index:20; background:var(--surface); border-bottom:1px solid var(--border); padding:10px 14px; display:flex; align-items:center; gap:10px; }
-  .logo { width:34px; height:34px; border-radius:10px; background:var(--accent); color:#fff; display:grid; place-items:center; font-weight:800; }
-  header h1 { font-size:.95rem; margin:0; }
-  header p { margin:0; font-size:.65rem; color:var(--muted); }
-  .badge { margin-left:auto; font-size:.6rem; font-weight:800; padding:4px 9px; border-radius:999px; background:#fef3c7; color:#92400e; }
-  .badge.on { background:#d1fae5; color:#065f46; }
-  main { max-width:620px; margin:0 auto; padding:14px; }
-  h2.sec { font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin:16px 0 8px; }
-  .grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .box { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:14px; text-align:left; font-family:inherit; cursor:pointer; display:flex; flex-direction:column; gap:4px; }
-  .box:active { transform:scale(.99); }
-  .box .ic { width:34px; height:34px; border-radius:10px; display:grid; place-items:center; font-size:1rem; background:var(--soft); color:var(--accent-strong); margin-bottom:4px; }
-  .box .t { font-size:.86rem; font-weight:800; }
-  .box .s { font-size:.68rem; color:var(--muted); }
-  .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:14px; margin-bottom:12px; }
-  label { display:block; margin-bottom:10px; }
-  label span { display:block; font-size:.7rem; font-weight:700; color:var(--muted); margin-bottom:4px; }
-  input, select, textarea { width:100%; padding:10px 11px; border:1px solid var(--border); border-radius:10px; font-family:inherit; font-size:.86rem; background:#fff; color:var(--text); }
-  textarea { min-height:52px; resize:vertical; }
-  input:focus, textarea:focus, select:focus { outline:2px solid var(--accent); outline-offset:1px; }
-  .row { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
-  .row3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; }
-  button { font-family:inherit; cursor:pointer; }
-  .btn { padding:11px 14px; border-radius:11px; border:1px solid var(--border); background:#fff; font-size:.82rem; font-weight:750; }
-  .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
-  .btn.danger { background:#fff1f2; border-color:#fecdd3; color:var(--danger); }
-  .btn.sm { padding:7px 10px; font-size:.72rem; }
-  .btn:disabled { opacity:.5; cursor:default; }
+  :root { --teal:#0f766e; --teal-dark:#0b5d56; --soft:#e6f4f1; --ink:#12211f; --muted:#6b7c7a;
+          --bg:#f4f7f6; --surface:#fff; --line:#e2eae8; --danger:#c2410c; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif; font-size:15px; }
+  header { position:sticky; top:0; background:var(--bg); padding:12px 16px; display:flex; align-items:center; gap:10px; z-index:20; border-bottom:1px solid var(--line); }
+  .logo { width:30px; height:30px; border-radius:9px; background:var(--teal); color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; }
+  header h1 { font-size:15px; margin:0; flex:1; }
+  .badge { font-size:10px; font-weight:800; padding:4px 9px; border-radius:999px; background:#fef3c7; color:#92400e; }
+  .badge.on { background:var(--soft); color:var(--teal-dark); }
+  main { padding:14px 16px 60px; max-width:640px; margin:0 auto; }
+  .tabbar { display:flex; gap:6px; background:#eef3f1; border-radius:14px; padding:4px; margin-bottom:14px; overflow-x:auto; }
+  .tab { flex:1 0 auto; border:0; background:none; font-family:inherit; font-size:12px; font-weight:800; padding:9px 12px; border-radius:11px; color:var(--muted); cursor:pointer; white-space:nowrap; }
+  .tab.on { background:#fff; color:var(--teal-dark); box-shadow:0 1px 3px rgba(0,0,0,.08); }
+  .card { background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:12px; margin-bottom:10px; }
+  .card h2 { font-size:12px; margin:0 0 8px; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  label { display:block; margin-bottom:8px; }
+  label span { display:block; font-size:11px; font-weight:700; color:var(--muted); margin-bottom:4px; }
+  input, textarea, select { width:100%; padding:10px 11px; border:1px solid var(--line); border-radius:10px; font-family:inherit; font-size:14px; background:#fff; color:var(--ink); }
+  textarea { min-height:64px; resize:vertical; }
+  button.btn { border:1px solid var(--line); background:#fff; border-radius:10px; padding:9px 13px; font-family:inherit; font-size:12.5px; font-weight:800; cursor:pointer; color:var(--ink); }
+  button.primary { background:var(--teal); border-color:var(--teal); color:#fff; }
+  button.danger { color:var(--danger); border-color:#f3d3c6; }
   .btns { display:flex; gap:8px; flex-wrap:wrap; }
-  .item { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:10px 12px; margin-bottom:7px; display:flex; gap:8px; align-items:center; }
+  .item { display:flex; align-items:center; gap:10px; padding:9px 0; border-bottom:1px solid var(--line); }
+  .item:last-child { border-bottom:0; }
   .item-main { flex:1; min-width:0; }
-  .item-t { font-size:.8rem; font-weight:750; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .item-s { font-size:.66rem; color:var(--muted); }
-  .chip { display:inline-block; font-size:.62rem; font-weight:800; padding:2px 7px; border-radius:999px; background:var(--soft); color:var(--accent-strong); }
-  .chip.draft { background:#fef3c7; color:#92400e; }
-  .msg { font-size:.74rem; margin-top:8px; line-height:1.5; min-height:1em; }
-  .msg.ok { color:var(--accent-strong); font-weight:700; }
+  .item-t { font-size:13px; font-weight:750; }
+  .item-s { font-size:11px; color:var(--muted); margin-top:2px; }
+  .msg { font-size:12px; margin-top:8px; color:var(--muted); }
+  .msg.ok { color:var(--teal-dark); font-weight:700; }
   .msg.err { color:var(--danger); font-weight:700; }
-  .hint { font-size:.68rem; color:var(--muted); line-height:1.5; }
-  .back { background:transparent; border:0; font-size:.8rem; font-weight:750; color:var(--accent-strong); padding:6px 0; }
-  .empty { text-align:center; color:var(--muted); font-size:.78rem; padding:18px 0; }
-  .tag { font-size:.6rem; font-weight:800; padding:2px 6px; border-radius:6px; background:#eef2ff; color:#4338ca; }
+  .empty { text-align:center; color:var(--muted); font-size:13px; padding:16px 8px; }
+  .back { border:0; background:none; font-family:inherit; font-size:13px; font-weight:800; color:var(--teal); cursor:pointer; padding:0 0 10px; }
+  .hint { font-size:11.5px; color:var(--muted); line-height:1.5; }
+  .row2 { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .row3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; }
+  .chip { font-size:10px; font-weight:800; padding:3px 8px; border-radius:999px; background:var(--soft); color:var(--teal-dark); }
+  .chip.draft { background:#fef3c7; color:#92400e; }
 </style>
 </head>
 <body>
 <header>
-  <div class="logo">₹</div>
-  <div>
-    <h1>HISU Admin</h1>
-    <p>Content manager</p>
-  </div>
+  <div class="logo">H</div>
+  <h1>HISU Admin</h1>
   <span class="badge" id="badge">Demo</span>
 </header>
 <main id="app"></main>
 
 <script>
-/* ------------------------------------------------------------------ */
-const REPO = 'Mohit31003/Hisu-app';
-const API = 'https://api.github.com/repos/' + REPO + '/contents/';
-const PAGES_DATA = 'https://mohit31003.github.io/Hisu-app/src/data/';
-const PAGES_ROOT = 'https://mohit31003.github.io/Hisu-app/';
+/* ---------------- config ---------------- */
+const CFG_KEY = 'hisu_admin_cfg';
+let cfg = JSON.parse(localStorage.getItem(CFG_KEY) || '{}');
+const saveCfg = () => localStorage.setItem(CFG_KEY, JSON.stringify(cfg));
 
+const app = document.getElementById('app');
 const $ = (id) => document.getElementById(id);
-const app = $('app');
-const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
-const b64e = (s) => btoa(unescape(encodeURIComponent(s)));
-const b64d = (s) => decodeURIComponent(escape(atob(String(s).replace(/\n/g, ''))));
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
 const today = () => new Date().toISOString().slice(0, 10);
-const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const slug = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
 
-let token = localStorage.getItem('hisu_admin_token') || '';
-const sha = {};          // path -> sha
-const cache = {};        // key -> data
-
-/* ---------------------- data layer ---------------------- */
-function headers() { return { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' }; }
+/* ---------------- github ---------------- */
+const repo = () => cfg.repo || 'Mohit31003/Hisu-app';
+const branch = () => cfg.branch || 'main';
+const token = () => cfg.token || '';
+const API = () => 'https://api.github.com/repos/' + repo() + '/contents/';
+const headers = () => ({ Authorization: 'Bearer ' + token(), Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' });
+const shaCache = {};
 
 async function apiGet(path) {
-  const res = await fetch(API + path, { headers: headers() });
+  const res = await fetch(API() + path + '?ref=' + branch(), { headers: headers() });
   if (res.status === 404) return null;
-  if (!res.ok) throw new Error(res.status + ' ' + (await res.text()).slice(0, 60));
-  return res.json();
+  if (!res.ok) throw new Error('read ' + res.status);
+  const j = await res.json();
+  shaCache[path] = j.sha;
+  return JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g, '')))));
 }
 
 async function apiPut(path, obj, message) {
-  let s = sha[path];
-  if (!s) {
-    const cur = await apiGet(path);
-    if (cur && cur.sha) s = cur.sha;
-  }
-  const body = { message: message || 'content update', content: b64e(JSON.stringify(obj, null, 2) + '\n') };
-  if (s) body.sha = s;
-  const res = await fetch(API + path, { method: 'PUT', headers: headers(), body: JSON.stringify(body) });
-  if (!res.ok) {
-    const e = await res.json().catch(() => ({}));
-    throw new Error(res.status + ' ' + (e.message || 'failed'));
-  }
+  let sha = shaCache[path];
+  if (!sha) { const cur = await apiGet(path); sha = cur ? shaCache[path] : null; }
+  const body = { message: message || 'content update', content: btoa(unescape(encodeURIComponent(JSON.stringify(obj, null, 2) + '\n'))) };
+  if (sha) body.sha = sha;
+  const res = await fetch(API() + path, { method: 'PUT', headers: headers(), body: JSON.stringify(body) });
+  if (!res.ok) { const e = await res.json().catch(() => ({})); throw new Error(res.status + ' ' + (e.message || 'failed')); }
   const j = await res.json();
-  sha[path] = j.content ? j.content.sha : null;
+  shaCache[path] = j.content ? j.content.sha : null;
 }
 
 async function apiPutRaw(path, base64, message) {
-  let s = sha[path];
-  if (!s) {
-    const cur = await apiGet(path);
-    if (cur && cur.sha) s = cur.sha;
-  }
   const body = { message: message || 'media upload', content: base64 };
-  if (s) body.sha = s;
-  const res = await fetch(API + path, { method: 'PUT', headers: headers(), body: JSON.stringify(body) });
-  if (!res.ok) {
-    const e = await res.json().catch(() => ({}));
-    throw new Error(res.status + ' ' + (e.message || 'failed'));
-  }
+  if (shaCache[path]) body.sha = shaCache[path];
+  const res = await fetch(API() + path, { method: 'PUT', headers: headers(), body: JSON.stringify(body) });
+  if (!res.ok) { const e = await res.json().catch(() => ({})); throw new Error(res.status + ' ' + (e.message || 'failed')); }
   const j = await res.json();
-  sha[path] = j.content ? j.content.sha : null;
+  shaCache[path] = j.content ? j.content.sha : null;
   return j;
 }
 
-async function apiDelete(path, message) {
-  const cur = await apiGet(path);
-  if (!cur || !cur.sha) throw new Error('file not found');
-  const res = await fetch(API + path, { method: 'DELETE', headers: headers(), body: JSON.stringify({ message: message || 'delete', sha: cur.sha }) });
-  if (!res.ok) {
-    const e = await res.json().catch(() => ({}));
-    throw new Error(res.status + ' ' + (e.message || 'failed'));
-  }
-  delete sha[path];
-}
-
-async function apiListDir(path) {
-  const j = await apiGet(path);
-  return Array.isArray(j) ? j : [];
-}
-
-/* ---------------------- loaders (token ya Pages) ---------------------- */
-async function loadJsonFile(repoPath, pagesPath, key) {
-  if (cache[key]) return cache[key];
-  if (token) {
-    const j = await apiGet(repoPath);
-    if (j && j.content) {
-      cache[key] = JSON.parse(b64d(j.content));
-      sha[repoPath] = j.sha;
-      return cache[key];
-    }
-  }
-  const res = await fetch(pagesPath + '?t=' + Date.now());
-  if (!res.ok) throw new Error('load failed ' + res.status);
-  cache[key] = await res.json();
-  return cache[key];
-}
-
-const loadArticles = () => loadJsonFile('src/data/articles.json', PAGES_DATA + 'articles.json', 'articles');
-const loadQuizzes = () => loadJsonFile('src/data/quizzes.json', PAGES_DATA + 'quizzes.json', 'quizzes');
-const loadGlossary = () => loadJsonFile('src/data/glossary.json', PAGES_DATA + 'glossary.json', 'glossary');
-const loadPaths = () => loadJsonFile('src/data/paths.json', PAGES_DATA + 'paths.json', 'paths');
-const loadNotices = () => loadJsonFile('src/data/notices.json', PAGES_DATA + 'notices.json', 'notices');
-const loadRates = () => loadJsonFile('src/rates.json', PAGES_ROOT + 'src/rates.json', 'rates');
-const loadOffers = () => loadJsonFile('src/affiliate.json', PAGES_ROOT + 'src/affiliate.json', 'offers');
-const loadBankRates = () => loadJsonFile('src/data/bank-rates.json', PAGES_DATA + 'bank-rates.json', 'bankRates');
-const RATE_SETS = [
-  { id: 'credit-cards', title: 'Credit cards' },
-  { id: 'home-loans', title: 'Home loans' },
-  { id: 'savings-accounts', title: 'Savings accounts' },
-  { id: 'insurance', title: 'Health insurance' }
-];
-const loadPicks = () => loadJsonFile('content/picks.json', PAGES_ROOT + 'content/picks.json', 'picks');
-const loadRateSet = (id) => loadJsonFile('src/data/' + id + '.json', PAGES_DATA + id + '.json', 'set_' + id);
-
-/* ---------------------- publish helper ---------------------- */
-async function save(repoPath, obj, label, msgEl) {
-  if (!token) {
+async function save(path, obj, label, msgEl) {
+  if (!token()) {
     const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = repoPath.split('/').pop();
-    a.click();
-    if (msgEl) { msgEl.className = 'msg ok'; msgEl.textContent = 'DEMO: file download ho gayi. Token daalo to seedha publish hoga.'; }
+    a.href = URL.createObjectURL(blob); a.download = path.split('/').pop(); a.click();
+    if (msgEl) { msgEl.className = 'msg ok'; msgEl.textContent = 'Demo: file download hui. Token daalo to seedha publish hoga.'; }
     return false;
   }
   if (msgEl) { msgEl.className = 'msg'; msgEl.textContent = 'Publishing…'; }
   try {
-    await apiPut(repoPath, obj, label);
-    if (msgEl) { msgEl.className = 'msg ok'; msgEl.textContent = 'Published. Sync content 1-2 min me live kar degi.'; }
+    await apiPut(path, obj, label);
+    if (msgEl) { msgEl.className = 'msg ok'; msgEl.textContent = 'Published. Sync 1-2 min me live.'; }
     return true;
   } catch (e) {
     if (msgEl) { msgEl.className = 'msg err'; msgEl.textContent = 'Fail: ' + e.message; }
@@ -200,1013 +122,514 @@ async function save(repoPath, obj, label, msgEl) {
   }
 }
 
-/* ---------------------- router ---------------------- */
-const routes = {};
-function go(name, arg) { routes[name](arg); window.scrollTo(0, 0); }
-function setBadge() {
-  const b = $('badge');
-  b.textContent = token ? 'Connected' : 'Demo';
-  b.className = 'badge' + (token ? ' on' : '');
-}
-
-/* ---------------------- HOME ---------------------- */
-routes.home = async () => {
-  setBadge();
-  app.innerHTML = `
-    <div class="grid">
-      <button class="box" data-go="articles"><span class="ic">📄</span><span class="t">Articles</span><span class="s" id="cArticles">loading…</span></button>
-      <button class="box" data-go="rates"><span class="ic">%</span><span class="t">Rates</span><span class="s" id="cRates">loading…</span></button>
-      <button class="box" data-go="notices"><span class="ic">🔔</span><span class="t">Notices</span><span class="s" id="cNotices">loading…</span></button>
-      <button class="box" data-go="paths"><span class="ic">🧭</span><span class="t">Paths</span><span class="s" id="cPaths">loading…</span></button>
-      <button class="box" data-go="glossary"><span class="ic">📖</span><span class="t">Glossary</span><span class="s" id="cGlossary">loading…</span></button>
-      <button class="box" data-go="offers"><span class="ic">🏷️</span><span class="t">Offers</span><span class="s" id="cOffers">loading…</span></button>
-      <button class="box" data-go="banks"><span class="ic">🏦</span><span class="t">Bank rates</span><span class="s" id="cBanks">loading…</span></button>
-      <button class="box" data-go="picks"><span class="ic">📰</span><span class="t">Guides &amp; deals</span><span class="s" id="cPicks">loading…</span></button>
-      <button class="box" data-go="ratesets"><span class="ic">🏷️</span><span class="t">Rates &amp; picks</span><span class="s">Cards, loans, insurance</span></button>
-    </div>
-
-    <h2 class="sec">Tools</h2>
-    <div class="grid">
-      <button class="box" data-go="backup"><span class="ic">💾</span><span class="t">Backup</span><span class="s">Export / import content</span></button>
-      <button class="box" data-go="settings"><span class="ic">⚙️</span><span class="t">Settings</span><span class="s">Token, connection</span></button>
-    </div>
-
-    <div class="hint" style="margin-top:14px;">
-      Demo mode me sirf padh sakte ho (Pages se data aata hai). Publish karne ke liye Settings me token daalo.
-    </div>
-  `;
-  app.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => go(b.dataset.go)));
-
-  const set = (id, v) => { const el = $(id); if (el) el.textContent = v; };
-  loadArticles().then((d) => set('cArticles', d.items.length + ' articles')).catch(() => set('cArticles', '—'));
-  loadRates().then((d) => set('cRates', 'PPF ' + (d.savings.ppf.rate) + '%')).catch(() => set('cRates', '—'));
-  loadNotices().then((d) => set('cNotices', d.items.length + ' notices')).catch(() => set('cNotices', '—'));
-  loadPaths().then((d) => set('cPaths', d.items.length + ' paths')).catch(() => set('cPaths', '—'));
-  loadGlossary().then((d) => set('cGlossary', d.items.length + ' terms')).catch(() => set('cGlossary', '—'));
-  loadOffers().then((d) => set('cOffers', (d.offers || []).length + ' offers')).catch(() => set('cOffers', '—'));
-  loadBankRates().then((d) => set('cBanks', (d.banks || []).length + ' banks')).catch(() => set('cBanks', '—'));
-  loadPicks().then((d) => set('cPicks', (d.items || []).length + ' articles')).catch(() => set('cPicks', '—'));
-};
-
-/* ---------------------- SETTINGS ---------------------- */
-routes.settings = () => {
-  setBadge();
-  app.innerHTML = `
-    <button class="back" data-go="home">← Home</button>
-    <div class="card">
-      <label><span>GitHub token (fine-grained, Contents: Read &amp; Write)</span>
-        <input id="tk" type="password" value="${esc(token)}" placeholder="github_pat_..." autocomplete="off" /></label>
-      <div class="btns">
-        <button class="btn primary" id="tkSave">Save token</button>
-        <button class="btn" id="tkClear">Clear</button>
-      </div>
-      <div class="msg" id="tkMsg"></div>
-      <div class="hint" style="margin-top:10px;">Token sirf is device me save hota hai. Repo: ${REPO}</div>
-    </div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  $('tkSave').addEventListener('click', () => {
-    token = $('tk').value.trim();
-    localStorage.setItem('hisu_admin_token', token);
-    Object.keys(cache).forEach((k) => delete cache[k]);
-    $('tkMsg').className = 'msg ok';
-    $('tkMsg').textContent = token ? 'Token saved.' : 'Token cleared — demo mode.';
-    setBadge();
-  });
-  $('tkClear').addEventListener('click', () => {
-    token = ''; $('tk').value = '';
-    localStorage.removeItem('hisu_admin_token');
-    Object.keys(cache).forEach((k) => delete cache[k]);
-    $('tkMsg').className = 'msg'; $('tkMsg').textContent = 'Cleared — demo mode.';
-    setBadge();
-  });
-};
-
-/* ---------------------- ARTICLES ---------------------- */
-let artFilter = '';
-
-routes.articles = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button>
-    <div class="card">
-      <div class="btns" style="margin-bottom:10px;">
-        <button class="btn primary" id="newArt">+ New article</button>
-      </div>
-      <input id="q" placeholder="Search articles…" value="${esc(artFilter)}" />
-    </div>
-    <div id="list"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  $('newArt').addEventListener('click', () => go('article', { id: null }));
-  $('q').addEventListener('input', (e) => { artFilter = e.target.value; drawList(); });
-
-  let data;
-  try { data = await loadArticles(); } catch (e) { $('list').innerHTML = '<div class="empty">Load fail: ' + esc(e.message) + '</div>'; return; }
-
-  function drawList() {
-    const q = artFilter.trim().toLowerCase();
-    const items = data.items.filter((a) => !q || a.title.toLowerCase().includes(q) || a.id.includes(q));
-    $('list').innerHTML = items.length ? items.map((a) => `
-      <div class="item">
-        <div class="item-main">
-          <div class="item-t">${esc(a.title)}</div>
-          <div class="item-s">${esc(a.category)} · ${esc(a.id)} ${a.status === 'draft' ? '<span class="chip draft">DRAFT</span>' : ''} ${a.publishOn ? '<span class="tag">' + esc(a.publishOn) + '</span>' : ''}</div>
-        </div>
-        <button class="btn sm" data-edit="${esc(a.id)}">Edit</button>
-        <button class="btn sm danger" data-del="${esc(a.id)}">Del</button>
-      </div>`).join('') : '<div class="empty">Kuch nahi mila.</div>';
-
-    $('list').querySelectorAll('[data-edit]').forEach((b) => b.addEventListener('click', () => go('article', { id: b.dataset.edit })));
-    $('list').querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', () => deleteArticle(b.dataset.del)));
+/* ---------------- loaders ---------------- */
+const cache = {};
+async function loadJson(path, localFallback, key) {
+  if (cache[key]) return cache[key];
+  if (token()) {
+    try { const d = await apiGet(path); if (d) { cache[key] = d; return d; } } catch (e) {}
   }
-  drawList();
-};
-
-async function deleteArticle(id) {
-  if (!token) { alert('Demo mode — delete ke liye token chahiye.'); return; }
-  if (!confirm('Delete "' + id + '"? Ye wapas nahi aayega.')) return;
   try {
-    await apiDelete('content/articles/' + id + '/article.json', 'delete article ' + id);
-    await apiDelete('content/articles/' + id + '/quiz.json', 'delete quiz ' + id).catch(() => {});
-    delete cache.articles;
-    go('articles');
-  } catch (e) { alert('Delete fail: ' + e.message); }
+    const res = await fetch(localFallback + '?t=' + Date.now());
+    if (res.ok) { const d = await res.json(); cache[key] = d; return d; }
+  } catch (e) {}
+  return { items: [] };
 }
 
-routes.article = async (opt) => {
-  const editing = opt && opt.id;
-  let art = { id: '', category: 'savings', instrument: '', title: '', oneLine: '', how: [], numbers: null, suits: [], notSuits: [], watch: [], related: [] };
-  let quiz = [];
+const loadLessons = async () => {
+  if (cache.lessons) return cache.lessons;
+  try { const r = await fetch('./src/data/articles.json?t=' + Date.now()); if (r.ok) { cache.lessons = await r.json(); return cache.lessons; } } catch (e) {}
+  return { items: [] };
+};
+const loadGov = () => loadJson('content/govtrates.json', './content/govtrates.json', 'gov');
+const loadBanks = () => loadJson('content/bankrates.json', './content/bankrates.json', 'banks');
+const loadPosts = () => loadJson('content/blog/posts.json', './content/blog/posts.json', 'posts');
+const loadNews = () => loadJson('content/news.json', './content/news.json', 'news');
+const loadNotices = () => loadJson('content/notices.json', './content/notices.json', 'notices');
 
-  if (editing) {
-    const data = await loadArticles();
-    const found = data.items.find((a) => a.id === editing);
-    if (found) art = Object.assign({}, art, found);
-    const q = await loadQuizzes().catch(() => ({ items: {} }));
-    quiz = (q.items && q.items[editing]) || [];
-  }
+/* ---------------- router ---------------- */
+let tab = 'learn';
+const routes = {};
+function go(name, arg) { if (routes[name]) { routes[name](arg); window.scrollTo(0, 0); } setBadge(); }
+function setBadge() { const b = $('badge'); b.textContent = token() ? 'Connected' : 'Demo'; b.className = 'badge' + (token() ? ' on' : ''); }
 
-  app.innerHTML = `
-    <button class="back" data-go="articles">← Articles</button>
-    <div class="card">
-      <label><span>Title</span><input id="fTitle" value="${esc(art.title)}" /></label>
-      <div class="row">
-        <label><span>Category</span>
-          <select id="fCat">
-            ${['savings', 'invest', 'tax', 'loans', 'salary', 'retirement', 'basics'].map((c) => `<option value="${c}" ${art.category === c ? 'selected' : ''}>${c}</option>`).join('')}
-          </select></label>
-        <label><span>ID</span><input id="fId" value="${esc(art.id)}" ${editing ? 'readonly' : ''} /></label>
-      </div>
-      <label><span>One line</span><textarea id="fOne">${esc(art.oneLine)}</textarea></label>
-      <label><span>Line 1</span><textarea id="fL1">${esc((art.how || [])[0] || '')}</textarea></label>
-      <label><span>Line 2</span><textarea id="fL2">${esc((art.how || [])[1] || '')}</textarea></label>
-      <label><span>Line 3</span><textarea id="fL3">${esc((art.how || [])[2] || '')}</textarea></label>
-      <label><span>Numbers line</span><textarea id="fNum">${esc(art.numbers ? art.numbers.text : '')}</textarea></label>
-      <div class="row">
-        <label><span>Status</span>
-          <select id="fStatus">
-            <option value="live" ${art.status !== 'draft' ? 'selected' : ''}>Live</option>
-            <option value="draft" ${art.status === 'draft' ? 'selected' : ''}>Draft (app me nahi)</option>
-          </select></label>
-        <label><span>Publish on (optional)</span><input id="fPublishOn" type="date" value="${esc(art.publishOn || '')}" /></label>
-      </div>
-      <div class="row">
-        <label><span>Good for (comma)</span><input id="fSuits" value="${esc((art.suits || []).join(', '))}" /></label>
-        <label><span>Not for (comma)</span><input id="fNot" value="${esc((art.notSuits || []).join(', '))}" /></label>
-      </div>
-      <label><span>Watch out (comma)</span><input id="fWatch" value="${esc((art.watch || []).join(', '))}" /></label>
-      <label><span>Read next (ids, comma)</span><input id="fRel" value="${esc((art.related || []).join(', '))}" /></label>
+const TABS = [
+  { id: 'learn', label: 'Learn' },
+  { id: 'gov', label: 'Govt rates' },
+  { id: 'banks', label: 'Bank rates' },
+  { id: 'blog', label: 'Blog' },
+  { id: 'news', label: 'News' },
+  { id: 'notices', label: 'Notices' },
+  { id: 'system', label: 'System' }
+];
+const tabbar = () => `<div class="tabbar">${TABS.map((t) => `<button class="tab ${t.id === tab ? 'on' : ''}" data-tab="${t.id}">${t.label}</button>`).join('')}</div>`;
+function wireTabs() { document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.tab; go(tab); })); }
+
+/* ---------------- LEARN ---------------- */
+routes.learn = async () => {
+  const d = await loadLessons();
+  const items = d.items || [];
+  app.innerHTML = `${tabbar()}
+    <div class="card"><h2>Lessons</h2>
+      <div class="hint">${items.length} lessons · content/lessons/&lt;id&gt;/article.json</div>
     </div>
+    ${items.map((l) => `<div class="card">
+      <div class="item" style="border:0;padding:0;">
+        <div class="item-main"><div class="item-t">${esc(l.title)}</div><div class="item-s">${esc(l.category || '')} · ${esc(l.instrument || '')}</div></div>
+        <button class="btn" data-lesson="${esc(l.id)}">Edit</button>
+      </div></div>`).join('')}`;
+  wireTabs();
+  document.querySelectorAll('[data-lesson]').forEach((b) => b.addEventListener('click', () => go('lessonEdit', b.dataset.lesson)));
+};
 
+routes.lessonEdit = async (id) => {
+  const d = await loadLessons();
+  const l = (d.items || []).filter((x) => x.id === id)[0];
+  if (!l) { go('learn'); return; }
+  app.innerHTML = `<button class="back" data-back="learn">‹ Learn</button>
     <div class="card">
-      <h2 class="sec" style="margin-top:0;">Quiz (3 questions)</h2>
-      <div id="quizWrap"></div>
+      <label><span>Title</span><input id="lTitle" value="${esc(l.title)}" /></label>
+      <label><span>One line</span><input id="lOne" value="${esc(l.oneLine || '')}" /></label>
+      <label><span>How it works</span><textarea id="lHow">${esc(l.how || '')}</textarea></label>
+      <label><span>The numbers</span><textarea id="lNum">${esc(l.numbers || '')}</textarea></label>
+      <label><span>Good for</span><textarea id="lSuits">${esc(l.suits || '')}</textarea></label>
+      <label><span>Not for</span><textarea id="lNot">${esc(l.notSuits || '')}</textarea></label>
+      <label><span>Watch out</span><textarea id="lWatch">${esc(l.watch || '')}</textarea></label>
+      <div class="btns"><button class="btn primary" id="lSave">Publish</button></div>
+      <div class="msg" id="lMsg"></div>
+    </div>`;
+  $('lSave').addEventListener('click', async () => {
+    const next = { ...l, title: $('lTitle').value, oneLine: $('lOne').value, how: $('lHow').value, numbers: $('lNum').value, suits: $('lSuits').value, notSuits: $('lNot').value, watch: $('lWatch').value };
+    const ok = await save('content/lessons/' + id + '/article.json', next, 'lesson: ' + next.title, $('lMsg'));
+    if (ok) { cache.lessons = null; setTimeout(() => go('learn'), 700); }
+  });
+  document.querySelector('[data-back]').addEventListener('click', () => go('learn'));
+};
+
+/* ---------------- GOVT RATES ---------------- */
+const GOV_META = [
+  { key: 'ppf', name: 'PPF', limitKey: 'limit' },
+  { key: 'ssy', name: 'Sukanya Samriddhi', limitKey: 'limit' },
+  { key: 'scss', name: 'Senior Citizen Savings', limitKey: 'limit' },
+  { key: 'nsc', name: 'NSC', limitKey: null },
+  { key: 'kvp', name: 'KVP', limitKey: null },
+  { key: 'mis', name: 'Post Office MIS', limitKey: 'singleLimit' }
+];
+
+routes.gov = async () => {
+  const d = await loadGov();
+  const s = d.savings || {};
+  app.innerHTML = `${tabbar()}
+    <div class="card"><h2>Government scheme rates</h2>
+      <div class="hint">Ye rates app ke calculators aur Learn → Govt rates me dikhte hain.</div>
     </div>
-
     <div class="card">
-      <div class="btns">
-        <button class="btn primary" id="saveBtn">Publish</button>
-        ${editing ? '<button class="btn" id="dupBtn">Duplicate</button>' : ''}
-        ${editing ? '<button class="btn danger" id="delBtn">Delete</button>' : ''}
-      </div>
-      <div class="msg" id="msg"></div>
+      ${GOV_META.map((m) => {
+        const r = s[m.key] || {};
+        return `<div style="margin-bottom:12px;">
+          <label><span>${m.name} — rate (%)</span><input data-gov="${m.key}" data-field="rate" type="number" step="0.05" value="${esc(r.rate || '')}" /></label>
+          ${m.limitKey ? `<label><span>${m.name} — max amount (Rs)</span><input data-gov="${m.key}" data-field="${m.limitKey}" type="number" value="${esc(r[m.limitKey] || '')}" /></label>` : ''}
+        </div>`;
+      }).join('')}
+      <div class="btns"><button class="btn primary" id="gSave">Publish</button></div>
+      <div class="msg" id="gMsg"></div>
     </div>`;
-
-  const qw = $('quizWrap');
-  for (let i = 0; i < 3; i += 1) {
-    const src = quiz[i] || {};
-    const d = document.createElement('div');
-    d.style.marginBottom = '10px';
-    d.innerHTML = `
-      <label><span>Question ${i + 1}</span><input data-q="${i}" data-k="q" value="${esc(src.q || '')}" /></label>
-      <label><span>Options (comma)</span><input data-q="${i}" data-k="opts" value="${esc((src.options || []).join(', '))}" /></label>
-      <div class="row">
-        <label><span>Sahi option (1-3)</span><input data-q="${i}" data-k="a" type="number" min="1" max="3" value="${src.a !== undefined ? Number(src.a) + 1 : 1}" /></label>
-        <label><span>Why</span><input data-q="${i}" data-k="why" value="${esc(src.why || '')}" /></label>
-      </div>`;
-    qw.appendChild(d);
-  }
-
-  $('fTitle').addEventListener('input', () => { if (!editing && !$('fId').value) $('fId').value = slug($('fTitle').value); });
-  app.querySelector('[data-go]').addEventListener('click', () => go('articles'));
-
-  function collect() {
-    const id = ($('fId').value || slug($('fTitle').value)).trim();
-    const a = {
-      id,
-      category: $('fCat').value,
-      instrument: $('fTitle').value.trim(),
-      title: $('fTitle').value.trim(),
-      oneLine: $('fOne').value.trim(),
-      how: [$('fL1').value.trim(), $('fL2').value.trim(), $('fL3').value.trim()].filter(Boolean)
-    };
-    const num = $('fNum').value.trim();
-    if (num) a.numbers = { text: num, toolId: art.numbers ? art.numbers.toolId : null };
-    [['suits', 'fSuits'], ['notSuits', 'fNot'], ['watch', 'fWatch'], ['related', 'fRel']].forEach(([k, el]) => {
-      const arr = $(el).value.split(',').map((x) => x.trim()).filter(Boolean);
-      if (arr.length) a[k] = arr;
+  wireTabs();
+  $('gSave').addEventListener('click', async () => {
+    const out = JSON.parse(JSON.stringify(d));
+    out.savings = out.savings || {};
+    document.querySelectorAll('[data-gov]').forEach((el) => {
+      const k = el.dataset.gov;
+      const f = el.dataset.field;
+      out.savings[k] = out.savings[k] || {};
+      out.savings[k][f] = Number(el.value) || 0;
     });
-    if ($('fStatus').value === 'draft') a.status = 'draft';
-    if ($('fPublishOn').value) a.publishOn = $('fPublishOn').value;
-
-    const qz = [];
-    for (let i = 0; i < 3; i += 1) {
-      const q = document.querySelector(`[data-q="${i}"][data-k="q"]`).value.trim();
-      if (!q) continue;
-      const opts = document.querySelector(`[data-q="${i}"][data-k="opts"]`).value.split(',').map((x) => x.trim()).filter(Boolean);
-      const idx = Number(document.querySelector(`[data-q="${i}"][data-k="a"]`).value) - 1;
-      qz.push({ q, options: opts, a: Math.max(0, Math.min(opts.length - 1, idx)), why: document.querySelector(`[data-q="${i}"][data-k="why"]`).value.trim() });
-    }
-
-    const errs = [];
-    if (!a.title) errs.push('Title chahiye');
-    if (!a.oneLine) errs.push('One line chahiye');
-    if (a.how.length < 2) errs.push('2 lines chahiye');
-    if (!id) errs.push('ID chahiye');
-    qz.forEach((q, i) => { if (q.options.length < 2) errs.push('Quiz ' + (i + 1) + ': 2 options chahiye'); });
-    const dup = cache.articles && cache.articles.items.some((x) => x.id === id && x.id !== editing);
-    if (dup) errs.push('Ye ID pehle se hai — doosra ID do');
-    return { a, qz, errs };
-  }
-
-  $('saveBtn').addEventListener('click', async () => {
-    const { a, qz, errs } = collect();
-    if (errs.length) { $('msg').className = 'msg err'; $('msg').textContent = errs.join(' · '); return; }
-    const ok = await save('content/articles/' + a.id + '/article.json', a, 'article ' + a.id, $('msg'));
-    if (ok && qz.length) {
-      try { await apiPut('content/articles/' + a.id + '/quiz.json', qz, 'quiz ' + a.id); } catch (e) {}
-    }
-    delete cache.articles; delete cache.quizzes;
-  });
-
-  const dupBtn = $('dupBtn');
-  if (dupBtn) dupBtn.addEventListener('click', () => {
-    const { a, qz } = collect();
-    a.id = a.id + '-copy';
-    a.title = a.title + ' (copy)';
-    go('article', { id: null });
-    setTimeout(() => {
-      $('fTitle').value = a.title; $('fId').value = a.id; $('fOne').value = a.oneLine;
-      $('fL1').value = a.how[0] || ''; $('fL2').value = a.how[1] || ''; $('fL3').value = a.how[2] || '';
-      qz.forEach((q, i) => {
-        document.querySelector(`[data-q="${i}"][data-k="q"]`).value = q.q;
-        document.querySelector(`[data-q="${i}"][data-k="opts"]`).value = q.options.join(', ');
-        document.querySelector(`[data-q="${i}"][data-k="a"]`).value = q.a + 1;
-        document.querySelector(`[data-q="${i}"][data-k="why"]`).value = q.why || '';
-      });
-      $('msg').className = 'msg ok'; $('msg').textContent = 'Copy ready — title/ID badal ke Publish karo.';
-    }, 150);
-  });
-
-  const delBtn = $('delBtn');
-  if (delBtn) delBtn.addEventListener('click', () => deleteArticle(editing));
-};
-
-/* ---------------------- RATES ---------------------- */
-routes.rates = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  let rates;
-  try { rates = await loadRates(); } catch (e) { app.innerHTML += '<div class="card">Load fail</div>'; return; }
-  const keys = Object.keys(rates.savings || {});
-  app.innerHTML = `
-    <button class="back" data-go="home">← Home</button>
-    <div class="card">
-      <label><span>Updated on</span><input id="rDate" type="date" value="${esc(rates.updatedOn || today())}" /></label>
-      ${keys.map((k) => `
-        <div class="row3" style="margin-bottom:8px;">
-          <label style="margin:0"><span>${k.toUpperCase()} %</span><input data-r="${k}" data-f="rate" type="number" step="0.05" value="${rates.savings[k].rate}" /></label>
-          <label style="margin:0"><span>Limit ₹</span><input data-r="${k}" data-f="limit" type="number" value="${rates.savings[k].limit || ''}" /></label>
-          <label style="margin:0"><span>Years</span><input data-r="${k}" data-f="years" type="number" value="${rates.savings[k].years || ''}" /></label>
-        </div>`).join('')}
-      <div class="btns" style="margin-top:8px;"><button class="btn primary" id="rSave">Publish rates</button></div>
-      <div class="msg" id="msg"></div>
-    </div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  $('rSave').addEventListener('click', async () => {
-    const out = JSON.parse(JSON.stringify(rates));
-    out.updatedOn = $('rDate').value || today();
-    keys.forEach((k) => {
-      out.savings[k].rate = Number(document.querySelector(`[data-r="${k}"][data-f="rate"]`).value) || out.savings[k].rate;
-      const l = document.querySelector(`[data-r="${k}"][data-f="limit"]`).value;
-      const y = document.querySelector(`[data-r="${k}"][data-f="years"]`).value;
-      if (l) out.savings[k].limit = Number(l);
-      if (y) out.savings[k].years = Number(y);
-    });
-    await save('content/rates.json', out, 'rates', $('msg'));
-    delete cache.rates;
+    out.updatedOn = today();
+    const ok = await save('content/govtrates.json', out, 'govt rates', $('gMsg'));
+    if (ok) { cache.gov = null; }
   });
 };
 
-/* ---------------------- NOTICES ---------------------- */
-routes.notices = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  let data;
-  try { data = await loadNotices(); } catch (e) { return; }
-  let editing = -1;
+/* ---------------- BANK RATES ---------------- */
+const GROUPS = ['public', 'private', 'small-finance', 'corporate', 'foreign', 'post-office'];
 
-  const draw = () => {
-    app.innerHTML = `
-      <button class="back" data-go="home">← Home</button>
-      <div class="card">
-        <div class="btns" style="margin-bottom:10px;"><button class="btn primary" id="newN">+ New notice</button></div>
-        ${data.items.length ? data.items.map((n, i) => `
-          <div class="item">
-            <div class="item-main">
-              <div class="item-t">${esc(n.title)}</div>
-              <div class="item-s">${esc(n.kind)} · ${esc(n.date)}${n.expiresOn ? ' · expires ' + esc(n.expiresOn) : ''}</div>
-            </div>
-            <button class="btn sm" data-e="${i}">Edit</button>
-            <button class="btn sm danger" data-d="${i}">Del</button>
-          </div>`).join('') : '<div class="empty">Koi notice nahi.</div>'}
-      </div>
-      <div class="card">
-        <label><span>Title</span><input id="nTitle" /></label>
-        <label><span>Body</span><textarea id="nBody"></textarea></label>
-        <div class="row">
-          <label><span>Kind</span><select id="nKind"><option>rate</option><option>deadline</option><option>tip</option><option>update</option></select></label>
-          <label><span>Date</span><input id="nDate" type="date" value="${today()}" /></label>
-        </div>
-        <label><span>Expires on (optional)</span><input id="nExp" type="date" /></label>
-        <label><span>Link (optional)</span><input id="nLink" placeholder="rates / learn-dates" /></label>
-        <div class="btns"><button class="btn primary" id="nSave">Publish notices</button></div>
-        <div class="msg" id="msg"></div>
-      </div>`;
-
-    app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-    $('newN').addEventListener('click', () => { editing = -1; $('nTitle').value = ''; $('nBody').value = ''; $('nExp').value = ''; $('nLink').value = ''; });
-    app.querySelectorAll('[data-e]').forEach((b) => b.addEventListener('click', () => {
-      editing = Number(b.dataset.e);
-      const n = data.items[editing];
-      $('nTitle').value = n.title; $('nBody').value = n.body; $('nKind').value = n.kind;
-      $('nDate').value = n.date; $('nExp').value = n.expiresOn || ''; $('nLink').value = n.link || '';
-    }));
-    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', async () => {
-      const i = Number(b.dataset.d);
-      if (!token) { alert('Demo mode — delete ke liye token chahiye.'); return; }
-      if (!confirm('Delete notice "' + data.items[i].title + '"? Ye turant publish ho jayega.')) return;
-      data.items.splice(i, 1);
-      data.updatedOn = today();
-      const ok = await save('content/notices.json', data, 'delete notice', $('msg'));
-      if (ok) delete cache.notices;
-      draw();
-      const m = $('msg');
-      if (m) { m.className = ok ? 'msg ok' : 'msg err'; m.textContent = ok ? 'Notice deleted aur publish ho gaya.' : 'Delete hua par publish fail.'; }
-    }));
-    $('nSave').addEventListener('click', async () => {
-      const t = $('nTitle').value.trim();
-      if (!t) { $('msg').className = 'msg err'; $('msg').textContent = 'Title chahiye'; return; }
-      const item = { id: slug(t), kind: $('nKind').value, title: t, body: $('nBody').value.trim(), date: $('nDate').value };
-      if ($('nExp').value) item.expiresOn = $('nExp').value;
-      if ($('nLink').value.trim()) item.link = $('nLink').value.trim();
-      if (editing >= 0) data.items[editing] = item; else data.items.unshift(item);
-      data.updatedOn = today();
-      const ok = await save('content/notices.json', data, 'notices', $('msg'));
-      if (ok) { delete cache.notices; draw(); }
-    });
-  };
-  draw();
-};
-
-/* ---------------------- PATHS ---------------------- */
-routes.paths = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  let data;
-  try { data = await loadPaths(); } catch (e) { return; }
-
-  const draw = () => {
-    app.innerHTML = `
-      <button class="back" data-go="home">← Home</button>
-      ${data.items.map((p, i) => `
-        <div class="card">
-          <div class="item-t" style="margin-bottom:6px;">${esc(p.title)} <span class="item-s">(${p.articles.length})</span></div>
-          ${p.articles.map((a, j) => `
-            <div class="item" style="padding:7px 9px;">
-              <div class="item-main"><div class="item-s">${esc(a)}</div></div>
-              <button class="btn sm" data-up="${i}:${j}">↑</button>
-              <button class="btn sm" data-down="${i}:${j}">↓</button>
-              <button class="btn sm danger" data-rm="${i}:${j}">×</button>
-            </div>`).join('')}
-          <div class="row" style="margin-top:8px;">
-            <input id="add-${i}" placeholder="article id" />
-            <button class="btn sm" data-add="${i}">Add</button>
-          </div>
-        </div>`).join('')}
-      <div class="card">
-        <label><span>Naya path</span><input id="npTitle" placeholder="Title" /></label>
-        <label><span>Sub</span><input id="npSub" placeholder="Ek line" /></label>
-        <div class="btns"><button class="btn" id="npAdd">Create path</button><button class="btn primary" id="pSave">Publish paths</button></div>
-        <div class="msg" id="msg"></div>
-      </div>`;
-
-    app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-    app.querySelectorAll('[data-up]').forEach((b) => b.addEventListener('click', () => {
-      const [i, j] = b.dataset.up.split(':').map(Number);
-      if (j > 0) { const arr = data.items[i].articles; [arr[j - 1], arr[j]] = [arr[j], arr[j - 1]]; draw(); }
-    }));
-    app.querySelectorAll('[data-down]').forEach((b) => b.addEventListener('click', () => {
-      const [i, j] = b.dataset.down.split(':').map(Number);
-      const arr = data.items[i].articles;
-      if (j < arr.length - 1) { [arr[j + 1], arr[j]] = [arr[j], arr[j + 1]]; draw(); }
-    }));
-    app.querySelectorAll('[data-rm]').forEach((b) => b.addEventListener('click', () => {
-      const [i, j] = b.dataset.rm.split(':').map(Number);
-      data.items[i].articles.splice(j, 1); draw();
-    }));
-    app.querySelectorAll('[data-add]').forEach((b) => b.addEventListener('click', () => {
-      const i = Number(b.dataset.add);
-      const v = ($('add-' + i).value || '').trim();
-      if (v && !data.items[i].articles.includes(v)) { data.items[i].articles.push(v); draw(); }
-    }));
-    $('npAdd').addEventListener('click', () => {
-      const t = $('npTitle').value.trim();
-      if (!t) return;
-      data.items.push({ id: slug(t), title: t, sub: $('npSub').value.trim(), color: '#0f766e', articles: [] });
-      draw();
-    });
-    $('pSave').addEventListener('click', async () => {
-      data.updatedOn = today();
-      const ok = await save('content/paths.json', data, 'paths', $('msg'));
-      if (ok) delete cache.paths;
-    });
-  };
-  draw();
-};
-
-/* ---------------------- GLOSSARY ---------------------- */
-routes.glossary = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  let data;
-  try { data = await loadGlossary(); } catch (e) { return; }
-  let editing = -1;
-  let q = '';
-
-  const draw = () => {
-    const items = data.items.filter((g) => !q || g.term.toLowerCase().includes(q));
-    app.innerHTML = `
-      <button class="back" data-go="home">← Home</button>
-      <div class="card"><input id="gq" placeholder="Search terms…" value="${esc(q)}" /></div>
-      <div class="card">
-        ${items.map((g, i) => `
-          <div class="item">
-            <div class="item-main"><div class="item-t">${esc(g.term)}</div><div class="item-s">${esc((g.text || '').slice(0, 60))}</div></div>
-            <button class="btn sm" data-e="${data.items.indexOf(g)}">Edit</button>
-            <button class="btn sm danger" data-d="${data.items.indexOf(g)}">Del</button>
-          </div>`).join('') || '<div class="empty">Kuch nahi mila.</div>'}
-      </div>
-      <div class="card">
-        <label><span>Term</span><input id="gTerm" /></label>
-        <label><span>Meaning</span><textarea id="gText"></textarea></label>
-        <div class="btns"><button class="btn primary" id="gSave">Publish glossary</button></div>
-        <div class="msg" id="msg"></div>
-      </div>`;
-    app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-    $('gq').addEventListener('input', (e) => { q = e.target.value.toLowerCase(); draw(); });
-    app.querySelectorAll('[data-e]').forEach((b) => b.addEventListener('click', () => {
-      editing = Number(b.dataset.e);
-      $('gTerm').value = data.items[editing].term;
-      $('gText').value = data.items[editing].text || '';
-    }));
-    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', async () => {
-      const i = Number(b.dataset.d);
-      if (!token) { alert('Demo mode — delete ke liye token chahiye.'); return; }
-      if (!confirm('Delete "' + data.items[i].term + '"? Ye turant publish ho jayega.')) return;
-      data.items.splice(i, 1);
-      data.updatedOn = today();
-      const ok = await save('content/glossary.json', data, 'delete term', $('msg'));
-      if (ok) delete cache.glossary;
-      draw();
-      const m = $('msg');
-      if (m) { m.className = ok ? 'msg ok' : 'msg err'; m.textContent = ok ? 'Term deleted aur publish ho gaya.' : 'Delete hua par publish fail.'; }
-    }));
-    $('gSave').addEventListener('click', async () => {
-      const term = $('gTerm').value.trim();
-      if (term) {
-        const item = { term, text: $('gText').value.trim() };
-        if (editing >= 0) data.items[editing] = item; else data.items.push(item);
-        data.items.sort((a, b) => a.term.localeCompare(b.term));
-      }
-      data.updatedOn = today();
-      const ok = await save('content/glossary.json', data, 'glossary', $('msg'));
-      if (ok) { delete cache.glossary; editing = -1; draw(); }
-    });
-  };
-  draw();
-};
-
-/* ---------------------- OFFERS ---------------------- */
-routes.offers = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  let data;
-  try { data = await loadOffers(); } catch (e) { return; }
-  const SURFACES = ['home', 'tools', 'bills', 'learn', 'portfolio', 'goals', 'compare', 'article', 'tool:fd', 'tool:rd', 'tool:tax-saver-fd', 'tool:sip', 'tool:ppf'];
-
-  const draw = () => {
-    app.innerHTML = `
-      <button class="back" data-go="home">← Home</button>
-      ${(data.offers || []).map((o, i) => `
-        <div class="card">
-          <div class="item-t">${esc(o.title)}</div>
-          <div class="item-s" style="margin:4px 0 8px;">${esc(o.id)} · ${esc(o.format)} · ${esc((o.surfaces || []).join(', '))}</div>
-          <div class="btns">
-            <button class="btn sm ${o.active ? 'danger' : 'primary'}" data-t="${i}">${o.active ? 'Turn off' : 'Turn on'}</button>
-            <span class="chip ${o.active ? '' : 'draft'}">${o.active ? 'ACTIVE' : 'OFF'}</span>
-            <button class="btn sm danger" data-d="${i}">Del</button>
-          </div>
-        </div>`).join('') || '<div class="card"><div class="empty">Koi offer nahi.</div></div>'}
-      <div class="card">
-        <label><span>Title</span><input id="oTitle" /></label>
-        <label><span>URL</span><input id="oUrl" placeholder="https://..." /></label>
-        <div class="row">
-          <label><span>Format</span><select id="oFormat"><option>block</option><option>line</option><option>cta</option></select></label>
-          <label><span>Priority</span><input id="oPrio" type="number" value="5" /></label>
-        </div>
-        <label><span>Kahan dikhe</span>
-          <div id="oSurf" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;">
-            ${SURFACES.map((s) => `<label style="display:flex;align-items:center;gap:5px;font-size:.76rem;margin:0;"><input type="checkbox" value="${s}" style="width:auto;margin:0;" /> ${s}</label>`).join('')}
-          </div>
-        </label>
-        <div class="btns"><button class="btn primary" id="oSave">Publish offers</button></div>
-        <div class="msg" id="msg"></div>
-      </div>`;
-
-    app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-    app.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', async () => {
-      const i = Number(b.dataset.t);
-      data.offers[i].active = !data.offers[i].active;
-      data.updatedOn = today();
-      const ok = await save('content/affiliate.json', data, 'toggle offer', null);
-      if (ok) delete cache.offers;
-      draw();
-      const m = $('msg');
-      if (m) { m.className = ok ? 'msg ok' : 'msg err'; m.textContent = ok ? 'Offer ' + (data.offers[i].active ? 'ON' : 'OFF') + ' — publish ho gaya.' : 'Toggle hua par publish fail.'; }
-    }));
-    app.querySelectorAll('[data-d]').forEach((b) => b.addEventListener('click', async () => {
-      const i = Number(b.dataset.d);
-      if (!token) { alert('Demo mode — delete ke liye token chahiye.'); return; }
-      if (!confirm('Delete offer "' + data.offers[i].title + '"? Ye turant publish ho jayega.')) return;
-      data.offers.splice(i, 1);
-      data.updatedOn = today();
-      const ok = await save('content/affiliate.json', data, 'delete offer', $('msg'));
-      if (ok) delete cache.offers;
-      draw();
-      const m = $('msg');
-      if (m) { m.className = ok ? 'msg ok' : 'msg err'; m.textContent = ok ? 'Offer deleted aur publish ho gaya.' : 'Delete hua par publish fail.'; }
-    }));
-    $('oSave').addEventListener('click', async () => {
-      const t = $('oTitle').value.trim();
-      const u = $('oUrl').value.trim();
-      if (t && u) {
-        const surfaces = [...document.querySelectorAll('#oSurf input:checked')].map((x) => x.value);
-        if (!surfaces.length) {
-          $('msg').className = 'msg err';
-          $('msg').textContent = 'Kam se kam ek jagah chuno (Home, Tools, Bills…)';
-          return;
-        }
-        data.offers.push({
-          id: slug(t), surfaces, format: $('oFormat').value,
-          title: t, url: u, priority: Number($('oPrio').value) || 5,
-          active: true          // naya offer turant live
-        });
-      }
-      data.updatedOn = today();
-      const ok = await save('content/affiliate.json', data, 'offers', $('msg'));
-      if (ok) { delete cache.offers; draw(); }
-    });
-  };
-  draw();
-};
-
-
-/* ---------------------- BANK RATES ---------------------- */
 routes.banks = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  let data;
-  try { data = await loadBankRates(); } catch (e) { app.innerHTML = '<div class="card">Load fail</div>'; return; }
-  const days = (d) => Math.floor((Date.now() - new Date(d + 'T00:00:00').getTime()) / 86400000);
-  const age = data.updatedOn ? days(data.updatedOn) : 999;
-
-  app.innerHTML = `
-    <button class="back" data-go="home">← Home</button>
-    <div class="card">
-      <label><span>Updated on</span><input id="bDate" type="date" value="${esc(data.updatedOn || today())}" /></label>
-      <div class="msg ${age > 30 ? 'err' : 'ok'}">${age > 30 ? '⚠️ ' + age + ' din purana — rates update karo' : 'Updated ' + age + ' din pehle'}</div>
-      <div class="hint" style="margin-top:6px;">Har bank: 1/2/3/5 saal ka rate + affiliate link (khaali chhod do to "Open" button nahi dikhega).</div>
+  const d = await loadBanks();
+  const banks = d.banks || [];
+  app.innerHTML = `${tabbar()}
+    <div class="card"><h2>Bank rates</h2>
+      <div class="hint">${banks.length} banks · FD (1y/2y/3y/5y) + special tenures + savings rate</div>
+      <div class="btns" style="margin-top:8px;"><button class="btn primary" id="bNew">+ New bank</button></div>
     </div>
-    ${(data.banks || []).map((b, i) => `
-      <div class="card">
-        <div class="item-t">${esc(b.name)} <span class="chip">${esc(b.type || '')}</span></div>
-        <div class="row3" style="margin-top:8px;">
-          ${['1y', '2y', '3y', '5y'].map((k) => `<label style="margin:0"><span>${k.replace('y', ' yr')}</span><input data-b="${i}" data-k="${k}" type="number" step="0.05" value="${b.rates[k] || ''}" /></label>`).join('')}
+    ${banks.map((b) => `<div class="card">
+      <div class="item" style="border:0;padding:0;">
+        <div class="item-main">
+          <div class="item-t">${esc(b.name)}</div>
+          <div class="item-s">${esc(b.group)} · 3y ${esc((b.fd || {})['3y'] || '-')}% · savings ${esc(b.savings || '-')}%</div>
         </div>
-        <label style="margin-top:8px;"><span>Affiliate link</span><input data-b="${i}" data-k="url" value="${esc(b.url || '')}" placeholder="https://..." /></label>
-      </div>`).join('')}
-    <div class="card">
-      <div class="btns"><button class="btn primary" id="bSave">Publish bank rates</button></div>
-      <div class="msg" id="msg"></div>
-    </div>`;
-
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  $('bSave').addEventListener('click', async () => {
-    const out = JSON.parse(JSON.stringify(data));
-    out.updatedOn = $('bDate').value || today();
-    out.banks.forEach((b, i) => {
-      ['1y', '2y', '3y', '5y'].forEach((k) => {
-        const el = document.querySelector(`[data-b="${i}"][data-k="${k}"]`);
-        if (el && el.value !== '') b.rates[k] = Number(el.value);
-      });
-      const u = document.querySelector(`[data-b="${i}"][data-k="url"]`);
-      if (u) b.url = u.value.trim();
-    });
-    const ok = await save('content/bank-rates.json', out, 'bank rates', $('msg'));
-    if (ok) delete cache.bankRates;
-  });
-};
-
-
-/* ---------------------- RATE SETS (cards / loans / savings / insurance) ---------------------- */
-routes.ratesets = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button>
-    <div class="card">
-      ${RATE_SETS.map((s) => `<button class="btn" style="width:100%;margin-bottom:8px;text-align:left;" data-set="${s.id}">${s.title} ›</button>`).join('')}
-    </div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  app.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', () => go('rateset', b.dataset.set)));
-};
-
-routes.rateset = async (setId) => {
-  app.innerHTML = `<button class="back" data-go="ratesets">← Rates & picks</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('ratesets'));
-  let data;
-  try { data = await loadRateSet(setId); } catch (e) { app.innerHTML = '<div class="card">Load fail</div>'; return; }
-
-  app.innerHTML = `
-    <button class="back" data-go="ratesets">← Rates & picks</button>
-    <div class="card">
-      <div class="item-t" style="margin-bottom:6px;">${esc(data.title || setId)}</div>
-      <label><span>Updated on</span><input id="rsDate" type="date" value="${esc(data.updatedOn || today())}" /></label>
-      <label><span>Note (app me dikhta hai)</span><textarea id="rsNote">${esc(data.note || '')}</textarea></label>
-      <label><span>Button label</span><input id="rsCta" value="${esc(data.ctaLabel || 'Open')}" /></label>
-      <div class="btns"><button class="btn primary" id="rsSave">Publish</button></div>
-      <div class="msg" id="msg"></div>
-    </div>
-    ${(data.items || []).map((it, i) => `
-      <div class="card">
-        <div class="item-t">${esc(it.name)}</div>
-        <div class="item-s" style="margin:2px 0 8px;">${esc(it.sub || '')}</div>
-        <div class="row">
-          <label style="margin:0"><span>Highlight</span><input data-i="${i}" data-k="highlight" value="${esc(it.highlight || '')}" /></label>
-          <label style="margin:0"><span>Score (sort)</span><input data-i="${i}" data-k="score" type="number" step="0.05" value="${esc(it.score || '')}" /></label>
-        </div>
-        <label style="margin-top:8px;"><span>Affiliate link</span><input data-i="${i}" data-k="url" value="${esc(it.url || '')}" placeholder="https://..." /></label>
-      </div>`).join('')}`;
-
-  app.querySelector('[data-go]').addEventListener('click', () => go('ratesets'));
-  $('rsSave').addEventListener('click', async () => {
-    const out = JSON.parse(JSON.stringify(data));
-    out.updatedOn = $('rsDate').value || today();
-    out.note = $('rsNote').value.trim();
-    out.ctaLabel = $('rsCta').value.trim() || 'Open';
-    (out.items || []).forEach((it, i) => {
-      const h = document.querySelector(`[data-i="${i}"][data-k="highlight"]`);
-      const s = document.querySelector(`[data-i="${i}"][data-k="score"]`);
-      const u = document.querySelector(`[data-i="${i}"][data-k="url"]`);
-      if (h) it.highlight = h.value.trim();
-      if (s) it.score = Number(s.value) || 0;
-      if (u) it.url = u.value.trim();
-    });
-    const ok = await save('content/' + setId + '.json', out, setId, $('msg'));
-    if (ok) delete cache['set_' + setId];
-  });
-};
-
-
-/* ---------------------- GUIDES & DEALS (picks) ---------------------- */
-routes.picks = async () => {
-  app.innerHTML = `<button class="back" data-go="home">← Home</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  let data;
-  try { data = await loadPicks(); } catch (e) { app.innerHTML = '<div class="card">Load fail</div>'; return; }
-  const items = (data.items || []).slice().sort((a, b) => String(b.publishedOn || '').localeCompare(String(a.publishedOn || '')));
-
-  app.innerHTML = `
-    <button class="back" data-go="home">← Home</button>
-    <div class="card">
-      <div class="btns"><button class="btn primary" id="pkNew" style="flex:1">+ New article</button></div>
-      <div class="hint" style="margin-top:6px;">Status "Live" karte hi app me dikhega (sync ke 1-2 min baad).</div>
-    </div>
-    ${items.map((a, i) => `
-      <div class="card">
-        <div class="item-t">${esc(a.title)}</div>
-        <div class="item-s" style="margin:3px 0 6px;">${esc(a.tag || '')} · ${esc(a.publishedOn || '')} · ${a.status === 'draft' ? '<b>Draft</b>' : 'Live'}</div>
-        <div class="btns">
-          <button class="btn" data-edit="${esc(a.id)}">Edit</button>
-          <button class="btn danger" data-del="${esc(a.id)}">Delete</button>
-        </div>
-      </div>`).join('')}
-  `;
-
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-  $('pkNew').addEventListener('click', () => go('pick', null));
-  app.querySelectorAll('[data-edit]').forEach((b) => b.addEventListener('click', () => go('pick', b.dataset.edit)));
-  app.querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', async () => {
-    if (!confirm('Is article ko delete karna hai?')) return;
-    const out = JSON.parse(JSON.stringify(data));
-    out.items = (out.items || []).filter((x) => x.id !== b.dataset.del);
-    const ok = await save('content/picks.json', out, 'delete article', null);
-    if (ok) { delete cache.picks; go('picks'); } else alert('Demo mode: file download hui');
+        <span class="chip">${b.partner ? 'Partner' : 'Plain'}</span>
+      </div>
+      <div class="btns" style="margin-top:8px;">
+        <button class="btn" data-edit-bank="${esc(b.id)}">Edit</button>
+        <button class="btn danger" data-del-bank="${esc(b.id)}">Delete</button>
+      </div>
+    </div>`).join('')}`;
+  wireTabs();
+  $('bNew').addEventListener('click', () => go('bankEdit', null));
+  document.querySelectorAll('[data-edit-bank]').forEach((b) => b.addEventListener('click', () => go('bankEdit', b.dataset.editBank)));
+  document.querySelectorAll('[data-del-bank]').forEach((b) => b.addEventListener('click', async () => {
+    if (!confirm('Delete this bank?')) return;
+    const out = JSON.parse(JSON.stringify(d));
+    out.banks = out.banks.filter((x) => x.id !== b.dataset.delBank);
+    const ok = await save('content/bankrates.json', out, 'delete bank', null);
+    if (ok) { cache.banks = null; go('banks'); }
   }));
 };
 
-routes.pick = async (id) => {
-  app.innerHTML = `<button class="back" data-go="picks">← Guides</button><div class="card"><div class="empty">Loading…</div></div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('picks'));
-  let data;
-  try { data = await loadPicks(); } catch (e) { app.innerHTML = '<div class="card">Load fail</div>'; return; }
-  const existing = id ? (data.items || []).filter((x) => x.id === id)[0] : null;
-  const a = existing || {
-    id: '', title: '', tag: 'DEALS', cover: '', coverEmoji: '📄', coverTint: '#2563eb',
-    author: 'HISU Team', readMinutes: 4, publishedOn: today(), status: 'draft',
-    intro: '', sections: [{ h: '', p: '' }], takeaway: '', cta: { label: '', url: '', partner: false }, related: []
-  };
-  let sections = (a.sections || []).slice();
-  let cover = a.cover || '';
+routes.bankEdit = async (id) => {
+  const d = await loadBanks();
+  const b = id ? (d.banks || []).filter((x) => x.id === id)[0] : null;
+  const bank = b || { id: '', name: '', group: 'private', minDeposit: 0, fd: {}, special: [], seniorExtra: 0.5, savings: null, insured: true, rating: '', premature: '', taxSaver: false, partner: false, url: '', checkedOn: today() };
+  let special = (bank.special || []).slice();
 
   const paint = () => {
-    app.innerHTML = `
-      <button class="back" data-go="picks">← Guides</button>
+    app.innerHTML = `<button class="back" data-back="banks">‹ Bank rates</button>
       <div class="card">
-        <label><span>Title</span><input id="pkTitle" value="${esc(a.title)}" placeholder="Best international travel cards in India" /></label>
-        <div class="row" style="margin-top:8px;">
-          <label style="margin:0"><span>Tag</span>
-            <select id="pkTag">
-              ${['DEALS', 'INVESTING', 'BUDGETING', 'TAX', 'GUIDE'].map((x) => `<option ${x === a.tag ? 'selected' : ''}>${x}</option>`).join('')}
-            </select>
-          </label>
-          <label style="margin:0"><span>Status</span>
-            <select id="pkStatus">
-              <option value="draft" ${a.status === 'draft' ? 'selected' : ''}>Draft</option>
-              <option value="live" ${a.status !== 'draft' ? 'selected' : ''}>Live</option>
-            </select>
-          </label>
+        <label><span>Bank name</span><input id="bkName" value="${esc(bank.name)}" /></label>
+        <div class="row2">
+          <label><span>Group</span><select id="bkGroup">${GROUPS.map((g) => `<option ${g === bank.group ? 'selected' : ''}>${g}</option>`).join('')}</select></label>
+          <label><span>Min deposit (Rs)</span><input id="bkMin" type="number" value="${esc(bank.minDeposit || 0)}" /></label>
         </div>
-        <div class="row" style="margin-top:8px;">
-          <label style="margin:0"><span>Read time (min)</span><input id="pkMin" type="number" min="1" max="20" value="${a.readMinutes || 4}" /></label>
-          <label style="margin:0"><span>Publish date</span><input id="pkDate" type="date" value="${esc(a.publishedOn || today())}" /></label>
+        <div class="row2">
+          <label><span>Senior extra (%)</span><input id="bkSenior" type="number" step="0.05" value="${esc(bank.seniorExtra || 0)}" /></label>
+          <label><span>Savings rate (%)</span><input id="bkSavings" type="number" step="0.05" value="${esc(bank.savings || '')}" /></label>
+        </div>
+        <label><span>Premature note</span><input id="bkPrem" value="${esc(bank.premature || '')}" placeholder="1% penalty" /></label>
+        <div class="row2">
+          <label><span>Rating (corporate)</span><input id="bkRating" value="${esc(bank.rating || '')}" placeholder="CRISIL AAA" /></label>
+          <label><span>Checked on</span><input id="bkChecked" type="date" value="${esc(bank.checkedOn || today())}" /></label>
+        </div>
+        <label><span>Bank URL</span><input id="bkUrl" value="${esc(bank.url || '')}" placeholder="https://" /></label>
+        <div class="row2">
+          <label><span>DICGC insured</span><select id="bkInsured"><option value="true" ${bank.insured ? 'selected' : ''}>Yes</option><option value="false" ${!bank.insured ? 'selected' : ''}>No</option></select></label>
+          <label><span>Partner (commission)</span><select id="bkPartner"><option value="false" ${!bank.partner ? 'selected' : ''}>No</option><option value="true" ${bank.partner ? 'selected' : ''}>Yes</option></select></label>
         </div>
       </div>
 
       <div class="card">
-        <div class="item-t">Cover image</div>
-        <div class="hint" style="margin:4px 0 8px;">16:9 image (1200×675). JPG/PNG, 1 MB se kam.</div>
-        ${cover ? `<img src="${esc(cover)}" style="width:100%;border-radius:10px;margin-bottom:8px;" />` : '<div class="empty">No image yet</div>'}
-        <input id="pkFile" type="file" accept="image/*" />
-        <div class="msg" id="pkMsg"></div>
-      </div>
-
-      <div class="card">
-        <label><span>Intro (2-3 lines)</span><textarea id="pkIntro" rows="3">${esc(a.intro)}</textarea></label>
-      </div>
-
-      <div class="card">
-        <div class="item-t">Sections</div>
-        <div id="secWrap">
-          ${sections.map((s, i) => `
-            <div class="card" style="margin-top:8px;background:var(--surface-2);">
-              <label><span>Heading ${i + 1}</span><input data-h="${i}" value="${esc(s.h)}" /></label>
-              <label style="margin-top:6px;"><span>Paragraph</span><textarea data-p="${i}" rows="3">${esc(s.p)}</textarea></label>
-              ${sections.length > 1 ? `<button class="btn danger" data-rms="${i}" style="margin-top:6px;">Remove</button>` : ''}
-            </div>`).join('')}
+        <h2>FD rates (%)</h2>
+        <div class="row2">
+          <label><span>1 year</span><input id="fd1" type="number" step="0.05" value="${esc((bank.fd || {})['1y'] || '')}" /></label>
+          <label><span>2 years</span><input id="fd2" type="number" step="0.05" value="${esc((bank.fd || {})['2y'] || '')}" /></label>
         </div>
-        <button class="btn" id="pkAddSec" style="margin-top:8px;">+ Add section</button>
-      </div>
-
-      <div class="card">
-        <label><span>Key takeaway (optional)</span><input id="pkTake" value="${esc(a.takeaway || '')}" /></label>
-        <div class="row" style="margin-top:8px;">
-          <label style="margin:0"><span>CTA button text</span><input id="pkCtaLabel" value="${esc((a.cta || {}).label || '')}" placeholder="Compare travel cards" /></label>
-          <label style="margin:0"><span>Partner link</span><input id="pkCtaUrl" value="${esc((a.cta || {}).url || '')}" placeholder="https://..." /></label>
+        <div class="row2">
+          <label><span>3 years</span><input id="fd3" type="number" step="0.05" value="${esc((bank.fd || {})['3y'] || '')}" /></label>
+          <label><span>5 years</span><input id="fd5" type="number" step="0.05" value="${esc((bank.fd || {})['5y'] || '')}" /></label>
         </div>
-        <label style="margin-top:8px;display:flex;gap:8px;align-items:center;">
-          <input type="checkbox" id="pkPartner" ${(a.cta || {}).partner ? 'checked' : ''} style="width:auto;" />
-          <span style="margin:0;">Partner link (disclosure dikhega)</span>
-        </label>
       </div>
 
       <div class="card">
-        <div class="btns"><button class="btn primary" id="pkSave" style="flex:1">Publish / Save</button></div>
-        <div class="msg" id="msg"></div>
+        <h2>Special tenures</h2>
+        ${special.map((s, i) => `<div class="row3" style="margin-bottom:8px;">
+          <label style="margin:0"><span>Days</span><input data-sp="${i}" data-f="days" type="number" value="${esc(s.days || '')}" /></label>
+          <label style="margin:0"><span>Rate %</span><input data-sp="${i}" data-f="rate" type="number" step="0.05" value="${esc(s.rate || '')}" /></label>
+          <label style="margin:0"><span>Label</span><input data-sp="${i}" data-f="label" value="${esc(s.label || '')}" /></label>
+        </div>
+        <button class="btn danger" data-rmsp="${i}" style="margin-bottom:10px;">Remove ${esc(s.label || s.days || '')}</button>`).join('')}
+        <button class="btn" id="spAdd">+ Add special tenure</button>
       </div>
-    `;
 
-    app.querySelector('[data-go]').addEventListener('click', () => go('picks'));
+      <div class="card"><div class="btns"><button class="btn primary" id="bkSave">Publish</button></div><div class="msg" id="bkMsg"></div></div>`;
 
-    $('pkFile').addEventListener('change', async (e) => {
-      const f = e.target.files && e.target.files[0];
-      if (!f) return;
-      const msg = $('pkMsg');
-      if (f.size > 1024 * 1024) { msg.className = 'msg err'; msg.textContent = '1 MB se chhoti image chuno'; return; }
-      msg.className = 'msg'; msg.textContent = 'Uploading…';
-      try {
-        const b64 = await new Promise((res) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.readAsDataURL(f); });
-        const ext = (f.name.split('.').pop() || 'jpg').toLowerCase();
-        const fname = (a.id || slug($('pkTitle').value || 'article')) + '-' + Date.now() + '.' + ext;
-        const path = 'content/picks-media/' + fname;
-        await apiPutRaw(path, b64, 'media: ' + fname);
-        cover = 'https://raw.githubusercontent.com/' + REPO + '/main/' + path;
-        msg.className = 'msg ok'; msg.textContent = 'Image uploaded.';
-        paint();
-      } catch (err) {
-        msg.className = 'msg err'; msg.textContent = 'Upload fail: ' + err.message + (token ? '' : ' (token chahiye)');
-      }
-    });
-
-    $('pkAddSec').addEventListener('click', () => { collect(); sections.push({ h: '', p: '' }); paint(); });
-    app.querySelectorAll('[data-rms]').forEach((b) => b.addEventListener('click', () => { collect(); sections.splice(Number(b.dataset.rms), 1); paint(); }));
+    document.querySelector('[data-back]').addEventListener('click', () => go('banks'));
+    $('spAdd').addEventListener('click', () => { collect(); special.push({ days: '', rate: '', label: '' }); paint(); });
+    document.querySelectorAll('[data-rmsp]').forEach((el) => el.addEventListener('click', () => { collect(); special.splice(Number(el.dataset.rmsp), 1); paint(); }));
 
     function collect() {
-      sections = sections.map((s, i) => ({
-        h: (app.querySelector('[data-h="' + i + '"]') || {}).value || '',
-        p: (app.querySelector('[data-p="' + i + '"]') || {}).value || ''
+      special = special.map((s, i) => ({
+        days: Number((document.querySelector('[data-sp="' + i + '"][data-f="days"]') || {}).value) || 0,
+        rate: Number((document.querySelector('[data-sp="' + i + '"][data-f="rate"]') || {}).value) || 0,
+        label: ((document.querySelector('[data-sp="' + i + '"][data-f="label"]') || {}).value) || ''
       }));
     }
 
-    $('pkSave').addEventListener('click', async () => {
+    $('bkSave').addEventListener('click', async () => {
       collect();
-      const title = $('pkTitle').value.trim();
-      if (!title) { $('msg').className = 'msg err'; $('msg').textContent = 'Title daalo'; return; }
-      const id2 = a.id || slug(title);
-      const item = {
-        id: id2,
-        title,
-        tag: $('pkTag').value,
-        cover,
-        coverEmoji: a.coverEmoji || '📄',
-        coverTint: a.coverTint || '#2563eb',
-        author: 'HISU Team',
-        readMinutes: Number($('pkMin').value) || 4,
-        publishedOn: $('pkDate').value || today(),
-        status: $('pkStatus').value,
-        intro: $('pkIntro').value.trim(),
-        sections: sections.filter((s) => s.h || s.p),
-        takeaway: $('pkTake').value.trim(),
-        cta: { label: $('pkCtaLabel').value.trim(), url: $('pkCtaUrl').value.trim(), partner: $('pkPartner').checked },
-        related: a.related || []
+      const name = $('bkName').value.trim();
+      if (!name) { $('bkMsg').className = 'msg err'; $('bkMsg').textContent = 'Bank name daalo'; return; }
+      const id2 = bank.id || slug(name);
+      const next = {
+        id: id2, name,
+        group: $('bkGroup').value,
+        minDeposit: Number($('bkMin').value) || 0,
+        fd: {
+          '1y': Number($('fd1').value) || 0,
+          '2y': Number($('fd2').value) || 0,
+          '3y': Number($('fd3').value) || 0,
+          '5y': Number($('fd5').value) || 0
+        },
+        special: special.filter((s) => s.days && s.rate),
+        seniorExtra: Number($('bkSenior').value) || 0,
+        savings: Number($('bkSavings').value) || null,
+        insured: $('bkInsured').value === 'true',
+        rating: $('bkRating').value.trim(),
+        premature: $('bkPrem').value.trim(),
+        taxSaver: false,
+        partner: $('bkPartner').value === 'true',
+        url: $('bkUrl').value.trim(),
+        checkedOn: $('bkChecked').value || today()
       };
-      const out = JSON.parse(JSON.stringify(data));
-      out.items = out.items || [];
-      const idx = out.items.findIndex((x) => x.id === id2);
-      if (idx >= 0) out.items[idx] = item; else out.items.unshift(item);
+      const out = JSON.parse(JSON.stringify(d));
+      out.banks = out.banks || [];
+      const i = out.banks.findIndex((x) => x.id === id2);
+      if (i >= 0) out.banks[i] = next; else out.banks.push(next);
       out.updatedOn = today();
-      const ok = await save('content/picks.json', out, 'article: ' + title, $('msg'));
-      if (ok) { delete cache.picks; setTimeout(() => go('picks'), 800); }
+      const ok = await save('content/bankrates.json', out, 'bank: ' + name, $('bkMsg'));
+      if (ok) { cache.banks = null; setTimeout(() => go('banks'), 700); }
     });
   };
   paint();
 };
 
-/* ---------------------- BACKUP ---------------------- */
-routes.backup = async () => {
-  app.innerHTML = `
-    <button class="back" data-go="home">← Home</button>
-    <div class="card">
-      <h2 class="sec" style="margin-top:0;">Export</h2>
-      <div class="hint" style="margin-bottom:10px;">Poora content ek JSON file me — backup rakhne ke liye.</div>
-      <div class="btns"><button class="btn primary" id="exp">Download backup</button></div>
-      <div class="msg" id="msg"></div>
+/* ---------------- BLOG ---------------- */
+routes.blog = async () => {
+  const d = await loadPosts();
+  const items = (d.items || []).slice().sort((a, b) => String(b.publishedOn || '').localeCompare(String(a.publishedOn || '')));
+  app.innerHTML = `${tabbar()}
+    <div class="card"><div class="btns"><button class="btn primary" id="pNew">+ New post</button></div>
+      <div class="hint" style="margin-top:6px;">${items.length} posts · content/blog/posts.json</div></div>
+    ${items.map((p) => `<div class="card">
+      <div class="item" style="border:0;padding:0;">
+        <div class="item-main"><div class="item-t">${esc(p.title)}</div><div class="item-s">${esc(p.tag || '')} · ${esc(p.publishedOn || '')}</div></div>
+        <span class="chip ${p.status === 'draft' ? 'draft' : ''}">${p.status === 'draft' ? 'Draft' : 'Live'}</span>
+      </div>
+      <div class="btns" style="margin-top:8px;">
+        <button class="btn" data-edit-post="${esc(p.id)}">Edit</button>
+        <button class="btn danger" data-del-post="${esc(p.id)}">Delete</button>
+      </div></div>`).join('')}`;
+  wireTabs();
+  $('pNew').addEventListener('click', () => go('postEdit', null));
+  document.querySelectorAll('[data-edit-post]').forEach((b) => b.addEventListener('click', () => go('postEdit', b.dataset.editPost)));
+  document.querySelectorAll('[data-del-post]').forEach((b) => b.addEventListener('click', async () => {
+    if (!confirm('Delete this post?')) return;
+    const out = JSON.parse(JSON.stringify(d));
+    out.items = (out.items || []).filter((x) => x.id !== b.dataset.delPost);
+    const ok = await save('content/blog/posts.json', out, 'delete post', null);
+    if (ok) { cache.posts = null; go('blog'); }
+  }));
+};
+
+routes.postEdit = async (id) => {
+  const d = await loadPosts();
+  const p = id ? (d.items || []).filter((x) => x.id === id)[0] : null;
+  const post = p || { id: '', title: '', tag: 'DEALS', cover: '', coverEmoji: '📄', coverTint: '#0f766e', author: 'HISU Team', readMinutes: 4, publishedOn: today(), status: 'draft', intro: '', sections: [{ h: '', p: '' }], links: [], takeaway: '', cta: { label: '', url: '', partner: false } };
+  let sections = (post.sections || []).slice();
+  let links = (post.links || []).slice();
+  let cover = post.cover || '';
+
+  const paint = () => {
+    app.innerHTML = `<button class="back" data-back="blog">‹ Blog</button>
+      <div class="card">
+        <label><span>Title</span><input id="pTitle" value="${esc(post.title)}" /></label>
+        <div class="row2">
+          <label><span>Tag</span><select id="pTag">${['DEALS','INVESTING','BUDGETING','TAX','GUIDE'].map((t) => `<option ${t === post.tag ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+          <label><span>Status</span><select id="pStatus"><option value="draft" ${post.status === 'draft' ? 'selected' : ''}>Draft</option><option value="live" ${post.status !== 'draft' ? 'selected' : ''}>Live</option></select></label>
+        </div>
+        <div class="row2">
+          <label><span>Read time (min)</span><input id="pMin" type="number" value="${post.readMinutes || 4}" /></label>
+          <label><span>Date</span><input id="pDate" type="date" value="${esc(post.publishedOn || today())}" /></label>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Cover</h2>
+        ${cover ? `<img src="${esc(cover)}" style="width:100%;border-radius:10px;margin-bottom:8px;" />` : '<div class="empty">No image</div>'}
+        <input id="pFile" type="file" accept="image/*" />
+        <div class="msg" id="pMsg"></div>
+      </div>
+      <div class="card"><label><span>Intro</span><textarea id="pIntro">${esc(post.intro)}</textarea></label></div>
+      <div class="card">
+        <h2>Sections</h2>
+        ${sections.map((s, i) => `<div style="margin-bottom:12px;">
+          <label><span>Heading ${i + 1}</span><input data-h="${i}" value="${esc(s.h)}" /></label>
+          <label><span>Paragraph</span><textarea data-p="${i}">${esc(s.p)}</textarea></label>
+          <div class="row2">
+            <label><span>Link label (optional)</span><input data-lh="${i}" value="${esc((s.link || {}).label || '')}" /></label>
+            <label><span>Link URL</span><input data-lu="${i}" value="${esc((s.link || {}).url || '')}" /></label>
+          </div>
+          ${sections.length > 1 ? `<button class="btn danger" data-rms="${i}">Remove section</button>` : ''}
+        </div>`).join('')}
+        <button class="btn" id="pAddSec">+ Add section</button>
+      </div>
+      <div class="card">
+        <h2>Useful links</h2>
+        ${links.map((l, i) => `<div class="row2" style="margin-bottom:8px;">
+          <label style="margin:0"><span>Label</span><input data-lk="${i}" value="${esc(l.label || '')}" /></label>
+          <label style="margin:0"><span>URL</span><input data-lku="${i}" value="${esc(l.url || '')}" /></label>
+        </div>
+        <button class="btn danger" data-rmlk="${i}" style="margin-bottom:10px;">Remove</button>`).join('')}
+        <button class="btn" id="lkAdd">+ Add link</button>
+      </div>
+      <div class="card">
+        <label><span>Key takeaway</span><input id="pTake" value="${esc(post.takeaway || '')}" /></label>
+        <div class="row2">
+          <label><span>CTA text</span><input id="pCtaLabel" value="${esc((post.cta || {}).label || '')}" /></label>
+          <label><span>CTA link</span><input id="pCtaUrl" value="${esc((post.cta || {}).url || '')}" /></label>
+        </div>
+      </div>
+      <div class="card"><div class="btns"><button class="btn primary" id="pSave">Publish</button></div><div class="msg" id="msg"></div></div>`;
+
+    document.querySelector('[data-back]').addEventListener('click', () => go('blog'));
+    $('pAddSec').addEventListener('click', () => { collect(); sections.push({ h: '', p: '' }); paint(); });
+    document.querySelectorAll('[data-rms]').forEach((b) => b.addEventListener('click', () => { collect(); sections.splice(Number(b.dataset.rms), 1); paint(); }));
+    $('lkAdd').addEventListener('click', () => { collect(); links.push({ label: '', url: '' }); paint(); });
+    document.querySelectorAll('[data-rmlk]').forEach((b) => b.addEventListener('click', () => { collect(); links.splice(Number(b.dataset.rmlk), 1); paint(); }));
+
+    $('pFile').addEventListener('change', async (e) => {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      const msg = $('pMsg');
+      if (!token()) { msg.className = 'msg err'; msg.textContent = 'Token chahiye image upload ke liye.'; return; }
+      if (f.size > 1024 * 1024) { msg.className = 'msg err'; msg.textContent = '1 MB se chhoti image chuno'; return; }
+      msg.className = 'msg'; msg.textContent = 'Uploading…';
+      try {
+        const b64 = await new Promise((res) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.readAsDataURL(f); });
+        const ext = (f.name.split('.').pop() || 'jpg').toLowerCase();
+        const fname = (post.id || slug($('pTitle').value || 'post')) + '-' + Date.now() + '.' + ext;
+        const path = 'content/blog/media/' + fname;
+        await apiPutRaw(path, b64, 'media: ' + fname);
+        cover = 'https://raw.githubusercontent.com/' + repo() + '/' + branch() + '/' + path;
+        msg.className = 'msg ok'; msg.textContent = 'Uploaded';
+        paint();
+      } catch (err) { msg.className = 'msg err'; msg.textContent = 'Fail: ' + err.message; }
+    });
+
+    function collect() {
+      sections = sections.map((s, i) => {
+        const h = (document.querySelector('[data-h="' + i + '"]') || {}).value || '';
+        const p2 = (document.querySelector('[data-p="' + i + '"]') || {}).value || '';
+        const lh = (document.querySelector('[data-lh="' + i + '"]') || {}).value || '';
+        const lu = (document.querySelector('[data-lu="' + i + '"]') || {}).value || '';
+        return { h, p: p2, ...(lu ? { link: { label: lh || 'Read more', url: lu } } : {}) };
+      });
+      links = links.map((l, i) => ({
+        label: (document.querySelector('[data-lk="' + i + '"]') || {}).value || '',
+        url: (document.querySelector('[data-lku="' + i + '"]') || {}).value || ''
+      })).filter((l) => l.url);
+    }
+
+    $('pSave').addEventListener('click', async () => {
+      collect();
+      const title = $('pTitle').value.trim();
+      if (!title) { $('msg').className = 'msg err'; $('msg').textContent = 'Title daalo'; return; }
+      const id2 = post.id || slug(title);
+      const item = {
+        id: id2, title, tag: $('pTag').value, cover, coverEmoji: post.coverEmoji || '📄',
+        coverTint: post.coverTint || '#0f766e', author: 'HISU Team',
+        readMinutes: Number($('pMin').value) || 4, publishedOn: $('pDate').value || today(),
+        status: $('pStatus').value, intro: $('pIntro').value.trim(),
+        sections: sections.filter((s) => s.h || s.p), links,
+        takeaway: $('pTake').value.trim(),
+        cta: { label: $('pCtaLabel').value.trim(), url: $('pCtaUrl').value.trim(), partner: false },
+        related: post.related || []
+      };
+      const out = JSON.parse(JSON.stringify(d));
+      out.items = out.items || [];
+      const i = out.items.findIndex((x) => x.id === id2);
+      if (i >= 0) out.items[i] = item; else out.items.unshift(item);
+      out.updatedOn = today();
+      const ok = await save('content/blog/posts.json', out, 'post: ' + title, $('msg'));
+      if (ok) { cache.posts = null; setTimeout(() => go('blog'), 700); }
+    });
+  };
+  paint();
+};
+
+/* ---------------- NEWS ---------------- */
+routes.news = async () => {
+  const d = await loadNews();
+  const items = d.items || [];
+  app.innerHTML = `${tabbar()}
+    <div class="card"><h2>News</h2><div class="hint">${items.length} items · digest roz 8 AM aur 6 PM par khud aati hai</div></div>
+    ${items.map((n, i) => `<div class="card"><div class="item" style="border:0;padding:0;">
+      <div class="item-main"><div class="item-t">${esc(n.title)}</div><div class="item-s">${esc(n.source || '')} · ${esc(n.date || '')}</div></div>
+      <button class="btn danger" data-del-news="${i}">Delete</button>
+    </div></div>`).join('')}`;
+  wireTabs();
+  document.querySelectorAll('[data-del-news]').forEach((b) => b.addEventListener('click', async () => {
+    const out = JSON.parse(JSON.stringify(d));
+    out.items = (out.items || []).filter((x, i) => i !== Number(b.dataset.delNews));
+    const ok = await save('content/news.json', out, 'delete news', null);
+    if (ok) { cache.news = null; go('news'); }
+  }));
+};
+
+/* ---------------- NOTICES ---------------- */
+routes.notices = async () => {
+  const d = await loadNotices();
+  const items = d.items || [];
+  app.innerHTML = `${tabbar()}
+    <div class="card"><h2>New notice</h2>
+      <label><span>Title</span><input id="nTitle" /></label>
+      <label><span>Body</span><textarea id="nBody"></textarea></label>
+      <div class="btns"><button class="btn primary" id="nSave">Publish</button></div>
+      <div class="msg" id="nMsg"></div>
     </div>
-    <div class="card">
-      <h2 class="sec" style="margin-top:0;">Import</h2>
-      <div class="hint" style="margin-bottom:10px;">Backup JSON paste karo — sirf dekhne ke liye (publish alag se).</div>
-      <textarea id="imp" placeholder='{"articles": [...], "glossary": [...]}' style="min-height:120px;"></textarea>
-      <div class="btns" style="margin-top:8px;"><button class="btn" id="impBtn">Check backup</button></div>
-      <div class="msg" id="impMsg"></div>
-    </div>`;
-  app.querySelector('[data-go]').addEventListener('click', () => go('home'));
-
-  $('exp').addEventListener('click', async () => {
-    try {
-      const [a, q, g, p, n, r, o] = await Promise.all([loadArticles(), loadQuizzes(), loadGlossary(), loadPaths(), loadNotices(), loadRates(), loadOffers()]);
-      const bundle = { exportedOn: today(), articles: a.items, quizzes: q.items, glossary: g.items, paths: p.items, notices: n.items, rates: r, offers: o.offers };
-      const blob = new Blob([JSON.stringify(bundle, null, 2)], { type: 'application/json' });
-      const link = document.createElement('a');
-      link.href = URL.createObjectURL(blob);
-      link.download = 'hisu-content-' + today() + '.json';
-      link.click();
-      $('msg').className = 'msg ok';
-      $('msg').textContent = 'Backup download ho gaya — ' + a.items.length + ' articles, ' + g.items.length + ' terms.';
-    } catch (e) {
-      $('msg').className = 'msg err';
-      $('msg').textContent = 'Fail: ' + e.message;
-    }
+    ${items.map((n, i) => `<div class="card"><div class="item" style="border:0;padding:0;">
+      <div class="item-main"><div class="item-t">${esc(n.title)}</div><div class="item-s">${esc(n.body || '')}</div></div>
+      <button class="btn danger" data-del-note="${i}">Delete</button>
+    </div></div>`).join('')}`;
+  wireTabs();
+  $('nSave').addEventListener('click', async () => {
+    const title = $('nTitle').value.trim();
+    if (!title) return;
+    const out = JSON.parse(JSON.stringify(d));
+    out.items = [{ id: slug(title) + '-' + Date.now(), title, body: $('nBody').value.trim(), publishedOn: today() }].concat(out.items || []);
+    const ok = await save('content/notices.json', out, 'notice: ' + title, $('nMsg'));
+    if (ok) { cache.notices = null; setTimeout(() => go('notices'), 700); }
   });
+  document.querySelectorAll('[data-del-note]').forEach((b) => b.addEventListener('click', async () => {
+    const out = JSON.parse(JSON.stringify(d));
+    out.items = (out.items || []).filter((x, i) => i !== Number(b.dataset.delNote));
+    const ok = await save('content/notices.json', out, 'delete notice', null);
+    if (ok) { cache.notices = null; go('notices'); }
+  }));
+};
 
-  $('impBtn').addEventListener('click', () => {
-    try {
-      const j = JSON.parse($('imp').value);
-      const parts = ['articles', 'quizzes', 'glossary', 'paths', 'notices', 'offers'].map((k) => k + ': ' + (Array.isArray(j[k]) ? j[k].length : typeof j[k] === 'object' ? Object.keys(j[k] || {}).length : 0));
-      $('impMsg').className = 'msg ok';
-      $('impMsg').textContent = 'Valid backup · ' + parts.join(' · ');
-    } catch (e) {
-      $('impMsg').className = 'msg err';
-      $('impMsg').textContent = 'JSON galat hai: ' + e.message;
-    }
+/* ---------------- SYSTEM ---------------- */
+routes.system = async () => {
+  app.innerHTML = `${tabbar()}
+    <div class="card"><h2>Connection</h2>
+      <label><span>Repository (owner/name)</span><input id="cRepo" value="${esc(repo())}" /></label>
+      <label><span>Branch</span><input id="cBranch" value="${esc(branch())}" /></label>
+      <label><span>GitHub token</span><input id="cToken" type="password" value="${esc(token())}" placeholder="ghp_..." /></label>
+      <div class="btns"><button class="btn primary" id="cSave">Save</button></div>
+      <div class="msg" id="cMsg"></div>
+      <div class="hint" style="margin-top:8px;">Token ke bina admin demo mode me chalta hai (sirf padh sakte ho).</div>
+    </div>
+    <div class="card"><h2>Backup</h2>
+      <div class="btns"><button class="btn" id="bExp">Export settings</button></div>
+      <div class="msg" id="bMsg"></div>
+    </div>`;
+  wireTabs();
+  $('cSave').addEventListener('click', () => {
+    cfg.repo = $('cRepo').value.trim();
+    cfg.branch = $('cBranch').value.trim() || 'main';
+    cfg.token = $('cToken').value.trim();
+    saveCfg();
+    $('cMsg').className = 'msg ok';
+    $('cMsg').textContent = 'Saved';
+    setBadge();
+  });
+  $('bExp').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify({ repo: repo(), branch: branch() }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob); a.download = 'hisu-admin-settings.json'; a.click();
   });
 };
 
-
-/* ---------------------- PIN lock ---------------------- */
-const PIN_KEY = 'hisu_admin_pin';
-const UNLOCK_KEY = 'hisu_admin_unlocked';
-
-async function hashPin(pin) {
-  try {
-    if (crypto && crypto.subtle) {
-      const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('hisu:' + pin));
-      return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
-    }
-  } catch (e) {}
-  return 'plain:' + btoa('hisu:' + pin);   // file:// fallback
-}
-
-function lockScreen(mode) {
-  const setup = mode === 'setup';
-  app.innerHTML = `
-    <div class="card" style="margin-top:40px;text-align:center;">
-      <div style="font-size:2rem;margin-bottom:6px;">🔒</div>
-      <div style="font-size:.95rem;font-weight:800;margin-bottom:4px;">${setup ? 'Set a 4-digit PIN' : 'Enter PIN'}</div>
-      <div class="hint" style="margin-bottom:12px;">${setup ? 'Admin panel kholne ke liye PIN banao.' : 'Admin panel locked hai.'}</div>
-      <input id="pin1" type="password" inputmode="numeric" maxlength="4" placeholder="••••" style="text-align:center;font-size:1.4rem;letter-spacing:.5em;" />
-      ${setup ? '<div style="height:8px"></div><input id="pin2" type="password" inputmode="numeric" maxlength="4" placeholder="dobara likho" style="text-align:center;font-size:1.1rem;" />' : ''}
-      <div class="btns" style="margin-top:12px;"><button class="btn primary" id="pinGo" style="flex:1">${setup ? 'Set PIN' : 'Unlock'}</button></div>
-      <div class="msg" id="pinMsg"></div>
-      ${setup ? '' : '<button class="back" id="pinForgot" style="margin-top:10px;">PIN bhool gaye? Reset karo</button>'}
-    </div>`;
-  const go2 = async () => {
-    const a = $('pin1').value.trim();
-    const msg = $('pinMsg');
-    if (!/^[0-9]{4}$/.test(a)) { msg.className = 'msg err'; msg.textContent = '4 digit ka PIN daalo'; return; }
-    if (setup) {
-      const b = $('pin2').value.trim();
-      if (a !== b) { msg.className = 'msg err'; msg.textContent = 'Dono PIN match nahi kar rahe'; return; }
-      localStorage.setItem(PIN_KEY, await hashPin(a));
-      go('home');
-      return;
-    }
-    const saved = localStorage.getItem(PIN_KEY);
-    if ((await hashPin(a)) === saved) {
-      go('home');
-    } else {
-      msg.className = 'msg err';
-      msg.textContent = 'Galat PIN';
-      $('pin1').value = '';
-    }
-  };
-  $('pinGo').addEventListener('click', go2);
-  $('pin1').addEventListener('keydown', (e) => { if (e.key === 'Enter') go2(); });
-  if (setup) $('pin2').addEventListener('keydown', (e) => { if (e.key === 'Enter') go2(); });
-  const f = $('pinForgot');
-  if (f) f.addEventListener('click', () => {
-    if (!confirm('PIN aur token dono hat jayenge. Aage badhein?')) return;
-    localStorage.removeItem(PIN_KEY);
-    localStorage.removeItem('hisu_admin_token');
-    sessionStorage.removeItem(UNLOCK_KEY);
-    token = '';
-    location.reload();
-  });
-  $('pin1').focus();
-}
-
-function startApp() {
-  // har page load par PIN (reload par bhi)
-  if (!localStorage.getItem(PIN_KEY)) { lockScreen('setup'); return; }
-  lockScreen('lock');
-}
-
-/* ---------------------- start ---------------------- */
-startApp();
+/* ---------------- boot ---------------- */
+setBadge();
+go('learn');
 </script>
 </body>
 </html>

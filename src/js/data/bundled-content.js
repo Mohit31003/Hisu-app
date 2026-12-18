@@ -4399,618 +4399,413 @@ window.FHNotices = [
 ];
 window.FHBankRates = {
   "version": 1,
-  "updatedOn": "2026-12-15",
-  "note": "Indicative FD rates for general citizens under ₹3 crore. Rates change often — confirm with the bank before opening a deposit.",
+  "updatedOn": "2026-12-18",
+  "note": "Retail deposits below Rs 3 crore. Confirm with the bank before booking.",
   "banks": [
     {
       "id": "hdfc",
       "name": "HDFC Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 5000,
-      "rates": {
+      "fd": {
         "1y": 6.6,
         "2y": 7,
         "3y": 7,
         "5y": 7
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": 3,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "icici",
       "name": "ICICI Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 10000,
-      "rates": {
+      "fd": {
         "1y": 6.7,
         "2y": 7,
         "3y": 7,
         "5y": 7
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": null,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "sbi",
       "name": "State Bank of India",
-      "type": "Public",
+      "group": "public",
       "minDeposit": 1000,
-      "rates": {
+      "fd": {
         "1y": 6.5,
         "2y": 6.75,
         "3y": 6.75,
         "5y": 6.5
       },
-      "url": "Googglw. Com"
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": 2.7,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "Googglw. Com",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "axis",
       "name": "Axis Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 5000,
-      "rates": {
+      "fd": {
         "1y": 6.7,
         "2y": 7,
         "3y": 7.1,
         "5y": 7
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": null,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "kotak",
       "name": "Kotak Mahindra Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 5000,
-      "rates": {
+      "fd": {
         "1y": 6.9,
         "2y": 7,
         "3y": 7,
         "5y": 6.9
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": 7,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "bob",
       "name": "Bank of Baroda",
-      "type": "Public",
+      "group": "public",
       "minDeposit": 1000,
-      "rates": {
+      "fd": {
         "1y": 6.85,
         "2y": 7,
         "3y": 7,
         "5y": 6.5
       },
-      "url": "goolgle.com"
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": 7.25,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "goolgle.com",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "pnb",
       "name": "Punjab National Bank",
-      "type": "Public",
+      "group": "public",
       "minDeposit": 1000,
-      "rates": {
+      "fd": {
         "1y": 6.8,
         "2y": 6.85,
         "3y": 6.85,
         "5y": 6.5
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": null,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "idfc",
       "name": "IDFC FIRST Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 10000,
-      "rates": {
+      "fd": {
         "1y": 7.25,
         "2y": 7.5,
         "3y": 7.5,
         "5y": 7.25
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": 7.25,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "yes",
       "name": "YES Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 10000,
-      "rates": {
+      "fd": {
         "1y": 7.25,
         "2y": 7.5,
         "3y": 7.75,
         "5y": 7.25
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": 7.25,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "indusind",
       "name": "IndusInd Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 10000,
-      "rates": {
+      "fd": {
         "1y": 7.25,
         "2y": 7.5,
         "3y": 7.5,
         "5y": 7.25
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": null,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "federal",
       "name": "Federal Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 1000,
-      "rates": {
+      "fd": {
         "1y": 6.8,
         "2y": 7,
         "3y": 7,
         "5y": 6.6
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": null,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     },
     {
       "id": "bandhan",
       "name": "Bandhan Bank",
-      "type": "Private",
+      "group": "private",
       "minDeposit": 1000,
-      "rates": {
+      "fd": {
         "1y": 7.5,
         "2y": 7.75,
         "3y": 7.75,
         "5y": 7.25
       },
-      "url": ""
+      "special": [],
+      "seniorExtra": 0.5,
+      "savings": null,
+      "savingsSlabs": [],
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": false,
+      "url": "",
+      "checkedOn": "2026-12-15"
     }
   ]
 };
-window.FHRateSets = {
-  "credit-cards": {
-    "id": "credit-cards",
-    "title": "Credit cards",
-    "updatedOn": "2026-12-15",
-    "note": "Fees and benefits change often — confirm with the issuer before applying.",
-    "ctaLabel": "Apply",
-    "items": [
-      {
-        "id": "hdfc-millennia",
-        "name": "HDFC Millennia",
-        "sub": "Cashback on online spends",
-        "highlight": "5% cashback",
-        "score": 5,
-        "details": [
-          {
-            "label": "Annual fee",
-            "value": "₹1,000"
-          },
-          {
-            "label": "Waiver",
-            "value": "₹1L spend"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "sbi-cashback",
-        "name": "SBI Cashback Card",
-        "sub": "Flat cashback, no categories",
-        "highlight": "5% online",
-        "score": 5,
-        "details": [
-          {
-            "label": "Annual fee",
-            "value": "₹999"
-          },
-          {
-            "label": "Waiver",
-            "value": "₹2L spend"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "axis-ace",
-        "name": "Axis ACE",
-        "sub": "Utility + offline rewards",
-        "highlight": "4% bills",
-        "score": 4,
-        "details": [
-          {
-            "label": "Annual fee",
-            "value": "₹499"
-          },
-          {
-            "label": "Waiver",
-            "value": "₹5L spend"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "icici-amazon",
-        "name": "ICICI Amazon Pay",
-        "sub": "Amazon spends",
-        "highlight": "5% Amazon",
-        "score": 4.5,
-        "details": [
-          {
-            "label": "Annual fee",
-            "value": "Nil"
-          },
-          {
-            "label": "Note",
-            "value": "Prime only"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "hdfc-infinia",
-        "name": "HDFC Infinia",
-        "sub": "Lounge + high value",
-        "highlight": "10 pts/₹150",
-        "score": 3,
-        "details": [
-          {
-            "label": "Annual fee",
-            "value": "₹12,500"
-          },
-          {
-            "label": "Waiver",
-            "value": "₹10L spend"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "kotak-league",
-        "name": "Kotak League",
-        "sub": "Mid-range rewards",
-        "highlight": "4 pts/₹150",
-        "score": 3.5,
-        "details": [
-          {
-            "label": "Annual fee",
-            "value": "₹1,499"
-          },
-          {
-            "label": "Waiver",
-            "value": "₹2L spend"
-          }
-        ],
-        "url": ""
-      }
-    ]
+window.FHRateSets = {};
+window.FHGovRates = {
+  "version": 3,
+  "updatedOn": "2026-12-16",
+  "source": "Finance Ministry (small savings) — verify before use",
+  "savings": {
+    "ppf": {
+      "rate": 7.1,
+      "limit": 150000,
+      "years": 15
+    },
+    "ssy": {
+      "rate": 8.2,
+      "limit": 150000,
+      "years": 21
+    },
+    "scss": {
+      "rate": 8.2,
+      "limit": 3000000,
+      "years": 5
+    },
+    "nsc": {
+      "rate": 7.7,
+      "years": 5
+    },
+    "kvp": {
+      "rate": 7.5
+    },
+    "mis": {
+      "rate": 7.4,
+      "singleLimit": 900000,
+      "jointLimit": 1500000,
+      "years": 5
+    },
+    "taxSaverFd": {
+      "years": 5
+    },
+    "fd": {
+      "rate": 6.5
+    },
+    "rd": {
+      "rate": 7
+    }
   },
-  "home-loans": {
-    "id": "home-loans",
-    "title": "Home loans",
-    "updatedOn": "2026-12-15",
-    "note": "Rates are indicative for salaried borrowers — your final rate depends on credit score and property.",
-    "ctaLabel": "Check rate",
-    "items": [
+  "tax": {
+    "fy": "2026-27",
+    "cess": 4,
+    "limit80c": 150000,
+    "newRegimeRebateLimit": 1200000,
+    "newRegimeSlabs": [
       {
-        "id": "sbi-home",
-        "name": "State Bank of India",
-        "sub": "Floating · EBLR linked",
-        "highlight": "8.25%",
-        "score": 8.25,
-        "details": [
-          {
-            "label": "Processing fee",
-            "value": "0.35%"
-          },
-          {
-            "label": "Max tenure",
-            "value": "30 years"
-          }
-        ],
-        "url": ""
+        "upto": 400000,
+        "rate": 0
       },
       {
-        "id": "hdfc-home",
-        "name": "HDFC Bank",
-        "sub": "Floating · repo linked",
-        "highlight": "8.35%",
-        "score": 8.35,
-        "details": [
-          {
-            "label": "Processing fee",
-            "value": "₹3,000 + GST"
-          },
-          {
-            "label": "Max tenure",
-            "value": "30 years"
-          }
-        ],
-        "url": ""
+        "upto": 800000,
+        "rate": 5
       },
       {
-        "id": "icici-home",
-        "name": "ICICI Bank",
-        "sub": "Floating",
-        "highlight": "8.40%",
-        "score": 8.4,
-        "details": [
-          {
-            "label": "Processing fee",
-            "value": "0.5%"
-          },
-          {
-            "label": "Max tenure",
-            "value": "30 years"
-          }
-        ],
-        "url": ""
+        "upto": 1200000,
+        "rate": 10
       },
       {
-        "id": "bob-home",
-        "name": "Bank of Baroda",
-        "sub": "Floating",
-        "highlight": "8.15%",
-        "score": 8.15,
-        "details": [
-          {
-            "label": "Processing fee",
-            "value": "₹8,500"
-          },
-          {
-            "label": "Max tenure",
-            "value": "30 years"
-          }
-        ],
-        "url": ""
+        "upto": 1600000,
+        "rate": 15
       },
       {
-        "id": "lic-hfl",
-        "name": "LIC HFL",
-        "sub": "Floating",
-        "highlight": "8.50%",
-        "score": 8.5,
-        "details": [
-          {
-            "label": "Processing fee",
-            "value": "0.25%"
-          },
-          {
-            "label": "Max tenure",
-            "value": "30 years"
-          }
-        ],
-        "url": ""
+        "upto": 2000000,
+        "rate": 20
       },
       {
-        "id": "axis-home",
-        "name": "Axis Bank",
-        "sub": "Floating",
-        "highlight": "8.60%",
-        "score": 8.6,
-        "details": [
-          {
-            "label": "Processing fee",
-            "value": "1%"
-          },
-          {
-            "label": "Max tenure",
-            "value": "30 years"
-          }
-        ],
-        "url": ""
+        "upto": 2400000,
+        "rate": 25
+      },
+      {
+        "upto": null,
+        "rate": 30
       }
     ],
-    "sortDir": "asc"
-  },
-  "savings-accounts": {
-    "id": "savings-accounts",
-    "title": "Savings accounts",
-    "updatedOn": "2026-12-15",
-    "note": "Rates on balances up to ₹1 lakh unless stated. Minimum balance rules apply.",
-    "ctaLabel": "Open account",
-    "items": [
+    "oldRegimeSlabs": [
       {
-        "id": "idfc-savings",
-        "name": "IDFC FIRST Bank",
-        "sub": "Up to ₹1L · zero balance option",
-        "highlight": "7.25%",
-        "score": 7.25,
-        "details": [
-          {
-            "label": "Min balance",
-            "value": "₹0"
-          },
-          {
-            "label": "Above ₹1L",
-            "value": "7.75%"
-          }
-        ],
-        "url": ""
+        "upto": 500000,
+        "rate": 5
       },
       {
-        "id": "yes-savings",
-        "name": "YES Bank",
-        "sub": "Savings plus",
-        "highlight": "7.25%",
-        "score": 7.25,
-        "details": [
-          {
-            "label": "Min balance",
-            "value": "₹10,000"
-          },
-          {
-            "label": "Above ₹1L",
-            "value": "7.25%"
-          }
-        ],
-        "url": ""
+        "upto": 1000000,
+        "rate": 20
       },
       {
-        "id": "kotak-savings",
-        "name": "Kotak 811",
-        "sub": "Digital savings",
-        "highlight": "7.00%",
-        "score": 7,
-        "details": [
-          {
-            "label": "Min balance",
-            "value": "₹0"
-          },
-          {
-            "label": "Above ₹5L",
-            "value": "6.00%"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "hdfc-savings",
-        "name": "HDFC Bank",
-        "sub": "Regular savings",
-        "highlight": "3.00%",
-        "score": 3,
-        "details": [
-          {
-            "label": "Min balance",
-            "value": "₹10,000"
-          },
-          {
-            "label": "Above ₹50L",
-            "value": "3.50%"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "sbi-savings",
-        "name": "State Bank of India",
-        "sub": "Regular savings",
-        "highlight": "2.70%",
-        "score": 2.7,
-        "details": [
-          {
-            "label": "Min balance",
-            "value": "₹3,000"
-          },
-          {
-            "label": "Above ₹10L",
-            "value": "3.00%"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "postoffice-savings",
-        "name": "Post Office Savings",
-        "sub": "Government scheme",
-        "highlight": "4.00%",
-        "score": 4,
-        "details": [
-          {
-            "label": "Min balance",
-            "value": "₹500"
-          },
-          {
-            "label": "Limit",
-            "value": "No cap"
-          }
-        ],
-        "url": ""
+        "upto": null,
+        "rate": 30
       }
-    ]
-  },
-  "insurance": {
-    "id": "insurance",
-    "title": "Health insurance",
-    "updatedOn": "2026-12-15",
-    "note": "Premiums are indicative for a 30-year-old individual, ₹10 lakh cover. Confirm with the insurer.",
-    "ctaLabel": "See plan",
-    "items": [
+    ],
+    "oldRegimeExemption": {
+      "below60": 250000,
+      "60to80": 300000,
+      "above80": 500000
+    },
+    "rebate87aLimit": 500000,
+    "rebate87aMax": 60000,
+    "standardDeductionNew": 75000,
+    "standardDeductionOld": 50000,
+    "surcharge": [
       {
-        "id": "niva-bupa",
-        "name": "Niva Bupa ReAssure",
-        "sub": "₹10L · no room rent cap",
-        "highlight": "₹9,800/yr",
-        "score": 4.6,
-        "details": [
-          {
-            "label": "Waiting",
-            "value": "3 years"
-          },
-          {
-            "label": "Restore",
-            "value": "Unlimited"
-          }
-        ],
-        "url": ""
+        "above": 5000000,
+        "rate": 10
       },
       {
-        "id": "star-health",
-        "name": "Star Health Family",
-        "sub": "₹10L · family floater",
-        "highlight": "₹11,200/yr",
-        "score": 4.4,
-        "details": [
-          {
-            "label": "Waiting",
-            "value": "3 years"
-          },
-          {
-            "label": "Restore",
-            "value": "Once a year"
-          }
-        ],
-        "url": ""
+        "above": 10000000,
+        "rate": 15
       },
       {
-        "id": "hdfc-ergo",
-        "name": "HDFC ERGO Optima",
-        "sub": "₹10L · no sub-limits",
-        "highlight": "₹10,400/yr",
-        "score": 4.5,
-        "details": [
-          {
-            "label": "Waiting",
-            "value": "3 years"
-          },
-          {
-            "label": "Restore",
-            "value": "Unlimited"
-          }
-        ],
-        "url": ""
+        "above": 20000000,
+        "rate": 25
       },
       {
-        "id": "icici-lombard",
-        "name": "ICICI Lombard Health",
-        "sub": "₹10L · cashless network",
-        "highlight": "₹10,900/yr",
-        "score": 4.3,
-        "details": [
-          {
-            "label": "Waiting",
-            "value": "4 years"
-          },
-          {
-            "label": "Restore",
-            "value": "Once a year"
-          }
-        ],
-        "url": ""
-      },
-      {
-        "id": "care-health",
-        "name": "Care Health Care",
-        "sub": "₹10L · day care cover",
-        "highlight": "₹9,200/yr",
-        "score": 4.2,
-        "details": [
-          {
-            "label": "Waiting",
-            "value": "3 years"
-          },
-          {
-            "label": "Restore",
-            "value": "Unlimited"
-          }
-        ],
-        "url": ""
+        "above": 50000000,
+        "rate": 37
       }
-    ]
+    ],
+    "surchargeCapNewRegime": 25
+  },
+  "retirement": {
+    "epsSalaryCap": 15000,
+    "epsMinPension": 1000,
+    "epsMaxPension": 7500
   }
 };
 window.FHNews = {
@@ -5198,7 +4993,11 @@ window.FHPicks = {
       "sections": [
         {
           "h": "Here is the list of Best Credit Cards",
-          "p": "Select thee ten most Fav Credit Cards"
+          "p": "Select thee ten most Fav Credit Cards",
+          "link": {
+            "label": "Official RBI page",
+            "url": "https://www.rbi.org.in"
+          }
         },
         {
           "h": "SBI Cresit card",
@@ -5215,7 +5014,17 @@ window.FHPicks = {
         "url": "",
         "partner": false
       },
-      "related": []
+      "related": [],
+      "links": [
+        {
+          "label": "RBI guidelines on cards",
+          "url": "https://www.rbi.org.in"
+        },
+        {
+          "label": "Compare travel cards",
+          "url": "https://www.hisu.app"
+        }
+      ]
     },
     {
       "id": "international-travel-card",

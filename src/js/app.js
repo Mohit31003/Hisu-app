@@ -520,7 +520,19 @@
         return;
       }
 
+      if (state.page === 'gov-rates') {
+        window.FHUIGovRates.render(els.mainView, {
+          onBack: () => { state.page = null; state.tab = 'more'; render(); }
+        });
+        return;
+      }
+
       if (state.page === 'bank-rates') {
+        window.FHUIRatesBoard.render(els.mainView, { onNotify: showToast });
+        return;
+      }
+
+      if (state.page === 'bank-rates-old') {
         window.FHUIBankRates.render(els.mainView, {
           onBack: () => { state.page = null; state.tab = 'tools'; render(); },
           onNotify: showToast
@@ -721,6 +733,8 @@
           onOpenCategory: (id) => { state.learnCatId = id; state.page = 'learn-cat'; render(); },
           onOpenTool: openTool,
           onOpenGlossary: () => { state.page = 'glossary'; render(); },
+          onOpenGovRates: () => { state.page = 'gov-rates'; render(); },
+          onOpenBankRates: () => { state.page = 'bank-rates'; render(); },
           onOpenDates: () => { state.page = 'learn-dates'; render(); },
           onOpenRates: () => { state.page = 'learn-rates'; render(); },
           onOpenArticle: (id) => { state.articleId = id; state.page = 'learn-article'; render(); },

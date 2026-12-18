@@ -18,7 +18,11 @@
       "sections": [
         {
           "h": "Here is the list of Best Credit Cards",
-          "p": "Select thee ten most Fav Credit Cards"
+          "p": "Select thee ten most Fav Credit Cards",
+          "link": {
+            "label": "Official RBI page",
+            "url": "https://www.rbi.org.in"
+          }
         },
         {
           "h": "SBI Cresit card",
@@ -35,7 +39,17 @@
         "url": "",
         "partner": false
       },
-      "related": []
+      "related": [],
+      "links": [
+        {
+          "label": "RBI guidelines on cards",
+          "url": "https://www.rbi.org.in"
+        },
+        {
+          "label": "Compare travel cards",
+          "url": "https://www.hisu.app"
+        }
+      ]
     },
     {
       "id": "international-travel-card",
