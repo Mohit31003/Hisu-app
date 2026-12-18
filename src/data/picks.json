@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-18",
   "items": [
     {
       "id": "best-credit-cards-in-2027",
@@ -129,7 +129,7 @@
       "cta": {
         "label": "See card rates",
         "url": "",
-        "partner": true
+        "partner": false
       },
       "related": [
         "international-travel-card",

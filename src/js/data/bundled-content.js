@@ -4813,6 +4813,38 @@ window.FHNews = {
   "updatedOn": "2026-12-18",
   "items": [
     {
+      "id": "n-1797597600000-626-th-meeting",
+      "title": "626 th Meeting of Central Board of the Reserve Bank of India",
+      "summary": "",
+      "source": "RBI press releases",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "n-1797577967000-1-2027-upi",
+      "title": "1 जनवरी 2027 से UPI, क्रेडिट कार्ड, बैंक लोन रिकवरी और ITR से जुड़े कई नियम बदलने वाले हैं. HDFC और ICICI Bank के SMS अलर्ट नियमों में बदलाव होगा, जबकि Canara और Axis Bank के क्रेडिट कार्ड नियम भी बदलेंगे. वहीं, देर से रिवाइज्ड ITR फाइल करने पर अतिरिक्त फीस देनी पड़ सकती है. #creditcard #creditcard #upi #banking",
+      "summary": "",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMijAZBVV95cUxQQV9FZWxyejJLT0xLRjN6a0RSWElzZEZSdGtCaDJDUVRianpYSjEyU1Z2M2dxa01Ha1ltU0w1NW1tdmZDYzlXRW5INTJnV1YyTEdSdkk5aFVObHJOODdzOVA1VWhJeGpTbGkwdGNKTlMtZjQyaml6RTJ5Yk1ETmJ1V0o2YVBNNFZkdDZFT1AtTjltemVxVzZLZWkyd1hhZFBDQ1pjTjlJM19MQllMNGo0TnZNbkw0dG1rWXZlVzdTaEhVMkF6RjlVbmVZSkJwVjRxdHFDMnBhVDI2VWJ2NWhQaVRfWjhVS3JiWHBTQlJEWUFSOTN5XzlyUmNfSXQyeWNsMlJ3MjNseDJSNW1wcmU5RUlLQU13VmV1V3h2Ul9nVGJHVWd2RnV6cWV1Y0ZMT3lfOUxEVjR5NGxoSEVCWHdwU19BZWJKNFFnbTZobUZydVBpTnFibGk0STlGQkFMREQ0Wms2NGZHNnQ3S3Q4bmxJb19CM2VmQk5xc21QSnRIakFqd2pzWlN4U3lTVU9IRlVEY3hhYllPdDdSYlBBTUdtcjd0SnlsaVplM0NKRXhvLTNFbENkdF95eUVRbFhjazRNZDNsNWdlajJPNjhycmFjMVduZzNCM3VIczZtS2tER0VGbE84Z2g4VWZJeWFELUl6MHhNWm5uWmZsNV9uTmlGU2EzUXdFdnhCb1pmS3BqaEdKOExZLWFNckx4RnZaa1hoWlpaYmpmTnh3MUJYZUZkZzBmYXdoZFVyZXhIdm9FUmNscHAtdnllbmxwS3Q4cC1SdVZpOHJvOFNNWjd4UnJPbFJPUnNlRzFMX1E3ZnRZNDhBSGtIZkE0ZC1lLXV1VDFsN3BUSEFuTDVGTzh2bnNRME9RU3A1UmV0UjJmX1I0VlhzRmNtMl96dTJFWXdUS29UZVFYMXlsM1QxSi1YakcwMDV6aWs5SHNWQXBjMFUzbHVaRUtOU3ZwQmdMUFFpcmE2ZEdRaFBXMGg4dUJfc0tNNGV2bU8zU1ZkMVA3NnZRckhRY1g4RG85T2ctUjU?oc=5",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "n-1797574769000-nri-woman-gets",
+      "title": "NRI woman gets ₹10.53 lakh tax relief under Section 54 despite not filing ITR: Why ITAT Jaipur ruled in her favour",
+      "summary": "",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcUFuSU5LWGdVSUJEeV96b200VC1mWFFRWXk1T1FGTnh6cGYzVU1TSFVYRDkzY2M5X1UtbkdnTkx2NW1PN25nQXVkdU9UM09hS3M3c3R4ZWxsZlduYWVrV3ItSmFTUEk5N01wWnJxNGNlWWpGdXljd3VwOUVYMnB4R0YwM3NFSUxNY3VrMTJ3N2w5TUFMczFrOFRJSkFYWjRReE9BZmtWYk5Kbk1HSm42VFE2NEExNTFlSUplZUNnQkpsV0JHczQzSWxGbFpXbVFVWGVvcV90WG5CYUtfN25sX2ZBR3UxNzV0bzRfZjYzMENueEpJYUt0SUN6VkR4MElWUGp1bXdnNEkxbERv0gGSAkFVX3lxTE9SeGViS0hRZVhqZ29SV2hwX0gzWjJHZzdabmE0X0dtWkVIazRvV2RwQWlTR2p3enNGMDFPZ25LMEY2R1U0RjdOQkV6RTl2U2R1aVR6SkJ2YXBieDVKYS1XcmJVTTVoQXRtenJJTzZtRGJDVVFiTTNSN3NfazE0ODQwaG5NdF90SUxoSFctNUV4V2M2ZF9tYUZNWjYwRzgtWE1YWFRDeFYxcTFaNWs2YnZ0aXppNFpsWk1pYVdqSXRDcVZvMUdvVXpud19fdkdwS29DcVljNkNjU0pERjk0QnJGSlktZndxQ05YbXJkeF9sc2ltN2k0QkhZWFAzeHVQV0twUDMzc29oVTJiS1U4Sm1aMWc?oc=5",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "n-1797566511000-nippon-amc-case",
+      "title": "Nippon AMC Case: SEBI Settles, CBI Prosecutes",
+      "summary": "",
+      "source": "BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2lUYmVYd3FuRDF1QV9TQVdPY0M5S002YWFxdWhmR282STJwaXl5ZXlZT1R0ZjRLRU5MUmlSaWpiQXlNNlRUQW5tRUhtekFaUjZMOGR5N3BQc2o4bUNaMXJPVFNGZW5qZDloeTh6R3ZHVlUtVlRJXzVDeHJwMzJjdDRpOHctVVdab0ZYekd3SlA?oc=5",
+      "date": "2026-12-18"
+    },
+    {
       "id": "n-1797571500000-last-date-to",
       "title": "Last Date To File ITR For FY 2026-27 With Tax Penalties",
       "summary": "",
@@ -4829,6 +4861,22 @@ window.FHNews = {
       "date": "2026-12-18"
     },
     {
+      "id": "n-1797516333000-sebi-settlement-in",
+      "title": "SEBI Settlement in ₹263 Crore Reliance Home Finance Case Draws Scrutiny Amid CBI Chargesheet",
+      "summary": "",
+      "source": "The 420.in",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMjA5aGk5RHl2bHJyX28zZTV2aVU0dmZySTROQi1mSG1YMEZDUWYtXzFBYVl3Vk9EbERGQ1l5V2pzRElpQnRFNnRoODdla3M2emE2Ykh1SUxHc2d0YW10RDFfQm5YNEJPWWpuanExaHIxRHJiTGp2TnZPWFdHdG9rVnVqMVdjWlJUbXZpekRRSHFfUGczTktBUHZoWVhCN0xZUXZzNFpGak9seFVqTThYQ3c1RklKS1RQWGw4?oc=5",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "n-1797515166000-home-loan-balance",
+      "title": "Home loan balance transfer: Why a lower rate may not mean a better deal",
+      "summary": "",
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVFVtRWpwRkJEaWxua3FfdGxWUmZvbUpiT0pZd0lTWjZMOXRmbG5EODQtQThaVmYtcFBuVUZqa19zVGt0Vk9mcGdEenEtTGN4aEJaLS1PYk9temo5Snd2Rl9SVm0zcVBLWnk0Q3dJLUt4VWdyc0dSQWp5aDN3QUhSa3NFWXJGT0lhXzhDU3JDNl9rLUpQdXNYZFZnbkRXaGZKQW5PT0Z3d0c4UHVIN1N3VnYzLUpHeUZ3YlZmenBSRVhrUFppQ0hhdjhnMl94NUdkQ0JyRnFKTHlNNmVBNk13cGJRQVI3OG5jQ3JPQUYtWdIB9AFBVV95cUxOZ3BiaGJ4S0UwMENPYTQ1NnU4a3hRSWhZak0wR3lzTkR1UlFaVmM5QlU2QlU0YlB2WlF4bm5UYjVIcVFGMGtSTXkzS3d1Q1h2RXpSMkZmMGl3SDA3RFN3TnBjSW9XZ2szUzljR0pXSHYwWnRnRy02OEdZZG54NUdjc3cxYTh6V2ltTTVFd19GaXAyamQ2RGhmb0NUdDNoajV0bjdINTNkcVpwaEU3T1JlX1E4ay1RVTZvSHRBMmMwVUVTS1M5XzVWVktZR2xSbldzdEg5MnZiaVZlSXJDaThBcGh3R2I2cjgwQk91SnphaWE2eEcx?oc=5",
+      "date": "2026-12-17"
+    },
+    {
       "id": "n-1797502190000-overpaying-your-credit",
       "title": "Overpaying your credit card for a big-ticket purchase? Check ICICI, Axis Bank, SBI and PNB rules first",
       "summary": "",
@@ -4843,6 +4891,14 @@ window.FHNews = {
       "source": "Upstox",
       "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQaWVUb2FxX3RFZFlJNGI4bW91Qlk0M0gtVFBBUXJadUlKbjgtbGhWdTA2alRoYXptYTBUbmxUWl9nZHUwWmNRQ19tODFQOVd5bmFSZ3ZrcW9aUE9vWkdHRUx4Rzlaa0tSRlR4YkJwTzVFOEpNTDFvQ0FPMF9GYjk4dFBDWFVBVXRjTmx3RTlJelBibnVsbzZvd2VJajk1cWRvendHeTE5UGNlOGZNcWo5RUJkaEhzdjB1RUNTZWsxcG9jOFB6cEFfM2licDFKRk5kbjBGRHJpSWo3dFRXSlYyR2YxYVI2RzRjd01JXzZfOWUxc0lSWUdUZFRtQW9rRWM0Qi1lTGxfaUxvWlZZX21QNzViYjlmcEdILW5aM2syMGp5MU5rZXRiUFJmWmtWOXRvWXZoUmRaQmZFUmpLRk1QZjJTcDd1ODFMSklUNDFVUkU5WkFPajZZMTZUYjZ0MWx0cHltUFFkYw?oc=5",
       "date": "2026-12-17"
+    },
+    {
+      "id": "n-1797431100000-an-american-man",
+      "title": "An American man went through bankruptcy to clear his debts and applied for a new credit card two months l",
+      "summary": "",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOMTVLOG9uMDV5d2w3Wl9BVFVfbHhjeEhoNkNHOGo5aW1ZZ1NEV0M2SzBxRHFRYTlhandWLWU4VllHbEVERzdna2t4TThXU2FVdXJjc0s0ZWVwWmc1N0VUc1N4Uk9hLTBDRFNyV0U0bEpNQzhhWUQtakNOSGVkWUdIZkZoTjZrRU9XSzdrX1FpZlM5UThyRWtOZ3huSmJMM2p1Zlh6UWttczB0SFNDRGo0NXpIZ24zaTl5UU5HMVVCdWMyOV9xa3JCT1M5SW44LVhGaTMzbDc0WTNHYVJHdVJfaFZMXzFaWjVyeTF0aWxsMXlaTFFkaVR1a2NBVVpaRzVEQWRwUmdzYmh2UUgwX01sX2dHcXRhcU9NbWE1Uk9OM3J0OTdiLUxOdXRRV2RSZE1qUXBIYVZnQ1hPaHl2V3lraXU0YmE3RXprbXVYQTNoMnV0dVFRNGl4X3J3Q0pEWEF4TWM5RGZiMUQ1UWxUWHltWmhLY0xIZ1E0dGNGTmM4V1B4cDJUTFpZM2dZUW9Uc1JYRUhQMlh4OTLSAZ4DQVVfeXFMTVBPOFRId3pfdVk2VzRodEp2bThJczVwcnJxMDB2SEZELXhHNzB5OWFpQkNGbU0xb1pxbndpUmNjVGc3QVhUYW16OXNXMDBfYWtKaFViRXpFTzRLMWZfdHE2cVA2TDQ1Qk9yRS1XaU9TYnVsX2JLeUlZVm54WFBpRHQyWDF2ZTV3Uk5jMWZDX1A4OHpYc1hzTWUyc2tCQWIyY1k5em8xRWVpUzU1R1JQUUp0Q1pvM19ad1N3d2J2LUpvQ3Z0MDdHLTc1QzRjR1FwUVhRaFNmT3ZLZUVMM0J6OXBNNl9Kc3RkNE1fVENTaGI3ZU5FUVlSTkxaMDdnM2VULUVVcXQweGlnRklnQzVWbzA4UzRyZ2FndkZBRkFFQnk4dG5wdGxma2JjaFllYzBWeFUxSHh2VTJEeDVMd0dqOW9oZUhyc3I0WDFQOTI4S0dJcThacWl6bWxwckRPSnhZVDVnVW5uaVVuRlpNUnFsd04wS001eklWM1hCc2h5cWxyUldFUUlueUlyTWx2NHZOUFVRcmt6alNkOEdsVGtB?oc=5",
+      "date": "2026-12-16"
     },
     {
       "id": "n-1797435451000-your-whatsapp-may",
@@ -4877,6 +4933,30 @@ window.FHNews = {
       "date": "2026-12-16"
     },
     {
+      "id": "n-1797342096000-sebi-directs-mutual",
+      "title": "SEBI directs mutual funds to disclose top executives' total pay",
+      "summary": "",
+      "source": "NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTzhFYnpWdG14Um5IVzE1RFRPajNTVXBtNmFMdm9pcmdnS0xIUWVfWko3bW02NzE5MnJwZVdRY3V4LUpleDF1ekdxb1lnSDNhNFFFWi1uZHlYUTJtUE9MdGV2cngxZWxDRkZzZlBuUHNaOW85eFR0eU5Cc3JZT095cFVQcFZ2ejdxUXZiNUVqYmxndU1xNDNnTnlvMFg1WkxXTTVaUTN3RkJ4b3VtZDJB?oc=5",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "n-1797308537000-ppf-vs-nsc",
+      "title": "PPF vs NSC vs Post Office FD: Where should you invest Rs 1 lakh in 2027?",
+      "summary": "",
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGQ4UkhKQVJLaXZEbVFXT3Yydkhyd042T0VWWE9HbTExb3FVcm41RnRCMDVmMXIxR0h4cmNEUjZZZVZ5djIyRVNXd0JCazFibjlMbGF3dHp6YzVBZHhDZGlxYXltTXVuQm1oa1ZvdEVGRGYzVlg5TV9iYUJfalNJM3dnakJrcFR6N2VlcGkwd2dHTmxiTU1neDBkZzVtdTN6X3JRZTFCZDJUbFVwUEJDLVNOdDl2dnE4bXfSAcABQVVfeXFMT2NXR2ZPSWw0OWw4UnNiOElRVU1RZzhJTVJXcV9keThoSkdFaTlpbTZ6MWpJX0NJZ19TWUZONUctY3N6aHM4OVBISUhFckRFU0thb3dUNnBBb2tMbWJOSmZmbHhXUjlWaUdrUVk4ZTltS3MtZHZNcUZacjBMUGdPUWpkZjFvNk94QmxPQkp5WUxyQlF2dVI0T3F6X2tFRXY5bU1JWjRCR1ItLUhJeW9nRkhaZm1xbjAtUi1EZFlTVjZh?oc=5",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "n-1797317781000-sebi-proposes-new",
+      "title": "SEBI proposes new rules for dormant demat accounts: 6 key proposals investors should know",
+      "summary": "",
+      "source": "Upstox",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMGRISnhzNW1qTms3R0R6Rnh1YkZOdmtERDAyMmNEdXMzaUR5TE5SQ0g2aGRkUFNqV3EtVUR2aW5xMmxZQmRvZ2dyUGozZ1FPM3IzY0NGOXhaM1JWRnZGbUxha1hvSmlFRHF2MVlGTTB3eFd2TkFKcG96LVhCbVlnUi1DNV8wREZ5MnEtTkFQcjVFdmVZMkFobDM2UXRtZzVrb3RFTmduU1k0Y3F5MFdQVThpMjNLMktsLUJxSURuMlhHQ2xsam5kR29rN2lHWU9rMkFQdGUzTHEwOEpaeUxNV2Y0eW5ucGM1YXdabFVFUzhaejcwTlE4QXdjMzByWEp3SWlYa1ZR?oc=5",
+      "date": "2026-12-15"
+    },
+    {
       "id": "n-1797358199000-rbi-keeps-repo",
       "title": "RBI keeps repo rate unchanged at 5.25% in first policy of FY27 after ceasefire in West Asia conflict",
       "summary": "",
@@ -4891,92 +4971,12 @@ window.FHNews = {
       "source": "CAclubindia",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNWNjbUtlN1JIVUh3YTVyWWFRVHdiNXNMN2s0ZGVKTV9acHZpYmdWRU1fNEstTnVldXRFTjZ0dEc5eTlNdzNuQWlZQWNoal9VUGhGQVFFd0swZk9qTGhqenhjUlN0NmN6VTQ5Qmx6WjlMalRmZmxDUlZCSW54N2JMV3NaMUVSOVJ4OW5fRHZGM1lHMVY5NWtNRkFvTmp0Rk9jbEFFNkJPNXZOXy1UNDdfV01BZ2ZLRGRlVWVWNjdnc3lUNC1PVVJsUzBqYWZEWXZnRUlyQllGNl90aEJqWTU4aXlLV2l2RHlaRFZXbWt3?oc=5",
       "date": "2026-12-15"
-    },
-    {
-      "id": "n-1797344464000-mutual-fund-investors",
-      "title": "Mutual fund investors can now ask how much their fund managers are paid under new Sebi rules",
-      "summary": "",
-      "source": "Fortune India",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVGVETm9xcmlHcW1YWUltYkRzRjhhazZBeXZxU1VGVzcxN24xUFFDRmNlUUdwT0hrTzhqT3ItZWxEa0I5RWs2Y2RGVDA2VjhiOG9xY2hWT3M0NzBaQ2pmQzZwd0ZjT1Rval9SV2ZFMlI0T21IN3AwaUFCZ294bFZuUzRuQ2lfOU1mQVByTlBMNHBKODhvNE5GNWVya1lSdy16VlVhamJ0YktpdDd5MXM5YzIzM0Jmc3NLUld0bGxDQjNOM0oxc2xSbE1HTlJEcmU0aUHSAd8BQVVfeXFMT1hjS1BodF9BcUJDZ3U4VkZ3dGpxN3dxMmJSZ0lWMnl2OTJpeGVKS0JoUlM4aUgzdURXaWN5bUpfVUtjZ3B0YmVBUXVnUmNPYmhUeXl6ZDg1aE03eDJNUnZTa2xpR2M1Qzk2bXVPVGNIS2pGQS10OFE2RFgyRlBSNkxILW9KRHh1bWE0Z1Y2d294VEtDdzhNU1BpRzlDTjlybjliU214cmtHcmc3UUJOZU9lS1ZJNkFfR1BqVFlLQnlzaFdzT1BjdkN2UW1mZjJwQTlXSjZFNWluRkVNRlFTbw?oc=5",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "n-1797310350000-what-an-oci",
-      "title": "What an OCI card changes when you take a home loan in India",
-      "summary": "",
-      "source": "New India Abroad",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM0M0RGdmMllmWDV3djVpemJzbl93UF9tdFBfblBGOXVRaHIzXzNITDlmVDJCUmxJRmlhV3B4RjJZbHllTFpod3ltbUZ4LVhiVDhLdjE0Qm5pN0tlOWZrcHNUbU1RSXFSVkw1WUNncE81eDhLSnBzLU94SVRmaGhFWUpwSFNLSFd5bHdkVTJTZzVPV1QwNk15NkFUazgyR3hKaU1fcQ?oc=5",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "n-1797234446000-sebi-likely-to",
-      "title": "Sebi likely to drop additional disclosure rules for foreign investors",
-      "summary": "",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU0s2UFA1SmhFTTJ2SFZ4REtVX1FGdnVlaFhJeTNJbFhDemhEbFk0dE9wRUdvM2g3RHlUbW9FSjFQM3pRVGZLNkVlVE5WVi1EbEM4aUo3aW1HUmQwNFFBYlFzSHU3VUdITGJ3dGs5SHg4WFlJZDloMnl3ZDhCbjZka2dVSUFzTHFDUXcxMDRCQ000bUhmSVJ6elBJajFobG9kUU1SVnJxVXNGY25FODIyV3phbTNBY2pPSDF1NWppMHFnWDJlNVVfbGhXYXU1RWstb2fSAdcBQVVfeXFMUEtHT1EwdllJdkp6b0JKT3lzemFHNWdJRDFadVlMVlRnUllLUTh4VGQxbDM0OWk1SVRUNUdFc05hSkl6VXNBb2R5ZUFaUHdDczBCd25CYVVLcmRHdW1pS0xxa3BSRzFMZmdoNzhCbzZ1VlhsZTRGaTJ2YWNmcW1DcVItZnZMNGxxM3dJenJjNWJfaXMxeUZkZmhxc29jZ3NCMkl2Vzl5X3FjOE1oSkxwcnFjenBzWktsYXZ1UDJHNHpKMjhnUV9wVXprbFNvamw4cElndHlKUWc?oc=5",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "n-1797217200000-why-the-rbi",
-      "title": "Why the RBI may raise rates further",
-      "summary": "",
-      "source": "The Hindu",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVvQTJGaHlzMWlUdEVmdE5wY3BDMXNjcjZudjE4NnJwZmh0Ukp0aS1mMlBoUGNQWV9wV2ZtcDlVemlsUUNEeWdLYXFlRFUzU1pDeUZLdnkxN1RLVmxUVFNuM2NZZWZtd2liMDNFazRyZEk1cHFiMG9ndy1ZM1p1WC1RTVpJNjZwb0FWQlhzOG1JcGc2YnNfNFdlalNIQdIBpAFBVV95cUxPSGZocHRBZGl0MG9pZy0tMUVkR28zTGVqcmVrczBRWU5Md2YtY2lQdWV3QUNlQm4yWUw5bFJ6ME50bll4eS04aVBnTVV2Y3JIS0FWWEFwUi1adTRMbE5tMlo0U2wtT2MtN01oVE5MT1FYV1h4TDlocko2UFRMMU90cVNOSHoxQ0N2RnN1SFpHSGp4eFBfZWFkcnZKVmZZTzF0Sy1iNQ?oc=5",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "n-1797202141000-americans-homeowners-must",
-      "title": "Americans Homeowners must pay attention to new mortgage rules as credit card users await interest rate cap",
-      "summary": "",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTU5jLXNEMHJ5QmRJQUh6VkhaeUdycWN4YlhWSHRrWHdCRFpJY0JVRU0zT2tRYm1BUjNqcHJJS3daTlZaZjZjanJYbERvRDhBVXRGNUtBN3lqUlBCZk5KQk51MkNhNWhQSDhQYmNBVXRTQUZtRTRVMXZHVTNlallUVFdiTVJDUms3NzdjNFlVU2Q2TzAyM3RUb2dnR2lSSVdIanEzak1HYm92QzlFb0dDRGVRdHpEU0RaMFQ1Y3JBOEdoVlViVVctd2ZZYWc0dFgyZ0Y0TXdwWkpYWUdERldPMGxHN1dZX25vM1d2a2t1ODJxN1FXck5mM0FNSHJFcGlHRV9j0gGIAkFVX3lxTE8xSmN5eFZ6R25NOUZ2amJncF9mMDl2MS1MNDhHM2ttcHFwWlpFekg3UnhqbEcyYmRDN3FjamFNNUd2TDUycGdZZkc5amxEcFJ0Ri1tME9JSFk0QkM4SEUwd2ZJUUxxU0NsaTNwWXd2RV9sZ1JhbkNqSEF3WHJEUFh4ajNWcnB0MHdBejRBOHVpUHpmUURNRHE4cVZJV3VBZGlvdHJPVzNrcUZQcm5HMUZ3REdnTmhEeGVUdWxfNkJhcEFHekwyY1JiWmRmSmVrSXUzdzFVb3dsQlJjR00tcTFLMmt1eVlYMjFRYjByUXVaUXlpX2t0WnVQTlU4b0c0TjB1VDNTTjBhSA?oc=5",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "n-1797164070000-income-tax-2026",
-      "title": "Income tax 2026: From new tax law and HRA relief to TDS and ITR rules — 17 major changes taxpayers should know",
-      "summary": "",
-      "source": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSXJsZzZhN1k5dnNzUmpUQzEtbkE3bS1FQ2xyd3ZCb1RWOHllMHpDYzA3ZGZKSU16cklEWDR3V3lMVjI0cXB6S3YxSzFQVTF5eThpY2ZXMGdQUk9Sc0tRZ0gtQmhBc0U2dm9JT1lnaXBiTDhBMDh5R19qMW9mak02WXZTTkJabXk0S1o1cG93LUhHLTNWdGZLckFDbFgtRGJCSU52REdyeVQzNl8xbjhOSWR6aFQ5aXFxQkNwclNJeGJfTDVFOHJlNVNJelE0aW5IN0hxRE5XX09GZG5fZmE3MWhHQVZuTFVxekNiS2NIRXRlTGJjUkt4dTFOSkExUERGaWdzN3F30gGLAkFVX3lxTE9xX1Bsd1dDSkNEMm1PMEd6c0Z5WXFwV1BmbzVEcklaWHhMWU01THFNbUJpamlFU0FuR3hweDFCYnpYSUc2SVlnSmd5dEp6Skg1UFBzOTZrSWlSM3FXUmoyYm4xTUY0c2ZXOS01UlUwVm4xM3E3N2FRcEZoY2o2TE1icjhLZnhnMWFuaEE4T1FxaVRWOEFISGJjMU8wOGsyTnZQQXBJVV9FV0JpOTdYYnhLMkxISm5GWHdUMnpZVHY1UG42bmtva2w3TV9LX3g2Zks0WllXTWRVN0VwNG5GdGtVVjRrcjU5NHllYWZobVUyaDRiQWw0bVlGV05raWJTU1FHX2NzTzlzalpKOA?oc=5",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "n-1797150905000-sbi-research-expects",
-      "title": "SBI Research Expects No More RBI Rate Hikes in FY27 as Repo Rate Remains at 6% Until March 2027 Rate Outlook",
-      "summary": "",
-      "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdi1OMldiN21SSTZUYmlFenN6Uzg1a3ZhNURxeFFpaVZtTlNwQk5qUFlrSnlnWmk1azNjMS1pVTFtVmJNN3J6LVljeWQybnhQM0RWX3pabmg5dmppTnZSUTZ6T3BoQ1lnYUg2azFvaWRfbXQ3U0VwbTVYTV8zU09UMlFtYTJWMjQ0VzRPYno3Q3VUbXkzU3N5Q2M5ZjM2TEU0WkdXNlBZcF9xWUNTckxnaF9Bbjh4TDlqNE1ILURiaURlY1BtODdpMWZQc3VwRjF3LTg5WWRWc3FSTlJBdEJZRUdSaWk?oc=5",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "n-1796993974000-fd-interest-rates",
-      "title": "FD interest rates up to 8.25%: 15 banks offering the highest returns",
-      "summary": "",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZHQtalVsamJRWW11NFZKcjBTWnZiVzhpQ1dCVURTQXpodG1oX256U01UMnYyZmZBUTJybk1BZU02YktrQUJVbkFKMXB4WkxrbzNTdlE4dHgycG5ScUtRM0IzZFRJSERJYkNia0NmOHd0Rk1GTmtwWE1XWnducnBJelRYczVPa1ZMVDdHU282RkpVSXMtd1VyaG9BNkZjN3JHRFR2dWEzY2hESVM2Sms3Y3VITl9rdG9Za0lYU2hpakdlSXlSUGhacU90T0hKeGh6TmdubkoydmJ5OEtpWFHSAeMBQVVfeXFMTm9JY1BLM2QwVkxmYkd5cEc4Nlp4X3FtSUtvb3M3SkFYcU80bV83STdDd1R2cnd6WF84SUtJMUxIY3RXWHlfSVgzUUs0NnZwNHQ0YXlVcFZVeXRYR3FMZVpHVmxTQlNiRjA3endwajlyN0hKUzk5SWx5bnh4azBiY2NaSm42cmdJU255LUNkbE5LeFJCcDBhS2tvX3J4MFFyWDdjbXdOUE9oa0xIaEtlNmRxMllnTDNsNk91WkdJRktpcmVqb1BaUTItX0p6ZlBsU0NhN0Q1N09wcml0OWRaLWVUb28?oc=5",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "n-1797023218000-india-revises-tax",
-      "title": "India revises tax treaty documentation rules",
-      "summary": "",
-      "source": "kpmg.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSm1BZnpSd2hSaUFPZ21TVERVTG5LY2xMbC0xT3ZZRWdWZmxCMjlUSDVSZTlhT3dLZUkxVGxPVDRhaEcyUUR0NkRNa2JtYWJUbzBZOXhudlFQSWEyZzRSczY0d2RYX2lwLVh1Q0x0WHhTblBILWpxa3dOeWZaMHhJOHg3c0lBMkVNOEVkOGpFZFNkMWFqWlp4THN1bHhMMk82Znc?oc=5",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "n-1796906793000-income-tax-data",
-      "title": "Income tax data of PPF, SSY account holders to be shared with DEA: Does CBDT's latest order have impact on",
-      "summary": "",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPSk0xQjJPTTlHRVZ3UVdzNG1yTWdSdU1Tel91VUJQWEhUOWFqYTNpMGltMkZhSWI3b0FfeEJTa2otZm91MGRQdTZxN09NYWgzOFFvWEpQVFFMSFM0R0EtR0l0Sks3QnhiY1VfNG5RZzZxMzNpQnhuUy1nVU93SE9oSE1ZRDV6cUJVa1BTSkVlMGpFUU1yYWVXMHJLN0dreHBsLW83TUtoZXg0QWxPbzNhaTdRUGJlNDBRTDBNTmdNRXN4Wk5hdjB0bk1QN2gtbkpnU1pwRkk2ZUZiUG9FOUNzUDZtVkRRWHdaV0NvY0k3RGRjVnFRbGtkUFo3SVlLaUdQanp4a2RwWXlSQ2hYZU5QQVlyN2NVV0xmODFZdzg5aHdBeDV6LVln0gGsAkFVX3lxTE9wellzN0dzUG5keGhjR3BiQzh6MDFZQWtUZTI5NnJBdUhtS3dtTmxoaHJTRWZOMUlnZGY5bVdxb1ZsazVrVlVobF83T0hlNVEybktzckF1RVFSeHdZeUxzX202bEtWZ1pHaFVtc3BRbUR1YUVsaldXOEgyQUdoSGxlbnlWQVZ4R1JZUEc5cC1QaTdueDNCLW1nUFFGR1lmQVBkalVSYkJ6LWY4ZmJlUkFIekF1enUzdjRJYlYxdnp5X0VrRUY2OHF6M0hfWERVdnJ4Y0M4dkpjWndpWFNOYlFkeGQ0eU82X3B6ai1ZemhLM0FEYlU5TC1vQzBDSFhKdzNqMHNTakZ2TWNHWXlPYnA2N0FLazJkUkFSODhpUFNrN3VzZnpwdEZoTDZWbg?oc=5",
-      "date": "2026-12-10"
     }
   ]
 };
 window.FHPicks = {
   "version": 1,
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-18",
   "items": [
     {
       "id": "best-credit-cards-in-2027",
@@ -5105,7 +5105,7 @@ window.FHPicks = {
       "cta": {
         "label": "See card rates",
         "url": "",
-        "partner": true
+        "partner": false
       },
       "related": [
         "international-travel-card",
