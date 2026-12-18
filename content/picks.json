@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-18",
   "note": "Guides and deal articles shown on Home. Separate from Learn.",
   "items": [
     {
@@ -116,7 +116,7 @@
       "cta": {
         "label": "See card rates",
         "url": "",
-        "partner": true
+        "partner": false
       },
       "related": [
         "international-travel-card",
