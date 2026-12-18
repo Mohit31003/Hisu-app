@@ -153,12 +153,12 @@ window.FHUIRatesBoard = (() => {
         <div class="sec-lbl">TENURE</div>
         <div class="chips-row wrap">
           ${availableTenures.map((t) => `<button class="chip-btn ${!specialDays && tenure === t.key ? 'on' : ''}" data-ten="${t.key}">${t.label}</button>`).join('')}
-          ${days.length ? `<button class="chip-btn ${specialDays ? 'on' : ''}" data-ten="special">🔥 Special</button>` : ''}
+
         </div>
 
-        ${specialDays && days.length ? `
+        ${days.length ? `
           <div class="sp-strip">
-            <div class="sp-head"><span>🔥 SPECIAL FD · HIGHER RATES</span><span>›</span></div>
+            <div class="sp-head"><span>🔥 SPECIAL FD · HIGHER RATES</span><span>${specialDays ? 'tap again to clear' : 'tap to filter'}</span></div>
             <div class="sp-chips">
               ${days.slice(0, 4).map((d) => `<button class="sp-chip ${Number(specialDays) === Number(d.days) ? 'on' : ''}" data-days="${d.days}">
                 <span>${d.days} Days</span><strong>${d.best}%</strong>
@@ -197,7 +197,11 @@ window.FHUIRatesBoard = (() => {
       else { tenure = b.dataset.ten; specialDays = null; }
       rerender();
     }));
-    container.querySelectorAll('[data-days]').forEach((b) => b.addEventListener('click', () => { specialDays = Number(b.dataset.days); rerender(); }));
+    container.querySelectorAll('[data-days]').forEach((b) => b.addEventListener('click', () => {
+      const d = Number(b.dataset.days);
+      specialDays = (specialDays === d) ? null : d;
+      rerender();
+    }));
 
     const edit = container.querySelector('#rbEdit');
     if (edit) edit.addEventListener('click', () => {
