@@ -278,6 +278,34 @@
       "partner": false,
       "url": "",
       "checkedOn": "2026-12-15"
+    },
+    {
+      "id": "ashok-bank",
+      "name": "Ashok Bank",
+      "group": "private",
+      "minDeposit": 1000,
+      "fd": {
+        "1y": 8,
+        "2y": 8.2,
+        "3y": 8.5,
+        "5y": 9
+      },
+      "special": [
+        {
+          "days": 444,
+          "rate": 8.5,
+          "label": "Ashok One"
+        }
+      ],
+      "seniorExtra": 0.5,
+      "savings": 4.5,
+      "insured": true,
+      "rating": "",
+      "premature": "",
+      "taxSaver": false,
+      "partner": true,
+      "url": "Ashokbank.com",
+      "checkedOn": "2026-12-18"
     }
   ]
 }
