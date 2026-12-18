@@ -2,3 +2,4 @@
 src/sw.js merge=ours
 src/js/data/bundled-content.js merge=ours
 src/data/*.json merge=ours
+digest/* merge=ours
