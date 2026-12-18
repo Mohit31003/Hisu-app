@@ -3,7 +3,7 @@
  *   node scripts/gen-sw.mjs
  * Cache naam content hash se banta hai, isliye alag se bump nahi karna padta.
  */
-const CACHE_NAME = 'hisu-cache-2fd2f7d6bc';
+const CACHE_NAME = 'hisu-cache-d6a863dd27';
 
 const ASSETS = [
   './',

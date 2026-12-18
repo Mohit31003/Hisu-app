@@ -169,8 +169,8 @@ const TABS = [
   { id: 'dates', label: 'Key dates' },
   { id: 'system', label: 'System' }
 ];
-const tabbar = () => `<div class="tabbar">${TABS.map((t) => `<button class="tab ${t.id === tab ? 'on' : ''}" data-tab="${t.id}">${t.label}</button>`).join('')}</div>`;
-function wireTabs() { document.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.tab; go(tab); })); }
+const tabbar = () => `<button class="back" data-home="1">‹ Admin home</button>`;
+function wireTabs() { document.querySelectorAll('[data-home]').forEach((b) => b.addEventListener('click', () => go('home'))); }
 
 /* ---------------- HOME (boxes) ---------------- */
 const BOXES = [
@@ -277,9 +277,78 @@ routes.lessonEdit = async (id) => {
       <label><span>Good for</span><textarea id="lSuits">${esc(l.suits || '')}</textarea></label>
       <label><span>Not for</span><textarea id="lNot">${esc(l.notSuits || '')}</textarea></label>
       <label><span>Watch out</span><textarea id="lWatch">${esc(l.watch || '')}</textarea></label>
-      <div class="btns"><button class="btn primary" id="lSave">Publish</button></div>
+      <div class="btns"><button class="btn primary" id="lSave">Publish lesson</button></div>
       <div class="msg" id="lMsg"></div>
+    </div>
+
+    <div class="card">
+      <h2>Quiz</h2>
+      <div class="hint" style="margin-bottom:8px;">3 questions · app me lesson ke andar dikhte hain</div>
+      <div id="quizBox"></div>
+      <div class="btns"><button class="btn" id="qAdd">+ Add question</button><button class="btn primary" id="qSave">Publish quiz</button></div>
+      <div class="msg" id="qMsg"></div>
     </div>`;
+  // ---- quiz editor ----
+  let quiz = [];
+  try {
+    if (token()) { const q = await apiGet('content/lessons/' + id + '/quiz.json'); quiz = Array.isArray(q) ? q : []; }
+  } catch (e) { quiz = []; }
+  if (!quiz.length) {
+    try {
+      const r = await fetch('./content/lessons/' + id + '/quiz.json?t=' + Date.now());
+      if (r.ok) { const q = await r.json(); quiz = Array.isArray(q) ? q : []; }
+    } catch (e) {}
+  }
+
+  const paintQuiz = () => {
+    const box = $('quizBox');
+    if (!box) return;
+    box.innerHTML = quiz.map((q, i) => `
+      <div style="margin-bottom:14px;border-bottom:1px solid var(--line);padding-bottom:12px;">
+        <label><span>Question ${i + 1}</span><input data-q="${i}" data-f="q" value="${esc(q.q || '')}" /></label>
+        <label><span>Options (comma se alag karo)</span><input data-q="${i}" data-f="options" value="${esc((q.options || []).join(' | '))}" /></label>
+        <div class="row2">
+          <label><span>Correct option (1,2,3…)</span><input data-q="${i}" data-f="a" type="number" min="1" value="${(Number(q.a) || 0) + 1}" /></label>
+          <label><span>Why</span><input data-q="${i}" data-f="why" value="${esc(q.why || '')}" /></label>
+        </div>
+        <button class="btn danger" data-rmq="${i}">Remove question</button>
+      </div>`).join('') || '<div class="empty">No questions yet</div>';
+
+    document.querySelectorAll('[data-rmq]').forEach((b) => b.addEventListener('click', () => {
+      collectQuiz();
+      quiz.splice(Number(b.dataset.rmq), 1);
+      paintQuiz();
+    }));
+  };
+
+  const collectQuiz = () => {
+    const out = [];
+    document.querySelectorAll('[data-q]').forEach((el) => {
+      const i = Number(el.dataset.q);
+      out[i] = out[i] || { options: [] };
+      const f = el.dataset.f;
+      if (f === 'options') out[i].options = el.value.split('|').map((s) => s.trim()).filter(Boolean);
+      else if (f === 'a') out[i].a = Math.max(0, (Number(el.value) || 1) - 1);
+      else out[i][f] = el.value;
+    });
+    quiz = out.filter((q) => q && q.q);
+  };
+
+  paintQuiz();
+
+  $('qAdd').addEventListener('click', () => {
+    collectQuiz();
+    quiz.push({ q: '', options: ['', '', ''], a: 0, why: '' });
+    paintQuiz();
+  });
+
+  $('qSave').addEventListener('click', async () => {
+    collectQuiz();
+    if (!quiz.length) { $('qMsg').className = 'msg err'; $('qMsg').textContent = 'Pehle question add karo'; return; }
+    const ok = await save('content/lessons/' + id + '/quiz.json', quiz, 'quiz: ' + id, $('qMsg'));
+    if (ok) { $('qMsg').className = 'msg ok'; $('qMsg').textContent = 'Quiz published'; }
+  });
+
   $('lSave').addEventListener('click', async () => {
     const next = { ...l, title: $('lTitle').value, oneLine: $('lOne').value, how: $('lHow').value, numbers: $('lNum').value, suits: $('lSuits').value, notSuits: $('lNot').value, watch: $('lWatch').value };
     const ok = await save('content/lessons/' + id + '/article.json', next, 'lesson: ' + next.title, $('lMsg'));
@@ -651,13 +720,26 @@ routes.notices = async () => {
   const items = d.items || [];
   app.innerHTML = `${tabbar()}
     <div class="card"><h2>New notice</h2>
-      <label><span>Title</span><input id="nTitle" /></label>
-      <label><span>Body</span><textarea id="nBody"></textarea></label>
+      <label><span>Title</span><input id="nTitle" placeholder="Repo rate unchanged this cycle" /></label>
+      <label><span>Body</span><textarea id="nBody" placeholder="One or two lines"></textarea></label>
+      <div class="row2">
+        <label><span>Kind</span><select id="nKind">
+          <option value="rate">rate</option>
+          <option value="deadline">deadline</option>
+          <option value="update">update</option>
+          <option value="news">news</option>
+        </select></label>
+        <label><span>Date</span><input id="nDate" type="date" value="${today()}" /></label>
+      </div>
+      <div class="row2">
+        <label><span>Expires on (optional)</span><input id="nExpiry" type="date" /></label>
+        <label><span>Link (optional)</span><input id="nLink" placeholder="https://" /></label>
+      </div>
       <div class="btns"><button class="btn primary" id="nSave">Publish</button></div>
       <div class="msg" id="nMsg"></div>
     </div>
     ${items.map((n, i) => `<div class="card"><div class="item" style="border:0;padding:0;">
-      <div class="item-main"><div class="item-t">${esc(n.title || '(no title)')}</div><div class="item-s">${esc(n.body || '')}</div></div>
+      <div class="item-main"><div class="item-t">${esc(n.title || '(no title)')}</div><div class="item-s">${esc(n.kind || 'update')} · ${esc(n.date || n.publishedOn || '')}${n.body ? ' · ' + esc(n.body) : ''}</div></div>
       <button class="btn danger" data-del-note="${i}">Delete</button>
     </div></div>`).join('')}`;
   wireTabs();
@@ -665,7 +747,16 @@ routes.notices = async () => {
     const title = $('nTitle').value.trim();
     if (!title) return;
     const out = JSON.parse(JSON.stringify(d));
-    out.items = [{ id: slug(title) + '-' + Date.now(), title, body: $('nBody').value.trim(), publishedOn: today() }].concat(out.items || []);
+    out.items = [{
+      id: slug(title) + '-' + Date.now(),
+      title,
+      body: $('nBody').value.trim(),
+      kind: $('nKind').value,
+      date: $('nDate').value || today(),
+      publishedOn: today(),
+      ...($('nExpiry').value ? { expiresOn: $('nExpiry').value } : {}),
+      ...($('nLink').value.trim() ? { link: $('nLink').value.trim() } : {})
+    }].concat(out.items || []);
     const ok = await save('content/notices.json', out, 'notice: ' + title, $('nMsg'));
     if (ok) { cache.notices = null; setTimeout(() => go('notices'), 700); }
   });
@@ -744,8 +835,7 @@ routes.dates = async () => {
 routes.system = async () => {
   app.innerHTML = `${tabbar()}
     <div class="card"><h2>Connection</h2>
-      <label><span>Repository (owner/name)</span><input id="cRepo" value="${esc(repo())}" /></label>
-      <label><span>Branch</span><input id="cBranch" value="${esc(branch())}" /></label>
+      <div class="hint" style="margin-bottom:8px;">Repository: <b>Mohit31003/Hisu-app</b> · branch main</div>
       <label><span>GitHub token</span><input id="cToken" type="password" value="${esc(token())}" placeholder="ghp_..." /></label>
       <div class="btns">
         <button class="btn primary" id="cSave">Save</button>
@@ -764,8 +854,8 @@ routes.system = async () => {
     const msg = $('cMsg');
     msg.className = 'msg';
     msg.textContent = 'Testing…';
-    const r = String($('cRepo').value || '').trim();
-    const br = String($('cBranch').value || 'main').trim();
+    const r = 'Mohit31003/Hisu-app';
+    const br = 'main';
     const tk = String($('cToken').value || '').trim();
     if (!r || r.indexOf('/') === -1) { msg.className = 'msg err'; msg.textContent = 'Repository "owner/name" format me likho'; return; }
     if (!tk) { msg.className = 'msg err'; msg.textContent = 'Token daalo (bina token test nahi hota)'; return; }
@@ -788,8 +878,6 @@ routes.system = async () => {
   $('cReset').addEventListener('click', () => {
     cfg = {};
     saveCfg();
-    $('cRepo').value = 'Mohit31003/Hisu-app';
-    $('cBranch').value = 'main';
     $('cToken').value = '';
     $('cMsg').className = 'msg ok';
     $('cMsg').textContent = 'Reset ho gaya — ab repo, branch aur token dobara bharo';
@@ -797,8 +885,8 @@ routes.system = async () => {
   });
 
   $('cSave').addEventListener('click', () => {
-    cfg.repo = $('cRepo').value.trim();
-    cfg.branch = $('cBranch').value.trim() || 'main';
+    cfg.repo = 'Mohit31003/Hisu-app';
+    cfg.branch = 'main';
     cfg.token = $('cToken').value.trim();
     saveCfg();
     $('cMsg').className = 'msg ok';

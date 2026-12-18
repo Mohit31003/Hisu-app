@@ -1,5 +1,6 @@
 /* js/ui-notice.js — header bell, last 5 updates, red dot */
 window.FHUINotice = (() => {
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
   const BACK = `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>`;
   const SEEN_KEY = 'hisu_notice_seen_v1';
   const REM_SEEN_KEY = 'hisu_rem_seen_v1';
@@ -55,8 +56,8 @@ window.FHUINotice = (() => {
     return `
       <button type="button" class="bell-item" data-notice="${n.id}">
         <span class="bell-item-top">
-          <span class="notice-kind ${n.kind}">${n.kind}</span>
-          <span class="notice-date">${n.date}</span>
+          <span class="notice-kind ${esc(n.kind || 'update')}">${esc(n.kind || 'UPDATE')}</span>
+          <span class="notice-date">${esc(n.date || n.publishedOn || '')}</span>
         </span>
         <span class="bell-item-title">${n.title}</span>
       </button>
@@ -164,8 +165,8 @@ window.FHUINotice = (() => {
         ${list.length ? list.map((n) => `
           <div class="notice-card">
             <div class="notice-card-top">
-              <span class="notice-kind ${n.kind}">${n.kind}</span>
-              <span class="notice-date">${n.date}</span>
+              <span class="notice-kind ${esc(n.kind || 'update')}">${esc(n.kind || 'UPDATE')}</span>
+              <span class="notice-date">${esc(n.date || n.publishedOn || '')}</span>
             </div>
             <div class="notice-title">${n.title}</div>
             <div class="notice-body">${n.body}</div>

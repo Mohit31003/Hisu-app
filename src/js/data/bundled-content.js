@@ -4381,12 +4381,6 @@ window.FHLearnPaths = [
 ];
 window.FHNotices = [
   {
-    "id": "new-testing-1797600200219",
-    "title": "New Testing",
-    "body": "Dekhte hai kaisa hai",
-    "publishedOn": "2026-12-18"
-  },
-  {
     "id": "repo-2026-12",
     "kind": "rate",
     "title": "Repo rate unchanged this cycle",
@@ -4417,9 +4411,16 @@ window.FHBankRates = {
         "1y": 6.6,
         "2y": 7,
         "3y": 7,
-        "5y": 7
+        "5y": 7,
+        "6m": 6.35
       },
-      "special": [],
+      "special": [
+        {
+          "days": 555,
+          "label": "555 days",
+          "rate": 7.4
+        }
+      ],
       "seniorExtra": 0.5,
       "savings": 3,
       "savingsSlabs": [],
@@ -4440,9 +4441,16 @@ window.FHBankRates = {
         "1y": 6.7,
         "2y": 7,
         "3y": 7,
-        "5y": 7
+        "5y": 7,
+        "6m": 6.45
       },
-      "special": [],
+      "special": [
+        {
+          "days": 666,
+          "label": "666 days",
+          "rate": 7.25
+        }
+      ],
       "seniorExtra": 0.5,
       "savings": null,
       "savingsSlabs": [],
@@ -4463,9 +4471,21 @@ window.FHBankRates = {
         "1y": 6.5,
         "2y": 6.75,
         "3y": 6.75,
-        "5y": 6.5
+        "5y": 6.5,
+        "6m": 6.25
       },
-      "special": [],
+      "special": [
+        {
+          "days": 444,
+          "label": "444 days",
+          "rate": 6.95
+        },
+        {
+          "days": 777,
+          "label": "777 days (Sapta Nidhi)",
+          "rate": 6.75
+        }
+      ],
       "seniorExtra": 0.5,
       "savings": 2.7,
       "savingsSlabs": [],
@@ -4486,7 +4506,8 @@ window.FHBankRates = {
         "1y": 6.7,
         "2y": 7,
         "3y": 7.1,
-        "5y": 7
+        "5y": 7,
+        "6m": 6.45
       },
       "special": [],
       "seniorExtra": 0.5,
@@ -4509,7 +4530,8 @@ window.FHBankRates = {
         "1y": 6.9,
         "2y": 7,
         "3y": 7,
-        "5y": 6.9
+        "5y": 6.9,
+        "6m": 6.65
       },
       "special": [],
       "seniorExtra": 0.5,
@@ -4532,7 +4554,8 @@ window.FHBankRates = {
         "1y": 6.85,
         "2y": 7,
         "3y": 7,
-        "5y": 6.5
+        "5y": 6.5,
+        "6m": 6.6
       },
       "special": [],
       "seniorExtra": 0.5,
@@ -4555,7 +4578,8 @@ window.FHBankRates = {
         "1y": 6.8,
         "2y": 6.85,
         "3y": 6.85,
-        "5y": 6.5
+        "5y": 6.5,
+        "6m": 6.55
       },
       "special": [],
       "seniorExtra": 0.5,
@@ -4578,7 +4602,8 @@ window.FHBankRates = {
         "1y": 7.25,
         "2y": 7.5,
         "3y": 7.5,
-        "5y": 7.25
+        "5y": 7.25,
+        "6m": 7
       },
       "special": [],
       "seniorExtra": 0.5,
@@ -4601,9 +4626,16 @@ window.FHBankRates = {
         "1y": 7.25,
         "2y": 7.5,
         "3y": 7.75,
-        "5y": 7.25
+        "5y": 7.25,
+        "6m": 7
       },
-      "special": [],
+      "special": [
+        {
+          "days": 888,
+          "label": "888 days",
+          "rate": 7.95
+        }
+      ],
       "seniorExtra": 0.5,
       "savings": 7.25,
       "savingsSlabs": [],
@@ -4624,7 +4656,8 @@ window.FHBankRates = {
         "1y": 7.25,
         "2y": 7.5,
         "3y": 7.5,
-        "5y": 7.25
+        "5y": 7.25,
+        "6m": 7
       },
       "special": [],
       "seniorExtra": 0.5,
@@ -4647,7 +4680,8 @@ window.FHBankRates = {
         "1y": 6.8,
         "2y": 7,
         "3y": 7,
-        "5y": 6.6
+        "5y": 6.6,
+        "6m": 6.55
       },
       "special": [],
       "seniorExtra": 0.5,
@@ -4670,9 +4704,16 @@ window.FHBankRates = {
         "1y": 7.5,
         "2y": 7.75,
         "3y": 7.75,
-        "5y": 7.25
+        "5y": 7.25,
+        "6m": 7.25
       },
-      "special": [],
+      "special": [
+        {
+          "days": 444,
+          "label": "444 days",
+          "rate": 7.45
+        }
+      ],
       "seniorExtra": 0.5,
       "savings": null,
       "savingsSlabs": [],
@@ -4683,34 +4724,6 @@ window.FHBankRates = {
       "partner": false,
       "url": "",
       "checkedOn": "2026-12-15"
-    },
-    {
-      "id": "ashok-bank",
-      "name": "Ashok Bank",
-      "group": "private",
-      "minDeposit": 1000,
-      "fd": {
-        "1y": 8,
-        "2y": 8.2,
-        "3y": 8.5,
-        "5y": 9
-      },
-      "special": [
-        {
-          "days": 444,
-          "rate": 8.5,
-          "label": "Ashok One"
-        }
-      ],
-      "seniorExtra": 0.5,
-      "savings": 4.5,
-      "insured": true,
-      "rating": "",
-      "premature": "",
-      "taxSaver": false,
-      "partner": true,
-      "url": "Ashokbank.com",
-      "checkedOn": "2026-12-18"
     }
   ]
 };
@@ -5048,11 +5061,11 @@ window.FHNews = {
 };
 window.FHPicks = {
   "version": 1,
-  "updatedOn": "2026-12-18",
+  "updatedOn": "2026-12-17",
   "items": [
     {
       "id": "best-credit-cards-in-2027",
-      "title": "Best Credit Cards In 2027 check now",
+      "title": "Best Credit Cards In 2027",
       "tag": "DEALS",
       "cover": "https://raw.githubusercontent.com/Mohit31003/Hisu-app/main/content/picks-media/best-credit-cards-in-2027-1797494009442.jpg",
       "coverEmoji": "📄",
@@ -5080,6 +5093,13 @@ window.FHPicks = {
           "p": "Best for India"
         }
       ],
+      "takeaway": "",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": [],
       "links": [
         {
           "label": "RBI guidelines on cards",
@@ -5089,14 +5109,7 @@ window.FHPicks = {
           "label": "Compare travel cards",
           "url": "https://www.hisu.app"
         }
-      ],
-      "takeaway": "",
-      "cta": {
-        "label": "",
-        "url": "",
-        "partner": false
-      },
-      "related": []
+      ]
     },
     {
       "id": "international-travel-card",
