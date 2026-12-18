@@ -51,8 +51,8 @@ window.FHUIRatesBoard = (() => {
     const bestCard = setRows('credit-cards')[0];
 
     container.innerHTML = `
-      <div class="page-head" style="padding:0 0 8px;">
-        <h1 class="page-title" style="font-size:26px;">Best Rates</h1>
+      <div class="page-head">
+        <h1 class="page-title">Best Rates</h1>
         <p class="page-sub">Compare top FDs, cards, loans and more</p>
       </div>
 
