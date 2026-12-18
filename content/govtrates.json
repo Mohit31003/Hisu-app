@@ -4,30 +4,30 @@
   "source": "Finance Ministry (small savings) — verify before use",
   "savings": {
     "ppf": {
-      "rate": 7.1,
+      "rate": 8.2,
       "limit": 150000,
       "years": 15
     },
     "ssy": {
-      "rate": 8.2,
+      "rate": 9.2,
       "limit": 150000,
       "years": 21
     },
     "scss": {
-      "rate": 8.2,
+      "rate": 9.2,
       "limit": 3000000,
       "years": 5
     },
     "nsc": {
-      "rate": 7.7,
+      "rate": 8.7,
       "years": 5
     },
     "kvp": {
-      "rate": 7.5
+      "rate": 8.5
     },
     "mis": {
-      "rate": 7.4,
-      "singleLimit": 900000,
+      "rate": 8.4,
+      "singleLimit": 900050,
       "jointLimit": 1500000,
       "years": 5
     },
