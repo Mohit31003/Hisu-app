@@ -4687,7 +4687,7 @@ window.FHGovRates = {
   "source": "Finance Ministry (small savings) — verify before use",
   "savings": {
     "ppf": {
-      "rate": 10.5,
+      "rate": 7.1,
       "limit": 150000,
       "years": 15
     },
