@@ -26,11 +26,16 @@ jobs:
       - name: Refresh news
         run: node scripts/news.mjs
 
+      - name: Rebuild app data
+        run: |
+          node scripts/build-content.mjs
+          node scripts/gen-sw.mjs src
+
       - name: Commit digest
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add digest content/news.json src/data/news.json
+          git add digest content/news.json src/data src/js/data/bundled-content.js src/sw.js
           if git diff --staged --quiet; then
             echo "no change"
           else

@@ -147,7 +147,7 @@ body {
   padding: 14px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 8px;
 }
 
 /* Pinned Quick Strip */
@@ -2001,3 +2001,48 @@ input[type="range"]::-moz-range-thumb {
 .home-grid, .quick-tools { gap: 7px !important; margin-bottom: 6px !important; }
 .home-hero { margin-bottom: 6px !important; }
 .tools-card { margin-bottom: 8px !important; }
+
+/* home rhythm - tight gaps */
+.home-section-head { margin: 9px 0 4px !important; }
+.quick-tools { margin-bottom: 2px !important; }
+.home-grid { margin-bottom: 2px !important; }
+.art-big { margin-bottom: 6px !important; }
+.art-small-list { gap: 6px !important; margin-bottom: 2px !important; }
+.art-small { margin-bottom: 0 !important; }
+.nw-list { margin: 0 !important; }
+.nw-list.home-news { margin: 0 0 2px !important; }
+.tip-card { margin: 8px 0 6px !important; }
+.tools-card { margin-bottom: 6px !important; }
+
+/* blog more button */
+.home-more { display: flex; align-items: center; justify-content: space-between; width: 100%;
+  margin: 2px 0 8px; padding: 11px 14px; border-radius: 14px; border: 1px dashed var(--border, #cfe0dc);
+  background: var(--surface, #fff); font-family: inherit; font-size: 12.5px; font-weight: 800;
+  color: var(--accent-strong, #0b5d56); cursor: pointer; }
+.home-more-arrow { font-size: 15px; }
+
+/* home ending */
+.home-end { text-align: center; padding: 18px 0 6px; }
+.home-end-mark { width: 34px; height: 34px; margin: 0 auto 8px; border-radius: 11px;
+  background: #0f766e; color: #fff; font-weight: 800; font-size: 16px; display: flex;
+  align-items: center; justify-content: center; }
+.home-end-text { font-size: 11.5px; font-weight: 800; color: var(--text, #12211f); letter-spacing: .02em; }
+.home-end-sub { font-size: 11px; color: var(--muted, #6b7c7a); margin-top: 2px; }
+
+/* final tight home rhythm */
+.home-hero { margin-bottom: 4px !important; }
+.tip-card { margin: 6px 0 2px !important; }
+.home-section-head { margin: 8px 0 2px !important; padding: 0 !important; }
+.quick-tools, .home-grid { margin: 0 0 2px !important; }
+.art-big { margin: 0 0 4px !important; }
+.art-small-list { gap: 5px !important; margin: 0 0 2px !important; }
+.art-small { margin: 0 !important; }
+.home-more { margin: 4px 0 2px !important; }
+.nw-list, .nw-list.home-news { margin: 0 !important; }
+.home-end { margin-top: 10px !important; padding: 14px 0 4px !important; }
+
+/* final rhythm pass */
+.main-view { gap: 6px; }
+.home-section-head { margin: 6px 0 2px !important; }
+.art-big { margin-bottom: 4px !important; }
+.home-more { margin: 2px 0 !important; }

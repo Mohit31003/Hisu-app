@@ -238,6 +238,11 @@ window.FHUIMoney = (() => {
       </div>
 
       ${window.FHUIArticles ? window.FHUIArticles.homeSection(4) : ''}
+      ${window.FHUIArticles ? `
+        <button type="button" class="home-more" id="artMoreBtn">
+          <span>More from the blog</span>
+          <span class="home-more-arrow">›</span>
+        </button>` : ''}
 
       ${empty && !(window.FHInsights && window.FHInsights.top(1).length) ? `
         <div class="calc-card">
@@ -270,9 +275,11 @@ window.FHUIMoney = (() => {
         `;
       })()}
 
-
-
-
+      <div class="home-end">
+        <div class="home-end-mark">H</div>
+        <div class="home-end-text">HISU by Fixbit Studio</div>
+        <div class="home-end-sub">Your money, in one place.</div>
+      </div>
     `;
 
     const insightList = window.FHInsights ? window.FHInsights.top(2) : [];
@@ -321,6 +328,9 @@ window.FHUIMoney = (() => {
         else if (pg === 'learn') { if (opts.onGoTab) opts.onGoTab('more'); }
       });
     });
+
+    const artMoreBtn = container.querySelector('#artMoreBtn');
+    if (artMoreBtn && opts.onOpenPicks) artMoreBtn.addEventListener('click', () => opts.onOpenPicks());
 
     const artSeeAll = container.querySelector('#artSeeAll');
     if (artSeeAll && opts.onOpenPicks) artSeeAll.addEventListener('click', () => opts.onOpenPicks());
