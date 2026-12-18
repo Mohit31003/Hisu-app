@@ -5048,11 +5048,11 @@ window.FHNews = {
 };
 window.FHPicks = {
   "version": 1,
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-18",
   "items": [
     {
       "id": "best-credit-cards-in-2027",
-      "title": "Best Credit Cards In 2027",
+      "title": "Best Credit Cards In 2027 check now",
       "tag": "DEALS",
       "cover": "https://raw.githubusercontent.com/Mohit31003/Hisu-app/main/content/picks-media/best-credit-cards-in-2027-1797494009442.jpg",
       "coverEmoji": "📄",
@@ -5080,13 +5080,6 @@ window.FHPicks = {
           "p": "Best for India"
         }
       ],
-      "takeaway": "",
-      "cta": {
-        "label": "",
-        "url": "",
-        "partner": false
-      },
-      "related": [],
       "links": [
         {
           "label": "RBI guidelines on cards",
@@ -5096,7 +5089,14 @@ window.FHPicks = {
           "label": "Compare travel cards",
           "url": "https://www.hisu.app"
         }
-      ]
+      ],
+      "takeaway": "",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
     },
     {
       "id": "international-travel-card",
