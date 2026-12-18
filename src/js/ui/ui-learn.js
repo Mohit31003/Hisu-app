@@ -144,7 +144,7 @@ window.FHUILearn = (() => {
   }
 
   function tab(container, opts) {
-    const { onOpenCategory, onOpenArticle, onOpenGlossary, onOpenDates, onOpenRates, onOpenPath } = opts;
+    const { onOpenCategory, onOpenArticle, onOpenGlossary, onOpenDates, onOpenRates, onOpenPath, onBack } = opts;
     const cats = content().categories.filter((c) => articlesIn(c.id).length > 0);
     const all = content().articles;
     const prog = progressOf(all.map((a) => a.id));
@@ -156,6 +156,7 @@ window.FHUILearn = (() => {
 
     container.innerHTML = `
       <div class="page-head">
+        ${typeof onBack === 'function' ? `<button type="button" id="learnBack" class="back-btn" aria-label="Back" style="margin-bottom:6px;"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>` : ''}
         <h1 class="page-title">Learn</h1>
         <p class="page-sub">Clear, practical lessons on Indian personal finance</p>
       </div>
@@ -244,6 +245,9 @@ window.FHUILearn = (() => {
         <button type="button" class="learn-tool" data-util="rates"><span>Rates</span><span class="lt-count">6</span></button>
       </div>
     `;
+
+    const learnBackBtn = container.querySelector('#learnBack');
+    if (learnBackBtn && typeof onBack === 'function') learnBackBtn.addEventListener('click', onBack);
 
     container.querySelectorAll('[data-cat]').forEach((el) => {
       el.addEventListener('click', () => onOpenCategory(el.dataset.cat));

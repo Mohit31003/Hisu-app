@@ -1942,3 +1942,43 @@ input[type="range"]::-moz-range-thumb {
 .bd-card-title { font-size: 13px; font-weight: 800; color: var(--text, #12211f); }
 .bd-card-desc { font-size: 11px; color: var(--muted, #6b7c7a); margin-top: 1px; }
 .bd-card-tick { color: #0f766e; font-weight: 800; font-size: 15px; }
+
+/* Continue learning - hero ke andar */
+.hero-learn { display: block; width: 100%; margin-top: 12px; padding: 9px 11px;
+  border-radius: 12px; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.12);
+  font-family: inherit; cursor: pointer; text-align: left; }
+.hero-learn-top { display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  font-size: 11.5px; color: rgba(255,255,255,.88); }
+.hero-learn-top strong { color: #fff; font-weight: 800; }
+.hero-learn-arrow { font-size: 14px; }
+.hero-learn-bar { display: block; height: 4px; border-radius: 999px; background: rgba(255,255,255,.25);
+  margin-top: 7px; overflow: hidden; }
+.hero-learn-bar i { display: block; height: 100%; background: #fff; border-radius: 999px; }
+
+/* dark mode: numbers aur cards padhne layak */
+:root[data-theme="dark"] .ay-stat,
+:root[data-theme="dark"] .ay-stat-v,
+:root[data-theme="dark"] .ay-stat-l { background: transparent; color: var(--text, #e8f3f1); }
+:root[data-theme="dark"] .ay-stat { background: #16211f; border-color: #24352f; }
+:root[data-theme="dark"] .ay-stat-v { color: #e8f3f1; }
+:root[data-theme="dark"] .ay-stat-l { color: #93a8a5; }
+:root[data-theme="dark"] .ay-title { color: #e8f3f1; }
+:root[data-theme="dark"] .ay-sub { color: #93a8a5; }
+:root[data-theme="dark"] .ay-ic { background: #1c2c29; }
+:root[data-theme="dark"] .ay-bar { background: #24352f; }
+:root[data-theme="dark"] .bd-card { background: #16211f; border-color: #24352f; }
+:root[data-theme="dark"] .bd-card.on { background: #1a2b28; border-color: #2f6b62; }
+:root[data-theme="dark"] .bd-card-ic { background: #24352f; }
+:root[data-theme="dark"] .bd-card.on .bd-card-ic { background: #1f4a44; }
+:root[data-theme="dark"] .bd-card-title { color: #e8f3f1; }
+:root[data-theme="dark"] .bd-card-desc { color: #93a8a5; }
+:root[data-theme="dark"] .bd-count { background: #1f4a44; color: #7ee0cf; }
+:root[data-theme="dark"] .rate-card,
+:root[data-theme="dark"] .more-row,
+:root[data-theme="dark"] .field { background: #16211f; border-color: #24352f; }
+:root[data-theme="dark"] .rate-name,
+:root[data-theme="dark"] .more-name,
+:root[data-theme="dark"] .rate-side-val,
+:root[data-theme="dark"] .field input { color: #e8f3f1; }
+:root[data-theme="dark"] .rate-big { color: #2dd4bf; }
+:root[data-theme="dark"] .profile-hero { background: linear-gradient(140deg, #0f766e, #0b3f3a); }

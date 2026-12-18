@@ -174,12 +174,16 @@ window.FHUIMoney = (() => {
             </button>
           </div>
         </div>
+
+        <button type="button" class="hero-learn" data-page="learn">
+          <span class="hero-learn-top">
+            <span><strong>Continue learning</strong> · ${window.FHStore.reading().length} of ${(window.FHLearnContent || { articles: [] }).articles.length} lessons</span>
+            <span class="hero-learn-arrow">›</span>
+          </span>
+          <span class="hero-learn-bar"><i style="width:${((window.FHStore.reading().length / Math.max(1, (window.FHLearnContent || { articles: [] }).articles.length)) * 100).toFixed(0)}%"></i></span>
+        </button>
       </div>
 
-      <button type="button" class="learn-strip" data-page="learn">
-        <span><strong>Continue learning</strong> · ${window.FHStore.reading().length} of ${(window.FHLearnContent || { articles: [] }).articles.length} lessons</span>
-        <span class="learn-strip-arrow">›</span>
-      </button>
 
 
 

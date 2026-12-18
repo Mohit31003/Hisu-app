@@ -41,7 +41,7 @@ window.FHUIAboutYou = (() => {
           <div class="ph-avatar">${initials(p.name)}</div>
           <div class="ph-body">
             <div class="ph-name">${p.name ? p.name : 'Your profile'}</div>
-            ${lv ? `<div class="ph-sub"><span class="ph-level">${lv.label}</span></div>` : ''}
+            <div class="ph-quote">Small steps, every single day.</div>
           </div>
         </div>
 

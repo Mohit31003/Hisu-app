@@ -632,7 +632,7 @@
 
       if (state.page === 'settings') {
         window.FHUISettings.render(els.mainView, {
-          onBack: () => { state.page = null; render(); },
+          onBack: () => { state.page = 'about-you'; render(); },
           onNotify: showToast
         });
         return;
@@ -640,7 +640,7 @@
 
       if (state.page === 'about') {
         window.FHUIAbout.render(els.mainView, {
-          onBack: () => { state.page = null; state.tab = 'more'; render(); }
+          onBack: () => { state.page = 'about-you'; render(); }
         });
         return;
       }
@@ -707,6 +707,7 @@
 
       if (state.tab === 'more') {
         window.FHUILearn.tab(els.mainView, {
+          onBack: () => { state.page = null; state.tab = state.learnReturn || 'money'; render(); },
           onOpenCategory: (id) => { state.learnCatId = id; state.page = 'learn-cat'; render(); },
           onOpenTool: openTool,
           onOpenGlossary: () => { state.page = 'glossary'; render(); },
