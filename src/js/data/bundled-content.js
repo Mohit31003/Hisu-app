@@ -5018,6 +5018,22 @@ window.FHNews = {
   "updatedOn": "2026-12-18",
   "items": [
     {
+      "id": "n-1797574769000-nri-woman-gets",
+      "title": "NRI woman gets ₹10.53 lakh tax relief under Section 54 despite not filing ITR: Why ITAT Jaipur ruled in her favour",
+      "summary": "",
+      "source": "Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcUFuSU5LWGdVSUJEeV96b200VC1mWFFRWXk1T1FGTnh6cGYzVU1TSFVYRDkzY2M5X1UtbkdnTkx2NW1PN25nQXVkdU9UM09hS3M3c3R4ZWxsZlduYWVrV3ItSmFTUEk5N01wWnJxNGNlWWpGdXljd3VwOUVYMnB4R0YwM3NFSUxNY3VrMTJ3N2w5TUFMczFrOFRJSkFYWjRReE9BZmtWYk5Kbk1HSm42VFE2NEExNTFlSUplZUNnQkpsV0JHczQzSWxGbFpXbVFVWGVvcV90WG5CYUtfN25sX2ZBR3UxNzV0bzRfZjYzMENueEpJYUt0SUN6VkR4MElWUGp1bXdnNEkxbERv0gGSAkFVX3lxTE9SeGViS0hRZVhqZ29SV2hwX0gzWjJHZzdabmE0X0dtWkVIazRvV2RwQWlTR2p3enNGMDFPZ25LMEY2R1U0RjdOQkV6RTl2U2R1aVR6SkJ2YXBieDVKYS1XcmJVTTVoQXRtenJJTzZtRGJDVVFiTTNSN3NfazE0ODQwaG5NdF90SUxoSFctNUV4V2M2ZF9tYUZNWjYwRzgtWE1YWFRDeFYxcTFaNWs2YnZ0aXppNFpsWk1pYVdqSXRDcVZvMUdvVXpud19fdkdwS29DcVljNkNjU0pERjk0QnJGSlktZndxQ05YbXJkeF9sc2ltN2k0QkhZWFAzeHVQV0twUDMzc29oVTJiS1U4Sm1aMWc?oc=5",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "n-1797566511000-nippon-amc-case",
+      "title": "Nippon AMC Case: SEBI Settles, CBI Prosecutes",
+      "summary": "",
+      "source": "BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2lUYmVYd3FuRDF1QV9TQVdPY0M5S002YWFxdWhmR282STJwaXl5ZXlZT1R0ZjRLRU5MUmlSaWpiQXlNNlRUQW5tRUhtekFaUjZMOGR5N3BQc2o4bUNaMXJPVFNGZW5qZDloeTh6R3ZHVlUtVlRJXzVDeHJwMzJjdDRpOHctVVdab0ZYekd3SlA?oc=5",
+      "date": "2026-12-18"
+    },
+    {
       "id": "n-1797571500000-last-date-to",
       "title": "Last Date To File ITR For FY 2026-27 With Tax Penalties",
       "summary": "",
@@ -5082,6 +5098,14 @@ window.FHNews = {
       "date": "2026-12-16"
     },
     {
+      "id": "n-1797317781000-sebi-proposes-new",
+      "title": "SEBI proposes new rules for dormant demat accounts: 6 key proposals investors should know",
+      "summary": "",
+      "source": "Upstox",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMGRISnhzNW1qTms3R0R6Rnh1YkZOdmtERDAyMmNEdXMzaUR5TE5SQ0g2aGRkUFNqV3EtVUR2aW5xMmxZQmRvZ2dyUGozZ1FPM3IzY0NGOXhaM1JWRnZGbUxha1hvSmlFRHF2MVlGTTB3eFd2TkFKcG96LVhCbVlnUi1DNV8wREZ5MnEtTkFQcjVFdmVZMkFobDM2UXRtZzVrb3RFTmduU1k0Y3F5MFdQVThpMjNLMktsLUJxSURuMlhHQ2xsam5kR29rN2lHWU9rMkFQdGUzTHEwOEpaeUxNV2Y0eW5ucGM1YXdabFVFUzhaejcwTlE4QXdjMzByWEp3SWlYa1ZR?oc=5",
+      "date": "2026-12-15"
+    },
+    {
       "id": "n-1797358199000-rbi-keeps-repo",
       "title": "RBI keeps repo rate unchanged at 5.25% in first policy of FY27 after ceasefire in West Asia conflict",
       "summary": "",
@@ -5114,6 +5138,30 @@ window.FHNews = {
       "date": "2026-12-15"
     },
     {
+      "id": "n-1797251992000-year-ender-2026",
+      "title": "Year Ender 2026: PPF Investment, Interest Rates, Deposit Limits, And Key Rules Reviewed",
+      "summary": "",
+      "source": "Outlook Money",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd1hiZ0h4TmhmT0RBUWZXU3A5bGYxSF9RMHFaMkpQN2ZpVXpaOWh1VlhCaUpxS25fcG9DYV9pSkZib1poTFNnTnM1X1ZIZEZhaVhubGp0YmNlMzZVYk4waHNFSVFZb1E1ZGNmdjNFUTg4TDktaFVPVWxZZi1Bc3VZZVJ1TnF0UVp0VFRSck4wekY2amlUaUFDOWlja2xKTVliZWRoaGZ6QWU5UmFjb21JaGtqbWVYUVhhenNqWlJGWFPSAc4BQVVfeXFMUFFNOEx2MFZlNmdOZ3IwQW40QmNycHNBaHhFVzc4Z0Z3QU8xQjhxUDhoOU1kaXJpYTdrR2N1QUJ2bUdtVTYzVTJWQi0tdld6QkNnaldNOHA5MzNQUXFTMm0tb1ZweWRKclJ6NnF6MDJQQVhSNGotYUtVekNEMnpGLUtZYkpqcVJ4SElWRHdUSHpXem95SE0ya01JcDY5UDV5eElHWmNHbkwwSW1RcGFvbUhucHpIQXN2UWYwTXgzNFBRTnFDUlBnMXZ0LXo5U2c?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "n-1797226741000-nbfc-fd-rates",
+      "title": "NBFC FD Rates Turn Attractive After RBI Repo Rate Hike: Check Top Offers",
+      "summary": "",
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONFlhdEhKTTQ5cHkyWF9DdmRPQm9Seklfa0hOYlhKcVRyQWtwM2psUVkzNERrNnlaYjNiZkE4R1hFZUw1blpXcHZlanVWOXZsMVNLYmU2T252MVlWaUVNNzk0RHo5VEtXSUdfT0Rsd0Y0Q0lJNjl2QkZJUDA3RnZKR3B5c0JTRV9pNFg4Rm10ZEJUZDlWSGh1V0YybUF5YzRqU1h4WWR1Mks3MnpZR3VSNHg2b0RwT3lqY3dKYUVkU1dUQdIBygFBVV95cUxNamRfem9mYksxYkd2dTJ2Y0toemFlZW9LaXF0bm9zM1JycmpodkpOMUhycWtyY2g4cE9CNUNtNzBYRURsSGRkcmtYb3YzdjJqZGdxdjhUQzN3ZFc3aXVQNjk2a0NfX2N3anBqUmRqSlhvTmU4dmRENVVPMURkYnUwVlRNNHIxbldLZDBSbllnVUJncXpVcENnR3hGNFRPWkROZllUQ00yX0VLbURpLVdIeEdFY1loZEpqaXl6NU5EcWtEbExUaFZfelZn?oc=5",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "n-1797220140000-income-tax-rebate",
+      "title": "Income Tax Rebate Proposed to FM for Families with One or Two Children Ahead of Union Budget 2027-28",
+      "summary": "",
+      "source": "CAclubindia",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcDlOUHRXU0wzc3QtQjh2d3ZVNVA1ckRsTW5vdUg2OElZZjZPNHphUU52ZVNaRzFWUkhEN243UG1FYlhjTHFDb0p2WmJOR0lRckRFZ18ybWtRNGl5RWduSjg2YWtPUmZUZEloMHZxakFYcjAyV29WMGVZRXBNMklUS29iNXREU0lHVlhMUm11NEdDTmdxVGhzYVdJcWxwWW5zZ0h2Z2JIWklwRVNkNnBOa3dLdnJrc3BnSTI1azdXa3drQktrQUthaG55VzV3ZG9EWmtWVW5pdlAtaUk?oc=5",
+      "date": "2026-12-14"
+    },
+    {
       "id": "n-1797234446000-sebi-likely-to",
       "title": "Sebi likely to drop additional disclosure rules for foreign investors",
       "summary": "",
@@ -5128,54 +5176,6 @@ window.FHNews = {
       "source": "The Hindu",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVvQTJGaHlzMWlUdEVmdE5wY3BDMXNjcjZudjE4NnJwZmh0Ukp0aS1mMlBoUGNQWV9wV2ZtcDlVemlsUUNEeWdLYXFlRFUzU1pDeUZLdnkxN1RLVmxUVFNuM2NZZWZtd2liMDNFazRyZEk1cHFiMG9ndy1ZM1p1WC1RTVpJNjZwb0FWQlhzOG1JcGc2YnNfNFdlalNIQdIBpAFBVV95cUxPSGZocHRBZGl0MG9pZy0tMUVkR28zTGVqcmVrczBRWU5Md2YtY2lQdWV3QUNlQm4yWUw5bFJ6ME50bll4eS04aVBnTVV2Y3JIS0FWWEFwUi1adTRMbE5tMlo0U2wtT2MtN01oVE5MT1FYV1h4TDlocko2UFRMMU90cVNOSHoxQ0N2RnN1SFpHSGp4eFBfZWFkcnZKVmZZTzF0Sy1iNQ?oc=5",
       "date": "2026-12-14"
-    },
-    {
-      "id": "n-1797202141000-americans-homeowners-must",
-      "title": "Americans Homeowners must pay attention to new mortgage rules as credit card users await interest rate cap",
-      "summary": "",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTU5jLXNEMHJ5QmRJQUh6VkhaeUdycWN4YlhWSHRrWHdCRFpJY0JVRU0zT2tRYm1BUjNqcHJJS3daTlZaZjZjanJYbERvRDhBVXRGNUtBN3lqUlBCZk5KQk51MkNhNWhQSDhQYmNBVXRTQUZtRTRVMXZHVTNlallUVFdiTVJDUms3NzdjNFlVU2Q2TzAyM3RUb2dnR2lSSVdIanEzak1HYm92QzlFb0dDRGVRdHpEU0RaMFQ1Y3JBOEdoVlViVVctd2ZZYWc0dFgyZ0Y0TXdwWkpYWUdERldPMGxHN1dZX25vM1d2a2t1ODJxN1FXck5mM0FNSHJFcGlHRV9j0gGIAkFVX3lxTE8xSmN5eFZ6R25NOUZ2amJncF9mMDl2MS1MNDhHM2ttcHFwWlpFekg3UnhqbEcyYmRDN3FjamFNNUd2TDUycGdZZkc5amxEcFJ0Ri1tME9JSFk0QkM4SEUwd2ZJUUxxU0NsaTNwWXd2RV9sZ1JhbkNqSEF3WHJEUFh4ajNWcnB0MHdBejRBOHVpUHpmUURNRHE4cVZJV3VBZGlvdHJPVzNrcUZQcm5HMUZ3REdnTmhEeGVUdWxfNkJhcEFHekwyY1JiWmRmSmVrSXUzdzFVb3dsQlJjR00tcTFLMmt1eVlYMjFRYjByUXVaUXlpX2t0WnVQTlU4b0c0TjB1VDNTTjBhSA?oc=5",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "n-1797164070000-income-tax-2026",
-      "title": "Income tax 2026: From new tax law and HRA relief to TDS and ITR rules — 17 major changes taxpayers should know",
-      "summary": "",
-      "source": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSXJsZzZhN1k5dnNzUmpUQzEtbkE3bS1FQ2xyd3ZCb1RWOHllMHpDYzA3ZGZKSU16cklEWDR3V3lMVjI0cXB6S3YxSzFQVTF5eThpY2ZXMGdQUk9Sc0tRZ0gtQmhBc0U2dm9JT1lnaXBiTDhBMDh5R19qMW9mak02WXZTTkJabXk0S1o1cG93LUhHLTNWdGZLckFDbFgtRGJCSU52REdyeVQzNl8xbjhOSWR6aFQ5aXFxQkNwclNJeGJfTDVFOHJlNVNJelE0aW5IN0hxRE5XX09GZG5fZmE3MWhHQVZuTFVxekNiS2NIRXRlTGJjUkt4dTFOSkExUERGaWdzN3F30gGLAkFVX3lxTE9xX1Bsd1dDSkNEMm1PMEd6c0Z5WXFwV1BmbzVEcklaWHhMWU01THFNbUJpamlFU0FuR3hweDFCYnpYSUc2SVlnSmd5dEp6Skg1UFBzOTZrSWlSM3FXUmoyYm4xTUY0c2ZXOS01UlUwVm4xM3E3N2FRcEZoY2o2TE1icjhLZnhnMWFuaEE4T1FxaVRWOEFISGJjMU8wOGsyTnZQQXBJVV9FV0JpOTdYYnhLMkxISm5GWHdUMnpZVHY1UG42bmtva2w3TV9LX3g2Zks0WllXTWRVN0VwNG5GdGtVVjRrcjU5NHllYWZobVUyaDRiQWw0bVlGV05raWJTU1FHX2NzTzlzalpKOA?oc=5",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "n-1797150905000-sbi-research-expects",
-      "title": "SBI Research Expects No More RBI Rate Hikes in FY27 as Repo Rate Remains at 6% Until March 2027 Rate Outlook",
-      "summary": "",
-      "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdi1OMldiN21SSTZUYmlFenN6Uzg1a3ZhNURxeFFpaVZtTlNwQk5qUFlrSnlnWmk1azNjMS1pVTFtVmJNN3J6LVljeWQybnhQM0RWX3pabmg5dmppTnZSUTZ6T3BoQ1lnYUg2azFvaWRfbXQ3U0VwbTVYTV8zU09UMlFtYTJWMjQ0VzRPYno3Q3VUbXkzU3N5Q2M5ZjM2TEU0WkdXNlBZcF9xWUNTckxnaF9Bbjh4TDlqNE1ILURiaURlY1BtODdpMWZQc3VwRjF3LTg5WWRWc3FSTlJBdEJZRUdSaWk?oc=5",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "n-1796993974000-fd-interest-rates",
-      "title": "FD interest rates up to 8.25%: 15 banks offering the highest returns",
-      "summary": "",
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZHQtalVsamJRWW11NFZKcjBTWnZiVzhpQ1dCVURTQXpodG1oX256U01UMnYyZmZBUTJybk1BZU02YktrQUJVbkFKMXB4WkxrbzNTdlE4dHgycG5ScUtRM0IzZFRJSERJYkNia0NmOHd0Rk1GTmtwWE1XWnducnBJelRYczVPa1ZMVDdHU282RkpVSXMtd1VyaG9BNkZjN3JHRFR2dWEzY2hESVM2Sms3Y3VITl9rdG9Za0lYU2hpakdlSXlSUGhacU90T0hKeGh6TmdubkoydmJ5OEtpWFHSAeMBQVVfeXFMTm9JY1BLM2QwVkxmYkd5cEc4Nlp4X3FtSUtvb3M3SkFYcU80bV83STdDd1R2cnd6WF84SUtJMUxIY3RXWHlfSVgzUUs0NnZwNHQ0YXlVcFZVeXRYR3FMZVpHVmxTQlNiRjA3endwajlyN0hKUzk5SWx5bnh4azBiY2NaSm42cmdJU255LUNkbE5LeFJCcDBhS2tvX3J4MFFyWDdjbXdOUE9oa0xIaEtlNmRxMllnTDNsNk91WkdJRktpcmVqb1BaUTItX0p6ZlBsU0NhN0Q1N09wcml0OWRaLWVUb28?oc=5",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "n-1797023218000-india-revises-tax",
-      "title": "India revises tax treaty documentation rules",
-      "summary": "",
-      "source": "kpmg.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSm1BZnpSd2hSaUFPZ21TVERVTG5LY2xMbC0xT3ZZRWdWZmxCMjlUSDVSZTlhT3dLZUkxVGxPVDRhaEcyUUR0NkRNa2JtYWJUbzBZOXhudlFQSWEyZzRSczY0d2RYX2lwLVh1Q0x0WHhTblBILWpxa3dOeWZaMHhJOHg3c0lBMkVNOEVkOGpFZFNkMWFqWlp4THN1bHhMMk82Znc?oc=5",
-      "date": "2026-12-11"
-    },
-    {
-      "id": "n-1796906793000-income-tax-data",
-      "title": "Income tax data of PPF, SSY account holders to be shared with DEA: Does CBDT's latest order have impact on",
-      "summary": "",
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPSk0xQjJPTTlHRVZ3UVdzNG1yTWdSdU1Tel91VUJQWEhUOWFqYTNpMGltMkZhSWI3b0FfeEJTa2otZm91MGRQdTZxN09NYWgzOFFvWEpQVFFMSFM0R0EtR0l0Sks3QnhiY1VfNG5RZzZxMzNpQnhuUy1nVU93SE9oSE1ZRDV6cUJVa1BTSkVlMGpFUU1yYWVXMHJLN0dreHBsLW83TUtoZXg0QWxPbzNhaTdRUGJlNDBRTDBNTmdNRXN4Wk5hdjB0bk1QN2gtbkpnU1pwRkk2ZUZiUG9FOUNzUDZtVkRRWHdaV0NvY0k3RGRjVnFRbGtkUFo3SVlLaUdQanp4a2RwWXlSQ2hYZU5QQVlyN2NVV0xmODFZdzg5aHdBeDV6LVln0gGsAkFVX3lxTE9wellzN0dzUG5keGhjR3BiQzh6MDFZQWtUZTI5NnJBdUhtS3dtTmxoaHJTRWZOMUlnZGY5bVdxb1ZsazVrVlVobF83T0hlNVEybktzckF1RVFSeHdZeUxzX202bEtWZ1pHaFVtc3BRbUR1YUVsaldXOEgyQUdoSGxlbnlWQVZ4R1JZUEc5cC1QaTdueDNCLW1nUFFGR1lmQVBkalVSYkJ6LWY4ZmJlUkFIekF1enUzdjRJYlYxdnp5X0VrRUY2OHF6M0hfWERVdnJ4Y0M4dkpjWndpWFNOYlFkeGQ0eU82X3B6ai1ZemhLM0FEYlU5TC1vQzBDSFhKdzNqMHNTakZ2TWNHWXlPYnA2N0FLazJkUkFSODhpUFNrN3VzZnpwdEZoTDZWbg?oc=5",
-      "date": "2026-12-10"
     }
   ]
 };
