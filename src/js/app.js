@@ -693,6 +693,7 @@
 
       if (state.tab === 'bills') {
         window.FHUIBills.render(els.mainView, {
+          onBack: () => { state.page = null; state.tab = 'money'; render(); },
           onAdd: () => { state.editBillId = null; state.page = 'bill-form'; render(); },
           onEdit: (id) => { state.editBillId = id; state.page = 'bill-form'; render(); },
           onNotify: showToast
@@ -790,10 +791,9 @@
     });
 
     if (els.navTools) els.navTools.addEventListener('click', () => {
-      state.tab = 'money'; state.page = null; state.activeToolId = null;
+      state.tab = 'tools'; state.page = null; state.activeToolId = null;
       setSearchOpen(false); state.searchQuery = ''; if (els.searchInput) els.searchInput.value = '';
       render();
-      if (window.FHUIToolsSheet) window.FHUIToolsSheet.open(openTool);
     });
     if (els.navMoney) els.navMoney.addEventListener('click', () => {
       state.tab = 'money'; state.page = null; state.activeToolId = null;

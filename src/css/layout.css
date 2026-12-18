@@ -2046,3 +2046,11 @@ input[type="range"]::-moz-range-thumb {
 .home-section-head { margin: 6px 0 2px !important; }
 .art-big { margin-bottom: 4px !important; }
 .home-more { margin: 2px 0 !important; }
+
+/* blog more - centered */
+.home-more { justify-content: center !important; gap: 8px; font-size: 12.5px !important; }
+.home-more-arrow { display: none; }
+
+/* home end logo */
+.home-end-logo { width: 40px; height: 40px; margin: 0 auto 8px; }
+.home-end-logo svg { width: 40px; height: 40px; display: block; }

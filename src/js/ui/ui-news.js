@@ -15,6 +15,16 @@ window.FHUINews = (() => {
       .replace(/\s+/g, ' ').trim();
   }
 
+  function fmtDate(d) {
+    const s = String(d == null ? '' : d);
+    const m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (m) {
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      return Number(m[3]) + ' ' + months[Number(m[2]) - 1] + ' ' + m[1];
+    }
+    return s;
+  }
+
   function items() {
     const d = window.FHNews || { items: [] };
     return (d.items || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date)));
@@ -38,7 +48,7 @@ window.FHUINews = (() => {
             <a class="nw-row" href="${esc(n.url || '#')}" target="_blank" rel="noopener">
               <div class="nw-title">${esc(n.title)}</div>
               ${n.summary ? `<div class="nw-sum">${esc(plain(n.summary))}</div>` : ''}
-              <div class="nw-meta">${esc(n.source || '')}${n.date ? ' · ' + esc(n.date) : ''}</div>
+              <div class="nw-meta">${esc(n.source || '')}${n.date ? ' · ' + esc(fmtDate(n.date)) : ''}</div>
             </a>
           `).join('') || '<div class="nw-empty">No news yet. It refreshes at 8 AM and 6 PM every day.</div>'}
         </div>

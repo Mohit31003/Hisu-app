@@ -18,7 +18,7 @@ window.FHUIBills = (() => {
   }
 
   function render(container, opts) {
-    const { onAdd, onEdit, onNotify } = opts;
+    const { onAdd, onEdit, onNotify, onBack } = opts;
     const ref = refDate();
     const sum = window.FHBills.summary(ref);
     const isCurrent = monthOffset === 0;
@@ -28,6 +28,9 @@ window.FHUIBills = (() => {
     const paid = sum.rows.filter((r) => r.status === 'paid');
 
     container.innerHTML = `
+      <div class="page-head" style="padding-bottom:6px;">
+        ${typeof onBack === 'function' ? `<button type="button" id="billsBack" class="back-btn" aria-label="Back" style="margin-bottom:6px;"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>` : ''}
+      </div>
       <div class="page-head">
         <h1 class="page-title">Bills</h1>
         <p class="page-sub">Tracked separately from your budget</p>
@@ -118,6 +121,9 @@ window.FHUIBills = (() => {
     `;
 
     // month nav
+    const billsBackBtn = container.querySelector('#billsBack');
+    if (billsBackBtn && typeof onBack === 'function') billsBackBtn.addEventListener('click', onBack);
+
     container.querySelector('#mPrev').addEventListener('click', () => { monthOffset -= 1; render(container, opts); });
     const next = container.querySelector('#mNext');
     if (next) next.addEventListener('click', () => { if (monthOffset < 0) { monthOffset += 1; render(container, opts); } });

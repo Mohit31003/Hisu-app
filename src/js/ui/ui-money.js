@@ -7,8 +7,17 @@ window.FHUIMoney = (() => {
   const money = (v) => window.FHFormat.money(v);
 
   function fmtDate(d) {
-    try { return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }); }
-    catch (e) { return String(d); }
+    const s = String(d == null ? '' : d);
+    const m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (m) {
+      const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      return Number(m[3]) + ' ' + months[Number(m[2]) - 1] + ' ' + m[1];
+    }
+    const dt = new Date(s);
+    if (!isNaN(dt.getTime())) {
+      return dt.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+    return s;
   }
 
   function savingsRate(profile) {
@@ -268,7 +277,7 @@ window.FHUIMoney = (() => {
             ${list.map((n) => `
               <a class="nw-row" href="${String(n.url || '#').replace(/"/g, '&quot;')}" target="_blank" rel="noopener">
                 <div class="nw-title">${String(n.title).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))}</div>
-                <div class="nw-meta">${String(n.source || '')}${n.date ? ' · ' + n.date : ''}</div>
+                <div class="nw-meta">${String(n.source || '')}${n.date ? ' · ' + fmtDate(n.date) : ''}</div>
               </a>
             `).join('')}
           </div>
@@ -276,7 +285,13 @@ window.FHUIMoney = (() => {
       })()}
 
       <div class="home-end">
-        <div class="home-end-mark">H</div>
+        <div class="home-end-logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect width="32" height="32" rx="9" fill="#0f766e"/>
+            <path d="M9.5 8.5V23.5M16.5 8.5V23.5M9.5 16H16.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M19.5 10.5H24.5M19.5 14H24.5M19.5 10.5C22.2 10.5 23.2 11.7 23.2 14C23.2 16.3 22.2 17.5 19.5 17.5L24.2 22.5" stroke="#ecfdf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
         <div class="home-end-text">HISU by Fixbit Studio</div>
         <div class="home-end-sub">Your money, in one place.</div>
       </div>
