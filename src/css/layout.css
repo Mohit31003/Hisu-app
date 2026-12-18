@@ -1982,3 +1982,22 @@ input[type="range"]::-moz-range-thumb {
 :root[data-theme="dark"] .field input { color: #e8f3f1; }
 :root[data-theme="dark"] .rate-big { color: #2dd4bf; }
 :root[data-theme="dark"] .profile-hero { background: linear-gradient(140deg, #0f766e, #0b3f3a); }
+
+/* multi-colour progress bars */
+.hero-learn-bar i,
+.ay-bar i,
+.qh-bar span,
+.lp-bar i {
+  background: linear-gradient(90deg, #0f766e 0%, #14b8a6 45%, #22c55e 75%, #84cc16 100%) !important;
+  border-radius: 999px;
+  transition: width .35s ease;
+}
+.hero-learn-bar { background: rgba(255,255,255,.22); }
+
+/* section spacing kam + heading bada */
+.home-section-head { margin: 12px 0 6px !important; }
+.home-section-title { font-size: .82rem !important; letter-spacing: .06em !important; font-weight: 800 !important; color: var(--text, #12211f) !important; }
+.home-section-link { font-size: .78rem !important; font-weight: 800 !important; }
+.home-grid, .quick-tools { gap: 7px !important; margin-bottom: 6px !important; }
+.home-hero { margin-bottom: 6px !important; }
+.tools-card { margin-bottom: 8px !important; }

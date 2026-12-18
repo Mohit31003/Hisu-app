@@ -17,7 +17,9 @@ window.FHUIAboutYou = (() => {
     const bd = window.FHAchievements ? window.FHAchievements.badges() : [];
     const hist = window.FHAchievements ? window.FHAchievements.history(3) : [];
     const earned = bd.filter((b) => b.earned).length;
-    const readCount = window.FHStore.reading ? window.FHStore.reading().length : 0;
+    const readMapObj = window.FHStore.readMap ? window.FHStore.readMap() : {};
+    const readCount = Object.keys(readMapObj).length;
+    const totalLessons = ((window.FHLearnContent || { articles: [] }).articles || []).length || 60;
     let pickCount = 0;
     try { pickCount = (JSON.parse(localStorage.getItem('fh_saved_articles') || '[]') || []).length; } catch (e) {}
     const savedCount = readCount + pickCount;
@@ -46,7 +48,7 @@ window.FHUIAboutYou = (() => {
         </div>
 
         <div class="ay-stats">
-          <div class="ay-stat"><div class="ay-stat-v">${st.read}</div><div class="ay-stat-l">Lessons</div></div>
+          <div class="ay-stat"><div class="ay-stat-v">${readCount}</div><div class="ay-stat-l">Lessons</div></div>
           <div class="ay-stat"><div class="ay-stat-v">${st.done}</div><div class="ay-stat-l">Quizzes</div></div>
           <div class="ay-stat"><div class="ay-stat-v">${earned}</div><div class="ay-stat-l">Badges</div></div>
         </div>
@@ -67,8 +69,8 @@ window.FHUIAboutYou = (() => {
           <span class="ay-ic">📚</span>
           <span class="ay-main">
             <span class="ay-title">Learning</span>
-            <span class="ay-sub">${st.read} of ${st.articles} lessons</span>
-            <span class="ay-bar"><i style="width:${st.articles ? Math.round((st.read / st.articles) * 100) : 0}%"></i></span>
+            <span class="ay-sub">${readCount} of ${totalLessons} lessons</span>
+            <span class="ay-bar"><i style="width:${totalLessons ? Math.round((readCount / totalLessons) * 100) : 0}%"></i></span>
           </span>
           <span class="ay-arrow">›</span>
         </button>
@@ -174,7 +176,7 @@ window.FHUIAboutYou = (() => {
         <div class="bd-hero">
           <div class="bd-hero-top">
             <span class="bd-hero-num">${earned}<span>/${bd.length}</span></span>
-            ${lv ? `<span class="bd-hero-lv">${lv.label}</span>` : ''}
+            <span class="bd-hero-lv">${earned} of ${bd.length} unlocked</span>
           </div>
           <div class="bd-hero-bar"><i style="width:${pct}%"></i></div>
           <div class="bd-hero-sub">${earned ? pct + '% complete - keep going' : 'Finish your first quiz to unlock a badge'}</div>

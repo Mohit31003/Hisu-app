@@ -81,6 +81,20 @@ window.FHUIMoney = (() => {
     Retirement: ['#6d28d9', '#f0eefb']
   };
 
+  function learnTotal() {
+    return ((window.FHLearnContent || { articles: [] }).articles || []).length || 60;
+  }
+  function learnDone() {
+    try {
+      const map = window.FHStore.readMap ? window.FHStore.readMap() : {};
+      return Object.keys(map).length;
+    } catch (e) { return 0; }
+  }
+  function learnPct() {
+    const t = learnTotal();
+    return t ? Math.round((learnDone() / t) * 100) : 0;
+  }
+
   const QUICK_IDS = ['fd', 'sip', 'ppf', 'loan-emi', 'income-tax', 'retirement', 'emergency-fund', 'goal-planner'];
 
   function ring(pct) {
@@ -177,10 +191,10 @@ window.FHUIMoney = (() => {
 
         <button type="button" class="hero-learn" data-page="learn">
           <span class="hero-learn-top">
-            <span><strong>Continue learning</strong> · ${window.FHStore.reading().length} of ${(window.FHLearnContent || { articles: [] }).articles.length} lessons</span>
+            <span><strong>Continue learning</strong> · ${learnDone()} of ${learnTotal()} lessons</span>
             <span class="hero-learn-arrow">›</span>
           </span>
-          <span class="hero-learn-bar"><i style="width:${((window.FHStore.reading().length / Math.max(1, (window.FHLearnContent || { articles: [] }).articles.length)) * 100).toFixed(0)}%"></i></span>
+          <span class="hero-learn-bar"><i style="width:${learnPct()}%"></i></span>
         </button>
       </div>
 

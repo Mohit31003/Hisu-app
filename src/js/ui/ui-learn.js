@@ -147,7 +147,9 @@ window.FHUILearn = (() => {
     const { onOpenCategory, onOpenArticle, onOpenGlossary, onOpenDates, onOpenRates, onOpenPath, onBack } = opts;
     const cats = content().categories.filter((c) => articlesIn(c.id).length > 0);
     const all = content().articles;
-    const prog = progressOf(all.map((a) => a.id));
+    const readMapNow = window.FHStore.readMap ? window.FHStore.readMap() : {};
+    const readDone = Object.keys(readMapNow).length;
+    const prog = { done: readDone, total: all.length, pct: all.length ? (readDone / all.length) * 100 : 0 };
     const st = window.FHStore.streak ? window.FHStore.streak() : { count: 0 };
     const hero = startArticle();
     const paths = (window.FHLearnPaths || []);
