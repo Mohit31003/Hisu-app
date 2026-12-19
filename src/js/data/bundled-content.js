@@ -4403,36 +4403,6 @@ window.FHBankRates = {
   "note": "Retail deposits below Rs 3 crore. Confirm with the bank before booking.",
   "banks": [
     {
-      "id": "hdfc",
-      "name": "HDFC Bank",
-      "group": "private",
-      "minDeposit": 5000,
-      "fd": {
-        "1y": 6.6,
-        "2y": 7,
-        "3y": 7,
-        "5y": 7,
-        "6m": 6.35
-      },
-      "special": [
-        {
-          "days": 555,
-          "label": "555 days",
-          "rate": 7.4
-        }
-      ],
-      "seniorExtra": 0.5,
-      "savings": 3,
-      "savingsSlabs": [],
-      "insured": true,
-      "rating": "",
-      "premature": "",
-      "taxSaver": false,
-      "partner": false,
-      "url": "",
-      "checkedOn": "2026-12-15"
-    },
-    {
       "id": "icici",
       "name": "ICICI Bank",
       "group": "private",
@@ -5063,54 +5033,6 @@ window.FHPicks = {
   "version": 1,
   "updatedOn": "2026-12-17",
   "items": [
-    {
-      "id": "best-credit-cards-in-2027",
-      "title": "Best Credit Cards In 2027",
-      "tag": "DEALS",
-      "cover": "https://raw.githubusercontent.com/Mohit31003/Hisu-app/main/content/picks-media/best-credit-cards-in-2027-1797494009442.jpg",
-      "coverEmoji": "📄",
-      "coverTint": "#2563eb",
-      "author": "HISU Team",
-      "readMinutes": 4,
-      "publishedOn": "2026-12-17",
-      "status": "live",
-      "intro": "Here is the list of Best credit cards in India for 2027",
-      "sections": [
-        {
-          "h": "Here is the list of Best Credit Cards",
-          "p": "Select thee ten most Fav Credit Cards",
-          "link": {
-            "label": "Official RBI page",
-            "url": "https://www.rbi.org.in"
-          }
-        },
-        {
-          "h": "SBI Cresit card",
-          "p": "Best for Domestic "
-        },
-        {
-          "h": "Pnb Card",
-          "p": "Best for India"
-        }
-      ],
-      "takeaway": "",
-      "cta": {
-        "label": "",
-        "url": "",
-        "partner": false
-      },
-      "related": [],
-      "links": [
-        {
-          "label": "RBI guidelines on cards",
-          "url": "https://www.rbi.org.in"
-        },
-        {
-          "label": "Compare travel cards",
-          "url": "https://www.hisu.app"
-        }
-      ]
-    },
     {
       "id": "international-travel-card",
       "title": "Best international travel cards in India for 2026",
