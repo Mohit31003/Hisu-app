@@ -3,15 +3,6 @@
   "updatedOn": "2026-12-16",
   "items": [
     {
-      "id": "leets-check-news-1797659130540",
-      "title": "Leets Check News",
-      "body": "Checking new news Update how it's work",
-      "kind": "news",
-      "date": "2026-12-19",
-      "publishedOn": "2026-12-19",
-      "link": "google. Con"
-    },
-    {
       "id": "repo-2026-12",
       "kind": "rate",
       "title": "Repo rate unchanged this cycle",

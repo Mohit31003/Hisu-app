@@ -22,7 +22,7 @@ window.FHUIAboutYou = (() => {
     const totalLessons = ((window.FHLearnContent || { articles: [] }).articles || []).length || 60;
     let pickCount = 0;
     try { pickCount = (JSON.parse(localStorage.getItem('fh_saved_articles') || '[]') || []).length; } catch (e) {}
-    const savedCount = readCount + pickCount;
+    const savedCount = pickCount;   // sirf save kiye hue blog posts
 
     const catName = (c) => {
       const cat = ((window.FHLearnContent && window.FHLearnContent.categories) || []).filter((x) => x.id === c)[0];
@@ -55,7 +55,7 @@ window.FHUIAboutYou = (() => {
 
         <button type="button" class="ay-row" id="aySaved">
           <span class="ay-ic">🔖</span>
-          <span class="ay-main"><span class="ay-title">Saved</span><span class="ay-sub">${savedCount} articles and lessons</span></span>
+          <span class="ay-main"><span class="ay-title">Saved</span><span class="ay-sub">${savedCount} saved article${savedCount === 1 ? '' : 's'}</span></span>
           <span class="ay-arrow">›</span>
         </button>
 
