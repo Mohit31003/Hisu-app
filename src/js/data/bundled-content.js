@@ -4891,12 +4891,6 @@ window.FHKeyDates = [
     "label": "Belated / revised ITR",
     "date": "31 Dec",
     "pct": ""
-  },
-  {
-    "md": "12-20",
-    "label": "Testing",
-    "date": "20 Dec",
-    "pct": "100"
   }
 ];
 window.FHNews = {
