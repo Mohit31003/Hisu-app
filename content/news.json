@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-20",
   "items": [
+    {
+      "id": "n-1797646915000-celebrity-endorsements-in",
+      "title": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
+      "summary": "",
+      "source": "cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQSE5TYUUtd3JTUUVfb0ZjRWZpaDZPZHRzR0hlQkczVlpQNjBueklybTVzZTJsbU9MdWpmZDd0ZGY5NjI2VlVjMllodFg5Q2pkNVBFN3MyUGdVOUF6YlJkaVVyQU4yUlNXUHdPczlCVzBMME1WMUV3S0xDNXZBTHpRZ05kY0Q4VTRlTnR0dHJUTGQyM3FIZk5iWUIyMTV2UnhKNDB1YWI0ODdQZGotVzdneGdlaFJ2S3laT3F4UXhxVlV6QUFSX1lqZi1ic0ljYV9fREJjbkhkT19vc1pFOC0zeWVxZVJvTGo3R2x5TDR0X0VESmE2N01jRkxFN2dOMjFJaEtLLTZXU1AyTm5rM2F4NHE0Rk8yLXZVWml4X0dBT0gxbEE5eTh2VkpRamV1dzFkRllaajVQZ1NScUNCRDRNdFdCVzJBM2xCTnfSAYcCQVVfeXFMUDk4VTNtSU9ZTjVWQW9Uc2hadUF5alFEUndkNHFaU0lLMTViTkd6Y0lHVUVBTGVrSHRwVU5odjJQT1NDNlVCUjJpcnNnZTlEaFY1WFRmaTNCcWNVd2pkRVpvcG5KYmtvYklYYjk2Nzh6RTlrOFhZd0tWZ2dmRVRWOVZZOE9lOTRCYTFWR0RVOHZITi1QQktpWDNMLXlvLXlQMWo2RFFQYk9nc1gtZHRUN21EWFFZczYyT2JxcjZjVmNsYzhvcFFlUzJ6RVlibG5vR2pTLTQ2TldLSTRsdm5KZEpHSE9XdWtuSDhXSzlHNFpDRkU0WlJPdUlqV0lId2NKUHZBUGl2R1E?oc=5",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "n-1797597600000-626-th-meeting",
+      "title": "626 th Meeting of Central Board of the Reserve Bank of India",
+      "summary": "",
+      "source": "RBI press releases",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
+      "date": "2026-12-18"
+    },
     {
       "id": "n-1797613200000-reserve-bank-of",
       "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
@@ -123,6 +139,14 @@
       "date": "2026-12-16"
     },
     {
+      "id": "n-1797344464000-mutual-fund-investors",
+      "title": "Mutual fund investors can now ask how much their fund managers are paid under new Sebi rules",
+      "summary": "",
+      "source": "Fortune India",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVGVETm9xcmlHcW1YWUltYkRzRjhhazZBeXZxU1VGVzcxN24xUFFDRmNlUUdwT0hrTzhqT3ItZWxEa0I5RWs2Y2RGVDA2VjhiOG9xY2hWT3M0NzBaQ2pmQzZwd0ZjT1Rval9SV2ZFMlI0T21IN3AwaUFCZ294bFZuUzRuQ2lfOU1mQVByTlBMNHBKODhvNE5GNWVya1lSdy16VlVhamJ0YktpdDd5MXM5YzIzM0Jmc3NLUld0bGxDQjNOM0oxc2xSbE1HTlJEcmU0aUHSAd8BQVVfeXFMT1hjS1BodF9BcUJDZ3U4VkZ3dGpxN3dxMmJSZ0lWMnl2OTJpeGVKS0JoUlM4aUgzdURXaWN5bUpfVUtjZ3B0YmVBUXVnUmNPYmhUeXl6ZDg1aE03eDJNUnZTa2xpR2M1Qzk2bXVPVGNIS2pGQS10OFE2RFgyRlBSNkxILW9KRHh1bWE0Z1Y2d294VEtDdzhNU1BpRzlDTjlybjliU214cmtHcmc3UUJOZU9lS1ZJNkFfR1BqVFlLQnlzaFdzT1BjdkN2UW1mZjJwQTlXSjZFNWluRkVNRlFTbw?oc=5",
+      "date": "2026-12-15"
+    },
+    {
       "id": "n-1797343246000-sebi-rejigs-mf",
       "title": "SEBI rejigs MF pay disclosures to protect employee privacy",
       "summary": "",
@@ -136,30 +160,6 @@
       "summary": "",
       "source": "Financial Express",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGQ4UkhKQVJLaXZEbVFXT3Yydkhyd042T0VWWE9HbTExb3FVcm41RnRCMDVmMXIxR0h4cmNEUjZZZVZ5djIyRVNXd0JCazFibjlMbGF3dHp6YzVBZHhDZGlxYXltTXVuQm1oa1ZvdEVGRGYzVlg5TV9iYUJfalNJM3dnakJrcFR6N2VlcGkwd2dHTmxiTU1neDBkZzVtdTN6X3JRZTFCZDJUbFVwUEJDLVNOdDl2dnE4bXc?oc=5",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "n-1797317781000-sebi-proposes-new",
-      "title": "SEBI proposes new rules for dormant demat accounts: 6 key proposals investors should know",
-      "summary": "",
-      "source": "Upstox",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMGRISnhzNW1qTms3R0R6Rnh1YkZOdmtERDAyMmNEdXMzaUR5TE5SQ0g2aGRkUFNqV3EtVUR2aW5xMmxZQmRvZ2dyUGozZ1FPM3IzY0NGOXhaM1JWRnZGbUxha1hvSmlFRHF2MVlGTTB3eFd2TkFKcG96LVhCbVlnUi1DNV8wREZ5MnEtTkFQcjVFdmVZMkFobDM2UXRtZzVrb3RFTmduU1k0Y3F5MFdQVThpMjNLMktsLUJxSURuMlhHQ2xsam5kR29rN2lHWU9rMkFQdGUzTHEwOEpaeUxNV2Y0eW5ucGM1YXdabFVFUzhaejcwTlE4QXdjMzByWEp3SWlYa1ZR?oc=5",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "n-1797358199000-rbi-keeps-repo",
-      "title": "RBI keeps repo rate unchanged at 5.25% in first policy of FY27 after ceasefire in West Asia conflict",
-      "summary": "",
-      "source": "DD News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRnpyalVkX3YzMDE3ZjJVVjduODc2enVuWFZCMjlHd2h2UWNHek9tTm54U1ZuQ2d1OXJvWjgxVEphWnYyUlZjZ1JSZ29SNWY1aWJWeXJTX0hLUm5RVU9HUnQ4ZW1BeC10SFlEZVlpVjN4dVFZVmFxeXkyX0VFS0VRU0cxVmItUVpiR3VjZnJHZHdndWs1dE51aTNzMmV0S2RpZ0dDZG1xVUFPYU0xVUc4TWFSTDVNZTJnY3Z1ZWJrWWN1VDg?oc=5",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "n-1797306600000-cbdt-notifies-new",
-      "title": "CBDT Notifies New Forms 173C and 173D for Foreign Companies and Specified Data Centres Under Income Tax Rules, 2026",
-      "summary": "",
-      "source": "CAclubindia",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNWNjbUtlN1JIVUh3YTVyWWFRVHdiNXNMN2s0ZGVKTV9acHZpYmdWRU1fNEstTnVldXRFTjZ0dEc5eTlNdzNuQWlZQWNoal9VUGhGQVFFd0swZk9qTGhqenhjUlN0NmN6VTQ5Qmx6WjlMalRmZmxDUlZCSW54N2JMV3NaMUVSOVJ4OW5fRHZGM1lHMVY5NWtNRkFvTmp0Rk9jbEFFNkJPNXZOXy1UNDdfV01BZ2ZLRGRlVWVWNjdnc3lUNC1PVVJsUzBqYWZEWXZnRUlyQllGNl90aEJqWTU4aXlLV2l2RHlaRFZXbWt3?oc=5",
       "date": "2026-12-15"
     }
   ]
