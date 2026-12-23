@@ -594,13 +594,13 @@ routes.bankEdit = async (id) => {
 /* ---------------- BLOG ---------------- */
 routes.blog = async () => {
   const d = await loadPosts();
-  const items = (d.items || []).slice().sort((a, b) => String(b.publishedOn || '').localeCompare(String(a.publishedOn || '')));
+  const items = (d.items || []).slice();   // file ka order hi display order hai
   app.innerHTML = `${tabbar()}
     <div class="card"><div class="btns"><button class="btn primary" id="pNew">+ New post</button></div>
       <div class="hint" style="margin-top:6px;">${items.length} posts · content/blog/posts.json</div></div>
     ${items.map((p) => `<div class="card">
       <div class="item" style="border:0;padding:0;">
-        <div class="item-main"><div class="item-t">${esc(p.title)}</div><div class="item-s">${esc(p.tag || '')} · ${esc(p.publishedOn || '')}</div></div>
+        <div class="item-main"><div class="item-t">${esc(p.title)}</div><div class="item-s">${esc(p.tag || '')}${p.status === 'draft' ? ' · draft' : ''}</div></div>
         <span class="chip ${p.status === 'draft' ? 'draft' : ''}">${p.status === 'draft' ? 'Draft' : 'Live'}</span>
       </div>
       <div class="btns" style="margin-top:8px;">
@@ -635,10 +635,7 @@ routes.postEdit = async (id) => {
           <label><span>Tag</span><select id="pTag">${['DEALS','INVESTING','BUDGETING','TAX','GUIDE'].map((t) => `<option ${t === post.tag ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
           <label><span>Status</span><select id="pStatus"><option value="draft" ${post.status === 'draft' ? 'selected' : ''}>Draft</option><option value="live" ${post.status !== 'draft' ? 'selected' : ''}>Live</option></select></label>
         </div>
-        <div class="row2">
-          <label><span>Read time (min)</span><input id="pMin" type="number" value="${post.readMinutes || 4}" /></label>
-          <label><span>Date</span><input id="pDate" type="date" value="${esc(post.publishedOn || today())}" /></label>
-        </div>
+        <label><span>Read time (min)</span><input id="pMin" type="number" value="${post.readMinutes || 4}" /></label>
       </div>
       <div class="card">
         <h2>Cover</h2>
@@ -725,7 +722,7 @@ routes.postEdit = async (id) => {
       const item = {
         id: id2, title, tag: $('pTag').value, cover, coverEmoji: post.coverEmoji || '📄',
         coverTint: post.coverTint || '#0f766e', author: 'HISU Team',
-        readMinutes: Number($('pMin').value) || 4, publishedOn: $('pDate').value || today(),
+        readMinutes: Number($('pMin').value) || 4,
         status: $('pStatus').value, intro: $('pIntro').value.trim(),
         sections: sections.filter((s) => s.h || s.p), links,
         takeaway: $('pTake').value.trim(),

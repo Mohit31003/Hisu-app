@@ -2191,3 +2191,10 @@ input[type="range"]::-moz-range-thumb {
   font-size:11.5px; font-weight:700; color:#c2410c; }
 .rate-side-note { font-size:9.5px; color:var(--muted,#6b7c7a); margin-top:2px; text-align:right; }
 .apply.ghost { background:#fff; color:#0b5d56; border:1px solid #bfe3dc; }
+
+/* compact rate card (more options) */
+.rate-card.compact { padding: 11px 12px; margin-bottom: 8px; }
+.rate-card.compact .rate-top { margin-bottom: 8px; }
+.rate-card.compact .rate-big { font-size: 22px; }
+.rate-card.compact .rate-mid { margin-bottom: 8px; }
+.rate-card.compact .rate-bottom { margin-top: 0; }

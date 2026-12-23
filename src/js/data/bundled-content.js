@@ -5396,6 +5396,1114 @@ window.FHPicks = {
         "partner": false
       },
       "related": []
+    },
+    {
+      "id": "ppf-epf-nps-kya-chuno",
+      "title": "PPF, EPF ya NPS - retirement ke liye kya chuno?",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🏦",
+      "coverTint": "#0f766e",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Teeno retirement ke liye hain, par teeno ka kaam alag hai. Ek line me: EPF salary wale ke liye, PPF sabke liye, NPS tax bachane walon ke liye.",
+      "sections": [
+        {
+          "h": "EPF - job wale ka base",
+          "p": "EPF aapki salary se automatically kata jata hai - 12% aap, 12% employer. Isme employer ka hissa bhi judta hai, isliye return sabse achha hota hai. Par ye tabhi banta hai jab aap job me ho. Job badlo to EPF transfer karo, withdraw mat karo - kyunki withdrawal par tax lag sakta hai aur retirement ka base chhota ho jata hai."
+        },
+        {
+          "h": "PPF - sabse simple",
+          "p": "PPF me aap khud paisa daalte ho, saalana 1.5 lakh tak, 15 saal ke liye. Interest government tay karti hai, aur ye tax-free hai (EEE status). Isme market ka risk nahi, aur 80C me deduction bhi milta hai. Job ho ya business, student ho ya housewife - koi bhi PPF khol sakta hai. Jinka EPF nahi hai, unke liye PPF sabse aasan retirement tool hai."
+        },
+        {
+          "h": "NPS - extra deduction",
+          "p": "NPS me 80CCD(1B) ke tehat 50,000 tak extra deduction milta hai. Ye market linked hai, isliye return PPF se zyada ho sakta hai - par guarantee nahi. Paisa 60 saal tak lock hota hai, aur maturity par 40% tak annuity me daalna padta hai (jisse monthly pension milti hai). Jo log 30% slab me hain aur retirement door hai, unke liye NPS ka tax fayda sabse bada hai."
+        },
+        {
+          "h": "Practical mix",
+          "p": "Job wale ke liye: EPF (already), uske upar PPF ya NPS, aur ek index fund SIP. Business/self-employed ke liye: PPF base, NPS tax ke liye, aur SIP growth ke liye. Sabse bada rule - jo paisa retirement tak nahi chahiye, wahi inme daalo. Short-term paisa yahan daalna galti hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "EPF job ka base hai, PPF sabke liye safe, NPS tax bachane walon ke liye - teeno ko mix karna sabse samajhdari ka kaam hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "health-insurance-kaise-chuno",
+      "title": "Health insurance kaise chuno - sum insured kitna rakhein",
+      "tag": "TAX",
+      "cover": "",
+      "coverEmoji": "🏥",
+      "coverTint": "#be123c",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Medical ka ek bill 10 saal ki savings kha jata hai. Insurance chunne me jaldi mat karo - 5 cheezein check karo.",
+      "sections": [
+        {
+          "h": "Sum insured kitna",
+          "p": "Metro me rehte ho to kam se kam 10 lakh, Tier-2 me 5-7 lakh, aur family floater me har member ke hisaab se badhao. Ek bada surgery ya 5 din ka ICU admission 3-5 lakh aaram se paar kar deta hai. Kam cover lena sabse badi galti hai - claim ke waqt shortfall apni jeb se bharna padta hai."
+        },
+        {
+          "h": "Waiting period aur exclusions",
+          "p": "Har policy me 30 din ka initial waiting period hota hai, 2-4 saal ka pre-existing disease ka waiting period, aur 1-2 saal ka specific disease (jaise hernia, cataract) ka waiting period. Purani bimari hai to kam waiting period wali policy chuno. Exclusions (jaise cosmetic surgery, self-inflicted injury) padhna zaroori hai - claim reject yahin se hota hai."
+        },
+        {
+          "h": "Room rent aur co-pay",
+          "p": "Kuch policies room rent par 1% ya 2% cap lagati hain, jisse aapka poora claim proportionally kat jata hai. Co-pay (har claim ka 10-20% aap bharo) bhi premium kam karta hai par claim ke waqt mehnga padta hai. Zero co-pay aur no room-rent-cap wali policy thodi mehngi hoti hai, par claim ke waqt farak padta hai."
+        },
+        {
+          "h": "Network aur claim settlement",
+          "p": "Cashless network kitna bada hai aur aapke shehar ke bade hospitals usme hain ya nahi - ye check karo. Insurer ka claim settlement ratio 95% se upar hona chahiye. Purane claim experience (renewal me premium kitna badha) bhi dekh lo. Agent ke kehne par nahi, policy wording padh kar lo."
+        },
+        {
+          "h": "Kya kya add-on",
+          "p": "Critical illness rider, hospital cash, restoration of sum insured - ye useful ho sakte hain, par har add-on premium badhata hai. Pehle base cover strong karo, phir add-on. Aur haan, employer ka insurance kaafi nahi hota - job chhodi to cover khatam. Apni personal policy alag se rakho."
+        }
+      ],
+      "links": [],
+      "takeaway": "Sum insured 10 lakh se shuru, zero co-pay, kam waiting period aur bada cashless network - ye chaar cheezein theek ho to policy kaam ki hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "loan-6-cheezein-check",
+      "title": "Loan lete waqt ye 6 cheezein zaroor check karo",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "📋",
+      "coverTint": "#0891b2",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Loan ka advertisement rate aur asli cost me farak hota hai. Sign karne se pehle ye cheezein padho.",
+      "sections": [
+        {
+          "h": "APR, interest rate nahi",
+          "p": "Bank jo rate dikhata hai wo flat ya reducing ho sakta hai. Aapko dekhna hai APR (annual percentage rate) - jisme processing fee, insurance aur charges sab jud jate hain. 10.5% ka loan APR me 12.5% ban jata hai. Har quote ka APR compare karo, rate nahi."
+        },
+        {
+          "h": "Processing fee aur charges",
+          "p": "Processing fee 0.5-2% hoti hai, plus GST, legal charges, valuation charges (home loan me), aur stamp duty. Kuch banks processing fee waive karte hain agar aap negotiate karo. Saare charges ek jagah likhwao - 'koi hidden charge nahi' ka confirmation mail me lo."
+        },
+        {
+          "h": "Prepayment ka rule",
+          "p": "Floating rate home loan par RBI ke niyam me prepayment charge nahi hota. Personal loan aur car loan me 2-4% charge ho sakta hai. Ye clause loan agreement me dhundho - agar charge hai to kitna, aur kitne mahine baad free hai."
+        },
+        {
+          "h": "EMI aur income ka ratio",
+          "p": "Total EMI aapki monthly take-home ke 40% se zyada na ho. Usme car loan, personal loan, card EMI sab jud jate hain. Agar EMI 50% paar kar jaye to ek chhoti emergency bhi loan default bana deti hai. Bank se approval mile bhi jaye to apni limit khud lagao."
+        },
+        {
+          "h": "Co-applicant aur insurance",
+          "p": "Co-applicant add karne se eligibility badhti hai aur rate par bhi asar pad sakta hai. Loan ke saath jo insurance bundal kiya jata hai wo optional hota hai - alag se term plan lena aksar sasta padta hai. Aur loan account ka number, EMI date, aur foreclosure process likh kar le lo."
+        }
+      ],
+      "links": [],
+      "takeaway": "Rate nahi APR dekho, saare charges likhwao, prepayment rule padho, aur EMI 40% ke andar rakho - bas itna karne se hazaaron bach jate hain.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "upi-fraud-se-bache",
+      "title": "UPI fraud se bachne ke 7 tarike",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "🛡",
+      "coverTint": "#c2410c",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "UPI se paisa bhejna aasan hai, aur wapas lena mushkil. Ye 7 aadat apna lo.",
+      "sections": [
+        {
+          "h": "PIN sirf paisa bhejne ke liye",
+          "p": "UPI PIN kabhi bhi paisa lene ke liye nahi maanga jata. Agar koi kehta hai 'PIN daalo to refund aayega' - wo fraud hai. PIN daalne ka matlab hamesha paisa jaana hota hai. Ye ek line yaad rakho to 80% fraud se bach jaoge."
+        },
+        {
+          "h": "Collect request reject karo",
+          "p": "Koi unknown 'collect request' bheje to reject kar do. Scam me log kehte hain 'request accept karo, paisa aa jayega' - asal me paisa aapke account se jata hai. Sirf usi se paisa lo jo aap jaante ho."
+        },
+        {
+          "h": "QR code scan ka dhyan",
+          "p": "Dukaan par QR scan karke amount khud daalo. Koi QR bhej ke kehta hai 'scan karo aur approve karo' - wo fraud hai. Aur screen par naam check karo - payment kis ko ja raha hai, wo dikhta hai."
+        },
+        {
+          "h": "Screen share aur remote app",
+          "p": "Koi bank ka adhikari banke call kare aur 'AnyDesk ya TeamViewer install karo' kahe - turant call cut karo. Bank kabhi screen share nahi maangta. Remote access app se aapka phone unke haath me chala jata hai."
+        },
+        {
+          "h": "Alag number, alag phone",
+          "p": "Bank aur UPI ka OTP wahi number par aata hai jo aap use karte ho - us number ko kisi ke saath share mat karo, aur SIM swap se bachne ke liye network ko bhi alert raho. Ho sake to bank ka number alag rakho."
+        },
+        {
+          "h": "Turant report karo",
+          "p": "Fraud ho jaye to pehle bank ka helpline, phir cybercrime.gov.in par complaint - 24-48 ghante ke andar report karne se paisa freeze hone ke chance badh jate hain. Transaction screenshot aur SMS turant save karo."
+        },
+        {
+          "h": "Chhoti aadat",
+          "p": "UPI app me daily limit kam rakho (jaise 10,000), aur bade payment ke liye limit badhao, phir wapas kam kar do. Ye ek setting 90% bade fraud se bacha leti hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "PIN sirf bhejne ke liye, collect request reject, screen share kabhi nahi, aur fraud ho to 24 ghante me report - yahi chaar cheezein sabse zyada bachati hain.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "gold-invest-4-raste",
+      "title": "Gold me invest karne ke 4 raste - kaunsa chuno",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🥇",
+      "coverTint": "#ca8a04",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Gold kharidne ke chaar tarike hain, aur har ek ka tax aur cost alag hai. Shaadi ka gold aur investment ka gold alag samajh lo.",
+      "sections": [
+        {
+          "h": "Physical gold",
+          "p": "Jewellery aur coins. Isme making charges 8-20% tak hote hain, jo bechte waqt wapas nahi milte. Safety (locker ka kharcha) aur purity check ki tension alag. Sirf zaroorat ke liye kharido - investment ke liye ye sabse mehnga rasta hai."
+        },
+        {
+          "h": "Gold ETF aur gold fund",
+          "p": "Ye stock market se kharida jata hai, gold ki keemat ko follow karta hai. Cost kam hai (0.5-1% expense), liquidity achhi hai, aur koi locker nahi chahiye. SIP bhi kar sakte ho. Short term me 3 saal se pehle bechne par slab rate lagta hai."
+        },
+        {
+          "h": "Sovereign Gold Bond (SGB)",
+          "p": "RBI ki taraf se, 5-7 saal ke liye. Isme gold ki keemat ke saath 2.5% saalana interest bhi milta hai, aur maturity par gold ki keemat tax-free hoti hai. Ye sabse tax-efficient rasta hai. Par naye issues har mahine nahi aate, aur secondary market me thoda discount/premium hota hai."
+        },
+        {
+          "h": "Digital gold",
+          "p": "Apps se 24k gold kharidna - chhote amount se shuru kar sakte ho, par ye physical gold ki tarah store hota hai (vault me), isme storage fee hoti hai, aur bechte waqt spread zyada hota hai. Chhoti bachat ke liye theek, bade allocation ke liye nahi."
+        }
+      ],
+      "links": [],
+      "takeaway": "Sirf zaroorat ka gold physical, investment ke liye SGB ya gold ETF - making charges dene se behtar hai ki wahi paisa SIP me daal do.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "tax-notice-kya-karein",
+      "title": "Tax notice aaye to kya karein - step by step",
+      "tag": "TAX",
+      "cover": "",
+      "coverEmoji": "📩",
+      "coverTint": "#be123c",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Notice ka naam sun kar ghabrana nahi chahiye - zyadatar notice simple mismatch ka hota hai, aur samay par jawab dene se baat khatam ho jati hai.",
+      "sections": [
+        {
+          "h": "Pehle notice ka type samjho",
+          "p": "Income Tax portal par 'e-Proceedings' me notice ka section dikhta hai. 143(1) - return me chhoti mismatch, 139(9) - defective return (jawab 15 din me), 142(1) - information maangi gayi hai, 148 - income escaped. Har section ka jawab alag hota hai aur deadline alag. Notice ko dobara padho aur deadline note karo."
+        },
+        {
+          "h": "Portal par verify karo",
+          "p": "Notice asli hai ya nahi - sirf incometax.gov.in par login karke dekho. Email me aaye link par kabhi mat jao. Portal ke 'Pending Actions' me jo dikhe, wahi asli hai. Fraud notice me turant payment ka darr dikhaya jata hai."
+        },
+        {
+          "h": "Jawab kaise dein",
+          "p": "143(1) me aksar mismatch hota hai - jaise TDS credit ya bank interest chhoot gaya. Online response me explanation likho aur zaroori documents (Form 16, interest certificate, bank statement) upload karo. AIS/TIS portal par apna data check karo - zyadatar mismatch wahin se pakda jata hai."
+        },
+        {
+          "h": "CA kab lein",
+          "p": "Amount bada ho, notice 148 ho, ya foreign income ya capital gains ka case ho to CA se salah lo. Chhote mismatch (few thousand) khud solve ho jate hain. Aur ek baat - deadline miss mat karo, warna 10,000 tak ka penalty aur case reopen ho sakta hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Notice ko portal par verify karo, deadline note karo, documents ke saath jawab do - chhupa kar baat badi hoti hai, jawab dene se khatam ho jati hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "joint-account-ya-single",
+      "title": "Joint account ya single - couple ke liye kaunsa better?",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "👫",
+      "coverTint": "#7c3aed",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Couple ke liye teen model hain - sab joint, sab alag, ya mix. Teesra sabse practical hai.",
+      "sections": [
+        {
+          "h": "Sab joint kyun mushkil hai",
+          "p": "Ek hi account me sab paisa aaye to hisaab simple lagta hai, par chhote kharch par bhi sawal aate hain aur personal spending ka space khatam ho jata hai. Aur agar rishta nahi bana to paisa nikalna jhagda ban jata hai - kyunki joint account me 'either or survivor' hone par bhi legal hissa hota hai."
+        },
+        {
+          "h": "Sab alag kyun mushkil hai",
+          "p": "Alag accounts me transparency kam ho jati hai - ghar ka kharcha kaun kitna de, ye har mahine discuss karna padta hai. Aur bade goals (ghar, car) ke liye paisa ikattha karna mushkil ho jata hai."
+        },
+        {
+          "h": "Mix model - sabse practical",
+          "p": "Teen account: aapka, unka, aur ek joint 'ghar ka khata'. Dono apni income ka fixed hissa (jaise 60%) joint me daalo, baaki apne paas rakho. Ghar ka kharche joint se, personal kharch apne account se. Ye model transparency bhi deta hai aur space bhi."
+        },
+        {
+          "h": "Kuch practical baatein",
+          "p": "Joint account me nominee aur mode of operation (either or survivor / jointly) clearly likhwao. Bade loans me co-applicant banne se pehle samajh lo ki liability dono par hai. Aur tax - joint account ke interest par aap dono ka hissa alag alag income me jodta hai, isliye records rakho."
+        }
+      ],
+      "links": [],
+      "takeaway": "Ek joint khata ghar ke liye, do personal khate apne liye - yahi mix model sabse kam jhagda aur sabse zyada transparency deta hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "naye-investor-7-galtiyan",
+      "title": "Naye investor ki 7 galtiyan - pehle saal inme mat phaso",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "⚠",
+      "coverTint": "#4f46e5",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Shuruaat me paisa kamane se zyada zaroori hai paisa na khona. Ye saat galtiyan sabse common hain.",
+      "sections": [
+        {
+          "h": "Tip aur Telegram group",
+          "p": "Kisi ke kehne par stock kharidna sabse mehnga experiment hai. Jo tip de raha hai, uska apna position kya hai - ye kabhi pata nahi chalta. Tip se paisa kamane wale bahut kam hain, tip bechne wale bahut."
+        },
+        {
+          "h": "Sirf ek share ya fund me sab paisa",
+          "p": "Ek company ya ek sector me poora paisa daalna - chahe wo kitna hi accha lag raha ho - concentration risk hai. Ek khabar usko 40% gira sakti hai. Index fund se shuru karo, phir diversify karo."
+        },
+        {
+          "h": "Insurance ko investment samajhna",
+          "p": "Endowment aur ULIP me 15-20 saal ka paisa phans jata hai aur return 4-5% ke aas paas hota hai. Term insurance alag, SIP alag - dono ko mix mat karo."
+        },
+        {
+          "h": "Emergency fund ke bina invest karna",
+          "p": "SIP chalu, par emergency fund zero - aur ek medical bill par SIP todni padti hai, aksar loss me. Pehle 3-6 mahine ka fund, phir investment."
+        },
+        {
+          "h": "Market girne par bech dena",
+          "p": "Girne par bechna aur upar aane par kharidna - ye exactly ulta hai. SIP ka poora point yahi hai ki girne par zyada units milti hain. 1-2 saal ke return dekh kar decision mat lo."
+        },
+        {
+          "h": "Loan le kar invest karna",
+          "p": "Personal loan 14% par le kar equity me 12% kamane ki umeed - ye maths kabhi nahi banta. Loan se investment sirf tab jab return guaranteed ho aur rate kam ho (jaise kuch cases me home loan top-up)."
+        },
+        {
+          "h": "Record na rakhna",
+          "p": "Kitna invest kiya, kahan kiya, kab kiya - likho. Tax filing me capital gains ka hisaab chahiye hota hai, aur bina record ke nuksan hota hai. Ek simple sheet ya app kaafi hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Tip se door, index fund se shuru, emergency fund pehle, aur girne par SIP band na karo - in chaar aadaton se naye investor ka pehla saal safe rehta hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "salary-negotiation-ctc",
+      "title": "Salary negotiation - CTC ke andar kya dekhna",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "💼",
+      "coverTint": "#0f766e",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "CTC ka number bada lagta hai, par take-home kam hota hai. Offer padhte waqt ye cheezein dekhna.",
+      "sections": [
+        {
+          "h": "Fixed aur variable",
+          "p": "CTC me fixed salary, variable bonus, joining bonus aur stocks sab jud jate hain. Variable bonus performance par depend karta hai aur har saal milna zaroori nahi. Jo paisa har mahine khate me aata hai - sirf wahi fixed hai. Negotiation fixed part par karo, variable par nahi."
+        },
+        {
+          "h": "PF aur gratuity",
+          "p": "CTC me employer ka PF contribution aur gratuity bhi judta hai, jo aapko mahine me nahi milta. Iska matlab 12 lakh CTC ka take-home 85-90 hazaar mahina ho sakta hai, 1 lakh nahi. Apna 'in-hand' nikaal kar compare karo, CTC nahi."
+        },
+        {
+          "h": "Allowances ka structure",
+          "p": "HRA, transport, food, LTA - inka tax treatment alag hai. Purane regime me HRA bada fayda deta hai, naye me kam. Same CTC par different structure se take-home me 3-5% ka farak pad sakta hai. Offer me structure poochho aur tax calculate karo."
+        },
+        {
+          "h": "Stocks aur ESOP",
+          "p": "Startup offers me ESOP ka bada hissa hota hai. Uska value tabhi hai jab company list ho ya buyback ho. Vesting period (4 saal, 1 saal cliff) aur tax (perquisite tax) samajh lo. ESOP ko CTC me 100% count karke comparison karna galat hai."
+        },
+        {
+          "h": "Kaise negotiate karo",
+          "p": "Number nahi, value bolo - 'main X kaam kar raha hoon, market me is role ka range Y hai'. Ek range do, exact number nahi. Aur ek cheez zaroor - joining bonus, relocation, ya extra leave par bhi baat kar sakte ho jab base salary fix ho jaye."
+        }
+      ],
+      "links": [],
+      "takeaway": "CTC nahi in-hand dekho, fixed vs variable alag karo, aur ESOP ko tabhi count karo jab uska rasta clear ho - negotiation me ye clarity hi kaam aati hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "rent-vs-buy",
+      "title": "Rent vs buy - kab kya sahi hai",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🏘",
+      "coverTint": "#b45309",
+      "author": "HISU Team",
+      "readMinutes": 6,
+      "status": "live",
+      "intro": "Ghar kharidna emotion hai, decision numbers se hona chahiye. Simple hisaab samajh lo.",
+      "sections": [
+        {
+          "h": "Rent ka asli cost",
+          "p": "Rent ka paisa 'gaya' nahi hota - wo ek service ka payment hai. Agar aap 25,000 rent de rahe ho aur usi ghar ko kharidne par 40,000 EMI lagti hai, to 15,000 har mahine difference hai. Wahi 15,000 agar SIP me daalo, 20 saal me bada corpus ban sakta hai. Rent vs buy ka comparison isi difference par hota hai."
+        },
+        {
+          "h": "Buy ka asli cost",
+          "p": "EMI me se shuruaati saalon me 70-80% interest hota hai, principal kam. Uske alawa down payment ka opportunity cost, registration aur stamp duty (6-8%), maintenance, property tax, aur ek jagah par lock-in. 5 saal se pehle bechna aksar loss hota hai."
+        },
+        {
+          "h": "Kab buy karna chahiye",
+          "p": "Agar aap 7-10 saal usi shehar me rehne wale ho, down payment apni savings se ho (loan se nahi), EMI take-home ke 35-40% ke andar ho, aur emergency fund ready ho - to buy theek hai. Aur agar ghar ki keemat appreciation par zyada depend kar rahe ho to soch lo - property hamesha upar nahi jati."
+        },
+        {
+          "h": "Kab rent better hai",
+          "p": "Agar job me transfer ho sakta hai, ya shehar badalna hai, ya down payment ke liye loan lena pad raha hai, ya aapka paisa equity me 10-12% kama sakta hai - to rent better hai. Rent par flexibility milti hai jo EMI me nahi hoti."
+        },
+        {
+          "h": "Beech ka rasta",
+          "p": "Kuch log chhota ghar lete hain (kam EMI) aur bada ghar rent par rakhte hain - rent se EMI nikal aati hai. Ye strategy risk wali hai par works for some. Aur ek baat - ghar khareedne ka decision tax saving ke liye mat lo, 2 lakh ka deduction aapko 60,000 bachata hai jabki interest 3 lakh se zyada ho sakta hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "7-10 saal rukne ka plan ho, down payment apna ho aur EMI 40% ke andar ho to buy - warna rent plus SIP zyada paisa banata hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "rd-chhoti-bachat",
+      "title": "Recurring deposit - chhoti bachat ka bada fayda",
+      "tag": "DEALS",
+      "cover": "",
+      "coverEmoji": "💰",
+      "coverTint": "#0284c7",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Jinke paas lump sum nahi hota, unke liye RD sabse aasan shuruaat hai - har mahine thoda paisa, fixed return.",
+      "sections": [
+        {
+          "h": "RD kaise kaam karta hai",
+          "p": "Har mahine ek fixed amount jama karte ho (jaise 2,000), ek fixed tenure ke liye (6 mahine se 10 saal). Bank usi par FD jaisa interest deta hai, quarterly compounding ke saath. Maturity par poora paisa + interest milta hai. Koi market risk nahi."
+        },
+        {
+          "h": "RD vs SIP",
+          "p": "RD me return fixed hota hai aur capital safe rehta hai - par inflation ko hara nahi pata (6.5-7% return vs 6% inflation). SIP me return market par depend karta hai par lambe samay me zyada ho sakta hai. Chhoti avadhi (1-2 saal) ke target ke liye RD, lambe ke liye SIP."
+        },
+        {
+          "h": "Kis kaam ke liye best",
+          "p": "Shaadi ka chhota kharcha, school admission fee, bike ka down payment, ya insurance premium - jo 1-3 saal me chahiye. Aur un logon ke liye jo salary aate hi kharch kar dete hain - RD me auto-debit lagane se paisa bach jata hai, kyunki wo 'kharch' ban jata hai."
+        },
+        {
+          "h": "Dhyan rakhne wali baatein",
+          "p": "RD par TDS tab lagta hai jab ek bank me saalana interest 40,000 (senior citizen 50,000) se zyada ho. Premature closure par interest kam milta hai, aur kuch banks par penalty bhi. Auto-debit fail hone par penalty lagti hai - isliye account me balance rakho."
+        }
+      ],
+      "links": [],
+      "takeaway": "1-3 saal ka target ho ya bachat ki aadat banani ho to RD - par 5 saal se lambe target ke liye SIP zyada fayda deta hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "expense-ratio-1-percent",
+      "title": "Mutual fund ka expense ratio - 1% ka farak",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "📉",
+      "coverTint": "#6d28d9",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "1% chhota lagta hai, par 20 saal me ye lakhs ka farak ban jata hai. Expense ratio samajhna zaroori hai.",
+      "sections": [
+        {
+          "h": "Expense ratio kya hai",
+          "p": "Fund chalane ka kharcha - fund manager ki fee, research, admin, distribution. Ye har saal aapke fund ki value se kata jata hai aur NAV me chhupa hota hai (alag se nahi dikhta). Index fund me 0.1-0.3%, active fund me 1-2%, aur regular plan me distributor commission bhi jud jata hai."
+        },
+        {
+          "h": "Numbers me farak",
+          "p": "10 lakh, 20 saal, 12% return par: 0.2% expense ratio se corpus ~95 lakh, 1.2% se ~86 lakh. Farak lagbhag 9 lakh - bina kuch extra risk liye. Isliye same category me kam expense ratio wala fund chuno."
+        },
+        {
+          "h": "Direct vs regular",
+          "p": "Regular plan me distributor commission hoti hai (0.5-1% zyada), direct plan me nahi. Agar aap khud fund chun sakte ho to direct plan lo - 20-30 saal me ye bada farak ban jata hai. Distributor ki salah chahiye to regular theek hai, par uska cost jaan lo."
+        },
+        {
+          "h": "Sirf expense ratio mat dekho",
+          "p": "Sabse sasta fund hamesha best nahi hota - tracking error (index fund me), portfolio quality aur fund ka size bhi dekho. Par ek rule kaam karta hai: same category, same strategy me sasta fund chuno. Active fund me 2% se zyada expense ratio tabhi theek jab performance consistently better ho."
+        }
+      ],
+      "links": [],
+      "takeaway": "Same category me kam expense ratio wala plan chuno - 1% ka farak 20 saal me lakhs ban jata hai, aur ye bina koi extra risk liye milta hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "fd-laddering",
+      "title": "FD laddering - paisa har saal kaise free karein",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "📊",
+      "coverTint": "#0f766e",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Saara paisa ek FD me daalne se ek hi din sab free hota hai - aur us din rate kaisa hoga, pata nahi. Laddering se ye problem solve hoti hai.",
+      "sections": [
+        {
+          "h": "Problem kya hai",
+          "p": "Agar aap 5 lakh ek hi 5-saal FD me daal do, to 5 saal tak paisa lock hai. Beech me rate badh jaye to aapko purana kam rate milta rahega, aur paisa chahiye to penalty de kar todna padega. Ek hi maturity date par saara paisa aata hai - us waqt rate kam ho to phir se kam rate par lock ho jayega."
+        },
+        {
+          "h": "Ladder kaise banayein",
+          "p": "Paisa barabar hisson me baanto - jaise 5 lakh ko 1-1 lakh ke 5 hisson me. Ek-ek hissa 1, 2, 3, 4 aur 5 saal ki FD me daalo. Ab har saal ek FD mature hogi, aur aap use us waqt ke sabse achhe rate par dobara 5 saal ke liye daal sakte ho. Isse har saal paisa free hota hai aur rate ka average bhi theek rehta hai."
+        },
+        {
+          "h": "Senior citizen ke liye fayda",
+          "p": "Senior citizens ko regular income chahiye. Laddering se har saal ek FD mature hoti hai, aur us paisa se aap FD interest payout scheme ya SCSS me daal sakte hain. Ek saath saara paisa ek scheme me daalne se behtar hai."
+        },
+        {
+          "h": "Tax ka dhyan",
+          "p": "Har FD ka interest us saal income me judta hai. 5 saal ki FD me interest har saal judta hai (accrual), maturity par nahi - isliye TDS bhi har saal kata jata hai. Laddering me har saal thoda interest aata hai, jo tax slab me manage karna aasan hota hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Ek FD ki jagah 5 chhoti FD alag-alag tenure me - har saal paisa free, rate ka risk kam, aur liquidity bhi.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "sweep-in-fd",
+      "title": "Sweep-in FD aur auto-sweep - kya hota hai",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "🔄",
+      "coverTint": "#2563eb",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Savings account me pada extra paisa 3% kamata hai, jabki FD 7% deta hai. Sweep-in dono ka fayda deta hai.",
+      "sections": [
+        {
+          "h": "Kaise kaam karta hai",
+          "p": "Aap savings account me ek threshold set karte ho (jaise 50,000). Usse zyada paisa automatically FD me chala jata hai, aur jab zaroorat pade to FD se wapas savings me aa jata hai. Aapko khud FD todni nahi padti - bank khud karta hai, aur aksar bina penalty ke (ya bahut kam penalty par)."
+        },
+        {
+          "h": "Fayda",
+          "p": "Emergency fund ka poora fayda - paisa 24 ghante me available, par interest FD jaisa. Jinka paisa savings me pada rehta hai (jaise 2-3 lakh), unke liye ye sabse aasan upgrade hai. Koi form nahi, koi naya account nahi - bas bank se enable karna hai."
+        },
+        {
+          "h": "Nuksan aur dhyan",
+          "p": "Sweep FD par penalty lag sakti hai agar threshold se neeche jane par auto-break ho. Kuch banks me sweep FD par kam rate milta hai (normal FD se 0.25-0.5% kam). Aur ek baat - sweep FD ka interest bhi taxable hai, TDS bhi lagta hai, bilkul normal FD jaisa."
+        },
+        {
+          "h": "Kaise set karein",
+          "p": "Net banking me 'sweep-in' ya 'auto-sweep' option dhundho, threshold set karo (50,000-1 lakh), aur confirm karo ki penalty clause kya hai. Ek mahine baad statement check karo - FD bani hai ya nahi, aur rate kya mil raha hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Threshold ke upar ka paisa FD me, zaroorat par turant wapas - savings account ka sabse aasan upgrade, bas penalty clause ek baar padh lo.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "sukanya-samriddhi",
+      "title": "Sukanya Samriddhi - beti ke liye plan",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "👧",
+      "coverTint": "#be123c",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Beti ke liye sabse safe aur tax-free scheme. Rules simple hain, par ek galti - jaldi kholna aur band kar dena.",
+      "sections": [
+        {
+          "h": "Kaun khol sakta hai",
+          "p": "Beti ki maa ya baap, beti ke 10 saal se kam umar me account khol sakte hain. Ek family me do betiyon ke account khul sakte hain (teen sirf special cases me). Account beti ke naam par hota hai, guardian chalata hai."
+        },
+        {
+          "h": "Paisa kitna aur kitne saal",
+          "p": "Minimum 250 rupaye saalana, maximum 1.5 lakh saalana. Deposit 15 saal tak karna hota hai, aur account 21 saal me mature hota hai (ya beti ke 18 saal ke baad shaadi par band). Beech me paisa nahi nikal sakte - sirf beti ki education ke liye 18 saal ke baad partial withdrawal allowed hai (50% tak)."
+        },
+        {
+          "h": "Return aur tax",
+          "p": "Interest government tay karti hai (PPF ke kareeb, thoda zyada). Poora return tax-free hai - deposit par 80C, interest par kuch nahi, maturity par kuch nahi. Ye EEE status hai, isliye long term me isse better tax-adjusted return kam schemes deti hain."
+        },
+        {
+          "h": "Galti kya hoti hai",
+          "p": "Log account khol kar 2-3 saal baad deposit band kar dete hain - account band nahi hota par penalty lagti hai aur target poora nahi hota. Aur ek baat - agar beti ki shaadi 21 saal se pehle ho rahi hai to documents chahiye hote hain. 1.5 lakh ka limit teeno (PPF, SSY, EPF) me alag-alag hai, isliye 80C ka poora fayda utha sakte ho."
+        }
+      ],
+      "links": [],
+      "takeaway": "15 saal deposit, 21 saal maturity, poora tax-free - SSY beti ke liye sabse simple long-term plan hai, bas deposit band mat hone do.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "atal-pension-yojana",
+      "title": "Atal Pension Yojana - chhoti pension, bada sahara",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "👴",
+      "coverTint": "#7c3aed",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Unorganised sector me kaam karne walon ke liye government pension scheme - 60 saal ke baad 1,000 se 5,000 tak mahine ki pension.",
+      "sections": [
+        {
+          "h": "Kaun le sakta hai",
+          "p": "18 se 40 saal ki umar ka koi bhi Indian, jo income tax nahi bharta (ya slab me nahi aata) aur kisi statutory pension scheme (EPF, EPS) ka member nahi hai. Aadhaar, bank account aur mobile chahiye. Bank ya post office se khul jata hai."
+        },
+        {
+          "h": "Kaise kaam karta hai",
+          "p": "Aap 60 saal tak premium bharte ho (mahina, quarterly, ya chhah mahine me). Premium umar aur pension amount par depend karta hai - 18 saal ki umar me shuru karo to kam premium, 35 ke baad zyada. 60 saal ke baad aapko chosen pension milti hai, aur aapke baad spouse ko wahi pension, phir nominee ko corpus milta hai."
+        },
+        {
+          "h": "Numbers ka andaza",
+          "p": "1,000 rupaye mahine ki pension ke liye 18 saal ki umar me lagbhag 42 rupaye mahina, 30 saal me lagbhag 116 rupaye, aur 40 saal me lagbhag 291 rupaye. 5,000 ki pension ke liye ye amount 5 guna. Government 50% tak contribution bhi deti hai (eligible walon ko)."
+        },
+        {
+          "h": "Dhyan rakhne wali baatein",
+          "p": "Premium miss karne par penalty lagti hai, aur 6 mahine se zyada miss ho to account freeze ho jata hai. Tax nahi bachta - ye pension scheme hai, tax saving nahi. Aur agar aap baad me income tax bharna shuru kar do to scheme continue nahi kar sakte. Pension amount 60 saal ke baad inflation ke hisaab se chhoti lagegi, isliye iske saath ek SIP bhi chalao."
+        }
+      ],
+      "links": [],
+      "takeaway": "APY chhoti pension ka base hai - jitni jaldi join karo utna premium kam, par inflation ke liye saath me SIP bhi zaroori hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "emergency-fund-kahan-rakhein",
+      "title": "Emergency fund kahan rakhein - savings, FD ya liquid fund",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "🏦",
+      "coverTint": "#0891b2",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Emergency fund ka size jitna zaroori hai, uska location bhi utna - paisa 24 ghante me chahiye, par inflation se haarna bhi nahi.",
+      "sections": [
+        {
+          "h": "Savings account",
+          "p": "Sabse aasan - turant available, koi penalty nahi. Par interest 2.5-3.5% hota hai, jo inflation se kam hai. Poora fund yahan rakhna matlab har saal value kam hoti rehna. 20-25% fund yahan rakho - jo turant chahiye ho (hospital admission, cash)."
+        },
+        {
+          "h": "Sweep-in FD",
+          "p": "Savings account ka hi hissa, par extra paisa FD me chala jata hai aur 7% ke aas paas kamata hai. Zaroorat par turant wapas. Agar aapke bank me ye option hai to savings se better hai. Par dhyan - kuch banks me break karne par penalty lagti hai."
+        },
+        {
+          "h": "Liquid fund",
+          "p": "Money market instruments me invest karta hai - return FD se thoda better, aur 1 din me paisa nikal jata hai (24 ghante). Par return guaranteed nahi hota aur NAV thoda up-down hota hai. Emergency fund ke liye liquid fund theek hai, kyunki ghoomne wala amount chhota hota hai."
+        },
+        {
+          "h": "Kaise baanto",
+          "p": "Simple formula: 20% savings account me, 40% sweep-in FD me, 40% liquid fund me. Isse turant paisa bhi milega aur return bhi theek. Aur ek rule - emergency fund ko FD laddering me mat daalo, wo 1-3 saal ke goals ke liye hai. Emergency fund alag rakho, alag account me, taaki galti se kharch na ho."
+        }
+      ],
+      "links": [],
+      "takeaway": "20% savings, 40% sweep FD, 40% liquid fund - turant availability aur thoda return, dono mil jate hain.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "credit-card-rewards-sach",
+      "title": "Credit card rewards ka sach - cashback vs points",
+      "tag": "DEALS",
+      "cover": "",
+      "coverEmoji": "🎁",
+      "coverTint": "#c2410c",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Rewards ke chakkar me log zaroorat se zyada kharch karte hain. Hisaab simple hai - reward 2%, late fee 40%.",
+      "sections": [
+        {
+          "h": "Cashback vs points",
+          "p": "Cashback seedha statement me aata hai - value clear hai. Points ka value badalta rehta hai (1 point = 0.25 se 1 rupaye), expiry hoti hai, aur redemption ke rules hote hain. Cashback wala card aam user ke liye behtar hai; points wale card tabhi jab aap us brand se regularly khareedte ho."
+        },
+        {
+          "h": "Reward rate ka asli hisaab",
+          "p": "2% cashback ka matlab hai 1 lakh kharch par 2,000. Agar isi karan aap 10,000 extra kharch kar dete ho jo zaroorat nahi thi, to aap 8,000 ke loss me ho. Reward tabhi fayda deta hai jab kharch pehle se planned ho - card sirf payment ka tarika ho, kharch ka bahana nahi."
+        },
+        {
+          "h": "Annual fee ka ganit",
+          "p": "1,000 rupaye fee wala card 2% cashback deta hai - to 50,000 kharch par fee nikal jati hai. Fee waive hone ki condition (jaise 1 lakh saalana kharch) check karo. Lounge access, fuel surcharge waiver jaise benefits ka value tabhi hai jab aap actually use karo."
+        },
+        {
+          "h": "Sabse badi trap",
+          "p": "Minimum due dena aur reward ke liye revolve karna - 40% interest par 2% reward kabhi nahi banta. Aur EMI conversion (jo call par offer hoti hai) me interest 14-16% tak hota hai, jo reward se kaafi zyada hai. Reward ka rule ek line me: pehle poora bill bharo, phir reward ka socho."
+        }
+      ],
+      "links": [],
+      "takeaway": "Reward 2% hai aur late fee plus interest 40% - isliye pehle poora bill bharo, reward baad me.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "cheque-bounce-ecs",
+      "title": "Cheque bounce aur ECS fail - kya hota hai",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "⚠",
+      "coverTint": "#b45309",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Cheque bounce sirf bank charge nahi hai - legal case, credit score par asar aur future loan par bhi asar padta hai.",
+      "sections": [
+        {
+          "h": "Kya hota hai",
+          "p": "Cheque bounce (dishonour) tab hota hai jab account me paisa kam ho, signature match na kare, ya cheque purana ho. Bank dono taraf se charge lagata hai (issuer aur receiver), aur aapke bank record me ye entry aa jati hai. ECS/NACH mandat fail hone par bhi wahi hota hai - EMI aur SIP fail ho jate hain."
+        },
+        {
+          "h": "Legal side",
+          "p": "Section 138 ke tehat cheque bounce criminal offence hai - 30 din ke notice ke baad case ho sakta hai, jisme 2 saal tak ki saza ya cheque ke amount ka double fine ho sakta hai. Ye tabhi jab cheque kisi debt ke liye diya gaya ho. Isliye cheque bounce ko halke me mat lo."
+        },
+        {
+          "h": "Credit score par asar",
+          "p": "EMI ya card ka NACH fail hua to 30 din ki late payment report hoti hai, jo CIBIL score girati hai. Ek baar bounce hua aur turant clear kar diya to asar kam hota hai, par repeat hone par score 50-100 points tak gir sakta hai."
+        },
+        {
+          "h": "Kaise bachein",
+          "p": "Auto-debit ki date se 2 din pehle account me balance check karo - salary date aur debit date ka gap dekho. Purane cheque (3 mahine se zyada) use mat karo. Aur ek aadat - jo auto-debit hain unki list banao, mahine me ek baar dekh lo ki kaunsi date par kya kata jayega."
+        }
+      ],
+      "links": [],
+      "takeaway": "Balance, signature aur cheque ki date - teen cheezein sahi ho to bounce nahi hota; aur auto-debit ki list mahine me ek baar zaroor dekho.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "itr-kaise-file",
+      "title": "ITR kaise file karein - step by step",
+      "tag": "TAX",
+      "cover": "",
+      "coverEmoji": "📄",
+      "coverTint": "#be123c",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "ITR filing mushkil nahi hai - bas documents pehle jama karo, phir portal par 30-40 minute me ho jata hai.",
+      "sections": [
+        {
+          "h": "Kaun file kare",
+          "p": "Agar aapki income basic exemption limit se zyada hai, ya TDS kata hai, ya foreign assets hain, ya refund lena hai - to ITR file karna zaroori hai. Salary wale zyadatar log ITR-1 file karte hain, capital gains ho to ITR-2."
+        },
+        {
+          "h": "Documents ready karo",
+          "p": "Form 16 (employer se), bank interest certificate, home loan interest certificate, 80C/80D ke proofs, capital gains statement (broker se), aur AIS/TIS (income tax portal se download karo - isme aapki saari reported income hoti hai). Ye sab ek folder me rakho."
+        },
+        {
+          "h": "Portal par filing",
+          "p": "incometax.gov.in par login karo, 'File Income Tax Return' chuno, assessment year select karo, ITR form chuno, aur pre-filled data check karo. Salary, interest, TDS - sab pre-filled aata hai; mismatch ho to sudharo. Deductions bharo, tax compute karo, aur bank account verify karke submit karo."
+        },
+        {
+          "h": "E-verification zaroori hai",
+          "p": "Submit ke baad 30 din me e-verify karna zaroori hai - Aadhaar OTP, net banking ya DSC se. Bina e-verification ke return 'not filed' mana jata hai. Refund 3-6 hafte me aata hai, aur status portal par track kar sakte ho."
+        },
+        {
+          "h": "Common galtiyan",
+          "p": "Bank interest bhoolna, do employer ka Form 16 na jodna, aur galat bank account (jo aapke naam par nahi) dena - ye teen sabse aam hain. Aur agar purana return galat tha to revised return file kar sakte ho, lekin deadline se pehle."
+        }
+      ],
+      "links": [],
+      "takeaway": "Form 16, bank statement, AIS aur deduction proofs jama karo - phir portal par 30 minute ka kaam, aur e-verify karna mat bhoolo.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "tds-kya-hai",
+      "title": "TDS kya hai - salary aur FD par",
+      "tag": "TAX",
+      "cover": "",
+      "coverEmoji": "🧾",
+      "coverTint": "#6d28d9",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "TDS matlab tax pehle hi kat liya gaya - salary, FD interest, aur professional fees, sab par rules alag hain.",
+      "sections": [
+        {
+          "h": "TDS ka matlab",
+          "p": "Tax Deducted at Source - jab koi aapko paisa deta hai (salary, interest, rent, fees), to wo pehle tax ka hissa kaat kar baaki deta hai. Ye advance tax hai jo baad me aapki final liability me adjust ho jata hai. TDS ne tax chori ko bahut kam kar diya hai, isliye har payment par ye lagta hai."
+        },
+        {
+          "h": "Salary par",
+          "p": "Employer aapki declared investments ke hisaab se har mahine TDS kaatta hai. Agar aapne 80C ka declaration nahi diya to zyada TDS kata jayega - March me investment karke refund claim karna padta hai. Isliye April me hi declaration de do, cash flow theek rehta hai."
+        },
+        {
+          "h": "FD interest par",
+          "p": "Ek bank me saalana interest 40,000 (senior citizen 50,000) se zyada ho to bank 10% TDS kaatta hai, agar PAN diya hai (bina PAN par 20%). Form 15G/15H de sakte ho agar aapki total income taxable nahi hai. TDS kata bhi ho to ITR me claim karke refund mil jata hai - par tabhi jab aap file karo."
+        },
+        {
+          "h": "Form 26AS aur AIS",
+          "p": "Aapke naam par kate saare TDS ki detail Form 26AS aur AIS me hoti hai. ITR filing se pehle ise check karo - kabhi kabhi kisi purane employer ya bank ka TDS aapke PAN par hota hai, aur uska credit claim karna zaroori hai. Mismatch ho to employer/bank se sudhwao."
+        }
+      ],
+      "links": [],
+      "takeaway": "TDS tax nahi, advance hai - 26AS/AIS me apna credit check karo aur ITR me claim karo, warna paisa bank me pada rehta hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "inflation-1-lakh-value",
+      "title": "Inflation ka asar - 1 lakh ki value 10 saal baad",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "📉",
+      "coverTint": "#0f766e",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Aaj ka 1 lakh 10 saal baad 1 lakh nahi rahega. Inflation ko samajhna hi sahi investment ka pehla step hai.",
+      "sections": [
+        {
+          "h": "Inflation kya karta hai",
+          "p": "6% inflation par aapke kharch har 12 saal me double ho jate hain. Aaj 50,000 mahine me jo chalta hai, 12 saal baad usi lifestyle ke liye 1 lakh chahiye hoga. Iska matlab aapki salary badhna zaroori hai, warna lifestyle gir jayegi."
+        },
+        {
+          "h": "Paisa kahan 'safe' nahi hai",
+          "p": "Savings account 3% deta hai jab inflation 6% hai - matlab har saal 3% value kam ho rahi hai. 10 saal me 1 lakh ki purchasing power 75,000 ke aas paas reh jati hai. Isliye jo paisa 5 saal se zyada idle hai, use savings me rakhna nuksan hai."
+        },
+        {
+          "h": "Kaun inflation beat karta hai",
+          "p": "Equity historically 10-12% deta hai, jo 6% inflation ke baad 4-6% real return hai. Gold 8-9% ke aas paas, jo inflation ke barabar hai. FD 7% deta hai - tax ke baad 5% ke aas paas, jo inflation se kam hai. Isliye long-term paisa equity me hona chahiye, tax-free instruments (PPF) me thoda."
+        },
+        {
+          "h": "Retirement ka target isliye bada lagta hai",
+          "p": "Aaj 6 lakh saalana kharch hai, 25 saal baad 6% inflation par ye lagbhag 26 lakh saalana ho jayega. Isliye retirement corpus aaj ke number se nahi, future ke kharch se nikaalna chahiye. Simple tarika - aaj ke saalana kharch ko 4 guna karke 25 se multiply kar do."
+        }
+      ],
+      "links": [],
+      "takeaway": "Inflation har saal chupchap paisa khaata hai - 6% par 12 saal me kharch double, isliye long-term paisa equity aur tax-free schemes me rakho.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "scss-parents",
+      "title": "Senior Citizen Savings Scheme - parents ke liye",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🧓",
+      "coverTint": "#0284c7",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "60 saal ke baad regular income chahiye to SCSS sabse simple aur safe option hai - 5 saal, quarterly interest.",
+      "sections": [
+        {
+          "h": "Kaun khol sakta hai",
+          "p": "60 saal ya usse zyada umar ka koi bhi vyakti, akela ya joint (spouse ke saath). Retirement ke 3 mahine ke andar 55 saal par bhi khol sakte hain (specific rules ke saath). Post office ya bank me khulta hai, ek vyakti ke naam par ek se zyada account allowed hai."
+        },
+        {
+          "h": "Paisa aur return",
+          "p": "Minimum 1,000, maximum 30 lakh (per account). Interest government tay karti hai (PPF se thoda zyada), aur ye har 3 mahine me payout hota hai - isliye pension jaisa regular income milta hai. Tenure 5 saal, aur ek baar 3 saal badha sakte ho."
+        },
+        {
+          "h": "Tax kaise lagta hai",
+          "p": "Deposit par 80C ka deduction milta hai, par interest poora taxable hai - aapke slab ke hisaab se. TDS tab lagta hai jab saalana interest 50,000 se zyada ho. Senior citizens ko interest income par 80TTB ke tehat 50,000 tak extra deduction milta hai (purane regime me)."
+        },
+        {
+          "h": "Kya dhyan rakhein",
+          "p": "5 saal se pehle paisa nikalne par penalty lagti hai (1-1.5%). Interest rate change nahi hota - 5 saal tak same rate milta hai, jo achhi baat hai jab rate gir rahe ho. Aur ek baat - SCSS ko retirement ka poora plan mat samjho, ye sirf regular income ka hissa hai; inflation ke liye kuch equity bhi chahiye."
+        }
+      ],
+      "links": [],
+      "takeaway": "5 saal, quarterly interest, safe - SCSS parents ke regular income ke liye best hai, par interest taxable hai ye yaad rakho.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "home-loan-documents",
+      "title": "Home loan ke documents - poora checklist",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "📁",
+      "coverTint": "#b45309",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Home loan me documents ki kami se approval hafton late ho jata hai. Pehle se sab jama karke rakho.",
+      "sections": [
+        {
+          "h": "Identity aur address",
+          "p": "Aadhaar, PAN (zaroori), passport ya voter ID, aur address proof (electricity bill, rent agreement ya bank statement). Naam me spelling ka mismatch ho to pehle sudhwao - ye sabse aam wajah hai delay ki."
+        },
+        {
+          "h": "Income proof",
+          "p": "Salaried: 3-6 mahine ki salary slips, 2 saal ka Form 16, aur 6 mahine ka bank statement jisme salary credit dikhe. Self-employed: 2-3 saal ka ITR, computation of income, audited financials (agar applicable), aur business ka bank statement. Income jitni clear dikhegi, approval utna aasan."
+        },
+        {
+          "h": "Property documents",
+          "p": "Sale deed / agreement to sale, chain of documents (purane owners ki deeds), encumbrance certificate, property tax receipts, approved plan aur NOC (society/ builder), aur valuation report (bank khud karata hai). Ye hissa sabse zyada time leta hai - pehle se lawyer se check karwao."
+        },
+        {
+          "h": "Kya kya sign karoge",
+          "p": "Loan agreement, sanction letter, EMI schedule, aur insurance (agar bundal ho). Sanction letter me rate, tenure, processing fee, prepayment charge, aur penalty clause padho - ye chhupa hua kharcha ho sakta hai. Ek baat - loan ke saath term insurance lena optional hai, alag se lena aksar sasta padta hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "KYC, income proof aur property chain - teen set pehle ready karo, aur sanction letter ki har line padho; tab approval bhi jaldi aur surprise charge bhi nahi.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "car-loan-vs-savings",
+      "title": "Car loan ya savings - kab loan lena chahiye",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "🚗",
+      "coverTint": "#c2410c",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "status": "live",
+      "intro": "Car loan 9-11% par milta hai. Sawal ye hai ki 3-4 saal ki EMI ya 3-4 saal ka wait - kaunsa better hai.",
+      "sections": [
+        {
+          "h": "Loan ka asli cost",
+          "p": "5 lakh ka car loan, 4 saal, 10% par - EMI lagbhag 12,700, aur total interest lagbhag 1.1 lakh. Iske alawa processing fee, insurance, aur car ki depreciation (pehle saal me 15-20%). 4 saal baad car ki value lagbhag 2.5-3 lakh reh jati hai, jabki aapne 6.1 lakh diye."
+        },
+        {
+          "h": "Savings ka rasta",
+          "p": "Agar aap 2-3 saal wait karke paisa jama karo, to interest bachta hai aur bargaining power bhi milti hai. Par 3 saal baad car ki keemat 8-10% badh jati hai, aur 3 saal ka wait practical nahi hota agar car ki zaroorat ho. Isliye 'kabhi loan nahi' wali soch bhi theek nahi."
+        },
+        {
+          "h": "Kab loan theek hai",
+          "p": "Agar car se income badhti hai (job travel, business, cab), ya public transport me bahut time ja raha hai, ya family ki medical emergency ke liye chahiye - to loan theek hai. EMI take-home ke 15-20% ke andar rakho, kyunki car ke baad fuel, insurance aur maintenance bhi chahiye."
+        },
+        {
+          "h": "Kab savings better",
+          "p": "Agar car sirf status ke liye chahiye, ya aap 6-8 mahine me paisa jama kar sakte ho, ya existing loan already 40% EMI le raha hai - to wait karo. Aur ek option: 1-2 saal purani car (certified pre-owned) - depreciation ka bada hissa pehle owner bhar chuka hota hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "EMI take-home ke 15-20% me ho aur car se income ya zaroorat judi ho to loan theek - warna 6-8 mahine ka wait aur cash payment behtar hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "small-finance-fd",
+      "title": "Small finance bank FD - zyada rate, kya risk?",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🏦",
+      "coverTint": "#0891b2",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Small finance banks FD par 7.5-8.5% dete hain, jabki bade bank 6.5-7%. Farak kyun hai aur risk kya hai?",
+      "sections": [
+        {
+          "h": "Rate zyada kyun",
+          "p": "Small finance banks chhote hote hain, unhe deposit jama karna zaroori hota hai taaki wo small borrowers ko loan de sake. Unka loan rate bhi zyada hota hai, isliye wo deposits par zyada de sakte hain. Unhe branch network aur brand bhi banana hota hai, isliye rate hi unka main attraction hai."
+        },
+        {
+          "h": "Safety ka sach",
+          "p": "In banks par bhi RBI ka niyam lagta hai, aur DICGC insurance bhi milta hai - per bank per depositor 5 lakh tak. Iska matlab 5 lakh tak ka paisa safe hai, chahe bank fail ho jaye. Isse zyada rakhna ho to different banks me baanto, ya ek hi bank me different deposit accounts me - par insurance limit per bank hoti hai, per account nahi."
+        },
+        {
+          "h": "Risk kya hai",
+          "p": "5 lakh se upar ka paisa risk me hai, aur bank fail hone par settlement me saal lag sakte hain. Liquidity bhi thodi kam hoti hai (kuch small finance banks me premature withdrawal ke rules sakht hote hain). Aur rate change hota rehta hai, isliye 5 saal ka lock lene se pehle socho."
+        },
+        {
+          "h": "Kaise use karein",
+          "p": "Family ke hisaab se per bank 5 lakh tak rakho - 4 members ho to 20 lakh tak safe cover mil jata hai. Senior citizens ke liye yahan rate 8.5-9% tak ja sakta hai, jo SCSS jaisa return hai. Aur ek baat - har deposit ke saath nomination zaroor bharo."
+        }
+      ],
+      "links": [],
+      "takeaway": "Small finance bank FD par 5 lakh tak DICGC insurance hai - us limit ke andar rate ka fayda uthao, usse zyada ho to banks me baanto.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "post-office-schemes",
+      "title": "Post office schemes - poora list ek jagah",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "📮",
+      "coverTint": "#4f46e5",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "Post office me sirf RD aur NSC nahi - 7 schemes hain, har ek ka kaam alag hai. Ek nazar me sab.",
+      "sections": [
+        {
+          "h": "Chhoti bachat - RD aur MIS",
+          "p": "RD me har mahine paisa jama hota hai, 5 saal ka tenure - 6.7% ke aas paas. MIS (Monthly Income Scheme) me lump sum daal kar har mahine interest milta hai, 5 saal tak - ye un logon ke liye hai jinko regular income chahiye (jaise retired parents). Dono par interest taxable hai."
+        },
+        {
+          "h": "Long term - PPF, NSC, KVP",
+          "p": "PPF 15 saal, tax-free, 1.5 lakh saalana - sabse popular. NSC 5 saal, interest par tax nahi par maturity par taxable (80C me deduction milta hai). KVP 115 mahine me paisa double karta hai - 7.5% ka effective rate, par liquidity nahi."
+        },
+        {
+          "h": "Beti aur senior ke liye",
+          "p": "SSY beti ke liye (15 saal deposit, 21 saal maturity, poora tax-free). SCSS 60+ ke liye - 5 saal, quarterly payout, maximum 30 lakh. Ye dono specific zaroorat ke liye hain, isliye inhe general investment samajh kar mat chuno."
+        },
+        {
+          "h": "Kaunsa kab",
+          "p": "1-3 saal ka target: RD. Regular income chahiye: MIS ya SCSS. Tax-free long term: PPF ya SSY. 5 saal me paisa double chahiye aur lock chalta hai: KVP. Aur ek baat - post office schemes safe hain par return moderate hai; inflation beat karne ke liye equity ka kuch hissa zaroori hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Post office ke 7 schemes har zaroorat ke liye hain - RD se MIS, PPF se SSY tak; safe rakhna hai to ye kaafi hain, par growth ke liye equity bhi chahiye.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "child-education-plan",
+      "title": "Bachche ki education ka plan kaise banayein",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🎓",
+      "coverTint": "#0f766e",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "status": "live",
+      "intro": "College ki fees aaj 5 lakh hai, 15 saal baad 12-15 lakh ho sakti hai. Planning aaj se shuru karni padti hai.",
+      "sections": [
+        {
+          "h": "Target nikaalo",
+          "p": "Pehle decide karo - India me graduation, ya engineering/medical, ya videsh. Aaj ki fees lo, 8-10% education inflation se badhao, aur us saal ka target nikaalo. Jaise aaj 5 lakh, 15 saal baad 10% inflation par lagbhag 20 lakh. Ab is target ko mahine ke SIP me todo."
+        },
+        {
+          "h": "Kitna SIP chahiye",
+          "p": "20 lakh, 15 saal, 12% return par - lagbhag 4,000 mahine ki SIP. Agar 10 saal hi bache hain to lagbhag 8,700 mahine. Isliye jaldi shuru karna sabse bada fayda hai - 5 saal ki deri se SIP double ho jati hai."
+        },
+        {
+          "h": "Kahan invest karo",
+          "p": "Bachche ke paas 15 saal hain to equity fund (index ya diversified) theek hai - shuru me 70% equity, 30% debt. Jaise-jaise admission paas aaye, debt me shift karo (3 saal pehle 50:50, 1 saal pehle 100% debt). Sukanya Samriddhi beti ke liye safe base hai, aur PPF bhi. Insurance products (child plan) me return aur lock-in dono kamzor hote hain."
+        },
+        {
+          "h": "Do practical baatein",
+          "p": "Investment apne naam par rakho, bachche ke naam par nahi - 18 saal ke baad wo legally paisa nikal sakta hai. Aur ek alag 'education fund' account rakho, taaki ghar ke kharch usme na jayein. Har saal target review karo - fees badh jaye to SIP badhao."
+        }
+      ],
+      "links": [],
+      "takeaway": "Aaj ki fees ko 8-10% se badhao, 12-15 saal ka horizon maano, aur SIP aaj shuru karo - deri hi sabse mehnga hissa hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
     }
   ]
 };

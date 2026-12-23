@@ -11,7 +11,7 @@ window.FHUIArticles = (() => {
     const d = window.FHPicks || { items: [] };
     return (d.items || [])
       .filter((x) => x && x.status !== 'draft' && x.status !== 'scheduled')
-      .sort((a, b) => String(b.publishedOn || '').localeCompare(String(a.publishedOn || '')));
+;
   }
 
   function savedIds() {
@@ -151,7 +151,7 @@ window.FHUIArticles = (() => {
         <div class="art-body">
           <span class="art-tag">${esc(a.tag || 'GUIDE')}</span>
           <h1 class="art-title">${esc(a.title)}</h1>
-          <div class="art-meta">${esc(a.author || 'HISU Team')} ✓ · ${esc(a.readMinutes || 4)} min read · ${esc(a.publishedOn || '')}</div>
+          <div class="art-meta">${esc(a.author || 'HISU Team')} ✓ · ${esc(a.readMinutes || 4)} min read</div>
 
           <p class="art-intro">${esc(a.intro || '')}</p>
 

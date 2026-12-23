@@ -117,6 +117,42 @@ window.FHUIRatesBoard = (() => {
       </div>`;
   }
 
+  function compactCard(b) {
+    const isFd = tab === 'fd';
+    const years = specialDays ? Number(specialDays) / 365 : tenureYears();
+    const label = specialDays ? specialDays + ' Days' : tenureObj().label;
+    const badge = b.group === 'corporate' ? (b.rating || 'Corporate') : (b.insured ? 'DICGC \u20b95L' : '');
+
+    return `
+      <div class="rate-card compact">
+        <div class="rate-top">
+          <div class="bank-logo">${esc((b.name || '').slice(0, 2).toUpperCase())}</div>
+          <div style="min-width:0;flex:1;">
+            <div class="rate-name">${esc(b.name)}</div>
+            <div class="rate-sub">${esc(GROUP_LABEL[b.group] || 'Bank')} \u00b7 ${esc(label)}</div>
+          </div>
+          ${badge ? `<span class="rate-badge soft">${esc(badge)}</span>` : ''}
+        </div>
+
+        <div class="rate-mid">
+          <div class="rate-big">${b.rate}%<small>p.a.</small></div>
+          ${isFd ? `<div class="rate-side">
+            <div class="rate-side-lbl">Maturity value</div>
+            <div class="rate-side-val">${money(maturity(b.rate, years))}</div>
+            <div class="rate-side-note">for ${money(amount)} in ${esc(label.toLowerCase())}</div>
+          </div>` : ''}
+        </div>
+
+        <div class="rate-bottom">
+          <div class="rate-min">
+            ${isFd && b.minDeposit ? 'Min ' + money(b.minDeposit) : ''}
+            ${b.seniorExtra ? ' \u00b7 Senior +' + b.seniorExtra + '%' : ''}
+          </div>
+          <button class="apply ${b.partner ? '' : 'ghost'}" data-apply="${esc(b.id)}">${b.partner ? 'Apply' : 'Visit bank'}</button>
+        </div>
+      </div>`;
+  }
+
   function render(container, opts) {
     const o = opts || {};
     const list = rows();
@@ -175,12 +211,7 @@ window.FHUIRatesBoard = (() => {
       ${top.map(card).join('') || '<div class="tools-card"><div class="empty-state"><div class="empty-title">No rates yet</div></div></div>'}
 
       ${rest.length ? `<div class="sec-lbl">MORE OPTIONS</div>
-        ${rest.map((b) => `<button class="more-row" data-apply="${esc(b.id)}">
-          <span class="bank-logo">${esc((b.name || '').slice(0, 2).toUpperCase())}</span>
-          <span class="more-name">${esc(b.name)}</span>
-          <span class="more-val">${b.rate}%</span>
-          <span class="row-arrow">›</span>
-        </button>`).join('')}` : ''}
+        ${rest.map((b) => compactCard(b)).join('')}` : ''}
 
       <p class="rate-note" style="text-align:center;padding:10px 0;">
         ${esc(data().note || 'Ranked by rate only. HISU may earn a commission on some links.')}
