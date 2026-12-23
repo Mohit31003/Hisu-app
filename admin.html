@@ -150,7 +150,6 @@ const loadLessons = async () => {
 const loadGov = () => loadJson('content/govtrates.json', './content/govtrates.json', 'gov');
 const loadBanks = () => loadJson('content/bankrates.json', './content/bankrates.json', 'banks');
 const loadPosts = () => loadJson('content/blog/posts.json', './content/blog/posts.json', 'posts');
-const loadNews = () => loadJson('content/news.json', './content/news.json', 'news');
 const loadNotices = () => loadJson('content/notices.json', './content/notices.json', 'notices');
 
 /* ---------------- router ---------------- */
@@ -164,7 +163,6 @@ const TABS = [
   { id: 'gov', label: 'Govt rates' },
   { id: 'banks', label: 'Bank rates' },
   { id: 'blog', label: 'Blog' },
-  { id: 'news', label: 'News' },
   { id: 'notices', label: 'Notices' },
   { id: 'dates', label: 'Key dates' },
   { id: 'system', label: 'System' }
@@ -178,7 +176,6 @@ const BOXES = [
   { tab: 'gov', icon: '🏛️', title: 'Govt rates', sub: 'PPF, SSY, SCSS…' },
   { tab: 'banks', icon: '🏦', title: 'Bank rates', sub: 'FD + savings' },
   { tab: 'blog', icon: '📰', title: 'Blog', sub: 'Posts + media' },
-  { tab: 'news', icon: '📡', title: 'News', sub: 'Auto digest' },
   { tab: 'notices', icon: '🔔', title: 'Notices', sub: 'Bell messages' },
   { tab: 'dates', icon: '📅', title: 'Key dates', sub: 'Tax deadlines' },
   { tab: 'system', icon: '⚙️', title: 'System', sub: 'Repo + token' }
@@ -745,25 +742,6 @@ routes.postEdit = async (id) => {
     });
   };
   paint();
-};
-
-/* ---------------- NEWS ---------------- */
-routes.news = async () => {
-  const d = await loadNews();
-  const items = d.items || [];
-  app.innerHTML = `${tabbar()}
-    <div class="card"><h2>News</h2><div class="hint">${items.length} items · digest roz 8 AM aur 6 PM par khud aati hai</div></div>
-    ${items.map((n, i) => `<div class="card"><div class="item" style="border:0;padding:0;">
-      <div class="item-main"><div class="item-t">${esc(n.title)}</div><div class="item-s">${esc(n.source || '')} · ${esc(n.date || '')}</div></div>
-      <button class="btn danger" data-del-news="${i}">Delete</button>
-    </div></div>`).join('')}`;
-  wireTabs();
-  document.querySelectorAll('[data-del-news]').forEach((b) => b.addEventListener('click', async () => {
-    const out = JSON.parse(JSON.stringify(d));
-    out.items = (out.items || []).filter((x, i) => i !== Number(b.dataset.delNews));
-    const ok = await save('content/news.json', out, 'delete news', null);
-    if (ok) { cache.news = null; go('news'); }
-  }));
 };
 
 /* ---------------- NOTICES ---------------- */

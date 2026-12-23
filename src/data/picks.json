@@ -1,178 +1,506 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-17",
+  "updatedOn": "2026-12-23",
   "items": [
     {
-      "id": "international-travel-card",
-      "title": "Best international travel cards in India for 2026",
-      "tag": "DEALS",
+      "id": "emergency-fund-kitna",
+      "title": "Emergency fund kitna chahiye - 3, 6 ya 12 mahine?",
+      "tag": "BUDGETING",
       "cover": "",
-      "coverEmoji": "✈️",
-      "coverTint": "#2563eb",
+      "coverEmoji": "🛟",
+      "coverTint": "#0f766e",
       "author": "HISU Team",
-      "readMinutes": 4,
-      "publishedOn": "2026-12-17",
+      "readMinutes": 5,
+      "publishedOn": "2026-12-10",
       "status": "live",
-      "intro": "A card with zero forex markup can save you 2-3.5% on every foreign spend. Here is what actually matters before you apply for one.",
+      "intro": "Job chali jaye, medical aa jaye ya ghar me kuch toot jaye - emergency fund wahi paisa hai jo bina loan ke kaam chala de. Par kitna rakhein, ye samajhna zaroori hai.",
       "sections": [
         {
-          "h": "What forex markup really costs",
-          "p": "Most Indian cards add a 3.5% markup on every international transaction, plus GST on that markup. On a Rs 1 lakh trip that is roughly Rs 4,000 gone before you buy anything. A zero-markup card removes that line entirely."
+          "h": "Emergency fund kya hota hai",
+          "p": "Ye wo paisa hai jo aap side me rakhte ho, sirf emergency ke liye. Investment nahi hai - iska kaam return dena nahi, sukoon dena hai. Isliye ye savings account, sweep-in FD ya liquid fund me rakho, jahan se paisa ek-do din me nikal sake. Equity mutual fund ya stocks me emergency fund rakhna galti hai, kyunki jab zaroorat pade tab market neeche bhi ho sakta hai."
         },
         {
-          "h": "What to check before applying",
-          "p": "Look at four things: the forex markup (should be 0%), the annual fee and its waiver, lounge access (domestic and international are counted separately), and the reward rate on the currencies you actually spend."
+          "h": "3 mahine - minimum",
+          "p": "Agar aapki job stable hai, income regular hai, aur aap single ho ya dono partner kamate hain, to 3 mahine ke kharche ka fund kaafi hai. Iska matlab hai ki agar income band ho jaye to teen mahine tak koi tension nahi. Ye minimum hai - isse kam par aap loan ya credit card ke bharose hoge."
         },
         {
-          "h": "Do not ignore the fine print",
-          "p": "Some cards charge a fee on ATM withdrawals abroad even with zero markup. Others cap the zero-markup benefit to a monthly spend limit. Read the MITC document before you activate the card for a trip."
+          "h": "6 mahine - standard",
+          "p": "Ek family, ek hi kamane wala, ya variable income (freelance, business, commission) ho to 6 mahine rakho. Isme rent, EMI, school fees, grocery, medicine - sab mahine ke fixed kharche aate hain. Ye sabse common aur safe rule hai, aur zyadatar financial advisors yahi suggest karte hain."
         },
         {
-          "h": "How to use it well",
-          "p": "Pay in the local currency, never in rupees, when the machine offers a choice. Always pick the card's own network conversion instead of the merchant's dynamic conversion — that is where the extra 3-5% hides."
+          "h": "12 mahine - kab",
+          "p": "Agar aapka business hai jahan income mahine-dar-mahine badalta hai, ya aapki industry me layoffs chal rahe hain, ya ghar me koi serious medical condition hai - to 12 mahine ka fund soch samajh kar rakho. Zyada rakhna galat nahi hai, bas wo paisa idle rehta hai, isliye baaki paisa alag investment me daalna chahiye."
+        },
+        {
+          "h": "Kaise banayein - step by step",
+          "p": "Pehle apne mahine ke zaroori kharche likho (rent, EMI, bills, grocery, fees). Usmein 6 multiply karo - yahi target hai. Ab har salary aane par pehle 10-20% isi fund me daalo, kharch karne se pehle. Bonus, increment ya gift ka paisa seedha yahan daalo. Ek alag savings account rakho taaki galti se kharch na ho. Jab target poora ho jaye, tab SIP ya FD me paisa daalna shuru karo."
         }
       ],
-      "takeaway": "Zero forex markup plus a fee waiver is the combination worth chasing — the lounge list comes after that.",
+      "links": [],
+      "takeaway": "Emergency fund ka size aapke kharche aur income ki stability par depend karta hai - 3 mahine minimum, 6 mahine safe, 12 mahine agar income unpredictable ho.",
       "cta": {
-        "label": "Compare travel cards",
+        "label": "",
         "url": "",
-        "partner": true
+        "partner": false
       },
-      "related": [
-        "zero-forex-cards",
-        "budgeting-basics"
-      ]
+      "related": []
     },
     {
-      "id": "zero-forex-cards",
-      "title": "Zero forex markup cards: 5 checks before you apply",
+      "id": "fd-vs-debt-fund",
+      "title": "FD vs debt fund - paisa kahan rakhein?",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🏦",
+      "coverTint": "#2563eb",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "publishedOn": "2026-12-11",
+      "status": "live",
+      "intro": "Bank FD safe lagta hai, debt fund zyada return deta hai - par dono ke apne rules hain. Simple bhasha me farak samajh lo.",
+      "sections": [
+        {
+          "h": "FD ka bharosa",
+          "p": "Fixed deposit me paisa bank ke paas jata hai, aur bank ek fixed rate deta hai - chahe market kaisa bhi ho. Bank FD par DICGC insurance hota hai, jisme ek bank me per depositor 5 lakh tak ki suraksha milti hai. Iska matlab hai ki bank doob bhi jaye to 5 lakh tak ka paisa wapas milta hai. Isse zyada safe kuch nahi."
+        },
+        {
+          "h": "Debt fund kya karta hai",
+          "p": "Debt fund aapka paisa bonds aur government securities me lagata hai. Return market ke interest rate par depend karta hai - jab RBI rate cut karta hai to purane bonds ki value badh jati hai, aur fund ka return upar jata hai. Ulta hone par return kam bhi ho sakta hai. Isme DICGC insurance nahi hota, par portfolio diversified hota hai."
+        },
+        {
+          "h": "Tax ka farak",
+          "p": "FD ka interest har saal aapki income me jodta hai - agar aap 30% slab me ho to 7% ka FD asal me 4.9% ban jata hai. Debt fund me 3 saal se pehle nikalne par slab rate lagta hai, 3 saal ke baad LTCG ka rule lagta hai. Isliye tax ke baad ka return compare karo, dikhne wala rate nahi."
+        },
+        {
+          "h": "Kisko kya chahiye",
+          "p": "Agar paisa 1-2 saal me chahiye, ya aapko har haal me fixed amount chahiye (jaise school fees, shaadi, down payment), to FD better hai. Agar paisa 3 saal se zyada ka hai aur aap thoda up-down seh sakte ho, to debt fund better return de sakta hai. Dono ko mix karna bhi bilkul theek hai - emergency fund FD me, baaki paisa debt fund me."
+        },
+        {
+          "h": "Ek practical rule",
+          "p": "Paisa jitne time ke liye hai, utna hi instrument chuno. 1 saal - FD ya liquid fund. 3 saal - short duration debt fund. 5 saal+ - kuch debt aur kuch equity ka mix. Jaldi nikalne wale paise ko zyada risk dena sabse badi galti hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "FD fixed aur insured hota hai, debt fund zyada return de sakta hai par fixed nahi - paisa kitne din ka hai, usi se decision lo.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "credit-card-sahi-tarika",
+      "title": "Credit card use karne ka sahi tarika - bina debt me jaaye",
       "tag": "DEALS",
       "cover": "",
       "coverEmoji": "💳",
-      "coverTint": "#0f766e",
+      "coverTint": "#7c3aed",
       "author": "HISU Team",
-      "readMinutes": 3,
-      "publishedOn": "2026-12-17",
+      "readMinutes": 4,
+      "publishedOn": "2026-12-12",
       "status": "live",
-      "intro": "Zero markup is the headline. The real cost sits in fees, caps and the way the card converts currency.",
+      "intro": "Credit card achha tool hai, par ek late payment poori planning bigaad deti hai. Bas teen aadat apna lo.",
       "sections": [
         {
-          "h": "Check the annual fee and waiver",
-          "p": "A Rs 5,000 fee with zero markup can cost more than a Rs 500 fee with 1.5% markup if you spend under Rs 3 lakh a year. Work out your yearly foreign spend first."
+          "h": "Bill ki date note karo",
+          "p": "Har card ki ek statement date aur ek due date hoti hai. Due date ke baad payment karne par late fee, GST aur 36-42% saalana interest lagta hai - aur CIBIL par ye 30 din ki delay report hoti hai. Isliye due date se 4-5 din pehle auto-pay ya reminder set kar do. Ek bhi miss mat karo."
         },
         {
-          "h": "Check the monthly cap",
-          "p": "Several cards give zero markup only up to a limit, say Rs 1 lakh a month. Beyond that the standard 3.5% returns silently."
+          "h": "Full payment, minimum nahi",
+          "p": "Minimum due (5%) dena sabse mehnga shortcut hai. Baaki paisa revolve hota hai aur uspar mahine ka interest lagta hai - isse aap card ke jaal me phas jate ho. Rule simple hai: jitna kharch kiya, poora bharna hai. Agar poora bhar nahi sakte, to card se kharch kam karo."
         },
         {
-          "h": "Check the conversion network",
-          "p": "Cards settle through Visa, Mastercard, RuPay or Amex. Some networks convert through USD first, which adds a hidden spread on non-USD spends."
+          "h": "Limit ka 30% se zyada mat use karo",
+          "p": "CIBIL score me credit utilisation ka bada role hai. Agar aapki limit 1 lakh hai aur aap har mahine 90,000 kharch karte ho, to score gir jata hai - chahe aap samay par bharo. 30% ke andar raho. Bade kharch ke liye pehle limit badhwa lo, ya bill aane se pehle paisa card me daal do."
         },
         {
-          "h": "Check the ATM and cash fee",
-          "p": "Cash withdrawals abroad often carry a flat fee plus interest from day one. Use the card for spends, and carry a small cash buffer separately."
-        },
-        {
-          "h": "Check the reward currency",
-          "p": "Points that convert to airline miles are worth more than points locked to a single hotel chain. Look at the transfer partners list, not just the points number."
+          "h": "Kaun sa card kab",
+          "p": "Discount ke liye card use karna theek hai, par shopping ko card ki limit se bandhna galat hai. Online ke liye ek card, fuel ke liye doosra, travel ke liye teesra - itne card ka hisaab rakhna mushkil hota hai. Do card kaafi hain. Saalana fee wale card tabhi lo jab uska benefit (lounge, cashback) fee se zyada ho."
         }
       ],
-      "takeaway": "Compare on total yearly cost, not on the headline markup number.",
+      "links": [],
+      "takeaway": "Credit card ka rule teen line me - due date se pehle poora bharo, limit ka 30% se zyada use mat karo, aur kharch card ki limit se mat bandho.",
       "cta": {
-        "label": "See card rates",
+        "label": "",
         "url": "",
-        "partner": true
+        "partner": false
       },
-      "related": [
-        "international-travel-card",
-        "net-worth-2026"
-      ]
+      "related": []
     },
     {
-      "id": "net-worth-2026",
-      "title": "How to grow your net worth in 2026",
+      "id": "cibil-score-sudhare",
+      "title": "CIBIL score sudharne ke 5 practical steps",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "📊",
+      "coverTint": "#0891b2",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "publishedOn": "2026-12-13",
+      "status": "live",
+      "intro": "Loan ki approval aur interest rate aapke CIBIL score par depend karta hai. Ache score se lakhs bach sakte hain.",
+      "sections": [
+        {
+          "h": "Score ka matlab kya hai",
+          "p": "CIBIL score 300 se 900 ke beech hota hai. 750 se upar hone par bank aapko aaram se loan deta hai, 700-750 me thoda sawal karta hai, aur 650 se neeche loan milna mushkil hota hai. Score teen cheezon se banta hai - aap samay par payment karte ho ya nahi, kitna credit use karte ho, aur aapka credit history kitna purana hai."
+        },
+        {
+          "h": "Late payment sabse bada dushman",
+          "p": "Ek bhi EMI ya card bill 30 din late hui to score gir jata hai. Sabse pehle purane saare late payments clear karo aur auto-debit set karo. Agar koi chhoti si amount pending hai (jaise 200 rupaye ka card fee), wo bhi score kharab karti hai - purana statement check karo."
+        },
+        {
+          "h": "Credit utilisation kam karo",
+          "p": "Total limit ka 30% se zyada use mat karo. Agar limit 2 lakh hai, to 60,000 se zyada outstanding na rakho. Mahine ke beech me kharch ho jaye to bill date se pehle paisa daal do - reporting date par outstanding kam dikhna chahiye."
+        },
+        {
+          "h": "Purane card band mat karo",
+          "p": "Sabse purana credit card band karne se credit history chhoti ho jati hai, aur score gir jata hai. Use kam karo, par band mat karo. Naye card bhi ek saath 4-5 mat lo - har application par hard enquiry hoti hai jo score kam karti hai."
+        },
+        {
+          "h": "Loan mix aur report check karo",
+          "p": "Personal loan aur credit card ka mix theek hai, par sirf unsecured loan par depend mat raho. Har 6 mahine me apni credit report free me nikaal kar dekho - galat entry, duplicate account ya kisi aur ka loan aapke naam par ho to dispute karo. Ek galat entry sudharne se 30-50 points tak farak pad sakta hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Score ek din me nahi banta - 6 mahine me late payment zero, utilisation 30% se kam, aur report saaf rakhne se score khud upar aata hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "sip-chhote-amount",
+      "title": "SIP - chhote amount se shuruaat kaise karein",
       "tag": "INVESTING",
       "cover": "",
       "coverEmoji": "📈",
       "coverTint": "#4f46e5",
       "author": "HISU Team",
-      "readMinutes": 5,
-      "publishedOn": "2026-12-17",
+      "readMinutes": 4,
+      "publishedOn": "2026-12-14",
       "status": "live",
-      "intro": "Net worth is what you own minus what you owe. Growing it is less about timing the market and more about a system that runs without you.",
+      "intro": "SIP ka fayda yahi hai ki aap 500 rupaye se shuru kar sakte ho. Bada amount zaroori nahi, regularity zaroori hai.",
       "sections": [
         {
-          "h": "Start with a clear picture",
-          "p": "List everything you own and everything you owe in one place, including small subscriptions and pending card dues. Most people underestimate expenses and overestimate savings until they write it down."
+          "h": "SIP kya hai",
+          "p": "SIP matlab har mahine ek fixed amount mutual fund me daalna. Aapko market ka timing nahi sochna padta - jab market neeche hota hai to zyada units milte hain, jab upar hota hai to kam. Isko rupee cost averaging kehte hain, aur lambe samay me ye average cost kam kar deta hai."
         },
         {
-          "h": "Fix the expensive debt first",
-          "p": "A credit card at 36-42% costs more than any investment can return. Clearing it is the highest guaranteed return available to you, before any SIP."
+          "h": "Kitna aur kahan se",
+          "p": "Shuruaat me jitna aaram se nikal sake, utna - 500, 1000 ya 2000. Rule ye hai ki SIP ke baad mahine ka kharcha nahi bigadna chahiye. Salary aane ke 2-3 din baad SIP date rakho, warna paisa kharch ho jata hai. Ek index fund se shuru karna sabse simple hai - kam fee, diversified, samajhna aasan."
         },
         {
-          "h": "Automate a monthly amount",
-          "p": "Pick a number you can hold for 12 months without stress and set it on auto-debit on salary day. Consistency beats size in the first five years."
+          "h": "Step-up karo har saal",
+          "p": "Jab salary badhe, SIP bhi badhao. 10% har saal badhane se 15-20 saal me corpus kaafi bada ho jata hai. Isko step-up SIP kehte hain. Zyadatar apps me ye option hota hai - ek baar set kar do, phir bhool jao."
         },
         {
-          "h": "Review quarterly, not daily",
-          "p": "Check your net worth once a quarter. Rebalance if one asset crosses 40% of the total. Daily checking adds anxiety, not returns."
+          "h": "Kya nahi karna",
+          "p": "Market girne par SIP band mat karo - wahi samay sasta khareedne ka hota hai. 1-2 saal ke return dekh kar fund badalte mat raho. Aur SIP ko emergency fund samajh kar mat chalo - dono alag hain. SIP ka paisa 5 saal se kam me nikalna mehnga pad sakta hai."
         }
       ],
-      "takeaway": "Automate the saving, review the portfolio quarterly, and let compounding do the boring work.",
+      "links": [],
+      "takeaway": "SIP me amount se zyada date aur discipline matter karta hai - chhota SIP jo 10 saal chala, bade SIP se behtar hota hai jo 2 saal me band ho gaya.",
       "cta": {
-        "label": "Open SIP calculator",
+        "label": "",
         "url": "",
         "partner": false
       },
-      "related": [
-        "budgeting-basics",
-        "zero-forex-cards"
-      ]
+      "related": []
     },
     {
-      "id": "budgeting-basics",
-      "title": "5 budgeting habits that actually stick",
-      "tag": "BUDGETING",
+      "id": "tax-saving-naksha",
+      "title": "Tax saving ka poora naksha - 80C, 80D, NPS",
+      "tag": "TAX",
       "cover": "",
-      "coverEmoji": "🧮",
+      "coverEmoji": "🧾",
+      "coverTint": "#be123c",
+      "author": "HISU Team",
+      "readMinutes": 6,
+      "publishedOn": "2026-12-15",
+      "status": "live",
+      "intro": "Tax bachana matlab har section me paisa daalna nahi - jo aapko chahiye wahi chuno, warna paisa lock ho jata hai.",
+      "sections": [
+        {
+          "h": "80C - 1.5 lakh ki limit",
+          "p": "Isme EPF, PPF, ELSS, life insurance premium, principal repayment, children tuition fee aur tax saver FD aate hain. Sabse pehle dekho aapka EPF ka contribution kitna hai - wo already is limit me count hota hai. Bacha hua gap PPF ya ELSS se bharo. ELSS me 3 saal ka lock-in hai aur return market par depend karta hai; PPF me 15 saal ka lock-in hai par guaranteed hai."
+        },
+        {
+          "h": "80D - health insurance",
+          "p": "Self aur family ke liye 25,000 tak ka premium, aur parents ke liye alag 25,000 (senior citizen parents ke liye 50,000) tak deduction milta hai. Ye section 80C se alag hai, isliye dono ka fayda ek saath utha sakte ho. Health insurance sirf tax ke liye nahi, asli zaroorat ke liye lo."
+        },
+        {
+          "h": "NPS - extra 50,000",
+          "p": "80CCD(1B) ke tehat NPS me 50,000 tak extra deduction milta hai, jo 80C ki limit se upar hai. Par dhyan rakho - ye paisa retirement tak lock hota hai. Agar aap 30 se kam ho aur retirement door hai, to ye sabse achha extra deduction hai. NPS me annuity ka hissa bhi hota hai, usko samajh kar chuno."
+        },
+        {
+          "h": "Kaun sa regime",
+          "p": "Naye tax regime me zyadatar deductions nahi milte, par rates kam hote hain. Purane regime me deduction ka fayda milta hai. Hisaab simple hai - apne total deductions jodo, dono regime ka tax nikaalo, jo kam ho wo chuno. Har saal ye calculation dobara karo, kyunki income badhne par answer badal jata hai."
+        },
+        {
+          "h": "Sabse badi galti",
+          "p": "Sirf tax bachane ke liye aisa product mat lo jo aapko chahiye hi nahi - jaise 15 saal ka lock-in wala plan jab paisa 3 saal me chahiye. Tax 30% bachane ke chakkar me 100% paisa galat jagah phansana samajhdari nahi hai. Pehle zaroorat, phir tax."
+        }
+      ],
+      "links": [],
+      "takeaway": "Tax planning ek saal ka kaam nahi, March me jaldi karna mehnga padta hai - saal bhar me soch samajh kar 80C, 80D aur NPS bharo.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "home-loan-prepay",
+      "title": "Home loan prepay ya invest - kya behtar hai?",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🏠",
       "coverTint": "#b45309",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "publishedOn": "2026-12-16",
+      "status": "live",
+      "intro": "Har mahine extra paisa bachta hai - usse loan prepay karein ya SIP me daalein? Answer aapke loan rate par depend karta hai.",
+      "sections": [
+        {
+          "h": "Pehle rate dekho",
+          "p": "Agar home loan ka rate 8.5% hai, to prepay karne se aapko 8.5% ka guaranteed, tax-free return milta hai. Agar wahi paisa equity me 12% kamata hai, to numbers me invest better lagta hai - par 12% guaranteed nahi hai. Isliye pehla sawal yahi hai: loan ka rate kitna hai."
+        },
+        {
+          "h": "Tax ka farak",
+          "p": "Home loan ke interest par 24(b) me 2 lakh tak deduction milta hai (purane regime me). Iska matlab aapka asli cost thoda kam ho jata hai - 8.5% ka loan 30% slab me 7% ke aas paas baithta hai. Isliye tax ke baad ka rate compare karo."
+        },
+        {
+          "h": "Kab prepay karo",
+          "p": "Agar loan rate 9% se zyada hai, ya aapki investment risk lene ki capacity kam hai, ya loan lamba chal raha hai (15-20 saal baaki), to prepay karo - especially shuruaati saalon me, jab interest ka hissa zyada hota hai. Prepayment ka fayda tabhi hai jab aap tenure kam karo, EMI na ghatao."
+        },
+        {
+          "h": "Kab invest karo",
+          "p": "Agar loan rate 8% se kam hai, aapke paas emergency fund hai, aur aap long term (10 saal+) ke liye invest kar sakte ho, to SIP better ho sakta hai - compounding ka fayda milta hai. Beech ka rasta bhi hai: 70% prepay, 30% invest - jisse dono taraf thoda fayda mile."
+        },
+        {
+          "h": "Ek cheez zaroor",
+          "p": "Prepay karne ke liye emergency fund mat todo. Loan prepay karke cashless ho jana sabse badi galti hai - phir emergency me mehnga personal loan lena padta hai. Aur prepayment charge ka rule bank se confirm karo, kuch loans me floating rate par charge nahi hota."
+        }
+      ],
+      "links": [],
+      "takeaway": "Loan rate 9% se zyada ho to prepay, 8% se kam ho aur emergency fund ready ho to invest - aur beech me 70:30 ka mix theek rehta hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "term-vs-ulip",
+      "title": "Term insurance vs ULIP - seedhi baat",
+      "tag": "TAX",
+      "cover": "",
+      "coverEmoji": "🛡",
+      "coverTint": "#6d28d9",
       "author": "HISU Team",
       "readMinutes": 4,
       "publishedOn": "2026-12-17",
       "status": "live",
-      "intro": "Budgets fail when they are built on willpower. These five habits work because they remove the daily decision.",
+      "intro": "Insurance aur investment ko mix karna sabse mehnga decision hota hai. Dono ko alag rakho.",
       "sections": [
         {
-          "h": "Pay yourself on salary day",
-          "p": "Move your savings out within 24 hours of the salary landing. What stays in the account becomes spending money, and that is fine."
+          "h": "Term plan kya deta hai",
+          "p": "Term insurance me aap sirf risk cover kharidte ho. 1 crore ka cover 30 saal ke liye mahine ke 700-1200 rupaye me mil jata hai (age aur health par depend). Agar kuch ho jaye to family ko paisa milta hai; agar kuch na ho to premium wapas nahi aata - aur yahi iska point hai. Ye pure protection hai."
         },
         {
-          "h": "Track only the big three",
-          "p": "Rent, food and transport are usually 60% of spending. Track those three for a month and you already know where the money goes."
+          "h": "ULIP kya karta hai",
+          "p": "ULIP me aapka premium do hisson me jata hai - ek insurance ke liye, ek investment ke liye. Par charges (premium allocation, fund management, policy admin) shuruaati saalon me zyada hote hain, lock-in 5 saal ka hota hai, aur return market par depend karta hai. Ek hi product me do kaam karne ki koshish me dono adhoore reh jate hain."
         },
         {
-          "h": "Use one card for expenses",
-          "p": "A single card or UPI account for all spending gives you one number to check at month end, instead of five apps."
+          "h": "Numbers me farak",
+          "p": "1 crore ka cover ULIP me 30-40 hazaar saalana pad sakta hai, term me 10-15 hazaar. Bacha hua paisa agar aap SIP me daalo to 20 saal me ULIP se zyada corpus ban sakta hai - kyunki SIP me charges kam hote hain aur aap fund khud chun sakte ho. Ye guarantee nahi, par structure ka fayda clear hai."
         },
         {
-          "h": "Set a weekly, not monthly, limit",
-          "p": "A monthly limit is easy to overshoot in week one. A weekly limit forces a correction while there is still time."
-        },
-        {
-          "h": "Review for ten minutes on Sunday",
-          "p": "Look at last week, adjust next week. Ten minutes weekly beats a two-hour monthly review that never happens."
+          "h": "Toh kya karein",
+          "p": "Pehle term insurance lo - cover kam se kam aapki 10-15 saal ki income ke barabar. Uske baad health insurance. Uske baad jo paisa bache wo SIP, PPF ya FD me daalo. Agar kisi ne ULIP bech diya hai, to surrender ke charges check karo aur advisor se poochho - jaldi surrender karna hamesha better nahi hota."
         }
       ],
-      "takeaway": "Automate the saving, simplify the tracking, and review weekly.",
+      "links": [],
+      "takeaway": "Insurance ka kaam protection hai, investment ka kaam growth - dono ko alag rakho, tab dono theek chalte hain.",
       "cta": {
-        "label": "Open budget planner",
+        "label": "",
         "url": "",
         "partner": false
       },
-      "related": [
-        "net-worth-2026",
-        "international-travel-card"
-      ]
+      "related": []
+    },
+    {
+      "id": "turant-paisa-options",
+      "title": "Paisa turant chahiye - kaunsa option pehle?",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "⚡",
+      "coverTint": "#c2410c",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "publishedOn": "2026-12-18",
+      "status": "live",
+      "intro": "Emergency me log sabse mehnga option pehle uthate hain. Order yaad rakho to hazaaron bach jate hain.",
+      "sections": [
+        {
+          "h": "Step 1 - apna paisa",
+          "p": "Sabse pehle savings account, sweep-in FD aur liquid fund dekho. Ye aapka hi paisa hai, koi interest nahi, koi formality nahi. Emergency fund isi liye banaya jata hai - taaki pehla option ye ho, credit card nahi."
+        },
+        {
+          "h": "Step 2 - gold",
+          "p": "Gold loan bank se 7-9% ke aas paas milta hai, aur gold wapas milta hai. Bank ya NBFC se hi karo, local pawn broker se nahi. Dhyan rakho - gold loan me bhi gold ki value girne par margin call aa sakti hai, aur samay par na chukaya to gold japt ho jata hai."
+        },
+        {
+          "h": "Step 3 - loan against securities",
+          "p": "Agar aapke paas mutual fund ya shares hain to unke against 9-11% par loan mil jata hai, bina bechne ke. Ye apne investments ko todne se behtar hai, kyunki bechne par tax aur market timing ka nuksan hota hai."
+        },
+        {
+          "h": "Step 4 - personal loan",
+          "p": "Personal loan 11-18% par milta hai, bina collateral ke. Agar amount chhota hai aur 12-24 mahine me chuka sakte ho, to theek hai. Par ye sabse aasan option lagta hai isliye log ise pehle uthate hain - aur phir EMI ka bojh ban jata hai."
+        },
+        {
+          "h": "Sabse aakhri - credit card",
+          "p": "Credit card ka cash advance 36-42% saalana padta hai, aur ATM se cash nikalne par charge alag lagta hai. Ye sirf tab jab koi aur rasta na ho, aur agle bill cycle me poora bhar sako. Isse aage badhna matlab debt ka cycle shuru karna."
+        }
+      ],
+      "links": [],
+      "takeaway": "Order yaad rakho - apna paisa, gold, securities, personal loan, aur credit card sabse aakhir me.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "zero-forex-card",
+      "title": "Zero forex markup card - travel se pehle checklist",
+      "tag": "DEALS",
+      "cover": "",
+      "coverEmoji": "✈",
+      "coverTint": "#0284c7",
+      "author": "HISU Team",
+      "readMinutes": 4,
+      "publishedOn": "2026-12-19",
+      "status": "live",
+      "intro": "Videsh jane se pehle card ka forex markup samajh lo - 3% ka farak 1 lakh par 3,000 rupaye hota hai.",
+      "sections": [
+        {
+          "h": "Forex markup kya hai",
+          "p": "Jab aap videsh me card se payment karte ho, bank rupee ko foreign currency me convert karta hai aur uspar 2-3.5% markup lagata hai (plus GST). Isko forex markup kehte hain. Zero forex markup card me ye charge nahi hota - bas network ka rate lagta hai, jo market ke kareeb hota hai."
+        },
+        {
+          "h": "Kaise check karo",
+          "p": "Card lene se pehle teen cheez dekho - forex markup percentage, annual fee (kuch cards fee waive karte hain agar kharch ho), aur ATM withdrawal charge videsh me. Kuch cards par cash withdrawal par 2-3% alag lagta hai, chahe purchase zero markup ho. Sab card ke MITC document me likha hota hai."
+        },
+        {
+          "h": "Airport counter se bacho",
+          "p": "Airport ya hotel ke counter par currency exchange sabse mehnga hota hai - 5-8% tak farak pad jata hai. Card se payment karo, ya pehle se thodi local currency le lo. Card se payment karte waqt hamesha 'pay in local currency' chuno - 'pay in INR' chunne par merchant ka conversion rate lagta hai jo mehnga hota hai."
+        },
+        {
+          "h": "Practical checklist",
+          "p": "Travel se pehle: card ka international usage on karo, PIN yaad karo, bank ko travel dates batao (warna fraud block ho sakta hai), ek backup card rakho, aur card ka support number phone me save karo. Chhote amount ka test payment karo taaki pata chale card chal raha hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Zero forex card ka fayda tabhi hai jab ATM aur annual fee bhi samajh lo - sirf markup zero dekh kar card mat chuno.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "salary-budget-50-30-20",
+      "title": "Salary aate hi paisa kahan jaata hai - 50/30/20 ka desi version",
+      "tag": "BUDGETING",
+      "cover": "",
+      "coverEmoji": "💰",
+      "coverTint": "#0f766e",
+      "author": "HISU Team",
+      "readMinutes": 5,
+      "publishedOn": "2026-12-20",
+      "status": "live",
+      "intro": "Budget banane ke liye app ki zaroorat nahi - ek simple formula kaafi hai, bas India ke hisaab se thoda badalna padega.",
+      "sections": [
+        {
+          "h": "Formula kya hai",
+          "p": "50% zaroori kharche (rent, EMI, bills, grocery, fees), 30% lifestyle (khana bahar, shopping, travel, subscription), 20% savings aur investment. Ye America ke liye bana rule hai, jahan rent aur transport ka hissa kam hota hai - isliye India me thoda adjust karna padta hai."
+        },
+        {
+          "h": "India me adjust kaise",
+          "p": "Metro me rent aur school fees zyada hote hain, isliye zaroori kharche 55-60% tak ja sakte hain. Tab lifestyle 20% kar do aur savings 20% hi rakho. Savings ko 20% se neeche mat jaane do - chahe lifestyle katna pade. Agar income kam hai to pehle 10% se shuru karo, phir badhao."
+        },
+        {
+          "h": "Order of priority",
+          "p": "Pehle emergency fund (3-6 mahine), phir health insurance, phir term insurance, phir 20% savings. Agar loan hai to uski EMI 40% se zyada mat hone do - usse upar jaane par budget hamesha tight rehta hai. Bonus ya increment ka 50% seedha savings me daalo."
+        },
+        {
+          "h": "Track kaise karo",
+          "p": "Har kharch likhna zaroori nahi - bas teen category me divide karo: zaroori, lifestyle, savings. Mahine ke end me dekho kaun si category badh gayi. Cash se payment kam karo, UPI aur card se karo taaki record rahe. Ek baar mahine me 10 minute ka hisaab poori tasveer saaf kar deta hai."
+        },
+        {
+          "h": "Sabse aam galti",
+          "p": "Savings ke liye jo bache, wo bachao - ye ulta tarika hai. Pehle savings nikaalo, phir kharch karo. Salary aate hi 20% alag account me bhej do, aur us paisa ko bhool jao. Yahi ek aadat 10 saal me bada farak daal deti hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Pehle savings nikaalo, phir kharch karo - 50/30/20 ek guideline hai, India me 55/25/20 bhi bilkul theek chalta hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
+    },
+    {
+      "id": "retirement-kitna-chahiye",
+      "title": "Retirement ke liye kitna chahiye - 25x rule",
+      "tag": "INVESTING",
+      "cover": "",
+      "coverEmoji": "🌴",
+      "coverTint": "#7c3aed",
+      "author": "HISU Team",
+      "readMinutes": 6,
+      "publishedOn": "2026-12-21",
+      "status": "live",
+      "intro": "Retirement ka number sun kar darr lagta hai - par simple rule se apna target nikaal sakte ho.",
+      "sections": [
+        {
+          "h": "25x rule kya hai",
+          "p": "Agar aapka saalana kharch 6 lakh hai, to 25 x 6 lakh = 1.5 crore ka corpus chahiye. Ye rule kehta hai ki 4% saalana nikaalne par corpus 30+ saal chalega (inflation adjust karke). Ye thumb rule hai, guarantee nahi - par target ka andaza de deta hai."
+        },
+        {
+          "h": "Inflation ko bhool na",
+          "p": "Aaj ka 6 lakh, 25 saal baad 6 lakh nahi rahega. 6% inflation par har 12 saal me kharch double hota hai. Isliye target nikaalne ke liye aaj ka kharch inflation se badhao, phir 25 se multiply karo. Ya simple tarika - aaj ke kharch ko 4-5 guna karke 25 se multiply kar do."
+        },
+        {
+          "h": "Kitna invest karna hoga",
+          "p": "30 saal ki age me shuru karke 60 tak 12% return par, har mahine 5,000 ki SIP 25 saal me 90 lakh se zyada ban sakti hai (compounding ke saath). 40 ki age me shuru karo to wahi corpus banane ke liye teen guna zyada daalna padega. Shuruaat jitni jaldi, utna kam."
+        },
+        {
+          "h": "Kahan invest karo",
+          "p": "Retirement ke liye EPF aur NPS base hain (tax efficient aur disciplined). Uske upar index fund ya diversified equity fund SIP. Retirement ke 5 saal pehle dheere-dheere debt me shift karo, taaki market crash se corpus na gire. Ye glide path kehte hain."
+        },
+        {
+          "h": "Do cheezein jo log bhool jate hain",
+          "p": "Pehla - health insurance retirement ke baad bhi chahiye, medical inflation sabse tez badhta hai. Doosra - retirement ke baad kharch kam nahi hota, bas badal jata hai (travel, medical, ghar ka maintenance). Isliye 25x ko minimum maano, 30x safe hai."
+        }
+      ],
+      "links": [],
+      "takeaway": "Target nikaalo - aaj ka saalana kharch x inflation adjustment x 25. Phir jitni jaldi ho sake SIP shuru karo, kyunki time hi sabse bada asset hai.",
+      "cta": {
+        "label": "",
+        "url": "",
+        "partner": false
+      },
+      "related": []
     }
   ]
 }

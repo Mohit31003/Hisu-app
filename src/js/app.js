@@ -493,13 +493,6 @@
         return;
       }
 
-      if (state.page === 'news') {
-        window.FHUINews.render(els.mainView, {
-          onBack: () => { state.page = null; state.tab = 'money'; render(); }
-        });
-        return;
-      }
-
       if (state.page === 'mymoney') {
         window.FHUIMoney.mymoney(els.mainView, {
           onBack: () => { state.page = null; state.tab = 'money'; render(); },
@@ -687,7 +680,6 @@
           onGoTab: (tab) => { state.page = null; state.tab = tab; render(); },
           onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); },
           onOpenMyMoney: () => { state.activeToolId = null; state.page = 'mymoney'; render(); },
-          onOpenNews: () => { state.activeToolId = null; state.page = 'news'; render(); },
           onOpenPicks: () => { state.activeToolId = null; state.page = 'articles'; render(); },
           onOpenPick: (id) => { state.activeToolId = null; state.articlePickId = id; state.page = 'article-page'; render(); },
           onOpenRates: (id) => { state.activeToolId = null; state.rateSetId = id; state.page = 'rates'; render(); },

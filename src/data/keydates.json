@@ -1,41 +1,41 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-19",
+  "updatedOn": "2026-12-18",
   "items": [
     {
       "md": "06-15",
-      "label": "Advance tax — 1st installment",
       "date": "15 Jun",
+      "label": "Advance tax — 1st installment",
       "pct": "15%"
     },
     {
       "md": "09-15",
-      "label": "Advance tax — 2nd installment",
       "date": "15 Sep",
+      "label": "Advance tax — 2nd installment",
       "pct": "45%"
     },
     {
       "md": "12-15",
-      "label": "Advance tax — 3rd installment",
       "date": "15 Dec",
+      "label": "Advance tax — 3rd installment",
       "pct": "75%"
     },
     {
       "md": "03-15",
-      "label": "Advance tax — last installment",
       "date": "15 Mar",
+      "label": "Advance tax — last installment",
       "pct": "100%"
     },
     {
       "md": "07-31",
-      "label": "ITR filing (non-audit cases)",
       "date": "31 Jul",
+      "label": "ITR filing (non-audit cases)",
       "pct": ""
     },
     {
       "md": "12-31",
-      "label": "Belated / revised ITR",
       "date": "31 Dec",
+      "label": "Belated / revised ITR",
       "pct": ""
     }
   ]

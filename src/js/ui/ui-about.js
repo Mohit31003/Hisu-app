@@ -47,7 +47,7 @@ window.FHUIAbout = (() => {
           <p>News items link to their original publisher. HISU does not claim ownership of that content.</p>
 
           <h3 class="about-h">Support</h3>
-          <p>Questions, bugs or a tool you want added: write to <strong>mohita199728@gmail.com</strong>.</p>
+          <p>Questions, bugs or a tool you want added: write to <strong>support@hisu.app</strong>.</p>
 
           <div class="about-foot">HISU by Fixbit Studio</div>
         </div>
