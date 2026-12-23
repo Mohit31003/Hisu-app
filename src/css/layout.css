@@ -2198,3 +2198,6 @@ input[type="range"]::-moz-range-thumb {
 .rate-card.compact .rate-big { font-size: 22px; }
 .rate-card.compact .rate-mid { margin-bottom: 8px; }
 .rate-card.compact .rate-bottom { margin-top: 0; }
+
+/* tools tab: compare strip upar */
+.tt-compare.top { margin: 2px 0 14px; }

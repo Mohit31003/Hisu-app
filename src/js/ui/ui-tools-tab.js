@@ -83,6 +83,15 @@ window.FHUIToolsTab = (() => {
         ${cats().map((c) => `<button type="button" class="tt-chip ${c === chip ? 'on' : ''}" data-chip="${c}">${c}</button>`).join('')}
       </div>
 
+      <button type="button" class="tt-compare top" id="ttCompare">
+        <span class="tt-compare-ic">⚖</span>
+        <span class="tt-compare-main">
+          <span class="tt-compare-title">Compare</span>
+          <span class="tt-compare-sub">2-3 instruments side by side</span>
+        </span>
+        <span class="tt-compare-btn">Compare Now →</span>
+      </button>
+
       ${!query && chip === 'All' ? `
         <div class="tt-sec-head"><span>Popular right now</span><button type="button" class="tt-see-all" id="ttSeeAll">See all →</button></div>
         <div class="tt-big-grid">
@@ -93,15 +102,6 @@ window.FHUIToolsTab = (() => {
       <div class="tt-list">
         ${rest.map(row).join('') || '<div class="empty-state"><div class="empty-title">Nothing found</div><div class="empty-text">Try a shorter word.</div></div>'}
       </div>
-
-      <button type="button" class="tt-compare" id="ttCompare">
-        <span class="tt-compare-ic">⚖</span>
-        <span class="tt-compare-main">
-          <span class="tt-compare-title">Compare</span>
-          <span class="tt-compare-sub">2-3 instruments side by side</span>
-        </span>
-        <span class="tt-compare-btn">Compare Now →</span>
-      </button>
 
       <p class="tt-note">* Indicative. Check current rates before investing.</p>
     `;
