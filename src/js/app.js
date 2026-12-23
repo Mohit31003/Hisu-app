@@ -151,7 +151,7 @@
         onOpenTool: (id) => openTool(id),
         initialValues: state.initialValues,
         onOpenGoals: () => { state.activeToolId = null; state.page = 'goals'; state.tab = 'money'; render(); },
-        onOpenCompare: () => { state.activeToolId = null; state.page = null; state.tab = 'tax'; render(); },
+        onOpenCompare: () => { state.activeToolId = null; state.page = 'compare'; render(); },
         onOpenArticle: (id) => { state.activeToolId = null; state.articleId = id; state.page = 'learn-article'; state.tab = 'more'; render(); },
         onSavePlan: savePlan,
         isFavourite: window.FHStore.isFavourite(tool.id),
@@ -513,6 +513,14 @@
         return;
       }
 
+      if (state.page === 'compare') {
+        window.FHUICompare.render(els.mainView, {
+          onBack: () => { state.page = null; render(); },
+          onNotify: showToast
+        });
+        return;
+      }
+
       if (state.page === 'gov-rates') {
         window.FHUIGovRates.render(els.mainView, {
           onBack: () => { state.page = null; state.tab = 'more'; render(); }
@@ -709,7 +717,7 @@
       if (state.tab === 'tools') {
         window.FHUIToolsTab.render(els.mainView, {
           onOpenTool: openTool,
-          onOpenCompare: () => { state.tab = 'tax'; state.page = null; render(); }
+          onOpenCompare: () => { state.page = 'compare'; render(); }
         });
         return;
       }

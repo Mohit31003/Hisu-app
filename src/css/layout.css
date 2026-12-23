@@ -2209,3 +2209,18 @@ input[type="range"]::-moz-range-thumb {
 .cmp-pill { position: absolute; right: 12px; top: 10px; border: 1px solid #bfe3dc; background: #f2fbf9;
   color: #0b5d56; font-family: inherit; font-size: 11px; font-weight: 800; padding: 6px 10px; border-radius: 999px; cursor: pointer; }
 .calc-header { position: relative; }
+
+/* yearly table */
+.yearly-card { margin-top: 10px; border: 1px solid var(--border, #e2eae8); border-radius: 12px; background: #fff; overflow: hidden; }
+.yearly-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px;
+  font-size: 10.5px; font-weight: 800; letter-spacing: .06em; color: var(--muted, #6b7c7a); }
+.yearly-csv { border: 0; background: none; color: #0f766e; font-family: inherit; font-size: 11px; font-weight: 800; cursor: pointer; }
+.yearly-scroll { max-height: 260px; overflow-y: auto; }
+.yearly-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.yearly-table th { position: sticky; top: 0; background: #f4f7f6; text-align: right; padding: 8px 10px;
+  font-size: 10.5px; font-weight: 800; color: var(--muted, #6b7c7a); }
+.yearly-table th:first-child { text-align: left; }
+.yearly-table td { padding: 8px 10px; text-align: right; border-top: 1px solid #eef3f1; color: var(--text, #12211f); }
+.yearly-table td:first-child { text-align: left; font-weight: 700; }
+.yearly-table .yr-int { color: #0f766e; }
+.yearly-table .yr-bal { font-weight: 800; }

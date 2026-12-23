@@ -145,6 +145,79 @@ window.FHUICalculator = (() => {
     return new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
   }
 
+  // ---------- yearly breakdown ----------
+  function buildYearly(tool, values) {
+    const num = (k) => Number(values[k]) || 0;
+    const keys = Object.keys(values || {});
+
+    let years = num('years') || num('tenureYears') || num('tenure') || num('duration') || 0;
+    if (!years) years = num('months') / 12 + num('days') / 365;
+    if (!years) years = num('period') || 0;
+    years = Math.round(years);
+    if (!isFinite(years) || years < 1) years = 1;
+    if (years > 40) years = 40;
+
+    const rateKey = keys.filter((k) => /rate/i.test(k) && typeof values[k] === 'number')[0];
+    let rate = rateKey ? num(rateKey) : 0;
+    if (!rate) return null;
+
+    const monthlyKey = keys.filter((k) => /monthly|perMonth|sip|installment/i.test(k) && typeof values[k] === 'number')[0];
+    const monthly = monthlyKey ? num(monthlyKey) : 0;
+
+    const amountKey = keys.filter((k) => /principal|amount|deposit|invest|lump|corpus/i.test(k) && typeof values[k] === 'number')[0];
+    const principal = amountKey ? num(amountKey) : 0;
+
+    if (!monthly && !principal) return null;
+
+    const rows = [];
+    const r = rate / 100;
+
+    if (monthly > 0) {
+      let bal = 0;
+      let inv = 0;
+      const mr = r / 12;
+      for (let y = 1; y <= years; y += 1) {
+        for (let m = 0; m < 12; m += 1) {
+          bal = bal * (1 + mr) + monthly;
+          inv += monthly;
+        }
+        rows.push({ year: y, invested: inv, interest: bal - inv, balance: bal });
+      }
+    } else {
+      for (let y = 1; y <= years; y += 1) {
+        const bal = principal * Math.pow(1 + r, y);
+        rows.push({ year: y, invested: principal, interest: bal - principal, balance: bal });
+      }
+    }
+    return rows.length ? rows : null;
+  }
+
+  function yearlyTableHTML(rows) {
+    if (!rows) return '';
+    return `
+      <div class="yearly-card">
+        <div class="yearly-head">
+          <span>YEARLY TABLE</span>
+          <button type="button" id="yearlyCsv" class="yearly-csv">Copy CSV</button>
+        </div>
+        <div class="yearly-scroll">
+          <table class="yearly-table">
+            <thead>
+              <tr><th>Year</th><th>Invested</th><th>Interest</th><th>Balance</th></tr>
+            </thead>
+            <tbody>
+              ${rows.map((x) => `<tr>
+                <td>${x.year}</td>
+                <td>${window.FHFormat.money(Math.round(x.invested))}</td>
+                <td class="yr-int">+${window.FHFormat.money(Math.round(x.interest))}</td>
+                <td class="yr-bal">${window.FHFormat.money(Math.round(x.balance))}</td>
+              </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>`;
+  }
+
   function render(container, tool, { onBack, onCopy, onNotify, onOpenTool, isFavourite, onToggleFavourite, onSavePlan, initialValues, onOpenGoals, onOpenCompare, onOpenArticle }) {
     const values = {};
     (tool.fields || []).forEach((f) => {
@@ -344,7 +417,6 @@ window.FHUICalculator = (() => {
     container.innerHTML = `
       <div class="calc-card">
         <div class="calc-header">
-        ${typeof onOpenCompare === 'function' ? '<button type="button" id="cmpTop" class="cmp-pill">⚖ Compare</button>' : ''}
           <div class="calc-title-group">
             <button type="button" id="backBtn" class="back-btn" aria-label="Back to tools">${CHEVRON_LEFT_SVG}</button>
             <h2 class="calc-title">${tool.name}</h2>
@@ -384,9 +456,17 @@ window.FHUICalculator = (() => {
 
     const resultCard = container.querySelector('#resultCard');
     let lastOut = null;
+    let lastYearly = null;
 
     function updateResult() {
-      const out = tool.calc(values);
+      let out;
+      try {
+        out = tool.calc(values);
+      } catch (e) {
+        // adhoora ya invalid input - purana result hi dikhne do, crash nahi
+        return;
+      }
+      if (!out) return;
       lastOut = out;
       const metricsHTML = (out.metrics || []).map((m) => `
         <div class="metric-item">
@@ -395,6 +475,9 @@ window.FHUICalculator = (() => {
         </div>
       `).join('');
 
+      const yearlyRows = buildYearly(tool, values);
+      lastYearly = yearlyRows;
+
       resultCard.innerHTML = `
         <div class="hero-box">
           <div class="hero-label">${out.heroLabel || 'Result'}</div>
@@ -402,6 +485,7 @@ window.FHUICalculator = (() => {
         </div>
         ${metricsHTML ? `<div class="metrics-grid">${metricsHTML}</div>` : ''}
         ${out.chartHTML ? `<div class="chart-wrap">${out.chartHTML}</div>` : ''}
+        ${yearlyTableHTML(yearlyRows)}
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
           <button type="button" id="copySummaryBtn" class="copy-btn">${COPY_SVG}<span>Copy Text</span></button>
           <button type="button" id="shareImgBtn" class="secondary-btn" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;">${SHARE_SVG}<span>Share Image</span></button>
@@ -426,8 +510,21 @@ window.FHUICalculator = (() => {
 
       const cmpBtn = resultCard.querySelector('#cmpBtn');
       if (cmpBtn && typeof onOpenCompare === 'function') cmpBtn.addEventListener('click', onOpenCompare);
-      const cmpTop = container.querySelector('#cmpTop');
-      if (cmpTop && typeof onOpenCompare === 'function') cmpTop.addEventListener('click', onOpenCompare);
+
+      const yearlyCsvBtn = resultCard.querySelector('#yearlyCsv');
+      if (yearlyCsvBtn) {
+        yearlyCsvBtn.addEventListener('click', async () => {
+          const rows = [['Year', 'Invested', 'Interest', 'Balance']];
+          (lastYearly || []).forEach((x) => rows.push([x.year, Math.round(x.invested), Math.round(x.interest), Math.round(x.balance)]));
+          const csv = rows.map((r) => r.join(',')).join('\n');
+          try {
+            await navigator.clipboard.writeText(csv);
+            if (typeof onNotify === 'function') onNotify('Yearly table copied');
+          } catch (e) {
+            if (typeof onNotify === 'function') onNotify('Copy not supported here');
+          }
+        });
+      }
 
       const csvBtn = resultCard.querySelector('#csvBtn');
       if (csvBtn) {
@@ -468,6 +565,13 @@ window.FHUICalculator = (() => {
           rows.push(['OUTPUT', 'VALUE']);
           rows.push([out.heroLabel || 'Result', out.heroValue || '']);
           (out.metrics || []).forEach((m) => rows.push([m.label, m.value]));
+
+          if (lastYearly && lastYearly.length) {
+            rows.push([]);
+            rows.push(['YEARLY TABLE']);
+            rows.push(['Year', 'Invested', 'Interest', 'Balance']);
+            lastYearly.forEach((x) => rows.push([x.year, Math.round(x.invested), Math.round(x.interest), Math.round(x.balance)]));
+          }
 
           rows.push([]);
           rows.push(['Generated by HISU — Paisa ka Pooraa Hisaab']);

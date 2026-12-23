@@ -5,7 +5,7 @@ window.FHUICompare = (() => {
   function money(v) { return window.FHFormat.money(v); }
 
   function render(container, opts) {
-    const { onNotify } = opts || {};
+    const { onNotify, onBack } = opts || {};
     const types = window.FHCompare.TYPES;
     let options = [
       { type: 'fd', amount: 100000, rate: window.FHCompare.defaultRate(window.FHCompare.typeOf('fd')), years: 5 },
@@ -14,6 +14,7 @@ window.FHUICompare = (() => {
     let ctx = { slab: 30, inflation: 6 };
 
     container.innerHTML = `
+      ${typeof onBack === 'function' ? '<button type="button" id="cmpBack" class="back-btn" aria-label="Back" style="margin-bottom:6px;">\u2039 Back</button>' : ''}
       <div class="page-head">
         <h1 class="page-title">Compare</h1>
         <p class="page-sub">Put 2 or 3 investment options side by side</p>
@@ -199,6 +200,9 @@ window.FHUICompare = (() => {
         }
       });
     }
+
+    const cmpBack = container.querySelector('#cmpBack');
+    if (cmpBack && typeof onBack === 'function') cmpBack.addEventListener('click', onBack);
 
     container.querySelector('#cmpSlab').addEventListener('change', (e) => {
       ctx.slab = Number(e.target.value) || 0;
