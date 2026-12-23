@@ -344,6 +344,7 @@ window.FHUICalculator = (() => {
     container.innerHTML = `
       <div class="calc-card">
         <div class="calc-header">
+        ${typeof onOpenCompare === 'function' ? '<button type="button" id="cmpTop" class="cmp-pill">⚖ Compare</button>' : ''}
           <div class="calc-title-group">
             <button type="button" id="backBtn" class="back-btn" aria-label="Back to tools">${CHEVRON_LEFT_SVG}</button>
             <h2 class="calc-title">${tool.name}</h2>
@@ -425,6 +426,8 @@ window.FHUICalculator = (() => {
 
       const cmpBtn = resultCard.querySelector('#cmpBtn');
       if (cmpBtn && typeof onOpenCompare === 'function') cmpBtn.addEventListener('click', onOpenCompare);
+      const cmpTop = container.querySelector('#cmpTop');
+      if (cmpTop && typeof onOpenCompare === 'function') cmpTop.addEventListener('click', onOpenCompare);
 
       const csvBtn = resultCard.querySelector('#csvBtn');
       if (csvBtn) {

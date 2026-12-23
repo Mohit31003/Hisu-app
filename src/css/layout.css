@@ -2201,3 +2201,11 @@ input[type="range"]::-moz-range-thumb {
 
 /* tools tab: compare strip upar */
 .tt-compare.top { margin: 2px 0 14px; }
+
+/* bottom nav ke neeche content na chhupe */
+.main-view { padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important; }
+
+/* compare pill (tool header) */
+.cmp-pill { position: absolute; right: 12px; top: 10px; border: 1px solid #bfe3dc; background: #f2fbf9;
+  color: #0b5d56; font-family: inherit; font-size: 11px; font-weight: 800; padding: 6px 10px; border-radius: 999px; cursor: pointer; }
+.calc-header { position: relative; }
