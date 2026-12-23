@@ -22,15 +22,17 @@ window.FHNotify = (() => {
   const ASKED_KEY = 'fh_notify_asked';
   const CHANNEL_ID = 'hisu-reminders';
   const CHANNEL_NAME = 'HISU Reminders';
-  const CHANNEL_DESC = 'Bill, EMI, maturity aur tax reminders';
+  const CHANNEL_DESC = 'Bill, EMI, maturity and tax reminders from HISU';
+  const BRAND_COLOR = '#0F766E';
+  const LARGE_ICON = 'res://ic_launcher';
 
   const ID_BASE = 4100;   // reminders: 4100 .. 4199
   const ID_MAX = 4200;
   const TEST_ID = 4999;   // test notification
   const MAX_JOBS = 60;    // plugin ka practical limit
 
-  // Apna status-bar icon daalna ho to yahan naam likhein (res/drawable/<naam>.png)
-  const SMALL_ICON = null;
+  // status-bar icon (white silhouette) - android.yml ise build ke waqt banata hai
+  const SMALL_ICON = 'ic_stat_hisu';
 
   const DAY = 86400000;
 
@@ -98,7 +100,7 @@ window.FHNotify = (() => {
         visibility: 1,        // visible on lock screen
         vibration: true,
         lights: true,
-        lightColor: '#10b981'
+        lightColor: BRAND_COLOR
       });
       channelReady = true;
     } catch (e) {
@@ -158,10 +160,13 @@ window.FHNotify = (() => {
 
   function textFor(item, daysLeft) {
     const when = daysLeft === 0 ? 'today' : (daysLeft === 1 ? 'tomorrow' : 'in ' + daysLeft + ' days');
-    const sub = item.sub ? ' (' + item.sub + ')' : '';
+    const sub = item.sub ? item.sub : '';
+    const kind = item.kind || 'Reminder';
     return {
-      title: item.title + ' — ' + when,
-      body: 'Open HISU to check the details' + sub + '.'
+      title: 'HISU \u00b7 ' + item.title,
+      body: kind + ' \u00b7 due ' + when + (sub ? ' \u00b7 ' + sub : ''),
+      largeBody: 'HISU reminder: ' + item.title + ' is due ' + when + (sub ? ' (' + sub + ')' : '') + '. Open HISU to see the details and mark it done.',
+      summaryText: 'HISU reminders'
     };
   }
 
@@ -196,6 +201,12 @@ window.FHNotify = (() => {
           id: ID_BASE + jobs.length,
           title: tx.title,
           body: tx.body,
+          largeBody: tx.largeBody,
+          summaryText: tx.summaryText,
+          group: 'hisu-reminders',
+          groupSummary: false,
+          iconColor: BRAND_COLOR,
+          largeIcon: LARGE_ICON,
           schedule: { at: when, allowWhileIdle: true },
           channelId: CHANNEL_ID,
           autoCancel: true
@@ -271,8 +282,14 @@ window.FHNotify = (() => {
       await p.schedule({
         notifications: [{
           id: TEST_ID,
-          title: 'HISU test notification',
-          body: 'Reminders kaam kar rahe hain. Due date se 3 din pehle, roz 9 AM par alert aayega.',
+          title: 'HISU \u00b7 Reminders are on',
+          body: 'Alerts work \u00b7 you will hear from us 3 days before a due date',
+          largeBody: 'This is a test from HISU. Reminders arrive three days before a due date, and once a day at 9 AM while something is pending. You can switch them off in Settings.',
+          summaryText: 'HISU reminders',
+          group: 'hisu-reminders',
+          iconColor: BRAND_COLOR,
+          largeIcon: LARGE_ICON,
+          smallIcon: SMALL_ICON || undefined,
           schedule: { at: new Date(Date.now() + 5000), allowWhileIdle: true },
           channelId: CHANNEL_ID,
           autoCancel: true
