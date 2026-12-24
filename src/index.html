@@ -6,6 +6,30 @@
   <title>HISU — Paisa ka Pooraa Hisaab</title>
   <meta name="description" content="HISU — offline finance calculators for India: SIP, EMI, GST, PPF and more." />
   <meta name="theme-color" content="#f4f7f6" />
+  <script id="hisu-errwatch">
+    /* device par jo error aaye wo pakdo — Settings > Diagnostics me dikhega */
+    (function () {
+      try {
+        var KEY = 'fh_errors';
+        function save(msg) {
+          try {
+            var list = JSON.parse(localStorage.getItem(KEY) || '[]');
+            list.unshift(String(msg).slice(0, 300));
+            localStorage.setItem(KEY, JSON.stringify(list.slice(0, 8)));
+          } catch (e) {}
+        }
+        window.addEventListener('error', function (e) {
+          var m = (e && e.message) || 'error';
+          var src = (e && e.filename) ? ' @ ' + String(e.filename).split('/').pop() + ':' + e.lineno : '';
+          save(m + src);
+        }, true);
+        window.addEventListener('unhandledrejection', function (e) {
+          var r = e && e.reason;
+          save('promise: ' + ((r && (r.message || r)) || 'unknown'));
+        });
+      } catch (e) {}
+    })();
+  </script>
   <script id="hisu-sw-cleanup">
     /* Native app me service worker purani JS serve karta rehta hai — use hatao */
     (function () {

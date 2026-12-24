@@ -35,11 +35,28 @@ window.FHUISettings = (() => {
           <span class="drawer-row-value">›</span>
         </button>
 
+        <button type="button" class="drawer-row" id="setDiag" style="margin-top:8px;">
+          <span class="drawer-row-label">Diagnostics</span>
+          <span class="drawer-row-value">last errors ›</span>
+        </button>
+
         <div class="rate-note" style="margin-top:12px;">${window.FHAppInfo ? window.FHAppInfo.line() + ' · build ' + window.FHAppInfo.build : 'Version 1.0'}</div>
       </div>
     `;
 
     container.querySelector('#setBack').addEventListener('click', onBack);
+
+    const diagBtn = container.querySelector('#setDiag');
+    if (diagBtn) diagBtn.addEventListener('click', async () => {
+      let list = [];
+      try { list = JSON.parse(localStorage.getItem('fh_errors') || '[]'); } catch (e) {}
+      const text = list.length ? list.join('\n\n') : 'No errors recorded';
+      if (window.FHDialog && window.FHDialog.prompt) {
+        await window.FHDialog.prompt('Last errors (copy this):\n' + text, text);
+      } else if (onNotify) {
+        onNotify(text.slice(0, 80));
+      }
+    });
 
 
     const t = container.querySelector('#setTheme');
