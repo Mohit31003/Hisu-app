@@ -3,7 +3,7 @@ window.FHAppInfo = {
   name: 'HISU',
   studio: 'Fixbit Studio',
   version: '1.0',
-  build: 36,
+  build: 38,
   updatedOn: '2026-12-24',
   get tools() { return (window.FHRegistry || []).length; },
   get articles() { return (window.FHLearnContent && window.FHLearnContent.articles || []).length; },
