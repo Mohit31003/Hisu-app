@@ -495,17 +495,11 @@ window.FHUICalculator = (() => {
           <button type="button" id="csvBtn" class="secondary-btn">Save as CSV</button>
           ${typeof onOpenCompare === 'function' ? '<button type="button" id="cmpBtn" class="secondary-btn">Compare</button>' : ''}
         </div>
-        <div id="offerSlot"></div>
       `;
 
       const savePlanBtn = resultCard.querySelector('#savePlanBtn');
       if (savePlanBtn && typeof onSavePlan === 'function') {
         savePlanBtn.addEventListener('click', () => onSavePlan(tool, lastOut, values));
-      }
-
-      const offerSlot = resultCard.querySelector('#offerSlot');
-      if (offerSlot && false && window.FHUIOffer) {
-    /* offer removed */
       }
 
       const cmpBtn = resultCard.querySelector('#cmpBtn');

@@ -65,8 +65,13 @@ window.FHUIToolsTab = (() => {
   function render(container, opts) {
     const o = opts || {};
     const list = filtered();
-    const popular = POPULAR.map((id) => tools().filter((t) => t.id === id)[0]).filter(Boolean).slice(0, 2);
-    const rest = list.filter((t) => popular.map((p) => p.id).indexOf(t.id) === -1);
+    const showPopular = !query.trim() && chip === 'All';
+    const popular = showPopular
+      ? POPULAR.map((id) => tools().filter((t) => t.id === id)[0]).filter(Boolean).slice(0, 2)
+      : [];
+    const rest = popular.length
+      ? list.filter((t) => popular.map((p) => p.id).indexOf(t.id) === -1)
+      : list;
 
     container.innerHTML = `
       <div class="tt-head">
@@ -92,8 +97,8 @@ window.FHUIToolsTab = (() => {
         <span class="tt-compare-btn">Compare Now →</span>
       </button>
 
-      ${!query && chip === 'All' ? `
-        <div class="tt-sec-head"><span>Popular right now</span><button type="button" class="tt-see-all" id="ttSeeAll">See all →</button></div>
+      ${showPopular ? `
+        <div class="tt-sec-head"><span>Popular right now</span></div>
         <div class="tt-big-grid">
           ${popular[0] ? bigCard(popular[0], '7.75%', 'Highest FD rate*') : ''}
           ${popular[1] ? bigCard(popular[1], '₹1 Cr', 'in 15 yrs @ 12%*') : ''}
@@ -106,9 +111,12 @@ window.FHUIToolsTab = (() => {
       <p class="tt-note">* Indicative. Check current rates before investing.</p>
     `;
 
-    container.querySelectorAll('[data-tool]').forEach((b) => b.addEventListener('click', () => {
-      if (o.onOpenTool) o.onOpenTool(b.dataset.tool);
-    }));
+    const bindTools = (root) => {
+      root.querySelectorAll('[data-tool]').forEach((b) => b.addEventListener('click', () => {
+        if (o.onOpenTool) o.onOpenTool(b.dataset.tool);
+      }));
+    };
+    bindTools(container);
 
     container.querySelectorAll('[data-chip]').forEach((b) => b.addEventListener('click', () => {
       chip = b.dataset.chip;
@@ -116,15 +124,26 @@ window.FHUIToolsTab = (() => {
     }));
 
     const s = container.querySelector('#ttSearch');
-    if (s) s.addEventListener('input', () => {
-      query = s.value;
-      render(container, opts);
-      const n = document.getElementById('ttSearch');
-      if (n) { n.focus(); n.setSelectionRange(n.value.length, n.value.length); }
-    });
-
-    const seeAll = container.querySelector('#ttSeeAll');
-    if (seeAll) seeAll.addEventListener('click', () => { chip = 'All'; query = ''; render(container, opts); });
+    if (s) {
+      let timer = null;
+      s.addEventListener('input', () => {
+        query = s.value;
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          const listEl = container.querySelector('.tt-list');
+          if (!listEl) { render(container, opts); return; }
+          const q = query.trim().toLowerCase();
+          const rows = tools().filter((t) => {
+            if (!catMatch(t, chip)) return false;
+            if (!q) return true;
+            const hay = [t.name, t.shortLabel, t.category, (t.keywords || []).join(' ')].join(' ').toLowerCase();
+            return hay.indexOf(q) >= 0;
+          });
+          listEl.innerHTML = rows.map(row).join('') || '<div class="empty-state"><div class="empty-title">Nothing found</div><div class="empty-text">Try a shorter word.</div></div>';
+          bindTools(listEl);
+        }, 120);
+      });
+    }
 
     const cmp = container.querySelector('#ttCompare');
     if (cmp) cmp.addEventListener('click', () => { if (o.onOpenCompare) o.onOpenCompare(); });

@@ -43,11 +43,6 @@
 
     const els = {
       mainView: document.getElementById('mainView'),
-      drawer: document.getElementById('sideDrawer'),
-      drawerBody: document.getElementById('drawerBody'),
-      backdrop: document.getElementById('drawerBackdrop'),
-      menuBtn: document.getElementById('menuBtn'),
-      closeDrawerBtn: document.getElementById('closeDrawerBtn'),
       searchToggleBtn: document.getElementById('searchToggleBtn'),
       searchBarWrap: document.getElementById('searchBarWrap'),
       searchInput: document.getElementById('searchInput'),
@@ -66,36 +61,6 @@
       els.toast.classList.remove('hidden');
       clearTimeout(showToast._t);
       showToast._t = setTimeout(() => els.toast.classList.add('hidden'), 1800);
-    }
-
-    function setDrawer(open) {
-      // drawer hata diya gaya hai - kuch na karo
-      if (!els.drawer || !els.backdrop) return;
-      els.drawer.classList.toggle('closed', !open);
-      els.backdrop.classList.toggle('hidden', !open);
-      if (open) renderDrawer();
-    }
-
-    function renderDrawer() {
-      if (!els.drawerBody || !window.FHUIDrawer) return;
-      window.FHUIDrawer.render(els.drawerBody, {
-        onOpenTool: (id) => openTool(id),
-        onOpenFavourites: () => { state.page = 'favourites'; state.activeToolId = null; state.tab = 'tools'; render(); },
-        onOpenTab: (tab, cat) => {
-          state.tab = tab;
-          state.page = null;
-          state.activeToolId = null;
-          if (tab === 'tools' && cat) {
-            state.searchQuery = cat;
-            els.searchInput.value = cat;
-            setSearchOpen(true);
-          }
-          render();
-        },
-        onNotify: showToast,
-        onOpenPage: (page) => { state.page = page; state.guideId = null; render(); },
-        onClose: () => setDrawer(false)
-      });
     }
 
     function setSearchOpen(open, focusIt = false) {
@@ -209,30 +174,6 @@
 
     function render() {
       renderScreen();
-      mountOffers();
-    }
-
-    // home, tools, bills, learn, portfolio, goals par offer slot
-    function mountOffers() {
-      try {
-        if (!false && window.FHUIOffer || !window.FHOffers) return;
-        if (!window.FHOffers.enabled()) return;
-        const map = {
-          'money|': 'home',
-          'money|holdings': 'portfolio',
-          'money|goals': 'goals',
-          'bills|': 'bills',
-          'more|': 'learn',
-          'tools|': 'tools'
-        };
-        const key = state.tab + '|' + (state.page || '');
-        const surface = map[key];
-        if (!surface) return;
-        const slot = document.createElement('div');
-        slot.className = 'offer-slot-page';
-        els.mainView.appendChild(slot);
-    /* offer removed */
-      } catch (e) {}
     }
 
     function renderScreen() {
@@ -790,8 +731,6 @@
     }
 
     if (els.menuBtn) els.menuBtn.addEventListener('click', () => { state.page = 'about-you'; state.activeToolId = null; render(); });
-    if (els.closeDrawerBtn) els.closeDrawerBtn.addEventListener('click', () => setDrawer(false));
-    if (els.backdrop) els.backdrop.addEventListener('click', () => setDrawer(false));
 
     if (els.searchToggleBtn) els.searchToggleBtn.addEventListener('click', () => setSearchOpen(!state.searchOpen, true));
     if (els.searchInput) els.searchInput.addEventListener('input', () => {

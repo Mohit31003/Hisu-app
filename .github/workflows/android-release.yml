@@ -1,0 +1,153 @@
+name: Build release AAB
+
+on:
+  # Play Store ka AAB sirf manually banta hai
+  workflow_dispatch:
+    inputs:
+      versionName:
+        description: 'versionName (e.g. 1.0.0)'
+        required: false
+        default: '1.0.0'
+      versionCode:
+        description: 'versionCode (har upload par +1)'
+        required: false
+        default: '1'
+
+jobs:
+  aab:
+    runs-on: ubuntu-latest
+    env:
+      ANDROID_HOME: /usr/local/lib/android/sdk
+      ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+      HISU_VERSION_NAME: ${{ inputs.versionName }}
+      HISU_VERSION_CODE: ${{ inputs.versionCode }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Build content
+        run: |
+          node scripts/build-content.mjs
+          node scripts/verify.mjs
+
+      - name: Install Capacitor
+        run: npm install --no-audit --no-fund
+
+      - name: Add Android platform
+        run: npx cap add android
+
+      - name: Sync web assets
+        run: npx cap sync android
+
+      - name: Set app icon
+        run: |
+          set -e
+          RES=android/app/src/main/res
+          SRC=src/assets/icons
+          copy() { if [ -f "$SRC/$1" ]; then cp "$SRC/$1" "$RES/$2/ic_launcher.png"; cp "$SRC/$1" "$RES/$2/ic_launcher_round.png"; echo "icon -> $2"; else echo "missing $SRC/$1"; fi; }
+          copy icon-48.png  mipmap-mdpi
+          copy icon-72.png  mipmap-hdpi
+          copy icon-96.png  mipmap-xhdpi
+          copy icon-144.png mipmap-xxhdpi
+          copy icon-192.png mipmap-xxxhdpi
+          rm -f "$RES"/mipmap-anydpi-v26/ic_launcher.xml "$RES"/mipmap-anydpi-v26/ic_launcher_round.xml
+
+      - name: Add notification icon
+        run: |
+          set -e
+          D=android/app/src/main/res/drawable
+          mkdir -p "$D"
+          cat > "$D/ic_stat_hisu.xml" <<'XML'
+          <?xml version="1.0" encoding="utf-8"?>
+          <vector xmlns:android="http://schemas.android.com/apk/res/android"
+              android:width="24dp"
+              android:height="24dp"
+              android:viewportWidth="24"
+              android:viewportHeight="24">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M5,4h2.4v6.1h5.2V4H15v16h-2.4v-7.4H7.4V20H5z"/>
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M16.6,4h4.2v1.8h-3.3c1.6,0.4 2.6,1.5 2.6,3c0,1.8 -1.2,3 -3.2,3h-0.5l3.3,3.4l-1.3,1.3l-3.6,-3.8V9.7h1.9c1,0 1.6,-0.4 1.6,-1.1c0,-0.7 -0.6,-1.1 -1.6,-1.1h-0.1V4z"/>
+          </vector>
+          XML
+
+      - name: Add notification permissions
+        working-directory: android
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          f = pathlib.Path('app/src/main/AndroidManifest.xml')
+          s = f.read_text()
+          perms = [
+              'android.permission.POST_NOTIFICATIONS',
+              'android.permission.SCHEDULE_EXACT_ALARM',
+              'android.permission.RECEIVE_BOOT_COMPLETED',
+              'android.permission.VIBRATE',
+          ]
+          add = ''.join('    <uses-permission android:name="%s" />\n' % x for x in perms if x not in s)
+          if add:
+              s = s.replace('<application', add + '\n    <application', 1)
+              f.write_text(s)
+              print('permissions added')
+          PY
+
+      - name: Add Maven Central mirror
+        working-directory: android
+        run: |
+          python3 - <<'PY'
+          import re, pathlib
+          mirror = 'maven { url "https://maven-central.storage-download.googleapis.com/maven2/" }'
+          for name in ('build.gradle', 'app/build.gradle'):
+              f = pathlib.Path(name)
+              if not f.exists():
+                  continue
+              s = f.read_text()
+              if 'maven-central.storage-download' in s:
+                  continue
+              s = re.sub(r'(repositories\s*\{)', r'\1\n        ' + mirror.replace('\\', '\\\\'), s, count=1)
+              f.write_text(s)
+          PY
+
+      - name: Clear web cache on start
+        run: node scripts/patch-android.mjs
+
+      - name: Set version + SDK + signing config
+        run: node scripts/patch-release.mjs
+
+      - name: Decode keystore
+        env:
+          KEYSTORE_BASE64: ${{ secrets.HISU_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "HISU_KEYSTORE_BASE64 secret missing — signed AAB nahi ban sakta"
+            exit 1
+          fi
+          echo "$KEYSTORE_BASE64" | base64 -d > android/app/hisu-release.keystore
+          echo "keystore ready"
+
+      - name: Build release AAB
+        working-directory: android
+        env:
+          HISU_KEYSTORE_PATH: hisu-release.keystore
+          HISU_KEYSTORE_PASSWORD: ${{ secrets.HISU_KEYSTORE_PASSWORD }}
+          HISU_KEY_ALIAS: ${{ secrets.HISU_KEY_ALIAS }}
+          HISU_KEY_PASSWORD: ${{ secrets.HISU_KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew bundleRelease --no-daemon
+
+      - name: Upload AAB
+        uses: actions/upload-artifact@v4
+        with:
+          name: hisu-release-aab
+          path: android/app/build/outputs/bundle/release/app-release.aab

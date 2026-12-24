@@ -22,7 +22,7 @@ window.FHRegisterTool({
   fields: [
     { key: 'buyPrice', label: 'Buy / Cost Price (₹)', min: 0, max: 100000000, step: 10000, default: 200000 },
     { key: 'sellPrice', label: 'Sell / Sale Value (₹)', min: 0, max: 100000000, step: 10000, default: 350000 },
-    { key: 'holdingMonths', label: 'How long did you hold it? (months)', min: 1, max: 360, step: 1, default: 18, hint: 'Equity: 12 months se zyada = LTCG. Property/Gold: 24 months se zyada = LTCG.' },
+    { key: 'holdingMonths', label: 'How long did you hold it? (months)', min: 1, max: 360, step: 1, default: 18, hint: 'Equity: over 12 months = LTCG. Property and gold: over 24 months = LTCG.' },
     { key: 'slab', label: 'Your Tax Slab % (for debt funds)', type: 'select', default: '30', options: [
       { value: '0', label: '0%' }, { value: '5', label: '5%' }, { value: '10', label: '10%' },
       { value: '15', label: '15%' }, { value: '20', label: '20%' }, { value: '30', label: '30%' }

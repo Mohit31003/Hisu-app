@@ -1,5 +1,5 @@
 {
-  "appId": "com.hisu.app",
+  "appId": "com.fixbitstudio.hisu",
   "appName": "HISU",
   "webDir": "dist/app",
   "bundledWebRuntime": false,

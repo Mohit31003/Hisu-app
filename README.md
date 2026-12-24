@@ -1,23 +1,27 @@
 # HISU — Paisa ka Pooraa Hisaab
 
-Offline-first personal finance app for India. 39 calculators, portfolio, budget, bills,
-goals, loans, net worth, 47 Learn articles with quizzes. No login, no server, no ads.
+Offline-first personal finance app for India. Calculators, portfolio, budget, bills,
+goals, loans, net worth, Learn lessons with quizzes and a blog. No login, no server, no ads.
 
 ## Repo structure
 
 ```
 hisu/
 ├── content/                 SOURCE OF TRUTH for everything readable
-│   ├── articles/
-│   │   └── <article-id>/
+│   ├── lessons/
+│   │   └── <lesson-id>/
 │   │       ├── article.json
 │   │       └── quiz.json     (optional)
+│   ├── blog/
+│   │   ├── posts.json
+│   │   └── media/            (cover images)
+│   ├── govtrates.json        government scheme rates
+│   ├── bankrates.json        bank FD + savings rates
+│   ├── keydates.json         tax deadlines
 │   ├── categories.json
 │   ├── glossary.json
 │   ├── paths.json
-│   ├── notices.json
-│   ├── rates.json
-│   └── affiliate.json
+│   └── notices.json
 ├── src/                     the app (edit code here)
 │   ├── index.html
 │   ├── js/{core,engine,ui,calc,data}
@@ -26,20 +30,27 @@ hisu/
 │   ├── data/*.json          GENERATED — do not edit
 │   ├── sw.js
 │   └── manifest.webmanifest
+├── admin.html               content admin (publishes to content/ via GitHub API)
+├── privacy.html             public privacy policy page (Play Store URL)
 ├── scripts/
 │   ├── build-content.mjs    content/ -> src/data + bundled-content.js + dist/
+│   ├── gen-sw.mjs           service worker cache list
+│   ├── patch-android.mjs    native cache clear on start
+│   ├── patch-release.mjs    version, targetSdk, signing config
 │   └── verify.mjs           pre-ship checks
-└── dist/                    GENERATED — not in git (see .gitignore)
+├── .github/workflows/
+│   ├── android.yml          demo APK (manual)
+│   ├── android-release.yml  signed AAB for Play Store (manual)
+│   └── content-sync.yml     rebuild data on content change
+└── dist/                    GENERATED — not in git
     ├── app/                 what ships in the app (Capacitor webDir)
     └── data/                what goes to GitHub Pages (live content)
 ```
 
-`scripts/archive/` holds the one-time migration scripts (already run).
+## Add or edit a lesson
 
-## Add or edit an article
-
-1. Create `content/articles/<id>/article.json` (copy an existing one)
-2. Optional: `content/articles/<id>/quiz.json`
+1. Create `content/lessons/<id>/article.json` (copy an existing one) — or use the admin panel
+2. Optional: `content/lessons/<id>/quiz.json`
 3. `node scripts/build-content.mjs`
 4. `node scripts/verify.mjs`
 5. Commit + push
@@ -49,25 +60,34 @@ The build writes:
 - `src/js/data/bundled-content.js` — offline fallback inside the app
 - `dist/app`, `dist/data` — deployable copies
 
+## Edit rates and other content
+
+Use `admin.html` (Settings → System → GitHub token), or edit by hand:
+
+| File | What |
+|---|---|
+| `content/govtrates.json` | PPF, SSY, SCSS, NSC, KVP, MIS rates |
+| `content/bankrates.json` | bank FD rates, special tenures, savings rate |
+| `content/keydates.json` | tax deadlines |
+| `content/blog/posts.json` | blog posts |
+| `content/notices.json` | bell notices |
+
+Then `node scripts/build-content.mjs` → `node scripts/verify.mjs` → push.
+
 ## Ship the app
 
 ```bash
 node scripts/build-content.mjs
 node scripts/verify.mjs
-# Capacitor: npx cap copy android && ./gradlew bundleRelease
 ```
 
 `dist/app` is the Capacitor `webDir`.
 
-## Publish live content (no app release)
+- **Demo APK**: Actions → *Build demo APK* → Run workflow
+- **Play Store AAB**: Actions → *Build release AAB* → Run workflow
+  (needs secrets: `HISU_KEYSTORE_BASE64`, `HISU_KEYSTORE_PASSWORD`, `HISU_KEY_ALIAS`, `HISU_KEY_PASSWORD`)
 
-Upload `dist/data/*.json` to GitHub Pages (or point the app at any HTTPS host).
-The app fetches it on open, caches it, and falls back to the bundled copy offline.
-
-## Update government rates
-
-Edit `content/rates.json` -> `node scripts/build-content.mjs` -> push.
-Notices: `content/notices.json`. Partner offers: `content/affiliate.json`.
+App id: `com.fixbitstudio.hisu`
 
 ## Checks before shipping
 

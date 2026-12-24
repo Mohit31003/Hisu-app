@@ -159,12 +159,8 @@ window.FHUICompare = (() => {
           ${winnerLine}
           <div class="rate-note">Post-tax figures use your slab. Equity options assume 12% return and 12.5% LTCG above 1.25 lakh. This is a projection, not advice — confirm rates before investing.</div>
           <button type="button" id="cmpCsv" class="secondary-btn full-width" style="margin-top:10px;">Save as CSV</button>
-          <div id="cmpOffer" style="margin-top:10px;"></div>
         </div>
       `;
-
-      const offerSlot = resultWrap.querySelector('#cmpOffer');
-    /* offer removed */
 
       const csvBtn = resultWrap.querySelector('#cmpCsv');
       if (csvBtn) csvBtn.addEventListener('click', async () => {

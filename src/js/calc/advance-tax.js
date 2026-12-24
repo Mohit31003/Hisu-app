@@ -19,7 +19,7 @@ window.FHRegisterTool({
   ],
   fields: [
     { key: 'tax', label: 'Estimated Annual Tax Liability (₹)', min: 10000, max: 5000000, step: 5000, default: 100000 },
-    { key: 'tds', label: 'TDS already deducted (₹)', min: 0, max: 5000000, step: 5000, default: 0, hint: 'Salary TDS, bank TDS — jo already kat chuka hai' }
+    { key: 'tds', label: 'TDS already deducted (₹)', min: 0, max: 5000000, step: 5000, default: 0, hint: 'Salary TDS and bank TDS already deducted' }
   ],
   calc(v) {
     const f = window.FHFormat;
