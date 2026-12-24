@@ -98,7 +98,9 @@ window.FHContentSync = (() => {
     if (key === 'govtrates') {
       if (!json || !json.savings) return false;
       window.FHGovRates = json;
-      window.FHRates = json;
+      // FHRates ek API object hai (rates.js) — usko overwrite NAHI karna.
+      // Uska cache hi bhar do taaki FHRates.get() naye rate padhe.
+      try { localStorage.setItem('hisu_rates_v1', JSON.stringify(json)); } catch (e) {}
       return true;
     }
     if (key === 'keydates') {
