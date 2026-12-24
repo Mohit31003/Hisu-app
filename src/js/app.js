@@ -44,6 +44,7 @@
     const els = {
       mainView: document.getElementById('mainView'),
       searchToggleBtn: document.getElementById('searchToggleBtn'),
+      menuBtn: document.getElementById('menuBtn'),
       searchBarWrap: document.getElementById('searchBarWrap'),
       searchInput: document.getElementById('searchInput'),
       navRates: document.getElementById('navRatesBtn'),
