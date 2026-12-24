@@ -2224,3 +2224,16 @@ input[type="range"]::-moz-range-thumb {
 .yearly-table td:first-child { text-align: left; font-weight: 700; }
 .yearly-table .yr-int { color: #0f766e; }
 .yearly-table .yr-bal { font-weight: 800; }
+
+/* in-app dialog */
+.fh-dialog-back { position: fixed; inset: 0; background: rgba(6, 24, 22, .45); display: flex;
+  align-items: center; justify-content: center; padding: 20px; z-index: 9999; }
+.fh-dialog { width: 100%; max-width: 340px; background: #fff; border-radius: 16px; padding: 16px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .22); }
+.fh-dialog-msg { font-size: 13.5px; line-height: 1.5; color: var(--text, #12211f); margin-bottom: 12px; }
+.fh-dialog-input { width: 100%; padding: 11px 12px; border: 1px solid var(--border, #e2eae8); border-radius: 10px;
+  font-family: inherit; font-size: 15px; color: var(--text, #12211f); }
+.fh-dialog-btns { display: flex; gap: 8px; justify-content: flex-end; margin-top: 14px; }
+.fh-dialog-btn { border: 1px solid var(--border, #e2eae8); background: #fff; border-radius: 10px;
+  padding: 9px 14px; font-family: inherit; font-size: 12.5px; font-weight: 800; cursor: pointer; color: var(--text, #12211f); }
+.fh-dialog-btn.primary { background: #0f766e; border-color: #0f766e; color: #fff; }

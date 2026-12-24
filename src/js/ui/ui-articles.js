@@ -220,7 +220,7 @@ window.FHUIArticles = (() => {
     const cta = container.querySelector('#artCta');
     if (cta) cta.addEventListener('click', () => {
       if (a.cta && a.cta.url) {
-        try { window.open(a.cta.url, '_blank', 'noopener'); } catch (e) { window.location.href = a.cta.url; }
+        if (window.FHDialog) window.FHDialog.openLink(a.cta.url); else { try { window.open(a.cta.url, '_blank', 'noopener'); } catch (e) { window.location.href = a.cta.url; } }
       } else if (typeof onNotify === 'function') {
         onNotify('Link coming soon');
       }

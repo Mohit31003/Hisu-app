@@ -63,7 +63,7 @@ window.FHUIBankRates = (() => {
         if (!bank || !bank.url) return;
         try {
           if (window.FHOffers && window.FHOffers.click) window.FHOffers.click(bank.id, 'bank-rates');
-          window.open(bank.url, '_blank', 'noopener');
+          if (window.FHDialog) window.FHDialog.openLink(bank.url); else window.open(bank.url, '_blank', 'noopener');
         } catch (e) {
           window.location.href = bank.url;
         }

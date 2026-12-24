@@ -235,8 +235,8 @@ window.FHUIRatesBoard = (() => {
     }));
 
     const edit = container.querySelector('#rbEdit');
-    if (edit) edit.addEventListener('click', () => {
-      const v = window.prompt('Amount (₹)', String(amount));
+    if (edit) edit.addEventListener('click', async () => {
+      const v = window.FHDialog ? await window.FHDialog.prompt('Amount (Rs)', String(amount)) : window.prompt('Amount (Rs)', String(amount));
       const n = Number(String(v || '').replace(/[^0-9]/g, ''));
       if (n > 0) { amount = n; rerender(); }
     });
@@ -249,7 +249,7 @@ window.FHUIRatesBoard = (() => {
 
     container.querySelectorAll('[data-apply]').forEach((b) => b.addEventListener('click', () => {
       const bank = banks().filter((x) => x.id === b.dataset.apply)[0];
-      if (bank && bank.url) { window.open(bank.url, '_blank', 'noopener'); return; }
+      if (bank && bank.url) { if (window.FHDialog) window.FHDialog.openLink(bank.url); else window.open(bank.url, '_blank', 'noopener'); return; }
       if (o.onNotify) o.onNotify(bank && bank.partner ? 'Partner link coming soon' : 'Bank website coming soon');
     }));
   }

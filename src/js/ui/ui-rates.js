@@ -64,7 +64,7 @@ window.FHUIRates = (() => {
         if (!it || !it.url) return;
         try {
           if (window.FHOffers && window.FHOffers.click) window.FHOffers.click(it.id, 'rates:' + setId);
-          window.open(it.url, '_blank', 'noopener');
+          if (window.FHDialog) window.FHDialog.openLink(it.url); else window.open(it.url, '_blank', 'noopener');
         } catch (e) {
           window.location.href = it.url;
         }

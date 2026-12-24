@@ -365,11 +365,11 @@
           onAdd: () => { state.loanReturn = 'loans'; state.editLiabilityId = null; state.page = 'loan-form'; render(); },
           onEdit: (id) => { state.loanReturn = 'loans'; state.editLiabilityId = id; state.page = 'loan-form'; render(); },
           onDelete: (id) => { window.FHStore.deleteLiability(id); render(); },
-          onCorrect: (id) => {
+          onCorrect: async (id) => {
             const loan = window.FHStore.getLiability(id);
             if (!loan) return;
             const cur = window.FHLoans.schedule(loan).outstanding;
-            const entered = window.prompt('Enter the outstanding balance from your bank app (₹)', Math.round(cur));
+            const entered = window.FHDialog ? await window.FHDialog.prompt('Enter the outstanding balance from your bank app (Rs)', Math.round(cur)) : window.prompt('Enter the outstanding balance from your bank app', Math.round(cur));
             if (entered === null) return;
             const val = Number(String(entered).replace(/[^0-9.]/g, ''));
             if (!val || val <= 0) { showToast('Enter a valid amount'); return; }
@@ -747,7 +747,7 @@
         tools: window.FHRegistry,
         filterQuery: state.searchQuery,
         onOpenTool: openTool,
-        onOpenCompare: () => { state.tab = 'tax'; render(); },
+        onOpenCompare: () => { state.page = 'compare'; render(); },
         onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); },
         onOpenToolsSheet: () => { if (window.FHUIToolsSheet) window.FHUIToolsSheet.open(openTool); }
       });
@@ -769,7 +769,7 @@
       const cmpBtn = document.getElementById('sheetCompare');
       if (cmpBtn) cmpBtn.addEventListener('click', () => {
         if (window.FHUIToolsSheet) window.FHUIToolsSheet.close();
-        state.tab = 'tax'; state.page = null; state.activeToolId = null;
+        state.page = 'compare'; state.activeToolId = null;
         render();
       });
     }
@@ -844,10 +844,26 @@
       else if (state.page) { state.page = null; render(); }
     });
 
+    const isNativeApp = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+
+    // Android ka hardware back — app band karne ke bajaye andar wapas
+    if (isNativeApp) {
+      try {
+        const AppP = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.App;
+        if (AppP && AppP.addListener) {
+          AppP.addListener('backButton', () => {
+            if (state.activeToolId) { state.activeToolId = null; render(); return; }
+            if (state.page) { state.page = null; render(); return; }
+            if (state.tab && state.tab !== 'money') { state.tab = 'money'; render(); return; }
+            if (AppP.exitApp) AppP.exitApp();
+          });
+        }
+      } catch (e) {}
+    }
+
     // Service worker sirf browser/PWA build ke liye hai. APK (Capacitor) me
     // files already phone ke andar bundled hain, to SW ka koi fayda nahi —
     // ulta purani cached copy chalti rehti hai aur naya code lagta hi nahi.
-    const isNativeApp = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
     if ('serviceWorker' in navigator && !isNativeApp) {
       window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
     }

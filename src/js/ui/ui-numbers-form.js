@@ -261,22 +261,22 @@ window.FHUINumbersForm = (() => {
       saveNow();
     }
 
-    container.querySelector('#incAdd').addEventListener('change', (e) => {
+    container.querySelector('#incAdd').addEventListener('change', async (e) => {
       const v = e.target.value;
       e.target.value = '';
       if (!v) return;
       if (v === '__custom') {
-        const name = (window.prompt('Income category name') || '').trim();
+        const name = ((window.FHDialog ? await window.FHDialog.prompt('Income category name') : window.prompt('Income category name')) || '').trim();
         if (name) addLine('income', name);
       } else addLine('income', v);
     });
 
-    container.querySelector('#expAdd').addEventListener('change', (e) => {
+    container.querySelector('#expAdd').addEventListener('change', async (e) => {
       const v = e.target.value;
       e.target.value = '';
       if (!v) return;
       if (v === '__custom') {
-        const name = (window.prompt('Expense category name') || '').trim();
+        const name = ((window.FHDialog ? await window.FHDialog.prompt('Expense category name') : window.prompt('Expense category name')) || '').trim();
         if (name) addLine('expense', name);
       } else addLine('expense', v);
     });

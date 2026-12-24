@@ -6,6 +6,29 @@
   <title>HISU — Paisa ka Pooraa Hisaab</title>
   <meta name="description" content="HISU — offline finance calculators for India: SIP, EMI, GST, PPF and more." />
   <meta name="theme-color" content="#f4f7f6" />
+  <script id="hisu-sw-cleanup">
+    /* Native app me service worker purani JS serve karta rehta hai — use hatao */
+    (function () {
+      try {
+        var native = !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+        if (!native) return;
+        if (sessionStorage.getItem('hisu_sw_cleared') === '1') return;
+        sessionStorage.setItem('hisu_sw_cleared', '1');
+        var jobs = [];
+        if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+          jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
+            return Promise.all(rs.map(function (r) { return r.unregister(); }));
+          }));
+        }
+        if (window.caches && caches.keys) {
+          jobs.push(caches.keys().then(function (ks) {
+            return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+          }));
+        }
+        Promise.all(jobs).then(function () { location.reload(); }).catch(function () {});
+      } catch (e) {}
+    })();
+  </script>
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
   <link rel="stylesheet" href="./css/tokens.css" />
@@ -108,6 +131,7 @@
   <script src="./js/core/market.js"></script>
   <script src="./js/engine/bills.js"></script>
   <script src="./js/core/save-file.js"></script>
+  <script src="./js/core/dialog.js"></script>
   <script src="./js/core/notify.js"></script>
   <script src="./js/engine/insights.js"></script>
   <script src="./js/engine/quiz.js"></script>
