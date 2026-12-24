@@ -115,6 +115,9 @@ jobs:
               print('patched', name)
           PY
 
+      - name: Clear web cache on start
+        run: node scripts/patch-android.mjs
+
       - name: Build debug APK
         working-directory: android
         run: |

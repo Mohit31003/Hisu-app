@@ -35,7 +35,7 @@ window.FHUISettings = (() => {
           <span class="drawer-row-value">›</span>
         </button>
 
-        <div class="rate-note" style="margin-top:12px;">${window.FHAppInfo ? window.FHAppInfo.line() : 'Version 1.0'}</div>
+        <div class="rate-note" style="margin-top:12px;">${window.FHAppInfo ? window.FHAppInfo.line() + ' · build ' + window.FHAppInfo.build : 'Version 1.0'}</div>
       </div>
     `;
 

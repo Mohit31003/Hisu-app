@@ -3,8 +3,8 @@ window.FHAppInfo = {
   name: 'HISU',
   studio: 'Fixbit Studio',
   version: '1.0',
-  build: 9,
-  updatedOn: '2026-12-16',
+  build: 32,
+  updatedOn: '2026-12-24',
   get tools() { return (window.FHRegistry || []).length; },
   get articles() { return (window.FHLearnContent && window.FHLearnContent.articles || []).length; },
   // app me dikhne wali line
