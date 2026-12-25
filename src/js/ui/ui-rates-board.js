@@ -163,6 +163,7 @@ window.FHUIRatesBoard = (() => {
 
     container.innerHTML = `
       <div class="page-head">
+        <button type="button" id="rbBack" class="back-btn" aria-label="Back"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
         <h1 class="page-title">Best Rates</h1>
         <p class="page-sub">Compare FD and savings rates from ${banks().length} banks</p>
       </div>
@@ -220,6 +221,9 @@ window.FHUIRatesBoard = (() => {
     `;
 
     const rerender = () => render(container, opts);
+    const rbBackBtn = container.querySelector('#rbBack');
+    if (rbBackBtn && typeof o.onBack === 'function') rbBackBtn.addEventListener('click', o.onBack);
+
     container.querySelectorAll('[data-tab]').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.tab; specialDays = null; rerender(); }));
     container.querySelectorAll('[data-group]').forEach((b) => b.addEventListener('click', () => { group = b.dataset.group; rerender(); }));
     container.querySelectorAll('[data-amt]').forEach((b) => b.addEventListener('click', () => { amount = Number(b.dataset.amt); rerender(); }));

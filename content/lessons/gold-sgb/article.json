@@ -2,30 +2,30 @@
   "id": "gold-sgb",
   "category": "invest",
   "instrument": "Gold and SGB",
-  "title": "Gold: jewellery, coins, ETF or SGB?",
-  "oneLine": "Gold protects against inflation and currency weakness, but the form you buy it in decides your return.",
+  "title": "Gold: jewellery, coin, ETF ya SGB?",
+  "oneLine": "Gold mehngai aur rupee ki kamzori se bachata hai, par kis form me khareedte ho wo aapka return tay karta hai.",
   "how": [
-    "Jewellery costs 8–25% in making charges and usually resells at a discount. Coins and bars cost 3–8% and need a locker. Neither is an investment in the strict sense.",
-    "Gold ETFs and gold funds track the price with about 1% annual cost, are easy to sell, and need no locker. This is the simplest route for most people.",
-    "Sovereign Gold Bonds (SGB) paid 2.5% interest on top of the gold price and were tax-free on maturity — the best form when issued. New issues are now limited, so buy from the secondary market only if you understand the price premium.",
-    "Gold should be 5–10% of a portfolio, not more. It produces nothing on its own; it is insurance against bad times."
+    "Jewellery me 8-25% making charges lagte hain aur wapas bechte waqt discount milta hai. Coin aur bar me 3-8% aur locker chahiye. Dono asli investment nahi.",
+    "Gold ETFs aur gold funds price ko follow karte hain, lagbhag 1% saalana kharch, bechna aasan, locker nahi chahiye. Zyadatar logon ke liye sabse aasan rasta.",
+    "Sovereign Gold Bonds (SGB) gold price ke upar 2.5% interest dete the aur maturity par tax-free the — jab nikalte the tab sabse behtar form. Naye issue ab seemit hain, secondary market se tabhi lo jab premium samajhte ho.",
+    "Portfolio me gold 5-10% se zyada nahi hona chahiye. Ye khud kuch kamata nahi; bure time ke against insurance hai."
   ],
   "numbers": {
-    "text": "₹1 lakh of gold jewellery bought and sold the same day can lose ₹10,000–20,000 in making charges and buyback spread. The same money in a gold ETF loses about ₹1,000.",
+    "text": "₹1 lakh ki gold jewellery kharid kar usi din becho to making charges aur buyback spread me ₹10,000-20,000 ja sakte hain. Wahi paisa gold ETF me lagbhag ₹1,000 khota hai.",
     "toolId": "lumpsum"
   },
   "suits": [
-    "You want a hedge against inflation and currency risk",
-    "You already hold a lot of equity and want balance"
+    "Mehngai aur currency risk se bachao chahiye",
+    "Pehle se zyada equity hai aur balance chahiye"
   ],
   "notSuits": [
-    "You are buying for a wedding — that is a purchase, not an investment",
-    "You need regular income"
+    "Shaadi ke liye khareed rahe ho — wo purchase hai, investment nahi",
+    "Regular income chahiye"
   ],
   "watch": [
-    "Making charges are not an investment",
-    "SGB secondary-market prices can carry a premium over the metal",
-    "Gold does not beat equity over long periods"
+    "Making charges investment nahi hain",
+    "SGB ka secondary market price metal se upar premium le sakta hai",
+    "Lambe samay me gold equity ko nahi haraata"
   ],
   "related": [
     "inflation",

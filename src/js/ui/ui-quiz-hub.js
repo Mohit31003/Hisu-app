@@ -1,24 +1,22 @@
-/* js/ui/ui-quiz-hub.js — all quizzes in one place */
+/* js/ui/ui-quiz-hub.js — all quizzes in one place (independent quizzes) */
 window.FHUIQuizHub = (() => {
   const BACK = `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>`;
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   function render(container, opts) {
-    const { onBack, onOpenArticle } = opts;
-    const content = window.FHLearnContent || { categories: [], articles: [] };
-    const qd = window.FHQuizData || {};
+    const { onBack, onOpenQuiz } = opts || {};
+    const list = Array.isArray(window.FHQuizList) ? window.FHQuizList : [];
     const scores = window.FHQuiz ? window.FHQuiz.scores() : {};
-    const arts = content.articles.filter((a) => qd[a.id]);
 
-    const done = Object.keys(scores).filter((id) => qd[id]).length;
-    const points = Object.keys(scores).reduce((s, k) => s + (scores[k] ? scores[k].score : 0), 0);
-    const max = Object.keys(scores).reduce((s, k) => s + (scores[k] ? scores[k].total : 0), 0);
+    const done = list.filter((q) => scores[q.id]).length;
+    const points = list.reduce((s, q) => s + (scores[q.id] ? scores[q.id].score : 0), 0);
+    const max = list.reduce((s, q) => s + (scores[q.id] ? scores[q.id].total : 0), 0);
     const pct = max ? Math.round((points / max) * 100) : 0;
 
-    const groups = content.categories
-      .map((c) => ({ cat: c, list: arts.filter((a) => a.category === c.id) }))
-      .filter((g) => g.list.length);
-
-    const nextUp = arts.filter((a) => !scores[a.id])[0] || arts[0];
+    const labels = [];
+    list.forEach((q) => { const l = q.label || 'Other'; if (labels.indexOf(l) === -1) labels.push(l); });
+    const groups = labels.map((l) => ({ label: l, items: list.filter((q) => (q.label || 'Other') === l) }));
+    const nextUp = list.filter((q) => !scores[q.id])[0] || list[0];
 
     container.innerHTML = `
       <div class="calc-card">
@@ -31,25 +29,25 @@ window.FHUIQuizHub = (() => {
 
         <div class="qh-hero">
           <div class="qh-row">
-            <span class="qh-big">${done}<span class="qh-of">/${arts.length}</span></span>
+            <span class="qh-big">${done}<span class="qh-of">/${list.length}</span></span>
             <span class="qh-label">quizzes done</span>
           </div>
-          <div class="qh-bar"><span style="width:${arts.length ? (done / arts.length) * 100 : 0}%"></span></div>
-          <div class="qh-sub">${max ? pct + '% correct overall' : 'Answer 3 questions per article'}</div>
+          <div class="qh-bar"><span style="width:${list.length ? (done / list.length) * 100 : 0}%"></span></div>
+          <div class="qh-sub">${max ? pct + '% correct overall' : 'Har quiz me 3 sawal'}</div>
         </div>
 
-        ${nextUp ? `<button type="button" id="qhNext" class="secondary-btn full-width" style="margin-bottom:12px;">${done ? 'Continue' : 'Start'}: ${nextUp.title.length > 34 ? nextUp.title.slice(0, 32) + '…' : nextUp.title}</button>` : ''}
+        ${nextUp ? `<button type="button" id="qhNext" class="secondary-btn full-width" style="margin-bottom:12px;">${done ? 'Continue' : 'Start'}: ${esc(nextUp.title.length > 34 ? nextUp.title.slice(0, 32) + '…' : nextUp.title)}</button>` : ''}
 
         ${groups.map((g) => `
           <div class="qh-group">
-            <div class="qh-group-head">${g.cat.title} · ${g.list.filter((a) => scores[a.id]).length}/${g.list.length}</div>
-            ${g.list.map((a) => {
-              const s = scores[a.id];
+            <div class="qh-group-head">${esc(g.label)} · ${g.items.filter((q) => scores[q.id]).length}/${g.items.length}</div>
+            ${g.items.map((q) => {
+              const s = scores[q.id];
               return `
-                <button type="button" class="qh-row-item" data-article="${a.id}">
+                <button type="button" class="qh-row-item" data-quiz="${esc(q.id)}">
                   <span class="qh-item-main">
-                    <span class="qh-item-title">${a.title}</span>
-                    <span class="qh-item-meta">${qd[a.id].length} questions · ${a.instrument}</span>
+                    <span class="qh-item-title">${esc(q.title)}</span>
+                    <span class="qh-item-meta">${q.questions.length} questions</span>
                   </span>
                   <span class="qh-score ${s ? (s.score === s.total ? 'perfect' : (s.score / s.total >= 0.5 ? 'ok' : 'low')) : ''}">${s ? s.score + '/' + s.total : 'Start'}</span>
                 </button>
@@ -63,11 +61,11 @@ window.FHUIQuizHub = (() => {
     `;
 
     container.querySelector('#qhBack').addEventListener('click', onBack);
-    container.querySelectorAll('[data-article]').forEach((el) => {
-      el.addEventListener('click', () => onOpenArticle(el.dataset.article, true));
+    container.querySelectorAll('[data-quiz]').forEach((el) => {
+      el.addEventListener('click', () => onOpenQuiz && onOpenQuiz(el.dataset.quiz));
     });
     const nb = container.querySelector('#qhNext');
-    if (nb && nextUp) nb.addEventListener('click', () => onOpenArticle(nextUp.id, true));
+    if (nb && nextUp) nb.addEventListener('click', () => onOpenQuiz && onOpenQuiz(nextUp.id));
   }
 
   return { render };

@@ -2,29 +2,29 @@
   "id": "swp",
   "category": "invest",
   "instrument": "SWP",
-  "title": "SWP: turning a corpus into a monthly income",
-  "oneLine": "A systematic withdrawal plan sells a fixed amount from your fund every month, instead of paying you interest.",
+  "title": "SWP: corpus ko mahine ki income me badalna",
+  "oneLine": "Systematic withdrawal plan har mahine fund se fix rakam bechta hai — interest dene ke bajaye.",
   "how": [
-    "You invest a lump sum and set a monthly withdrawal. Units are sold each month to fund it, so the balance keeps changing with the market.",
-    "A safe withdrawal rate for a long retirement is usually considered 4–6% a year. Withdrawing 10% a year from a volatile fund can empty it during a bad market phase.",
-    "The sequence of returns matters: two portfolios with the same average return can end very differently depending on whether the bad years come first.",
-    "Each withdrawal may trigger capital gains tax. Equity gains above ₹1.25 lakh a year are taxed at 12.5% long-term, so plan withdrawals across financial years."
+    "Ek rakam invest karke mahine ki withdrawal set karte ho. Har mahine units bikte hain, isliye balance market ke saath badalta rehta hai.",
+    "Lambe retirement ke liye safe withdrawal rate aam taur par 4-6% saalana maana jata hai. Volatile fund se 10% saalana nikalna bure market phase me corpus khaali kar sakta hai.",
+    "Returns ka order maayne rakhta hai: do portfolios jinka average return same ho, bure saal pehle aayein to anjaam bilkul alag ho sakta hai.",
+    "Har withdrawal par capital gains tax lag sakta hai. Equity me saal me ₹1.25 lakh se upar long-term gain par 12.5%, isliye withdrawal financial years me baanto."
   ],
   "numbers": {
-    "text": "₹50 lakh at 9% with ₹30,000 a month withdrawn lasts about 22 years if returns are steady. Two bad years at the start can cut that by 4–5 years.",
+    "text": "₹50 lakh, 9% par, ₹30,000 mahina withdrawal: returns steady hon to lagbhag 22 saal chalta hai. Shuruaat me do bure saal isse 4-5 saal kam kar sakte hain.",
     "toolId": "swp"
   },
   "suits": [
-    "You have a corpus and need regular income",
-    "You want control over how much you withdraw each month"
+    "Corpus hai aur regular income chahiye",
+    "Har mahine kitna nikalna hai uska control chahiye"
   ],
   "notSuits": [
-    "You need a guaranteed fixed income — an annuity does that better"
+    "Guaranteed fixed income chahiye — annuity wo behtar karti hai"
   ],
   "watch": [
-    "Withdrawing too fast in a falling market locks in losses",
-    "Tax applies to each withdrawal, not just the profit",
-    "Do not confuse SWP with a pension"
+    "Girte market me tez withdrawal loss pakka karta hai",
+    "Tax har withdrawal par lagta hai, sirf profit par nahi",
+    "SWP ko pension na samjho"
   ],
   "related": [
     "retirement-corpus",

@@ -2,31 +2,31 @@
   "id": "emergency-fund",
   "category": "basics",
   "instrument": "Emergency Fund",
-  "title": "Emergency fund: your first safety net",
-  "oneLine": "Three to six months of essential expenses kept in cash, so a shock never becomes a loan.",
+  "title": "Emergency fund: aapka pehla safety net",
+  "oneLine": "3 se 6 mahine ka zaroori kharch cash me rakho — taaki koi jhatka kabhi loan na bane.",
   "how": [
-    "Size it on essential expenses only: rent, EMIs, groceries, utilities, school fees, medicines. Skip holidays and shopping.",
-    "A stable salaried job needs about 3 months. A freelancer, a single earner, or a variable income household needs 6 to 12.",
-    "Keep it in a separate savings account or a sweep-in FD. Not in equity, not in a locked scheme.",
-    "Build it before increasing your SIP. It is what stops an emergency from breaking your investments."
+    "Size sirf zaroori kharch par lagao: rent, EMI, rashan, bijli, school fees, dawai. Holiday aur shopping chhod do.",
+    "Pakki salaried job me lagbhag 3 mahine. Freelancer, akela kamane wala ya badalti income wale ghar me 6 se 12 mahine.",
+    "Ise alag savings account ya sweep-in FD me rakho. Equity me nahi, locked scheme me nahi.",
+    "SIP badhane se pehle ise banao. Yahi cheez emergency ko aapke investments todne se rokta hai."
   ],
   "numbers": {
-    "text": "If essentials are 40,000 a month, six months means 2.40 lakh kept liquid.",
+    "text": "Agar zaroori kharch ₹40,000 mahina hai, to chhe mahine ka matlab ₹2.40 lakh liquid.",
     "toolId": "emergency-fund"
   },
   "suits": [
-    "Everyone, before any investing",
-    "Freelancers and single earners",
-    "Anyone with dependents"
+    "Sabke liye, investing se pehle",
+    "Freelancers aur akela kamane wale",
+    "Jinke ghar par depend karte hain"
   ],
   "notSuits": [
-    "Do not keep this money in market-linked products",
-    "Do not treat it as an investment"
+    "Ye paisa market-linked products me na rakho",
+    "Ise investment na samjho"
   ],
   "watch": [
-    "Refill it the moment you use it",
-    "Review the size when rent or EMIs change",
-    "Keep it separate from your spending account"
+    "Use karte hi wapas bharo",
+    "Rent ya EMI badle to size dobara dekho",
+    "Kharch wale account se alag rakho"
   ],
   "related": [
     "sip",

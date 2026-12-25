@@ -2,27 +2,27 @@
   "id": "credit-card-fraud",
   "category": "basics",
   "instrument": "Card fraud",
-  "title": "Card fraud: what to do in the first hour",
-  "oneLine": "Block the card, report it, and remember: no bank ever asks for your OTP or CVV.",
+  "title": "Card fraud: pehle ghante me kya karo",
+  "oneLine": "Card block karo, report karo — aur yaad rakho: koi bank aapka OTP ya CVV kabhi nahi maangta.",
   "how": [
-    "Most card frauds start with a phone call, a link in a message, or a screen-sharing app. The fraudster needs one thing from you: the OTP, the CVV, or your PIN.",
-    "The moment you see an unknown transaction, block the card in the app and call the number on the back of the card. Then report on the national cyber-fraud helpline 1930.",
-    "Under RBI rules, if you report an unauthorised transaction within 3 working days, your liability is zero. Delay beyond that and the bank can hold you liable for part of the loss.",
-    "Keep the dispute reference number. Follow up in writing and ask for the chargeback status."
+    "Zyadatar card fraud ek phone call, message ke link ya screen-sharing app se shuru hote hain. Fraud ko aapse sirf ek cheez chahiye: OTP, CVV ya PIN.",
+    "Anjaan transaction dikhte hi app me card block karo aur card ke peeche wale number par call karo. Phir national cyber-fraud helpline 1930 par report karo.",
+    "RBI ke rules me agar unauthorised transaction 3 working days me report kar do to aapki liability zero. Isse der ho gayi to bank nuksan ka kuch hissa aap par daal sakta hai.",
+    "Dispute ka reference number le lo. Likh kar follow-up karo aur chargeback ka status poochho."
   ],
   "numbers": {
-    "text": "Reporting within 3 working days: zero liability. Reporting after that can leave you liable for part of the amount, depending on the bank's policy.",
+    "text": "3 working days me report: zero liability. Uske baad report karne par bank ki policy ke hisaab se kuch amount aap par aa sakta hai.",
     "toolId": null
   },
   "suits": [
-    "Anyone with a credit or debit card",
-    "You shop online or share card details on calls"
+    "Jiske paas credit ya debit card hai",
+    "Aap online shopping karte ho ya call par card details dete ho"
   ],
   "notSuits": [],
   "watch": [
-    "A \"refund\" that needs your CVV is a fraud",
-    "Never install a screen-sharing app for a bank call",
-    "OTP SMS says \"do not share\" for a reason"
+    "'Refund' ke liye CVV maangne wala fraud hai",
+    "Bank ke call ke liye screen-sharing app kabhi install na karo",
+    "OTP ke SMS me 'kisi ko na batao' likha hota hai — wajah hoti hai"
   ],
   "related": [
     "upi-safety",

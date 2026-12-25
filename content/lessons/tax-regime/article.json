@@ -2,31 +2,31 @@
   "id": "tax-regime",
   "category": "tax",
   "instrument": "Old vs New Tax Regime",
-  "title": "Old vs new regime: the 2026 reality",
-  "oneLine": "The new regime is the default and gives lower rates but almost no deductions. Most deductions like 80C only help in the old regime.",
+  "title": "Purana vs naya regime: 2026 ki haqeeqat",
+  "oneLine": "Naya regime default hai aur kam rate deta hai par lagbhag koi deduction nahi. 80C jaise zyadatar deductions sirf purane regime me fayda dete hain.",
   "how": [
-    "Under the new regime you get lower slab rates and a higher basic exemption, but you give up most deductions, including 80C, 80D and HRA.",
-    "Under the old regime the rates are higher, but you can subtract 80C, 80D, HRA and home loan interest before tax is calculated.",
-    "Because the new regime is the default, \"invest 1.5 lakh in ELSS to save tax\" is no longer good advice for most salaried people. PPF and ELSS are still fine as savings, just not as a tax move.",
-    "The old regime can still win if your deductions are large, usually from high rent or a big home loan interest bill. It is a calculation, not a default."
+    "Naye regime me slab rate kam aur basic exemption zyada hai, par 80C, 80D aur HRA samet zyadatar deductions chhoot jate hain.",
+    "Purane regime me rate zyada hai, par tax nikalne se pehle 80C, 80D, HRA aur home loan interest ghata sakte ho.",
+    "Naya regime default hone ki wajah se 'tax bachane ke liye ELSS me 1.5 lakh daalo' ab zyadatar salaried logon ke liye sahi salah nahi. PPF aur ELSS bachat ke liye theek hain, tax move ke liye nahi.",
+    "Purana regime tab bhi jeet sakta hai jab deductions bade hon, aksar zyada rent ya bade home loan interest se. Ye hisab hai, default nahi."
   ],
   "numbers": {
-    "text": "Run your own income and deductions in the Income Tax tool, once under each regime, and compare the tax.",
+    "text": "Apni income aur deductions Income Tax tool me ek baar har regime me daal kar tax compare karo.",
     "toolId": "income-tax"
   },
   "suits": [
-    "Checking which regime is cheaper for you this year",
-    "Salaried users with HRA or home loan interest",
-    "Anyone told to \"invest for tax saving\""
+    "Is saal kaunsa regime sasta hai wo dekhna hai",
+    "HRA ya home loan interest wale salaried log",
+    "Jinko 'tax saving ke liye invest karo' bola gaya hai"
   ],
   "notSuits": [
-    "Do not copy someone else's choice: it depends on your numbers",
-    "Do not skip deductions you actually have"
+    "Kisi aur ka chunav na copy karo: aapke numbers par depend karta hai",
+    "Jo deduction sach me hai use na chhodo"
   ],
   "watch": [
-    "Slabs and rebate limits change every Budget",
-    "Employer NPS contribution is deductible in both regimes",
-    "Keep proofs if you claim deductions"
+    "Slabs aur rebate limit har Budget me badalte hain",
+    "Employer NPS contribution dono regimes me deductible hai",
+    "Deduction claim karo to proof rakho"
   ],
   "related": [
     "ppf",

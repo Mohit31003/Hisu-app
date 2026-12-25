@@ -2,30 +2,30 @@
   "id": "debt-funds",
   "category": "invest",
   "instrument": "Debt funds",
-  "title": "Debt funds: the middle ground between FD and equity",
-  "oneLine": "Funds that lend to governments and companies. Lower swings than equity, higher potential than a savings account.",
+  "title": "Debt funds: FD aur equity ke beech ka rasta",
+  "oneLine": "Wo funds jo government aur companies ko udhaar dete hain. Equity se kam utar-chadhav, savings account se zyada sambhavna.",
   "how": [
-    "A debt fund holds bonds. When interest rates fall, bond prices rise and the fund's NAV goes up; when rates rise, the opposite happens. So they are not risk-free, just less volatile than equity.",
-    "Credit risk matters: a fund holding AAA-rated paper is very different from one holding lower-rated paper for extra yield. Read the credit quality section of the factsheet.",
-    "Duration decides interest-rate sensitivity. Short-duration funds move little; long-duration funds can swing several percent when rates change.",
-    "Tax: gains are added to your income and taxed at your slab, regardless of how long you hold. That makes them less attractive than they look for high earners."
+    "Debt fund bonds rakhta hai. Interest rate gire to bond ka price badhta hai aur fund ki NAV upar jati hai; rate badhe to ulta. To ye risk-free nahi, sirf equity se kam volatile hain.",
+    "Credit risk maayne rakhta hai: AAA-rated paper wala fund aur kam rating wale fund me zameen-aasman ka farak hai. Factsheet ka credit quality section padho.",
+    "Duration interest-rate sensitivity tay karti hai. Short-duration funds kam hilte hain; long-duration funds rate badalne par kai percent hil sakte hain.",
+    "Tax: gain aapki income me judta hai aur slab par tax lagta hai, chahe kitna bhi rakho. Isliye high earners ke liye ye dikhne se kam faydemand hain."
   ],
   "numbers": {
-    "text": "A short-duration debt fund yielding 7% before tax gives about 4.9% after tax at a 30% slab — lower than a good FD. The advantage is liquidity and lower lock-in.",
+    "text": "7% dene wala short-duration debt fund 30% slab par tax ke baad lagbhag 4.9% — ek achhi FD se kam. Fayda liquidity aur kam lock-in ka hai.",
     "toolId": "fd"
   },
   "suits": [
-    "You need money in 1–3 years and want better than a savings account",
-    "You want to reduce equity risk in a portfolio"
+    "1-3 saal me paisa chahiye aur savings account se behtar chahiye",
+    "Portfolio me equity ka risk kam karna hai"
   ],
   "notSuits": [
-    "You are in the 30% slab and comparing purely on post-tax return with an FD",
-    "You need a guaranteed amount on a fixed date"
+    "Aap 30% slab me ho aur sirf post-tax return FD se compare kar rahe ho",
+    "Kisi fix date par pakka amount chahiye"
   ],
   "watch": [
-    "\"Credit risk funds\" can lose money when a company defaults",
-    "Do not assume debt funds are as safe as FDs",
-    "Exit loads apply in the first few months"
+    "'Credit risk funds' company default par paisa doob sakte hain",
+    "Debt funds ko FD jitna safe na maano",
+    "Shuruaati kuch mahino me exit load lagta hai"
   ],
   "related": [
     "fd",

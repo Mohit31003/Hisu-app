@@ -2,30 +2,30 @@
   "id": "loan-transfer",
   "category": "loans",
   "instrument": "Balance transfer",
-  "title": "Balance transfer: when moving your loan actually saves money",
-  "oneLine": "Shifting a loan to a cheaper lender can save lakhs — but only if the saving beats the fees.",
+  "title": "Balance transfer: loan shift karne se asal me paisa bachta hai?",
+  "oneLine": "Saste lender par loan shift karne se lakhon bach sakte hain — par tabhi jab bachat fees se zyada ho.",
   "how": [
-    "The gain comes from the rate difference. A ₹40 lakh loan at 9.5% versus 8.75% saves about ₹2.2 lakh over 15 years — but only if the tenure stays the same.",
-    "Costs to add up: processing fee (0.5–1%), legal and valuation charges for home loans, and sometimes a prepayment penalty on the old loan (usually nil on floating-rate home loans).",
-    "A simple check: total interest saved must be at least three times the transfer cost. If the break-even is beyond four years, it is usually not worth it.",
-    "Transferring to a longer tenure lowers the EMI but can increase total interest. Compare total cost, not the monthly payment."
+    "Fayda rate ke farak se aata hai. ₹40 lakh ka loan 9.5% ke bajaye 8.75% par 15 saal me lagbhag ₹2.2 lakh bachata hai — par tabhi jab tenure same rahe.",
+    "Kharch jodo: processing fee (0.5-1%), home loan me legal aur valuation charges, aur kabhi purane loan par prepayment penalty (floating-rate home loan me aksar zero).",
+    "Aasan jaanch: bachaya gaya total interest transfer cost ka kam se kam teen guna ho. Agar break-even 4 saal se aage hai, to aam taur par fayda nahi.",
+    "Lambi tenure par transfer karne se EMI girti hai par total interest badh sakta hai. Mahine ka payment nahi, total cost compare karo."
   ],
   "numbers": {
-    "text": "₹40 lakh at 9.5% for 15 years: interest ≈ ₹37.5 lakh. At 8.75%: ≈ ₹33.9 lakh. Saving ≈ ₹3.6 lakh. If transfer costs ₹45,000, net gain is about ₹3.1 lakh.",
+    "text": "₹40 lakh 9.5% par 15 saal: interest lagbhag ₹37.5 lakh. 8.75% par: lagbhag ₹33.9 lakh. Bachat lagbhag ₹3.6 lakh. Transfer cost ₹45,000 ho to net fayda lagbhag ₹3.1 lakh.",
     "toolId": "loan-comparison"
   },
   "suits": [
-    "Your current rate is 0.5%+ above the market",
-    "You have 5+ years left on the loan"
+    "Aapka current rate market se 0.5%+ upar hai",
+    "Loan me 5+ saal baaki hain"
   ],
   "notSuits": [
-    "You have 2 years left — fees eat the gain",
-    "The new lender offers a teaser rate that resets after 2 years"
+    "Sirf 2 saal baaki hain — fees fayda kha jayegi",
+    "Naya lender 2 saal baad reset hone wala teaser rate de raha hai"
   ],
   "watch": [
-    "Teaser rates are not real savings",
-    "Reset the tenure only after checking total interest",
-    "Balance transfer plus top-up increases your debt — be careful"
+    "Teaser rate asli bachat nahi hota",
+    "Total interest dekh kar hi tenure reset karo",
+    "Balance transfer plus top-up karz badhata hai — dhyan rakho"
   ],
   "related": [
     "prepayment",

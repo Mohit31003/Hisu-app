@@ -78,6 +78,14 @@
       });
     }
 
+    // Compare kholo — yaad rakho kahan se aaya (Home / Tools / Calculator)
+    function openCompare() {
+      state.compareFrom = { tab: state.tab, page: state.page || null, activeToolId: state.activeToolId || null };
+      state.activeToolId = null;
+      state.page = 'compare';
+      render();
+    }
+
     function openTool(id, inputs) {
       state.activeToolId = id;
       state.initialValues = inputs || null;
@@ -115,7 +123,7 @@
         onOpenTool: (id) => openTool(id),
         initialValues: state.initialValues,
         onOpenGoals: () => { state.activeToolId = null; state.page = 'goals'; state.tab = 'money'; render(); },
-        onOpenCompare: () => { state.activeToolId = null; state.page = 'compare'; render(); },
+        onOpenCompare: () => openCompare(),
         onOpenArticle: (id) => { state.activeToolId = null; state.articleId = id; state.page = 'learn-article'; state.tab = 'more'; render(); },
         onSavePlan: savePlan,
         isFavourite: window.FHStore.isFavourite(tool.id),
@@ -265,10 +273,28 @@
         return;
       }
 
+      if (state.page === 'quiz') {
+        window.FHUIQuiz.home(els.mainView, {
+          onBack: () => { state.page = null; render(); },
+          onOpenCat: (catId) => { state.quizCat = catId; state.quizId = null; state.page = 'quiz-run'; render(); },
+          onOpenQuiz: (id) => { state.quizId = id; state.quizCat = null; state.page = 'quiz-run'; render(); }
+        });
+        return;
+      }
+
+      if (state.page === 'quiz-run') {
+        window.FHUIQuiz.render(els.mainView, {
+          quizId: state.quizId || null,
+          catId: state.quizCat || null,
+          onBack: () => { state.quizId = null; state.quizCat = null; state.page = 'quiz'; render(); }
+        });
+        return;
+      }
+
       if (state.page === 'quiz-hub') {
         window.FHUIQuizHub.render(els.mainView, {
           onBack: () => { state.page = 'about-you'; render(); },
-          onOpenArticle: (id, focus) => { state.articleId = id; state.focusQuiz = !!focus; state.page = 'learn-article'; state.tab = 'more'; render(); }
+          onOpenQuiz: (id) => { state.quizId = id; state.page = 'quiz-run'; render(); }
         });
         return;
       }
@@ -285,7 +311,7 @@
           onBack: () => { state.page = null; render(); },
           onNotify: showToast,
           onEditProfile: () => { state.page = 'profile-edit'; render(); },
-          onStartQuiz: () => { state.page = 'quiz-hub'; render(); },
+          onStartQuiz: () => { state.page = 'quiz'; render(); },
           onSavedArticles: () => { state.page = 'reading'; render(); },
           onOpenSettings: () => { state.page = 'settings'; render(); },
           onOpenLearning: () => { state.page = null; state.tab = 'more'; render(); },
@@ -340,6 +366,11 @@
           onBack: () => { state.page = null; state.tab = 'money'; render(); },
           onAddLiability: () => { state.editLiabilityId = null; state.page = 'liability-form'; render(); },
           onEditLiability: (id) => { state.editLiabilityId = id; state.page = 'liability-form'; render(); },
+          onOpenHoldings: () => { state.page = 'holdings'; render(); },
+          onOpenNumbers: () => { state.page = 'numbers-form'; render(); },
+          onOpenGlossary: () => { state.glossaryFrom = 'money'; state.page = 'glossary'; render(); },
+          onOpenLoans: () => { state.page = 'loans'; render(); },
+          onOpenGoals: () => { state.page = 'goals'; render(); },
           onNotify: showToast
         });
         return;
@@ -455,7 +486,19 @@
 
       if (state.page === 'compare') {
         window.FHUICompare.render(els.mainView, {
-          onBack: () => { state.page = null; render(); },
+          onBack: () => {
+            const from = state.compareFrom;
+            state.compareFrom = null;
+            if (from) {
+              state.tab = from.tab || 'money';
+              state.page = from.page || null;
+              state.activeToolId = from.activeToolId || null;
+            } else {
+              state.page = null;
+              state.tab = 'money';
+            }
+            render();
+          },
           onNotify: showToast
         });
         return;
@@ -463,7 +506,7 @@
 
       if (state.page === 'gov-rates') {
         window.FHUIGovRates.render(els.mainView, {
-          onBack: () => { state.page = null; state.tab = 'more'; render(); }
+          onBack: () => { state.page = null; state.tab = 'money'; render(); }
         });
         return;
       }
@@ -548,7 +591,7 @@
 
       if (state.page === 'learn-dates') {
         window.FHUILearn.dates(els.mainView, {
-          onBack: () => { state.page = null; state.tab = 'more'; render(); }
+          onBack: () => { state.page = null; state.tab = 'money'; render(); }
         });
         return;
       }
@@ -579,7 +622,7 @@
 
       if (state.page === 'glossary') {
         window.FHUIGlossary.render(els.mainView, {
-          onBack: () => { state.page = null; state.tab = 'more'; render(); }
+          onBack: () => { state.page = null; state.tab = state.glossaryFrom || 'more'; state.glossaryFrom = null; render(); }
         });
         return;
       }
@@ -614,10 +657,11 @@
           onOpenRates: () => { state.tab = 'rates'; state.page = null; state.activeToolId = null; render(); },
           onOpenBills: () => { state.tab = 'bills'; state.page = null; state.activeToolId = null; render(); },
           onOpenLearn: () => { state.tab = 'more'; state.page = null; state.activeToolId = null; render(); },
-          onOpenQuiz: () => { state.page = 'quiz-hub'; render(); },
-          onOpenCompare: () => { state.page = 'compare'; render(); },
+          onOpenQuiz: () => { state.page = 'quiz'; render(); },
+          onOpenCompare: () => openCompare(),
           onOpenGovRates: () => { state.page = 'gov-rates'; render(); },
           onOpenTaxDates: () => { state.page = 'learn-dates'; render(); },
+          onOpenGlossary: () => { state.glossaryFrom = 'money'; state.page = 'glossary'; render(); },
           onOpenPlan: (plan) => openTool(plan.type, plan.inputs),
           onNotify: showToast,
           onAddHolding: () => { state.formReturn = 'money'; state.editInstrumentId = null; state.page = 'instrument-form'; render(); },
@@ -655,7 +699,7 @@
       }
 
       if (state.tab === 'rates') {
-        window.FHUIRatesBoard.render(els.mainView, { onNotify: showToast, onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); } });
+        window.FHUIRatesBoard.render(els.mainView, { onNotify: showToast, onBack: () => { state.tab = 'money'; state.page = null; state.activeToolId = null; render(); }, onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); } });
         return;
       }
 
@@ -673,7 +717,7 @@
         window.FHUIToolsTab.render(els.mainView, {
           onOpenTool: openTool,
           onBack: () => { state.tab = 'money'; state.page = null; render(); },
-          onOpenCompare: () => { state.page = 'compare'; render(); }
+          onOpenCompare: () => openCompare()
         });
         return;
       }
@@ -688,7 +732,7 @@
           onBack: () => { state.page = null; state.tab = state.learnReturn || 'money'; render(); },
           onOpenCategory: (id) => { state.learnCatId = id; state.page = 'learn-cat'; render(); },
           onOpenTool: openTool,
-          onOpenGlossary: () => { state.page = 'glossary'; render(); },
+          onOpenGlossary: () => { state.glossaryFrom = 'more'; state.page = 'glossary'; render(); },
           onOpenGovRates: () => { state.page = 'gov-rates'; render(); },
           onOpenBankRates: () => { state.page = 'bank-rates'; render(); },
           onOpenDates: () => { state.page = 'learn-dates'; render(); },
@@ -703,7 +747,7 @@
         tools: window.FHRegistry,
         filterQuery: state.searchQuery,
         onOpenTool: openTool,
-        onOpenCompare: () => { state.page = 'compare'; render(); },
+        onOpenCompare: () => openCompare(),
         onOpenBankRates: () => { state.activeToolId = null; state.page = 'bank-rates'; render(); },
         onOpenToolsSheet: () => { if (window.FHUIToolsSheet) window.FHUIToolsSheet.open(openTool); }
       });
@@ -725,8 +769,7 @@
       const cmpBtn = document.getElementById('sheetCompare');
       if (cmpBtn) cmpBtn.addEventListener('click', () => {
         if (window.FHUIToolsSheet) window.FHUIToolsSheet.close();
-        state.page = 'compare'; state.activeToolId = null;
-        render();
+        openCompare();
       });
     }
 

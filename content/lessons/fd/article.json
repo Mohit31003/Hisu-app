@@ -2,31 +2,31 @@
   "id": "fd",
   "category": "savings",
   "instrument": "Fixed Deposit",
-  "title": "FD: money locked for a fixed date",
-  "oneLine": "You lend a lump sum to a bank for a fixed period at a fixed rate, and get it back with interest at maturity.",
+  "title": "FD: fix date ke liye band paisa",
+  "oneLine": "Aap bank ko ek rakam fix time aur fix rate par udhaar dete ho, aur maturity par interest ke saath wapas milti hai.",
   "how": [
-    "Tenure can be as short as 7 days or as long as 10 years. The rate is fixed on the day you book, so later rate changes do not affect you.",
-    "Interest is usually compounded quarterly and paid at maturity. In a payout FD, the interest comes to your account monthly or quarterly instead.",
-    "Premature closure is allowed but usually costs 0.5% to 1% of the rate. A loan against the FD is cheaper than breaking it.",
-    "Interest is fully taxable at your slab, and TDS applies once interest crosses the bank threshold. Senior citizens usually get 0.5% extra."
+    "Tenure 7 din se 10 saal tak ho sakti hai. Rate booking wale din fix hota hai, baad ke rate badalne se aap par asar nahi.",
+    "Interest aksar quarterly compound hota hai aur maturity par milta hai. Payout FD me interest har mahine ya quarter me account me aata hai.",
+    "Premature closure hota hai par aksar rate ka 0.5% se 1% kat jata hai. FD todne se sasta FD ke against loan hai.",
+    "Interest poora aapke slab par taxable, aur interest bank ki limit paar karne par TDS. Seniors ko aksar 0.5% extra milta hai."
   ],
   "numbers": {
-    "text": "1,00,000 at 7.25% for 5 years becomes about 1.43 lakh. At a 30% slab, roughly 13,000 goes as tax, leaving 1.30 lakh.",
+    "text": "₹1,00,000, 7.25%, 5 saal: lagbhag ₹1.43 lakh. 30% slab par lagbhag ₹13,000 tax, haath me ₹1.30 lakh.",
     "toolId": "fd"
   },
   "suits": [
-    "Money you need on a known date",
-    "You want a guaranteed return",
-    "Parking a lump sum for 1 to 3 years"
+    "Paisa jiski fix date pata hai",
+    "Guaranteed return chahiye",
+    "1 se 3 saal ke liye rakam park karni hai"
   ],
   "notSuits": [
-    "You want the highest long-term return",
-    "You may need the money urgently"
+    "Sabse zyada long-term return chahiye",
+    "Paisa jaldi pad sakta hai"
   ],
   "watch": [
-    "Deposits are insured up to 5 lakh per bank per depositor",
-    "Compare the post-tax return, not just the headline rate",
-    "Auto-renewal can lock your money again at a lower rate"
+    "Har bank me per depositor ₹5 lakh tak insured hota hai",
+    "Sirf headline rate nahi, post-tax return compare karo",
+    "Auto-renewal aapka paisa kam rate par phir lock kar sakta hai"
   ],
   "related": [
     "ppf",

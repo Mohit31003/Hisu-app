@@ -2,31 +2,31 @@
   "id": "loan-eligibility",
   "category": "loans",
   "instrument": "Loan eligibility",
-  "title": "How banks decide how much you can borrow",
-  "oneLine": "Banks cap your total EMIs at roughly 40 to 55% of monthly income, and existing loans count against that limit.",
+  "title": "Bank kaise tay karta hai ki aap kitna udhaar le sakte ho",
+  "oneLine": "Bank aapki total EMI mahine ki income ke lagbhag 40-55% tak seemit karta hai, aur pehle se chal rahe loan usi limit me ginte hain.",
   "how": [
-    "The FOIR (fixed obligation to income ratio) is the share of income already committed to EMIs. Lenders usually allow a total of 40 to 55%.",
-    "Your eligible EMI is that cap minus existing EMIs. The loan amount then follows from the EMI, rate and tenure.",
-    "Credit score, employer category, age and co-applicant income all affect the final sanction. A co-applicant can raise the eligible amount.",
-    "A longer tenure increases eligibility but also increases total interest."
+    "FOIR (fixed obligation to income ratio) income ka wo hissa hai jo pehle se EMI me committed hai. Lender aam taur par total 40-55% tak allow karte hain.",
+    "Aapki eligible EMI = wo cap minus chal rahi EMI. Uske baad EMI, rate aur tenure se loan amount nikalta hai.",
+    "Credit score, employer ki category, umar aur co-applicant ki income sab final sanction par asar daalte hain. Co-applicant eligible amount badha sakta hai.",
+    "Lamba tenure eligibility badhata hai par total interest bhi badhata hai."
   ],
   "numbers": {
-    "text": "On 60,000 income with a 50% cap, the maximum EMI is 30,000, which supports about 33 lakh over 20 years at 9%.",
+    "text": "₹60,000 income aur 50% cap par maximum EMI ₹30,000, jo 9% par 20 saal me lagbhag ₹33 lakh ka loan deta hai.",
     "toolId": "loan-eligibility"
   },
   "suits": [
-    "Before house hunting",
-    "Adding a co-applicant",
-    "Checking if an existing loan is blocking a new one"
+    "Ghar dhoondhne se pehle",
+    "Co-applicant jodna hai",
+    "Dekhna hai koi purana loan naya block kar raha hai ya nahi"
   ],
   "notSuits": [
-    "Treating eligibility as affordability: your own comfort matters more",
-    "Borrowing the maximum just because the bank allows it"
+    "Eligibility ko affordability samajhna: aapki apni comfort zyada maayne rakhti hai",
+    "Sirf isliye maximum udhaar lena ki bank de raha hai"
   ],
   "watch": [
-    "A credit card limit or overdraft can also count",
-    "Processing fees are separate from eligibility",
-    "Your EMI should survive a job change"
+    "Credit card limit ya overdraft bhi ginti me aa sakti hai",
+    "Processing fee eligibility se alag hai",
+    "Aapki EMI job change ke baad bhi chalni chahiye"
   ],
   "related": [
     "emi",

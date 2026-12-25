@@ -2,30 +2,30 @@
   "id": "health-insurance",
   "category": "basics",
   "instrument": "Health insurance",
-  "title": "Health insurance: the bill nobody plans for",
-  "oneLine": "A hospital stay can cost ₹2–10 lakh. Health cover turns that into a fixed yearly premium.",
+  "title": "Health insurance: wo bill jiska kisi ne plan nahi kiya",
+  "oneLine": "Hospital me ek baar ka kharch ₹2-10 lakh tak ja sakta hai. Health cover usse ek fix saalana premium bana deta hai.",
   "how": [
-    "A family floater of ₹10 lakh for two adults and a child typically costs ₹18,000–30,000 a year at age 30. Premiums rise sharply with age and with every claim-free year you miss.",
-    "Check three things before buying: waiting period for pre-existing conditions (2–4 years), room-rent limits (avoid capped policies), and whether the network hospital near you is covered.",
-    "Employer cover is a good start but it ends the day you leave the job, and it usually does not cover parents. Keep a personal policy running alongside.",
-    "Never hide a pre-existing condition. Insurers can reject the claim later, and the policy can be cancelled for non-disclosure."
+    "Do adults aur ek bacche ke liye ₹10 lakh ka family floater 30 ki umar me aam taur par ₹18,000-30,000 saalana padta hai. Umar ke saath aur har claim-free saal ke baad premium badhta hai.",
+    "Khareedne se pehle teen cheezein dekho: purani bimari ka waiting period (2-4 saal), room-rent limit (capped policies se bacho), aur aapke paas wala network hospital cover me hai ya nahi.",
+    "Employer ka cover achhi shuruaat hai par job chhodte hi khatam ho jata hai, aur aksar parents ko cover nahi karta. Saath me apni personal policy chalao.",
+    "Purani bimari kabhi na chhupao. Insurer baad me claim reject kar sakta hai, aur non-disclosure par policy cancel ho sakti hai."
   ],
   "numbers": {
-    "text": "A ₹10 lakh family floater at age 30 costs about ₹22,000 a year. One week in a private hospital ICU can cost ₹1.5–3 lakh — the policy pays for itself in a single event.",
+    "text": "30 ki umar me ₹10 lakh family floater lagbhag ₹22,000 saalana. Private hospital me ek hafta ICU ₹1.5-3 lakh tak — ek hi event me policy apni keemat nikal deti hai.",
     "toolId": "goal-planner"
   },
   "suits": [
-    "You are under 35 — premiums are lowest now",
-    "Your employer cover is your only cover",
-    "You have parents who depend on you"
+    "Aap 35 se kam ho — premium ab sabse kam hai",
+    "Employer ka cover hi aapka ekmatra cover hai",
+    "Aap par parents depend karte hain"
   ],
   "notSuits": [
-    "You already have a personal policy with adequate cover — a second one may just duplicate"
+    "Pehle se aapke paas theek cover wali personal policy hai — doosri sirf duplicate ho sakti hai"
   ],
   "watch": [
-    "Cheapest policy is often the one that rejects the claim",
-    "Sub-limits on cataract, maternity and modern treatments matter",
-    "Premium rises with age — budget for it"
+    "Sabse sasti policy aksar claim reject karne wali hoti hai",
+    "Cataract, maternity aur modern treatment ki sub-limits maayne rakhti hain",
+    "Premium umar ke saath badhta hai — budget banao"
   ],
   "related": [
     "term-insurance",

@@ -2,31 +2,31 @@
   "id": "emi",
   "category": "loans",
   "instrument": "Loan EMI",
-  "title": "EMI: what you actually pay every month",
-  "oneLine": "An EMI is part interest and part principal. In the early years, most of it is interest.",
+  "title": "EMI: har mahine aap asal me kitna dete ho",
+  "oneLine": "EMI ka kuch hissa interest hai aur kuch principal. Shuruaati saalon me zyada hissa interest hota hai.",
   "how": [
-    "The EMI is calculated so that the loan is fully repaid by the end of the tenure, with interest charged on the reducing balance each month.",
-    "Early EMIs are mostly interest because the outstanding balance is large. Later EMIs are mostly principal. This is why prepaying early saves far more than prepaying late.",
-    "A longer tenure lowers the EMI but raises the total interest. A shorter tenure does the opposite.",
-    "The formula: EMI = P x r x (1+r)^n / ((1+r)^n - 1), where r is the monthly rate and n is the number of months."
+    "EMI aise banti hai ki tenure khatam hone tak loan poora chuk jaye, aur har mahine bache hue balance par interest lagta hai.",
+    "Shuruaati EMI me interest zyada hota hai kyunki outstanding bada hai. Baad ki EMI me principal zyada. Isliye jaldi prepay karne se der se karne se bahut zyada bachta hai.",
+    "Lamba tenure EMI kam karta hai par total interest badha deta hai. Chhota tenure ulta karta hai.",
+    "Formula: EMI = P x r x (1+r)^n / ((1+r)^n - 1), jahan r mahine ka rate hai aur n mahino ki ginti."
   ],
   "numbers": {
-    "text": "A 10 lakh loan at 9% for 20 years means an EMI of about 9,000 and total interest of about 11.6 lakh — more than the loan itself.",
+    "text": "₹10 lakh ka loan 9% par 20 saal ke liye: EMI lagbhag ₹9,000 aur total interest lagbhag ₹11.6 lakh — loan se bhi zyada.",
     "toolId": "loan-emi"
   },
   "suits": [
-    "Choosing between tenures",
-    "Checking how much interest you will actually pay",
-    "Planning a home, car or personal loan"
+    "Tenure choose karna hai",
+    "Dekhna hai ki asal me kitna interest dena hoga",
+    "Home, car ya personal loan plan kar rahe ho"
   ],
   "notSuits": [
-    "Comparing loans with different fees: use total cost, not just EMI",
-    "Ignoring prepayment options"
+    "Alag fees wale loans compare karna: sirf EMI nahi, total cost dekho",
+    "Prepayment options ko ignore karna"
   ],
   "watch": [
-    "Processing fees and insurance are extra",
-    "A floating rate can change your EMI or tenure",
-    "Check the amortisation schedule, not just the EMI"
+    "Processing fee aur insurance alag se lagta hai",
+    "Floating rate aapki EMI ya tenure badal sakta hai",
+    "Sirf EMI nahi, amortisation schedule dekho"
   ],
   "related": [
     "prepayment",

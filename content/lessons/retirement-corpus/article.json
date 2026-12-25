@@ -2,31 +2,31 @@
   "id": "retirement-corpus",
   "category": "retirement",
   "instrument": "Retirement corpus",
-  "title": "How much corpus do you actually need?",
-  "oneLine": "Corpus = annual expenses at retirement, divided by a real return you can rely on, adjusted for inflation.",
+  "title": "Retirement ke liye asal me kitna corpus chahiye?",
+  "oneLine": "Corpus = retirement ke waqt ka saalana kharch, us real return se bhaag jo aap bharosa kar sakein, inflation ka hisab lagakar.",
   "how": [
-    "Start with today monthly expenses, add inflation until retirement, then multiply by the number of years you will need income.",
-    "The safe rule of thumb is 25 to 30 times your annual expenses, which assumes a 4% withdrawal rate.",
-    "The gap between your expenses and your corpus is what your SIP must fill. Start early and the monthly number shrinks dramatically.",
-    "Medical inflation runs higher than headline inflation, so keep a separate buffer."
+    "Aaj ke mahine ke kharch se shuru karo, retirement tak inflation jodo, phir us number ko un saalon se guna karo jitne saal income chahiye.",
+    "Safe rule of thumb saalana kharch ka 25 se 30 guna hai, jo 4% withdrawal rate maanta hai.",
+    "Aapke kharch aur corpus ka gap wahi hai jo aapke SIP ko bharna hai. Jaldi shuru karo to mahine ka number bahut kam ho jata hai.",
+    "Medical inflation headline se zyada hota hai, isliye alag buffer rakho."
   ],
   "numbers": {
-    "text": "35,000 monthly expenses today, 6% inflation and 31 years to retirement needs a corpus of about 6.6 crore.",
+    "text": "Aaj ₹35,000 mahina kharch, 6% inflation, retirement 31 saal door: lagbhag ₹6.6 crore ka corpus chahiye.",
     "toolId": "retirement"
   },
   "suits": [
-    "Anyone with 10+ years to retirement",
-    "Checking whether your SIP is enough",
-    "Planning a FIRE number"
+    "Retirement se 10+ saal door",
+    "Dekhna hai aapka SIP kaafi hai ya nahi",
+    "FIRE number plan karna hai"
   ],
   "notSuits": [
-    "Using a single return assumption for 30 years without review",
-    "Ignoring health cover"
+    "30 saal tak ek hi return assumption bina review ke",
+    "Health cover ignore karna"
   ],
   "watch": [
-    "Post-retirement return matters as much as the corpus",
-    "Review every 3 years",
-    "Keep 2 years of expenses liquid in retirement"
+    "Retirement ke baad ka return bhi corpus jitna maayne rakhta hai",
+    "Har 3 saal me review karo",
+    "Retirement me 2 saal ka kharch liquid rakho"
   ],
   "related": [
     "nps",

@@ -2,29 +2,29 @@
   "id": "tax-notice",
   "category": "tax",
   "instrument": "Tax notice",
-  "title": "Got an income tax notice? Read it before you panic",
-  "oneLine": "Most notices are information mismatches, not accusations — reply within the deadline with proof.",
+  "title": "Income tax notice aaya? Ghabrane se pehle padho",
+  "oneLine": "Zyadatar notices jaankari ka mismatch hote hain, aarop nahi — deadline me proof ke saath jawab do.",
   "how": [
-    "Check the notice type first. A 143(1) intimation is usually a small mismatch; 139(9) means your return was defective; 148 is a reassessment and needs professional help.",
-    "Open the e-proceedings tab on the income tax portal and see exactly what is being asked. The deadline is written there — usually 15–30 days.",
-    "Common causes: interest income not reported, TDS mismatch with Form 26AS/AIS, or a deduction claimed without proof.",
-    "Reply with documents, not explanations. Form 16, bank interest certificates, rent receipts and the deduction proofs usually close a mismatch notice."
+    "Pehle notice ka type dekho. 143(1) intimation aksar chhota mismatch hota hai; 139(9) matlab return defective; 148 reassessment hai aur usme professional madad chahiye.",
+    "Income tax portal par e-proceedings tab kholo aur dekho kya poochha gaya hai. Deadline wahin likhi hoti hai — aam taur par 15-30 din.",
+    "Aam karan: interest income report nahi hui, Form 26AS/AIS se TDS mismatch, ya bina proof deduction claim.",
+    "Documents se jawab do, bhashan se nahi. Form 16, bank interest certificate, rent receipts aur deduction proof aksar mismatch notice band kar dete hain."
   ],
   "numbers": {
-    "text": "A ₹50,000 TDS mismatch is often closed by uploading Form 16 and the bank interest certificate — no tax, just proof.",
+    "text": "₹50,000 ka TDS mismatch aksar Form 16 aur bank interest certificate upload karke band ho jata hai — tax nahi, sirf proof.",
     "toolId": "income-tax"
   },
   "suits": [
-    "You received any notice on the portal",
-    "Your AIS shows income you did not report"
+    "Portal par koi notice aaya hai",
+    "AIS me aisi income dikh rahi hai jo aapne report nahi ki"
   ],
   "notSuits": [
-    "You have ignored it for months — get help quickly"
+    "Mahino se ignore kiya hai — jaldi madad lo"
   ],
   "watch": [
-    "Do not ignore a notice; penalties grow",
-    "Reply only on the portal, not to random emails",
-    "Keep the acknowledgement of every submission"
+    "Notice ignore na karo; penalty badhti hai",
+    "Sirf portal par jawab do, random email par nahi",
+    "Har submission ka acknowledgement sambhalo"
   ],
   "related": [
     "itr-filing",

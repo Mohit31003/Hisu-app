@@ -172,7 +172,8 @@ function wireTabs() { document.querySelectorAll('[data-home]').forEach((b) => b.
 
 /* ---------------- HOME (boxes) ---------------- */
 const BOXES = [
-  { tab: 'learn', icon: '📚', title: 'Learn', sub: 'Lessons + quiz' },
+  { tab: 'learn', icon: '📚', title: 'Learn', sub: 'Lessons' },
+  { tab: 'quiz', icon: '🧠', title: 'Quiz', sub: 'Questions + answers' },
   { tab: 'gov', icon: '🏛️', title: 'Govt rates', sub: 'PPF, SSY, SCSS…' },
   { tab: 'banks', icon: '🏦', title: 'Bank rates', sub: 'FD + savings' },
   { tab: 'blog', icon: '📰', title: 'Blog', sub: 'Posts + media' },
@@ -196,6 +197,158 @@ routes.home = async () => {
 };
 
 /* ---------------- LEARN ---------------- */
+// ---------- QUIZ: apna alag data (content/quizzes.json) ----------
+const loadQuizFile = async () => {
+  const d = await loadJson('content/quizzes.json', './content/quizzes.json', 'quizfile');
+  if (!d || !Array.isArray(d.items)) return { version: 1, updatedOn: today(), items: [] };
+  return d;
+};
+
+routes.quiz = async () => {
+  const d = await loadQuizFile();
+  const items = d.items || [];
+  app.innerHTML = `${tabbar()}
+    <div class="card"><h2>Quiz</h2>
+      <div class="hint">${items.length} quizzes · content/quizzes.json</div>
+      <div class="btns" style="margin-top:8px;"><button class="btn primary" id="qNew">+ New quiz</button></div>
+    </div>
+    ${items.map((q) => `<div class="card">
+      <div class="item" style="border:0;padding:0;">
+        <div class="item-main">
+          <div class="item-t">${esc(q.title || q.id)}</div>
+          <div class="item-s">${esc(q.label || 'No label')} · ${(q.questions || []).length} questions</div>
+        </div>
+        <button class="btn" data-quiz="${esc(q.id)}">Edit</button>
+        <button class="btn danger" data-delquiz="${esc(q.id)}">Delete</button>
+      </div>
+    </div>`).join('')}`;
+  wireTabs();
+  $('qNew').addEventListener('click', () => go('quizEdit', null));
+  document.querySelectorAll('[data-quiz]').forEach((b) => b.addEventListener('click', () => go('quizEdit', b.dataset.quiz)));
+  document.querySelectorAll('[data-delquiz]').forEach((b) => b.addEventListener('click', async () => {
+    if (!confirm('Delete this quiz?')) return;
+    const d2 = await loadQuizFile();
+    d2.items = (d2.items || []).filter((x) => x.id !== b.dataset.delquiz);
+    d2.updatedOn = today();
+    const ok = await save('content/quizzes.json', d2, 'delete quiz', null);
+    if (ok) { cache.quizfile = null; go('quiz'); }
+  }));
+};
+
+const loadQuizCats = async () => {
+  const d = await loadJson('content/quizcats.json', './content/quizcats.json', 'quizcatsfile');
+  if (!d || !Array.isArray(d.items)) return { version: 1, updatedOn: today(), items: [] };
+  return d;
+};
+
+routes.quizEdit = async (id) => {
+  const d = await loadQuizFile();
+  const existing = id ? (d.items || []).filter((x) => x.id === id)[0] : null;
+  const quiz = existing
+    ? JSON.parse(JSON.stringify(existing))
+    : { id: '', title: '', label: '', cat: '', questions: [{ q: '', options: ['', '', ''], a: 0, why: '' }] };
+  const catFile = await loadQuizCats();
+  const cats = catFile.items || [];
+
+  const paintQuiz = () => {
+    app.innerHTML = `<button class="back" data-back="quiz">‹ Quiz</button>
+      <div class="card">
+        <h2>${existing ? 'Edit quiz' : 'New quiz'}</h2>
+        <label><span>Category</span>
+          <select id="qCat">
+            ${cats.map((c) => `<option value="${esc(c.id)}" ${c.id === quiz.cat ? 'selected' : ''}>${esc(c.title)}</option>`).join('')}
+            <option value="__new">+ New category…</option>
+          </select>
+        </label>
+        <div id="qNewCatWrap" style="display:none;margin-top:8px;">
+          <label><span>New category name</span><input id="qNewCat" placeholder="e.g. Credit Card" /></label>
+          <label style="margin-top:6px;"><span>Short line (optional)</span><input id="qNewCatSub" placeholder="e.g. Card ke rules" /></label>
+        </div>
+      </div>
+      <div class="card">
+        <div id="quizBox"></div>
+        <div class="btns"><button class="btn" id="qAdd">+ Add question</button><button class="btn primary" id="qSave">Publish quiz</button></div>
+        <div class="msg" id="qMsg"></div>
+      </div>`;
+
+    const box = $('quizBox');
+    box.innerHTML = quiz.questions.map((q, i) => `
+      <div style="margin-bottom:14px;border-bottom:1px solid var(--line);padding-bottom:12px;">
+        <label><span>Question ${i + 1}</span><input data-q="${i}" data-f="q" value="${esc(q.q || '')}" /></label>
+        <label><span>Options (pipe | se alag karo)</span><input data-q="${i}" data-f="options" value="${esc((q.options || []).join(' | '))}" /></label>
+        <div class="row2">
+          <label><span>Correct (1,2,3…)</span><input data-q="${i}" data-f="a" type="number" min="1" value="${(Number(q.a) || 0) + 1}" /></label>
+          <label><span>Why</span><input data-q="${i}" data-f="why" value="${esc(q.why || '')}" /></label>
+        </div>
+        <button class="btn danger" data-rmq="${i}">Remove question</button>
+      </div>`).join('') || '<div class="empty">No questions yet</div>';
+
+    document.querySelectorAll('[data-rmq]').forEach((b) => b.addEventListener('click', () => {
+      collectQuiz(); quiz.questions.splice(Number(b.dataset.rmq), 1); paintQuiz();
+    }));
+    document.querySelector('[data-back]').addEventListener('click', () => go('quiz'));
+
+    const qCat = $('qCat');
+    if (qCat) qCat.addEventListener('change', () => {
+      const w = $('qNewCatWrap');
+      if (w) w.style.display = qCat.value === '__new' ? 'block' : 'none';
+    });
+
+    $('qAdd').addEventListener('click', () => { collectQuiz(); quiz.questions.push({ q: '', options: ['', '', ''], a: 0, why: '' }); paintQuiz(); });
+    $('qSave').addEventListener('click', async () => {
+      collectQuiz();
+      if (!quiz.questions.length) { $('qMsg').className = 'msg err'; $('qMsg').textContent = 'Pehle question add karo'; return; }
+
+      // category: chuni hui ya nayi
+      let catId = qCat ? qCat.value : '';
+      let catTitle = (cats.filter((c) => c.id === catId)[0] || {}).title || '';
+      if (catId === '__new') {
+        const newTitle = ($('qNewCat') ? $('qNewCat').value : '').trim();
+        if (!newTitle) { $('qMsg').className = 'msg err'; $('qMsg').textContent = 'Nayi category ka naam daalo'; return; }
+        catId = slug(newTitle);
+        catTitle = newTitle;
+        const cf = await loadQuizCats();
+        cf.items = cf.items || [];
+        if (!cf.items.some((c) => c.id === catId)) {
+          cf.items.push({ id: catId, title: newTitle, sub: ($('qNewCatSub') ? $('qNewCatSub').value : '').trim() || 'Quiz category', icon: 'book', color: '#0f766e' });
+          cf.updatedOn = today();
+          const okCat = await save('content/quizcats.json', cf, 'new category: ' + newTitle, $('qMsg'));
+          if (!okCat) return;
+          cache.quizcatsfile = null;
+        }
+      }
+      if (!catId) { $('qMsg').className = 'msg err'; $('qMsg').textContent = 'Category chuno'; return; }
+
+      quiz.title = catTitle;
+      quiz.cat = catId;
+      quiz.label = catTitle;
+      quiz.id = quiz.id || (slug(catTitle) + '-' + Date.now().toString(36));
+      const d2 = await loadQuizFile();
+      d2.items = d2.items || [];
+      const i = d2.items.findIndex((x) => x.id === quiz.id);
+      if (i >= 0) d2.items[i] = quiz; else d2.items.unshift(quiz);
+      d2.updatedOn = today();
+      const ok = await save('content/quizzes.json', d2, 'quiz: ' + catTitle, $('qMsg'));
+      if (ok) { cache.quizfile = null; $('qMsg').className = 'msg ok'; $('qMsg').textContent = 'Quiz published'; setTimeout(() => go('quiz'), 700); }
+    });
+  };
+
+  const collectQuiz = () => {
+    const out = [];
+    document.querySelectorAll('[data-q]').forEach((el) => {
+      const i = Number(el.dataset.q);
+      out[i] = out[i] || { options: [] };
+      const f = el.dataset.f;
+      if (f === 'options') out[i].options = el.value.split('|').map((s) => s.trim()).filter(Boolean);
+      else if (f === 'a') out[i].a = Math.max(0, (Number(el.value) || 1) - 1);
+      else out[i][f] = el.value;
+    });
+    quiz.questions = out.filter((q) => q && q.q);
+  };
+
+  paintQuiz();
+};
+
 routes.learn = async () => {
   const d = await loadLessons();
   const items = d.items || [];
@@ -230,14 +383,7 @@ routes.lessonNew = async () => {
       <div class="btns"><button class="btn primary" id="nlSave">Publish lesson</button></div>
       <div class="msg" id="nlMsg"></div>
     </div>
-
-    <div class="card">
-      <h2>Quiz (optional)</h2>
-      <div class="hint" style="margin-bottom:8px;">Question, options aur correct answer bharo — lesson ke saath publish hoga</div>
-      <div id="nqBox"></div>
-      <div class="btns"><button class="btn" id="nqAdd">+ Add question</button></div>
-      <div class="msg" id="nqMsg"></div>
-    </div>`;
+`;
   document.querySelector('[data-back]').addEventListener('click', () => go('learn'));
 
   // categories bharo
@@ -246,40 +392,6 @@ routes.lessonNew = async () => {
     const sel = $('nlCat');
     sel.innerHTML = (cats.items || []).map((c) => `<option value="${esc(c.id)}">${esc(c.title || c.id)}</option>`).join('');
   } catch (e) {}
-
-  // ---- new lesson quiz ----
-  let nQuiz = [];
-  const paintNQ = () => {
-    const box = $('nqBox');
-    if (!box) return;
-    box.innerHTML = nQuiz.map((q, i) => `
-      <div style="margin-bottom:14px;border-bottom:1px solid var(--line);padding-bottom:12px;">
-        <label><span>Question ${i + 1}</span><input data-nq="${i}" data-f="q" value="${esc(q.q || '')}" /></label>
-        <label><span>Options (pipe | se alag)</span><input data-nq="${i}" data-f="options" value="${esc((q.options || []).join(' | '))}" /></label>
-        <div class="row2">
-          <label><span>Correct (1,2,3)</span><input data-nq="${i}" data-f="a" type="number" min="1" value="${(Number(q.a) || 0) + 1}" /></label>
-          <label><span>Why</span><input data-nq="${i}" data-f="why" value="${esc(q.why || '')}" /></label>
-        </div>
-        <button class="btn danger" data-rmnq="${i}">Remove</button>
-      </div>`).join('') || '<div class="empty">No questions yet</div>';
-    document.querySelectorAll('[data-rmnq]').forEach((b) => b.addEventListener('click', () => {
-      collectNQ(); nQuiz.splice(Number(b.dataset.rmnq), 1); paintNQ();
-    }));
-  };
-  const collectNQ = () => {
-    const out = [];
-    document.querySelectorAll('[data-nq]').forEach((el) => {
-      const i = Number(el.dataset.nq);
-      out[i] = out[i] || { options: [] };
-      const f = el.dataset.f;
-      if (f === 'options') out[i].options = el.value.split('|').map((s) => s.trim()).filter(Boolean);
-      else if (f === 'a') out[i].a = Math.max(0, (Number(el.value) || 1) - 1);
-      else out[i][f] = el.value;
-    });
-    nQuiz = out.filter((q) => q && q.q);
-  };
-  paintNQ();
-  $('nqAdd').addEventListener('click', () => { collectNQ(); nQuiz.push({ q: '', options: ['', '', ''], a: 0, why: '' }); paintNQ(); });
 
   $('nlSave').addEventListener('click', async () => {
     const title = $('nlTitle').value.trim();
@@ -300,8 +412,6 @@ routes.lessonNew = async () => {
     };
     const ok = await save('content/lessons/' + id + '/article.json', body, 'lesson: ' + title, $('nlMsg'));
     if (ok) {
-      collectNQ();
-      if (nQuiz.length) await save('content/lessons/' + id + '/quiz.json', nQuiz, 'quiz: ' + title, $('nqMsg'));
       cache.lessons = null;
       setTimeout(() => go('learn'), 800);
     }
@@ -324,75 +434,7 @@ routes.lessonEdit = async (id) => {
       <div class="btns"><button class="btn primary" id="lSave">Publish lesson</button></div>
       <div class="msg" id="lMsg"></div>
     </div>
-
-    <div class="card">
-      <h2>Quiz</h2>
-      <div class="hint" style="margin-bottom:8px;">3 questions · app me lesson ke andar dikhte hain</div>
-      <div id="quizBox"></div>
-      <div class="btns"><button class="btn" id="qAdd">+ Add question</button><button class="btn primary" id="qSave">Publish quiz</button></div>
-      <div class="msg" id="qMsg"></div>
-    </div>`;
-  // ---- quiz editor ----
-  let quiz = [];
-  try {
-    if (token()) { const q = await apiGet('content/lessons/' + id + '/quiz.json'); quiz = Array.isArray(q) ? q : []; }
-  } catch (e) { quiz = []; }
-  if (!quiz.length) {
-    try {
-      const r = await fetch('./content/lessons/' + id + '/quiz.json?t=' + Date.now());
-      if (r.ok) { const q = await r.json(); quiz = Array.isArray(q) ? q : []; }
-    } catch (e) {}
-  }
-
-  const paintQuiz = () => {
-    const box = $('quizBox');
-    if (!box) return;
-    box.innerHTML = quiz.map((q, i) => `
-      <div style="margin-bottom:14px;border-bottom:1px solid var(--line);padding-bottom:12px;">
-        <label><span>Question ${i + 1}</span><input data-q="${i}" data-f="q" value="${esc(q.q || '')}" /></label>
-        <label><span>Options (comma se alag karo)</span><input data-q="${i}" data-f="options" value="${esc((q.options || []).join(' | '))}" /></label>
-        <div class="row2">
-          <label><span>Correct option (1,2,3…)</span><input data-q="${i}" data-f="a" type="number" min="1" value="${(Number(q.a) || 0) + 1}" /></label>
-          <label><span>Why</span><input data-q="${i}" data-f="why" value="${esc(q.why || '')}" /></label>
-        </div>
-        <button class="btn danger" data-rmq="${i}">Remove question</button>
-      </div>`).join('') || '<div class="empty">No questions yet</div>';
-
-    document.querySelectorAll('[data-rmq]').forEach((b) => b.addEventListener('click', () => {
-      collectQuiz();
-      quiz.splice(Number(b.dataset.rmq), 1);
-      paintQuiz();
-    }));
-  };
-
-  const collectQuiz = () => {
-    const out = [];
-    document.querySelectorAll('[data-q]').forEach((el) => {
-      const i = Number(el.dataset.q);
-      out[i] = out[i] || { options: [] };
-      const f = el.dataset.f;
-      if (f === 'options') out[i].options = el.value.split('|').map((s) => s.trim()).filter(Boolean);
-      else if (f === 'a') out[i].a = Math.max(0, (Number(el.value) || 1) - 1);
-      else out[i][f] = el.value;
-    });
-    quiz = out.filter((q) => q && q.q);
-  };
-
-  paintQuiz();
-
-  $('qAdd').addEventListener('click', () => {
-    collectQuiz();
-    quiz.push({ q: '', options: ['', '', ''], a: 0, why: '' });
-    paintQuiz();
-  });
-
-  $('qSave').addEventListener('click', async () => {
-    collectQuiz();
-    if (!quiz.length) { $('qMsg').className = 'msg err'; $('qMsg').textContent = 'Pehle question add karo'; return; }
-    const ok = await save('content/lessons/' + id + '/quiz.json', quiz, 'quiz: ' + id, $('qMsg'));
-    if (ok) { $('qMsg').className = 'msg ok'; $('qMsg').textContent = 'Quiz published'; }
-  });
-
+`;
   $('lSave').addEventListener('click', async () => {
     const next = { ...l, title: $('lTitle').value, oneLine: $('lOne').value, how: $('lHow').value, numbers: $('lNum').value, suits: $('lSuits').value, notSuits: $('lNot').value, watch: $('lWatch').value };
     const ok = await save('content/lessons/' + id + '/article.json', next, 'lesson: ' + next.title, $('lMsg'));
@@ -635,7 +677,10 @@ routes.postEdit = async (id) => {
           <label><span>Tag</span><select id="pTag">${['DEALS','INVESTING','BUDGETING','TAX','GUIDE'].map((t) => `<option ${t === post.tag ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
           <label><span>Status</span><select id="pStatus"><option value="draft" ${post.status === 'draft' ? 'selected' : ''}>Draft</option><option value="live" ${post.status !== 'draft' ? 'selected' : ''}>Live</option></select></label>
         </div>
-        <label><span>Read time (min)</span><input id="pMin" type="number" value="${post.readMinutes || 4}" /></label>
+        <div class="row2">
+          <label><span>Author</span><input id="pAuthor" value="${esc(post.author || 'HISU Team')}" placeholder="e.g. Mohit Arora" /></label>
+          <label><span>Read time (min)</span><input id="pMin" type="number" value="${post.readMinutes || 4}" /></label>
+        </div>
       </div>
       <div class="card">
         <h2>Cover</h2>
@@ -721,7 +766,7 @@ routes.postEdit = async (id) => {
       const id2 = post.id || slug(title);
       const item = {
         id: id2, title, tag: $('pTag').value, cover, coverEmoji: post.coverEmoji || '📄',
-        coverTint: post.coverTint || '#0f766e', author: 'HISU Team',
+        coverTint: post.coverTint || '#0f766e', author: ($('pAuthor') ? $('pAuthor').value.trim() : '') || 'HISU Team',
         readMinutes: Number($('pMin').value) || 4,
         status: $('pStatus').value, intro: $('pIntro').value.trim(),
         sections: sections.filter((s) => s.h || s.p), links,

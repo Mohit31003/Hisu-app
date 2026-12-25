@@ -2,29 +2,29 @@
   "id": "nps-vs-ppf",
   "category": "retirement",
   "instrument": "NPS vs PPF",
-  "title": "NPS vs PPF: which one for retirement?",
-  "oneLine": "PPF is a guaranteed, tax-free savings account. NPS is a market-linked pension with an extra tax deduction and a locked annuity.",
+  "title": "NPS vs PPF: retirement ke liye kaunsa?",
+  "oneLine": "PPF guaranteed, tax-free savings account hai. NPS market se judi pension hai, extra tax deduction aur locked annuity ke saath.",
   "how": [
-    "PPF: government rate (currently ~7.1%), fully tax-free at all three stages, 15-year lock-in with partial withdrawal from year 7. No market risk.",
-    "NPS: you choose equity/debt mix, so returns vary. At exit, at least 40% must buy an annuity that pays a pension; the rest can be withdrawn. Contributions get an extra ₹50,000 deduction under 80CCD(1B) in the old regime.",
-    "If you want certainty and simplicity, PPF. If you want higher expected returns and can accept market risk plus a locked annuity, NPS.",
-    "Most people do not need to choose one: PPF for the safe part of retirement money, NPS or equity funds for the growth part."
+    "PPF: sarkari rate (abhi lagbhag 7.1%), teeno stage par tax-free, 15 saal lock-in, 7 saal se partial withdrawal. Market risk nahi.",
+    "NPS: aap equity/debt mix chunte ho, isliye return badalta hai. Exit par kam se kam 40% annuity me, baaki nikal sakte ho. Purane regime me 80CCD(1B) me extra ₹50,000 deduction.",
+    "Pakka aur simple chahiye to PPF. Zyada expected return chahiye aur market risk plus locked annuity maan sakte ho to NPS.",
+    "Zyadatar logon ko ek chunna nahi padta: retirement ke safe hisse ke liye PPF, growth ke liye NPS ya equity funds."
   ],
   "numbers": {
-    "text": "₹1.5 lakh a year for 25 years: PPF at 7.1% gives about ₹1 crore, fully tax-free. NPS at 10% gives about ₹1.65 crore, of which 40% must go into an annuity.",
+    "text": "₹1.5 lakh saalana 25 saal: PPF 7.1% par lagbhag ₹1 crore, poora tax-free. NPS 10% par lagbhag ₹1.65 crore, jisme 40% annuity me jana hoga.",
     "toolId": "nps"
   },
   "suits": [
-    "You are 5+ years from retirement",
-    "You want a tax deduction beyond 80C"
+    "Retirement se 5+ saal door",
+    "80C se aage tax deduction chahiye"
   ],
   "notSuits": [
-    "You need the money before 15 years (PPF) or 60 (NPS)"
+    "15 saal (PPF) ya 60 (NPS) se pehle paisa chahiye"
   ],
   "watch": [
-    "NPS annuity rates at retirement are outside your control",
-    "PPF rate changes every quarter",
-    "Do not lock everything in one product"
+    "NPS ka annuity rate aapke control me nahi",
+    "PPF rate har quarter badalta hai",
+    "Sab kuch ek product me lock na karo"
   ],
   "related": [
     "retirement-corpus",

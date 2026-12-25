@@ -2,31 +2,31 @@
   "id": "kvp",
   "category": "savings",
   "instrument": "Kisan Vikas Patra",
-  "title": "KVP: the certificate that doubles",
-  "oneLine": "A post office certificate where your money doubles over a fixed period, currently a little under 10 years.",
+  "title": "KVP: wo certificate jo double hota hai",
+  "oneLine": "Post office ka certificate jisme paisa ek fix samay me double ho jata hai — abhi lagbhag 10 saal se thoda kam.",
   "how": [
-    "You buy it at a post office for any amount above 1,000, with no upper limit. There is no fixed tenure input: the term is however long the money takes to double at the notified rate.",
-    "At the current rate it takes roughly 115 months, about 9 years 7 months.",
-    "It can be transferred to another person and can be pledged as security.",
-    "Interest is taxable at your slab. There is no 80C benefit on the deposit."
+    "Post office me ₹1,000 se upar kisi bhi rakam ka kharid sakte ho, koi upper limit nahi. Tenure aap nahi chunte: paisa notified rate par jitne samay me double hota hai, utni term.",
+    "Aaj ke rate par lagbhag 115 mahine, yaani 9 saal 7 mahine.",
+    "Ise doosre vyakti ko transfer kar sakte ho aur loan ke liye girvi rakh sakte ho.",
+    "Interest aapke slab par taxable. Deposit par 80C ka koi fayda nahi."
   ],
   "numbers": {
-    "text": "1,00,000 at 7.5% doubles to 2,00,000 in about 9 years 7 months. The 1,00,000 gain is taxable.",
+    "text": "₹1,00,000, 7.5% par lagbhag 9 saal 7 mahine me ₹2,00,000. ₹1,00,000 ka gain taxable hai.",
     "toolId": "kvp"
   },
   "suits": [
-    "You want a simple doubling target",
-    "No 80C need, just a safe lump sum",
-    "A horizon close to 10 years"
+    "Simple doubling target chahiye",
+    "80C ki zaroorat nahi, sirf safe rakam",
+    "Lagbhag 10 saal ka samay hai"
   ],
   "notSuits": [
-    "You want a defined maturity date you can choose",
-    "You need regular income"
+    "Maturity date khud chunna chahte ho",
+    "Regular income chahiye"
   ],
   "watch": [
-    "Premature encashment is allowed only in specific cases",
-    "No tax benefit on investment",
-    "Interest is taxable on accrual"
+    "Premature encashment sirf khaas cases me",
+    "Investment par tax fayda nahi",
+    "Interest accrual par taxable hai"
   ],
   "related": [
     "nsc",

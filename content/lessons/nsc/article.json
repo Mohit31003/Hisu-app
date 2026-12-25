@@ -2,31 +2,31 @@
   "id": "nsc",
   "category": "savings",
   "instrument": "National Savings Certificate",
-  "title": "NSC: a 5-year post office certificate",
-  "oneLine": "A five-year post office certificate with a fixed rate, where the interest counts as a fresh 80C investment each year.",
+  "title": "NSC: 5 saal ka post office certificate",
+  "oneLine": "5 saal ka post office certificate fix rate par, jisme har saal ka interest nayi 80C investment ginta hai.",
   "how": [
-    "You buy the certificate at a post office for any amount from 1,000 upwards. The term is 5 years and the rate is fixed at purchase.",
-    "Interest is compounded annually but paid at maturity. Because it is treated as reinvested, that interest also qualifies under Section 80C in the following years.",
-    "There is no premature withdrawal, but you can pledge it as security for a loan.",
-    "Interest is taxable at your slab. The 80C benefit applies only if you use the old regime."
+    "Post office me ₹1,000 se upar kisi bhi rakam ka certificate milta hai. Term 5 saal aur rate kharidte waqt fix.",
+    "Interest saalana compound hota hai par maturity par milta hai. Kyunki ise reinvested maana jata hai, wo interest agle saalon me 80C me bhi ginta hai.",
+    "Premature withdrawal nahi hota, par loan ke liye girvi rakh sakte ho.",
+    "Interest aapke slab par taxable. 80C ka fayda sirf purane regime me."
   ],
   "numbers": {
-    "text": "1,00,000 for 5 years at 7.7% becomes about 1.45 lakh, and roughly 45,000 of interest is taxable.",
+    "text": "₹1,00,000, 5 saal, 7.7% par lagbhag ₹1.45 lakh, aur lagbhag ₹45,000 interest taxable.",
     "toolId": "nsc"
   },
   "suits": [
-    "A 5-year goal",
-    "Old regime users looking to fill 80C",
-    "You want a post office instrument shorter than PPF"
+    "5 saal ka goal",
+    "Purana regime use karte ho aur 80C bharna hai",
+    "PPF se chhota post office instrument chahiye"
   ],
   "notSuits": [
-    "You may need the money early",
-    "You are on the new regime and want tax-free returns"
+    "Paisa jaldi pad sakta hai",
+    "Naya regime use karte ho aur tax-free return chahiye"
   ],
   "watch": [
-    "Physical certificate must be kept safe and pledged carefully",
-    "No partial withdrawal",
-    "Interest is taxable even though you receive it at maturity"
+    "Physical certificate sambhal ke rakho aur girvi dhyan se",
+    "Partial withdrawal nahi",
+    "Maturity par milne par bhi interest taxable hai"
   ],
   "related": [
     "kvp",

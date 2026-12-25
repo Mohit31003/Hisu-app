@@ -2,29 +2,29 @@
   "id": "salary-structure",
   "category": "salary",
   "instrument": "Salary structure",
-  "title": "Salary structure: why CTC is not your salary",
-  "oneLine": "CTC includes the employer's PF and gratuity — money you never see in your bank account this month.",
+  "title": "Salary structure: CTC aapki salary kyun nahi hai",
+  "oneLine": "CTC me employer ka PF aur gratuity bhi hai — wo paisa jo is mahine aapke bank me nahi aata.",
   "how": [
-    "CTC = gross salary + employer PF + gratuity + insurance premiums. Your in-hand is gross minus employee PF, professional tax, TDS and any salary components paid later.",
-    "Basic is usually 40–50% of CTC. A higher basic means more PF (good for retirement, less cash now) and more HRA exemption if you rent.",
-    "Variable pay and joining bonuses are usually conditional. Treat them as zero when planning a monthly budget or a home loan EMI.",
-    "When comparing offers, compare in-hand and total fixed pay — not CTC. A ₹2 lakh higher CTC with a big variable component can pay less every month."
+    "CTC = gross salary + employer PF + gratuity + insurance premium. Aapka in-hand = gross minus employee PF, professional tax, TDS aur baad me milne wale components.",
+    "Basic aksar CTC ka 40-50% hota hai. Zyada basic matlab zyada PF (retirement ke liye acha, abhi kam cash) aur kiraya dete ho to zyada HRA chhoot.",
+    "Variable pay aur joining bonus aksar conditional hote hain. Mahine ka budget ya home loan EMI plan karte waqt inhe zero maano.",
+    "Offers compare karte waqt in-hand aur total fixed pay compare karo — CTC nahi. ₹2 lakh zyada CTC me bada variable ho to har mahine kam mil sakta hai."
   ],
   "numbers": {
-    "text": "₹12 lakh CTC with 40% basic: in-hand is roughly ₹85,000–90,000 a month after PF and tax. The gap of ₹10,000+ is PF, gratuity and insurance — savings, not loss.",
+    "text": "₹12 lakh CTC, 40% basic: PF aur tax ke baad in-hand lagbhag ₹85,000-90,000 mahina. ₹10,000+ ka gap PF, gratuity aur insurance hai — bachat hai, nuksan nahi.",
     "toolId": "ctc-inhand"
   },
   "suits": [
-    "You are comparing two job offers",
-    "You are planning a home loan on your salary"
+    "Do job offers compare kar rahe ho",
+    "Salary par home loan plan kar rahe ho"
   ],
   "notSuits": [
-    "You are a freelancer or business owner — income works differently"
+    "Aap freelancer ya business owner ho — income alag tarah chalti hai"
   ],
   "watch": [
-    "Gratuity is paid only after 5 years of service",
-    "A high basic reduces take-home but raises retirement savings",
-    "Reimbursements are tax-free only with bills"
+    "Gratuity 5 saal service ke baad hi milti hai",
+    "Zyada basic take-home kam karta hai par retirement bachat badhata hai",
+    "Reimbursement sirf bills ke saath tax-free hote hain"
   ],
   "related": [
     "ctc",

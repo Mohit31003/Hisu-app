@@ -2,30 +2,30 @@
   "id": "advance-tax",
   "category": "tax",
   "instrument": "Advance tax",
-  "title": "Advance tax: paying tax before the year ends",
-  "oneLine": "If TDS does not cover your full tax, you pay it in four instalments during the year — or pay interest later.",
+  "title": "Advance tax: saal khatam hone se pehle tax bharo",
+  "oneLine": "Agar TDS aapka poora tax nahi kaat raha, to saal ke andar 4 kisht me tax bharna padta hai — warna baad me interest dena padta hai.",
   "how": [
-    "Instalments are 15% by 15 June, 45% by 15 September, 75% by 15 December and 100% by 15 March. Each is a percentage of your estimated annual tax, not of the income earned so far.",
-    "It applies when your total tax liability is ₹10,000 or more after TDS. Salaried people usually have TDS covering it, but freelance income, capital gains, rent and interest can push you over.",
-    "Missing an instalment attracts interest under sections 234B and 234C — roughly 1% per month. Paying late often costs more than the tax itself.",
-    "Estimate conservatively in June and correct in December. Overpaying is refundable; underpaying costs interest."
+    "Kisht: 15 June tak 15%, 15 September tak 45%, 15 December tak 75% aur 15 March tak 100%. Har kisht aapke anumaanit saalana tax ka hissa hai, ab tak ki kamai ka nahi.",
+    "Ye tab lagta hai jab TDS ke baad aapka total tax ₹10,000 ya zyada ho. Salaried logon ka TDS aksar poora cover kar deta hai, par freelance income, capital gains, rent aur interest isse zyada kar dete hain.",
+    "Kisht chhootne par section 234B aur 234C ke tehat interest lagta hai — lagbhag 1% mahina. Late bharna aksar tax se mehnga padta hai.",
+    "June me thoda zyada anumaan lagao aur December me theek karo. Zyada bhara paisa refund ho jata hai; kam bhara interest khata hai."
   ],
   "numbers": {
-    "text": "On ₹1,00,000 tax with ₹40,000 TDS, you must pay ₹9,000 by 15 June, ₹27,000 by 15 Sep, ₹45,000 by 15 Dec and ₹60,000 by 15 Mar.",
+    "text": "₹1,00,000 tax aur ₹40,000 TDS par: 15 June tak ₹9,000, 15 Sep tak ₹27,000, 15 Dec tak ₹45,000 aur 15 Mar tak ₹60,000 bharna hoga.",
     "toolId": "advance-tax"
   },
   "suits": [
-    "You have income without TDS: freelance, rent, capital gains",
-    "Your TDS is less than your actual liability"
+    "Aapki income par TDS nahi katta: freelance, rent, capital gains",
+    "Aapka TDS asli tax se kam hai"
   ],
   "notSuits": [
-    "Your employer TDS already covers the full liability",
-    "Your total tax is below ₹10,000"
+    "Employer ka TDS poora tax cover kar deta hai",
+    "Aapka total tax ₹10,000 se kam hai"
   ],
   "watch": [
-    "Interest is charged even if you pay in March instead of June",
-    "Capital gains tax is often due in the quarter you sold",
-    "Keep proof of every challan"
+    "March me bharne par bhi interest lagta hai — June se bharo",
+    "Capital gains tax aksar us quarter me due hota hai jab becha ho",
+    "Har challan ka proof rakho"
   ],
   "related": [
     "itr-filing",

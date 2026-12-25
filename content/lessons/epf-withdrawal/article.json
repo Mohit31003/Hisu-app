@@ -2,30 +2,30 @@
   "id": "epf-withdrawal",
   "category": "salary",
   "instrument": "EPF withdrawal",
-  "title": "EPF withdrawal: when it is tax-free and when it is not",
-  "oneLine": "Five years of service makes the whole corpus tax-free. Before that, TDS applies.",
+  "title": "EPF withdrawal: kab tax-free hai aur kab nahi",
+  "oneLine": "5 saal service poore hone par poora corpus tax-free. Usse pehle TDS lagta hai.",
   "how": [
-    "You can withdraw your PF after two months of leaving a job. Form 19 covers the PF balance, Form 10C covers the pension part.",
-    "If you have 5 years of continuous service, the withdrawal is tax-free. With less, TDS at 10% applies when you have submitted PAN (higher without PAN).",
-    "While employed, you can take advances for a house, medical treatment, education or marriage — each has its own limit and conditions.",
-    "Do not withdraw just because you changed jobs. Transfer the PF to the new employer and let it keep compounding tax-free."
+    "Job chhodne ke 2 mahine baad PF withdraw kar sakte ho. Form 19 PF balance ke liye, Form 10C pension wale hisse ke liye.",
+    "5 saal lagataar service ho to withdrawal tax-free. Kam me PAN diya ho to 10% TDS lagta hai (PAN na ho to zyada).",
+    "Job me rehte hue ghar, ilaaj, padhai ya shaadi ke liye advance le sakte ho — har ek ki apni limit aur shart hai.",
+    "Sirf job badalne par withdraw na karo. PF naye employer me transfer karo aur tax-free compound hone do."
   ],
   "numbers": {
-    "text": "₹5 lakh PF withdrawn after 3 years of service: about ₹50,000 TDS at 10%. The same ₹5 lakh after 5 years of service: ₹0 tax.",
+    "text": "3 saal service ke baad ₹5 lakh PF withdraw: 10% par lagbhag ₹50,000 TDS. Wahi ₹5 lakh 5 saal service ke baad: ₹0 tax.",
     "toolId": "epf"
   },
   "suits": [
-    "You left a job and have no new PF account",
-    "You need money for a house or medical treatment"
+    "Job chhoda hai aur naya PF account nahi hai",
+    "Ghar ya ilaaj ke liye paisa chahiye"
   ],
   "notSuits": [
-    "You changed jobs — transfer it instead",
-    "You are close to 5 years of service"
+    "Job badli hai — transfer karo",
+    "5 saal service ke kareeb ho"
   ],
   "watch": [
-    "Withdrawing early resets your retirement savings",
-    "Multiple UANs are a common reason claims get rejected",
-    "Keep the passbook updated before applying"
+    "Jaldi withdrawal retirement ki bachat reset kar deti hai",
+    "Kai UAN hona claim reject hone ki aam wajah hai",
+    "Apply se pehle passbook update karo"
   ],
   "related": [
     "epf",

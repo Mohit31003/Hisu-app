@@ -2,30 +2,30 @@
   "id": "ppf-vs-fd",
   "category": "savings",
   "instrument": "PPF vs FD",
-  "title": "PPF vs FD: same safety, very different tax",
-  "oneLine": "Both are government-backed. The difference is tax and lock-in, and tax decides the winner.",
+  "title": "PPF vs FD: same safety, tax me zameen-aasman ka farak",
+  "oneLine": "Dono sarkar se backed hain. Farak tax aur lock-in ka hai, aur tax hi jeet tay karta hai.",
   "how": [
-    "FD interest is taxed at your slab every year, even if you do not withdraw it. At a 30% slab, a 7% FD gives about 4.9% after tax.",
-    "PPF is exempt at all three stages — deposit, interest and maturity. At 7.1%, you keep the full 7.1%.",
-    "The price is lock-in: PPF runs 15 years with partial withdrawal from year 7. FD can be broken anytime, usually with a small rate penalty.",
-    "So: money you may need soon goes to an FD. Money for 10+ years goes to PPF, especially in the 20–30% slab."
+    "FD ka interest har saal aapke slab par taxable hai, chahe nikalna ya nahi. 30% slab par 7% ki FD tax ke baad lagbhag 4.9% deti hai.",
+    "PPF teeno stage par exempt hai — deposit, interest aur maturity. 7.1% par poora 7.1% aapke paas rehta hai.",
+    "Keemat lock-in hai: PPF 15 saal chalta hai, 7 saal se partial withdrawal. FD kabhi bhi tod sakte ho, aksar chhoti rate penalty ke saath.",
+    "To: jo paisa jaldi chahiye FD me. 10+ saal ka paisa PPF me, khaas kar 20-30% slab me."
   ],
   "numbers": {
-    "text": "₹1 lakh for 5 years: FD at 7% becomes ₹1.40 lakh before tax, about ₹1.29 lakh after 30% tax. PPF at 7.1% becomes ₹1.41 lakh, fully tax-free — and it keeps compounding for 15 years.",
+    "text": "₹1 lakh, 5 saal: FD 7% par tax se pehle ₹1.40 lakh, 30% tax ke baad lagbhag ₹1.29 lakh. PPF 7.1% par ₹1.41 lakh, poora tax-free — aur 15 saal tak compound hota rehta hai.",
     "toolId": "ppf"
   },
   "suits": [
-    "You are in the 20% or 30% slab",
-    "You have money you will not touch for 10+ years"
+    "Aap 20% ya 30% slab me ho",
+    "Paisa 10+ saal tak haath nahi lagayenge"
   ],
   "notSuits": [
-    "You may need the money within 5 years",
-    "You have already used your ₹1.5 lakh 80C limit and want liquidity"
+    "5 saal me paisa chahiye",
+    "80C ki ₹1.5 lakh limit use kar chuke ho aur liquidity chahiye"
   ],
   "watch": [
-    "PPF deposits above ₹1.5 lakh a year earn no interest",
-    "FD TDS applies above the bank threshold even if you are below the taxable limit — claim it back",
-    "Both rates change; do not lock based on today's rate alone"
+    "PPF me saal me ₹1.5 lakh se upar deposit par interest nahi milta",
+    "FD ka TDS bank threshold ke upar lagta hai, chahe aap taxable limit se neeche ho — refund claim karo",
+    "Dono rate badalte hain; aaj ke rate par lock na karo"
   ],
   "related": [
     "ppf",

@@ -2,30 +2,30 @@
   "id": "inflation",
   "category": "basics",
   "instrument": "Inflation",
-  "title": "Inflation: why 7% is not really 7%",
-  "oneLine": "Prices rise every year, so a return below inflation is not a real gain.",
+  "title": "Inflation: 7% asal me 7% nahi hota",
+  "oneLine": "Kimtein har saal badhti hain, isliye inflation se kam return asli fayda nahi.",
   "how": [
-    "If prices rise 6% a year, something costing 100 today costs 179 in ten years.",
-    "A fixed deposit at 7.1% taxed at 30% gives about 5% after tax. Against 6% inflation, that is a real loss.",
-    "Real return is roughly the return minus inflation. For accuracy, use the ratio: (1 + return) / (1 + inflation) - 1.",
-    "This is why long-term goals usually need some equity exposure, while short-term money needs safety."
+    "Agar kimtein 6% saalana badhti hain to aaj ki ₹100 ki cheez 10 saal me ₹179 ki ho jati hai.",
+    "7.1% wali FD 30% tax ke baad lagbhag 5% deti hai. 6% inflation ke saamne ye asli nuksan hai.",
+    "Real return lagbhag return minus inflation hota hai. Sahi hisab ke liye ratio use karo: (1 + return) / (1 + inflation) - 1.",
+    "Isliye lambe goals me aksar kuch equity chahiye, aur chhote time ke paise ko safety."
   ],
   "numbers": {
-    "text": "1,00,000 at 6% inflation becomes 1.79 lakh in 10 years just to buy the same things.",
+    "text": "6% inflation par ₹1,00,000 10 saal me ₹1.79 lakh ban jata hai — wahi cheezein kharidne ke liye.",
     "toolId": "inflation"
   },
   "suits": [
-    "Comparing two investments",
-    "Setting a goal amount for the future",
-    "Checking if your FD beats inflation"
+    "Do investments compare kar rahe ho",
+    "Future ke liye goal amount tay karna hai",
+    "Dekhna hai FD inflation ko hara rahi hai ya nahi"
   ],
   "notSuits": [
-    "Do not use it to predict exact prices",
-    "Inflation differs by category: education and medical rise faster"
+    "Isse exact price predict na karo",
+    "Inflation category ke hisaab se alag hota hai: padhai aur ilaaj tez badhte hain"
   ],
   "watch": [
-    "Education inflation often runs higher than headline inflation",
-    "Tax reduces your real return further"
+    "Education inflation aksar headline se zyada hota hai",
+    "Tax aapka real return aur kam kar deta hai"
   ],
   "related": [
     "fd",

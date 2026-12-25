@@ -2,29 +2,29 @@
   "id": "fire-number",
   "category": "retirement",
   "instrument": "FIRE number",
-  "title": "Your FIRE number: how much is actually enough",
-  "oneLine": "The corpus you need so that withdrawals cover your expenses forever — usually 25–30 times your yearly expenses.",
+  "title": "Aapka FIRE number: kitna paisa asal me kaafi hai",
+  "oneLine": "Itna corpus ki withdrawal se aapka kharch hamesha chalta rahe — aam taur par saalana kharch ka 25-30 guna.",
   "how": [
-    "Start with yearly expenses, not income. If you spend ₹6 lakh a year, a 4% withdrawal rate needs about ₹1.5 crore. A safer 3.3% needs about ₹1.8 crore.",
-    "Expenses change: children's education front-loads costs, health costs rise with age, and some costs disappear after retirement. Model the actual curve, not one flat number.",
-    "Inflation is the silent killer. At 6% inflation, ₹50,000 a month today is about ₹1.6 lakh in 20 years for the same lifestyle.",
-    "The number is a target, not a finish line. Recalculate every year — a 10% change in expenses moves the target by a large amount."
+    "Saalana kharch se shuru karo, income se nahi. Agar saal me ₹6 lakh kharch hote hain, to 4% withdrawal rate par lagbhag ₹1.5 crore chahiye. Safe 3.3% par lagbhag ₹1.8 crore.",
+    "Kharch badalte hain: bacchon ki padhai shuruaat me bhaari, umar ke saath ilaaj ka kharch, aur retirement ke baad kuch kharch hat jate hain. Ek flat number nahi, asli curve socho.",
+    "Inflation chupchap nuksan karta hai. 6% mehnge par aaj ka ₹50,000 mahina 20 saal baad usi lifestyle ke liye lagbhag ₹1.6 lakh.",
+    "Number ek target hai, finish line nahi. Har saal dobara calculate karo — kharch ka 10% badalna target ko bahut hilata hai."
   ],
   "numbers": {
-    "text": "₹50,000 monthly expenses today, 6% inflation, retiring in 20 years: you need about ₹1.6 lakh a month then, which at a 4% withdrawal rate is roughly ₹4.8 crore.",
+    "text": "Aaj ₹50,000 mahina kharch, 6% inflation, 20 saal baad retire: tab lagbhag ₹1.6 lakh mahina chahiye, jo 4% withdrawal rate par lagbhag ₹4.8 crore hai.",
     "toolId": "retirement"
   },
   "suits": [
-    "You are planning early retirement or financial independence",
-    "You want to know if your current savings rate is enough"
+    "Early retirement ya financial independence plan kar rahe ho",
+    "Janna hai ki aaj ki bachat rate kaafi hai ya nahi"
   ],
   "notSuits": [
-    "You are within 2 years of a planned retirement and have not modelled health costs"
+    "Retirement 2 saal door hai aur health cost ka model nahi banaya"
   ],
   "watch": [
-    "4% is a rule of thumb from another country — many planners use 3–3.5% in India",
-    "Do not count your house as a withdrawal source unless you will sell it",
-    "Health insurance premiums are a large, rising retirement cost"
+    "4% doosre desh ka rule of thumb hai — India me kai planners 3-3.5% lete hain",
+    "Ghar ko withdrawal ka source na maano jab tak bechna na ho",
+    "Health insurance premium retirement ka bada, badhta kharch hai"
   ],
   "related": [
     "retirement-corpus",

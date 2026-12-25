@@ -2,30 +2,30 @@
   "id": "hra-rules",
   "category": "tax",
   "instrument": "HRA",
-  "title": "HRA: the three-rule test that decides your exemption",
-  "oneLine": "Exemption is the smallest of three numbers: HRA received, rent minus 10% of basic, and 50%/40% of basic.",
+  "title": "HRA: teen rule jo aapki chhoot tay karte hain",
+  "oneLine": "Chhoot teen numbers me sabse chhoti hoti hai: mila HRA, rent minus basic ka 10%, aur basic ka 50%/40%.",
   "how": [
-    "Metro cities (Delhi, Mumbai, Kolkata, Chennai) use 50% of basic salary; everywhere else uses 40%. The city is where you actually live and pay rent.",
-    "The test is monthly but reported annually. Salary here means basic plus dearness allowance, not your full CTC.",
-    "If you pay rent to a parent, it can be claimed — but they must declare it as income, and transfers should be traceable. Cash payments above ₹1 lakh a year need the landlord's PAN.",
-    "HRA exemption is available only under the old regime. The new regime gives lower slabs instead and does not allow HRA."
+    "Metro cities (Delhi, Mumbai, Kolkata, Chennai) me basic salary ka 50%; baaki jagah 40%. City wahi jahan aap asal me rehte ho aur kiraya dete ho.",
+    "Hisab mahine ka hota hai par report saalana. Yahan salary ka matlab basic plus DA hai, poora CTC nahi.",
+    "Parents ko kiraya de rahe ho to claim ho sakta hai — par unhe ise income batani hogi, aur payment traceable hona chahiye. Saal me ₹1 lakh se zyada cash par landlord ka PAN chahiye.",
+    "HRA chhoot sirf purane regime me milti hai. Naya regime kam slab deta hai, HRA nahi."
   ],
   "numbers": {
-    "text": "Basic ₹50,000, HRA received ₹20,000, rent ₹25,000: rule 1 = ₹20,000, rule 2 = ₹25,000 − ₹5,000 = ₹20,000, rule 3 = ₹25,000 (metro). Exemption is the smallest, ₹20,000 a month.",
+    "text": "Basic ₹50,000, mila HRA ₹20,000, rent ₹25,000: rule 1 = ₹20,000, rule 2 = ₹25,000 - ₹5,000 = ₹20,000, rule 3 = ₹25,000 (metro). Chhoot sabse chhoti, ₹20,000 mahina.",
     "toolId": "hra"
   },
   "suits": [
-    "You receive HRA as part of salary and pay rent",
-    "You are on the old regime"
+    "Salary me HRA milta hai aur aap kiraya dete ho",
+    "Aap purane regime me ho"
   ],
   "notSuits": [
-    "You own the house you live in",
-    "You are on the new regime"
+    "Jis ghar me rehte ho wo aapka hai",
+    "Aap naye regime me ho"
   ],
   "watch": [
-    "Claiming rent to a family member without their tax declaration is a common mistake",
-    "Rent receipts and a rent agreement are asked for during scrutiny",
-    "The 10% of basic deduction is often forgotten"
+    "Parivaar ko kiraya dikhana bina unke tax declaration ke aam galti hai",
+    "Scrutiny me rent agreement aur receipts maange jate hain",
+    "Basic ka 10% deduction aksar bhool jate hain"
   ],
   "related": [
     "tax-regime",

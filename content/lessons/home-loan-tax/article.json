@@ -3,30 +3,30 @@
   "category": "loans",
   "instrument": "Home loan tax benefit",
   "title": "Home loan interest: Section 24(b)",
-  "oneLine": "Under the old regime, interest paid on a home loan can reduce your taxable income by up to 2 lakh a year.",
+  "oneLine": "Purane regime me home loan ka interest aapki taxable income saal me ₹2 lakh tak kam kar sakta hai.",
   "how": [
-    "Section 24(b) allows a deduction of up to 2 lakh on interest for a self-occupied house. On a let-out property, the rules are different.",
-    "Principal repayment qualifies under Section 80C within the 1.5 lakh overall limit.",
-    "Both benefits exist only in the old regime. In the new regime, the deduction is not available for a self-occupied house.",
-    "The total benefit over 20 years can be large, which is why the old regime sometimes wins for people with big home loans."
+    "Section 24(b) khud ke rehne wale ghar (self-occupied) par interest ka ₹2 lakh tak deduction deta hai. Kiraye par diye property ke rules alag hain.",
+    "Principal repayment Section 80C me ₹1.5 lakh ki overall limit ke andar aata hai.",
+    "Dono fayde sirf purane regime me hain. Naye regime me self-occupied ghar par ye deduction nahi milta.",
+    "20 saal me total fayda bada ho sakta hai, isliye bade home loan walon ke liye purana regime kabhi jeet jata hai."
   ],
   "numbers": {
-    "text": "With 2 lakh interest and 1.5 lakh principal a year, the old regime can save up to about 1.05 lakh in tax at a 30% slab.",
+    "text": "₹2 lakh interest aur ₹1.5 lakh principal par, 30% slab me purana regime lagbhag ₹1.05 lakh tax bacha sakta hai.",
     "toolId": "income-tax"
   },
   "suits": [
-    "Old regime users with a home loan",
-    "Anyone comparing the two regimes",
-    "Planning how much loan to take"
+    "Purana regime use karte ho aur home loan hai",
+    "Dono regimes compare kar rahe ho",
+    "Kitna loan lena hai wo plan kar rahe ho"
   ],
   "notSuits": [
-    "New regime users: this deduction does not apply",
-    "Loans on an under-construction property before possession"
+    "Naya regime use karte ho: ye deduction nahi lagta",
+    "Possession se pehle under-construction property ke loan"
   ],
   "watch": [
-    "The 2 lakh cap applies to self-occupied property",
-    "Keep interest certificates from the lender",
-    "The deduction is on interest actually paid, not on EMI"
+    "₹2 lakh ki cap self-occupied property par lagti hai",
+    "Lender se interest certificate lete raho",
+    "Deduction asal me bhare interest par hai, EMI par nahi"
   ],
   "related": [
     "emi",

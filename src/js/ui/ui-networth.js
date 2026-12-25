@@ -4,7 +4,7 @@ window.FHUINetWorth = (() => {
   const money = (v) => window.FHFormat.money(v);
 
   function render(container, opts) {
-    const { onBack, onAddLiability, onEditLiability, onDeleteLiability, onNotify } = opts;
+    const { onBack, onAddLiability, onEditLiability, onDeleteLiability, onNotify, onOpenHoldings, onOpenNumbers, onOpenLoans, onOpenGoals } = opts;
     const holdings = window.FHStore.instruments();
     const liabilities = window.FHStore.liabilities();
     const profile = window.FHStore.profile();
@@ -27,6 +27,34 @@ window.FHUINetWorth = (() => {
           <div class="nw-value">${money(nw.netWorth)}</div>
           <div class="nw-sub">Assets ${money(nw.assetsTotal)} − Liabilities ${money(nw.debtTotal)}</div>
         </div>
+
+        <div class="nw-inputs">
+          <button type="button" class="nw-input-btn" id="nwHoldings">
+            <span class="nw-in-ic">＋</span><span>Holdings</span>
+          </button>
+          <button type="button" class="nw-input-btn" id="nwNumbers">
+            <span class="nw-in-ic">＋</span><span>Budget</span>
+          </button>
+          <button type="button" class="nw-input-btn" id="nwLoans">
+            <span class="nw-in-ic">＋</span><span>Loans</span>
+          </button>
+          <button type="button" class="nw-input-btn" id="nwGoals">
+            <span class="nw-in-ic">＋</span><span>Goals</span>
+          </button>
+        </div>
+
+        ${(function () {
+          const list = window.FHInsights ? window.FHInsights.top(3) : [];
+          if (!list.length) return '';
+          return `<div class="nw-insight">
+            <div class="nw-insight-head">Insights</div>
+            ${list.map((x) => `
+              <div class="nw-insight-row">
+                <div class="nw-insight-title">${x.title}</div>
+                <div class="nw-insight-body">${x.body}</div>
+              </div>`).join('')}
+          </div>`;
+        })()}
 
         <div class="section-label">Assets</div>
         ${nw.assetRows.length ? nw.assetRows.map((r) => `
@@ -59,6 +87,15 @@ window.FHUINetWorth = (() => {
     `;
 
     container.querySelector('#nwBack').addEventListener('click', onBack);
+
+    const bind = (id, fn) => {
+      const el = container.querySelector('#' + id);
+      if (el && typeof fn === 'function') el.addEventListener('click', fn);
+    };
+    bind('nwHoldings', onOpenHoldings);
+    bind('nwNumbers', onOpenNumbers);
+    bind('nwLoans', onOpenLoans);
+    bind('nwGoals', onOpenGoals);
   }
 
   function form(container, opts) {

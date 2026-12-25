@@ -2,29 +2,29 @@
   "id": "home-loan-process",
   "category": "loans",
   "instrument": "Home loan",
-  "title": "Home loan: the numbers that decide your EMI",
-  "oneLine": "EMI depends on three things — amount, rate and tenure. Only one of them is worth stretching.",
+  "title": "Home loan: aapki EMI tay karne wale numbers",
+  "oneLine": "EMI teen cheezon par depend karti hai — amount, rate aur tenure. Inme se sirf ek ko kheenchne theek hai.",
   "how": [
-    "A ₹50 lakh loan at 8.75% for 20 years has an EMI of about ₹44,200 and total interest of about ₹56 lakh. Stretch to 25 years and the EMI falls to ₹41,000, but total interest rises to about ₹73 lakh.",
-    "Prepayment is the most powerful lever: paying just ₹5,000 extra a month on that loan can close it about 4 years early and save ₹15 lakh or more in interest.",
-    "Keep the EMI under 40% of take-home pay. Lenders may approve more; that does not make it affordable.",
-    "Floating-rate home loans usually have no prepayment penalty. Fixed-rate loans often do — check before you prepay."
+    "₹50 lakh ka loan 8.75% par 20 saal ke liye: EMI lagbhag ₹44,200 aur total interest lagbhag ₹56 lakh. 25 saal kar do to EMI ₹41,000 par aa jati hai, par total interest lagbhag ₹73 lakh.",
+    "Prepayment sabse taqatwar lever hai: usi loan me sirf ₹5,000 extra mahina dalo to loan lagbhag 4 saal pehle khatam aur ₹15 lakh ya zyada interest bachta hai.",
+    "EMI take-home pay ke 40% se kam rakho. Lender zyada approve kar sakta hai; iska matlab affordable nahi.",
+    "Floating-rate home loans me aksar prepayment penalty nahi hoti. Fixed-rate me hoti hai — prepay karne se pehle check karo."
   ],
   "numbers": {
-    "text": "₹50 lakh, 8.75%, 20 years: EMI ₹44,200, interest ₹56 lakh. Add ₹5,000 a month prepayment and the loan closes about 4 years earlier, saving roughly ₹15 lakh.",
+    "text": "₹50 lakh, 8.75%, 20 saal: EMI ₹44,200, interest ₹56 lakh. ₹5,000 mahina prepayment jodo to loan lagbhag 4 saal pehle khatam, lagbhag ₹15 lakh ki bachat.",
     "toolId": "loan-emi"
   },
   "suits": [
-    "You are buying your first home",
-    "You want to know how much loan is safe"
+    "Pehla ghar kharid rahe ho",
+    "Janna hai kitna loan safe hai"
   ],
   "notSuits": [
-    "You are buying as an investment and cannot cover the EMI from income"
+    "Investment ke liye kharid rahe ho aur EMI income se cover nahi hoti"
   ],
   "watch": [
-    "Processing fees and insurance add to the cost — ask for the total",
-    "A longer tenure feels cheaper monthly but costs much more overall",
-    "Check whether the rate is linked to an external benchmark"
+    "Processing fee aur insurance kharch badhate hain — total poochho",
+    "Lamba tenure mahine me sasta lagta hai par overall bahut mehnga",
+    "Dekho rate kisi external benchmark se juda hai ya nahi"
   ],
   "related": [
     "emi",

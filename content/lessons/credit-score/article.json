@@ -2,30 +2,30 @@
   "id": "credit-score",
   "category": "basics",
   "instrument": "Credit score",
-  "title": "Credit score: the number that decides your loan",
-  "oneLine": "A 300–900 number built from how you repay borrowed money. Above 750 usually gets you the best rates.",
+  "title": "Credit score: wo number jo aapka loan tay karta hai",
+  "oneLine": "300-900 ka number, jo batata hai aap udhaar kaise chukate ho. 750 se upar aksar best rate milta hai.",
   "how": [
-    "Four things build it: paying on time, how much of your card limit you use, how long your accounts have been open, and how often you apply for new credit. Missed payments hurt the most.",
-    "Using under 30% of your card limit keeps the score healthy. Paying only the minimum due every month is the fastest way to damage it, because the balance keeps growing at 36–42% a year.",
-    "You can check your score free once a year from each credit bureau, and most banks show it in their app. Checking your own score does not lower it; a lender checking it does, slightly.",
-    "Errors are common. If a closed loan still shows as open, raise a dispute with the bureau — it is free and usually fixed in 30 days."
+    "Chaar cheezein ise banati hain: time par payment, card limit ka kitna use, accounts kitne purane hain, aur kitni baar naya credit maanga. Late payment sabse zyada nuksan karta hai.",
+    "Card limit ka 30% se kam use score healthy rakhta hai. Har mahine sirf minimum due bharna sabse tez tarika hai ise kharab karne ka, kyunki balance 36-42% saalana badhta rehta hai.",
+    "Har credit bureau se saal me ek baar score free dekh sakte ho, aur zyadatar bank app me dikhate hain. Apna score dekhne se wo kam nahi hota; lender ka check karna thoda kam karta hai.",
+    "Galtiyan aam hain. Band ho chuka loan bhi open dikhe to bureau me dispute daalo — free hai aur aksar 30 din me theek ho jata hai."
   ],
   "numbers": {
-    "text": "A ₹5 lakh loan at 9% costs about ₹1.04 lakh in interest over 5 years. At 12% (weaker score) the same loan costs ₹1.67 lakh — ₹63,000 more for the same money.",
+    "text": "₹5 lakh ka loan 9% par 5 saal me lagbhag ₹1.04 lakh interest. 12% (kamzor score) par wahi loan ₹1.67 lakh interest — usi paise par ₹63,000 zyada.",
     "toolId": "loan-eligibility"
   },
   "suits": [
-    "You are about to apply for a home or car loan",
-    "Your card balance stays above 30% of the limit",
-    "You were rejected once and do not know why"
+    "Aap home ya car loan lene wale ho",
+    "Aapka card balance limit ke 30% se upar rehta hai",
+    "Ek baar reject ho chuke ho aur wajah nahi pata"
   ],
   "notSuits": [
-    "You have no borrowing history at all — start with a small card or a secured card"
+    "Aapka koi borrowing history nahi — chhote ya secured card se shuru karo"
   ],
   "watch": [
-    "Closing an old card shortens your history and can lower the score",
-    "Multiple loan enquiries in one month look like desperation to lenders",
-    "A \"credit score improvement\" service that charges money is almost always unnecessary"
+    "Purana card band karne se history chhoti hoti hai aur score gir sakta hai",
+    "Ek mahine me kai loan enquiries lenders ko desperation jaisa lagti hain",
+    "'Credit score improvement' ke paise lene wali service aksar bekaar hoti hai"
   ],
   "related": [
     "credit-card-basics",

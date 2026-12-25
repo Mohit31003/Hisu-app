@@ -2,31 +2,31 @@
   "id": "ppf",
   "category": "savings",
   "instrument": "Public Provident Fund",
-  "title": "PPF: the 15-year tax-free account",
-  "oneLine": "A government savings account where the money you put in, the interest it earns, and the final amount are all tax-free.",
+  "title": "PPF: 15 saal ka tax-free account",
+  "oneLine": "Sarkari savings account jisme aapka paisa, uska interest aur maturity ki rakam — teeno tax-free.",
   "how": [
-    "You open a PPF account at a bank or post office and deposit between 500 and 1.5 lakh in a financial year. The account runs for 15 years, and you can extend it in blocks of 5 years.",
-    "Interest is credited once a year and compounds. The rate is set by the government every quarter, so it changes slightly over time.",
-    "Partial withdrawal is allowed from the 7th year. A loan against the balance is possible between the 3rd and 6th year. You cannot close it early except on specific grounds such as serious illness or education.",
-    "It falls in the EEE category: the deposit qualifies under Section 80C (old regime), the interest is exempt, and the maturity amount is exempt."
+    "PPF account bank ya post office me kholte ho aur ek financial year me ₹500 se ₹1.5 lakh tak jama karte ho. Account 15 saal chalta hai, aur 5-5 saal ke block me badha sakte ho.",
+    "Interest saal me ek baar credit hota hai aur compound hota hai. Rate sarkar har quarter tay karti hai, isliye samay ke saath thoda badalta hai.",
+    "7 saal se partial withdrawal milta hai. 3 se 6 saal ke beech balance par loan mil sakta hai. Serious bimari ya padhai jaise khaas karan ke bina jaldi band nahi kar sakte.",
+    "Ye EEE category me aata hai: deposit Section 80C me (purana regime), interest exempt, aur maturity amount bhi exempt."
   ],
   "numbers": {
-    "text": "1,00,000 every year for 15 years at 7.1% grows to about 27 lakh, and none of it is taxed.",
+    "text": "15 saal tak har saal ₹1,00,000, 7.1% par: lagbhag ₹27 lakh, aur usme se ek rupya tax nahi.",
     "toolId": "ppf"
   },
   "suits": [
-    "A goal that is at least 10 years away",
-    "You want zero market risk",
-    "You already use the old tax regime and want 80C"
+    "Goal kam se kam 10 saal door hai",
+    "Market risk bilkul nahi chahiye",
+    "Purana tax regime use karte ho aur 80C bharna hai"
   ],
   "notSuits": [
-    "You may need the money within 5 years",
-    "You are on the new tax regime and only want a tax benefit"
+    "5 saal me paisa chahiye",
+    "Naya tax regime use karte ho aur sirf tax fayda chahiye"
   ],
   "watch": [
-    "Only one account per person (a minor can have one too)",
-    "Deposits above 1.5 lakh a year earn no interest and no deduction",
-    "The rate is revised every quarter, so projections are estimates"
+    "Ek vyakti ka ek hi account (minor ka alag ho sakta hai)",
+    "Saal me ₹1.5 lakh se upar ka deposit interest aur deduction dono nahi deta",
+    "Rate har quarter revise hota hai, isliye andaze andaze hain"
   ],
   "related": [
     "fd",

@@ -2,30 +2,30 @@
   "id": "stepup-sip",
   "category": "invest",
   "instrument": "Step-up SIP",
-  "title": "Step-up SIP: raise your investment with your salary",
-  "oneLine": "Increase your SIP by a fixed percentage every year instead of keeping it flat for a decade.",
+  "title": "Step-up SIP: salary ke saath investment badhao",
+  "oneLine": "Har saal SIP ek fix percentage badhao, ek hi rakam par dashak tak mat chhodo.",
   "how": [
-    "A ₹10,000 SIP stepped up 10% every year invests far more over 20 years than a flat ₹10,000, because your income usually rises too.",
-    "The step-up happens automatically on a chosen date. Set it at 5–10% — enough to matter, small enough that you do not stop it in a tight month.",
-    "This is the single easiest fix for people whose SIP has not changed in five years while their salary has doubled.",
-    "Keep the step-up below your expected annual raise, so a bad year does not force you to pause the SIP entirely."
+    "₹10,000 ki SIP har saal 10% badhe to 20 saal me flat ₹10,000 se kaafi zyada invest hota hai, kyunki income bhi aksar badhti hai.",
+    "Step-up chuni hui date par apne aap hota hai. 5-10% rakho — itna ki farak dikhe, itna kam ki tight mahine me band na karna pade.",
+    "Jinki SIP paanch saal se nahi badli aur salary dugni ho gayi, unke liye sabse aasan sudhaar yahi hai.",
+    "Step-up expected saalana raise se kam rakho, taaki bura saal SIP poori tarah rokne par majboor na kare."
   ],
   "numbers": {
-    "text": "₹10,000 a month at 12% for 20 years: flat SIP gives about ₹99 lakh. A 10% yearly step-up gives about ₹2.5 crore for the same starting amount.",
+    "text": "₹10,000 mahina, 12%, 20 saal: flat SIP lagbhag ₹99 lakh. 10% saalana step-up se lagbhag ₹2.5 crore, utni hi shuruaati rakam par.",
     "toolId": "stepup-sip"
   },
   "suits": [
-    "Your income rises every year",
-    "Your SIP amount has not changed in 3+ years"
+    "Income har saal badhti hai",
+    "SIP ki rakam 3+ saal se nahi badli"
   ],
   "notSuits": [
-    "Your income is irregular or falling",
-    "You have not yet built an emergency fund"
+    "Income aniyamit hai ya gir rahi hai",
+    "Emergency fund abhi nahi bana"
   ],
   "watch": [
-    "A step-up you cannot sustain is worse than a smaller flat SIP",
-    "Review the step-up every year, not every five",
-    "Do not step up by borrowing"
+    "Jo step-up aap nibha nahi sakte wo chhoti flat SIP se bura hai",
+    "Step-up har saal review karo, paanch saal me nahi",
+    "Udhaar le kar step-up na karo"
   ],
   "related": [
     "sip",

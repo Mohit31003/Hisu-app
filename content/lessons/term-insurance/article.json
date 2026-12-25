@@ -2,30 +2,30 @@
   "id": "term-insurance",
   "category": "basics",
   "instrument": "Term insurance",
-  "title": "Term insurance: pure protection, nothing else",
-  "oneLine": "A large cover for a small premium. If you die during the term, your family gets the money. No maturity value.",
+  "title": "Term insurance: sirf protection, aur kuch nahi",
+  "oneLine": "Kam premium me bada cover. Term me aap na rahe to parivaar ko paisa milta hai. Maturity par kuch nahi milta.",
   "how": [
-    "A 30-year-old non-smoker can get about ₹1 crore of cover for roughly ₹10,000–15,000 a year for 30 years. The premium is low because there is no investment component.",
-    "Cover should be 10–15 times your annual income plus your outstanding loans. If you earn ₹12 lakh and have a ₹40 lakh home loan, you need about ₹1.5–2 crore.",
-    "Buy it early: the premium is locked at your age and health at purchase. Buying at 40 instead of 30 can cost two to three times more for the same cover.",
-    "Declare everything honestly — smoking, health history, other policies. A claim can be rejected years later if the proposal form was wrong."
+    "30 saal ka non-smoker lagbhag ₹1 crore ka cover 30 saal ke liye ₹10,000-15,000 saalana me le sakta hai. Premium kam hai kyunki investment ka hissa nahi hai.",
+    "Cover aapki saalana income ka 10-15 guna plus chal rahe loans hona chahiye. ₹12 lakh kamate ho aur ₹40 lakh home loan hai to lagbhag ₹1.5-2 crore chahiye.",
+    "Jaldi lo: premium kharidte waqt ki umar aur health par lock hota hai. 40 par lene se 30 par lene se do-teen guna mehnga pad sakta hai.",
+    "Sab sach batao — smoking, health history, doosri policies. Proposal form galat ho to saalon baad claim reject ho sakta hai."
   ],
   "numbers": {
-    "text": "₹1 crore cover for a 30-year-old, 30-year term, costs roughly ₹12,000 a year — about 1% of the cover. The same cover at 45 can cost ₹35,000–45,000 a year.",
+    "text": "30 saal ke vyakti ka ₹1 crore cover, 30 saal: lagbhag ₹12,000 saalana — cover ka lagbhag 1%. Wahi cover 45 ki umar me ₹35,000-45,000 saalana pad sakta hai.",
     "toolId": "goal-planner"
   },
   "suits": [
-    "You have dependents who rely on your income",
-    "You have a home loan or other large liabilities"
+    "Aap par depend karne wale log hain",
+    "Home loan ya bade karz hain"
   ],
   "notSuits": [
-    "Nobody depends on your income and you have no debt",
-    "You are looking for savings or investment — that is a different product"
+    "Aapki income par koi depend nahi aur karz bhi nahi",
+    "Bachat ya investment chahiye — wo alag product hai"
   ],
   "watch": [
-    "ULIP and endowment plans mix insurance with investment and usually do both poorly",
-    "A rider that doubles the premium is rarely worth it",
-    "Claim settlement ratio alone does not tell you about a company's service"
+    "ULIP aur endowment insurance ko investment ke saath milate hain aur aksar dono me kamzor hote hain",
+    "Premium dugna karne wala rider aksar keemat ke laayak nahi",
+    "Sirf claim settlement ratio company ki service nahi batata"
   ],
   "related": [
     "health-insurance",

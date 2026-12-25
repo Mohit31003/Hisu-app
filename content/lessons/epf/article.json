@@ -2,31 +2,31 @@
   "id": "epf",
   "category": "salary",
   "instrument": "EPF",
-  "title": "EPF: the salary you do not see",
-  "oneLine": "12% of your basic goes into PF, and your employer adds another 12% — most of it into the same account.",
+  "title": "EPF: wo salary jo aapko dikhti nahi",
+  "oneLine": "Basic ka 12% aapke PF me jata hai, aur employer bhi 12% jodta hai — zyada hissa usi account me.",
   "how": [
-    "Employee contribution is 12% of basic plus DA. Employer contribution is also 12%, but 8.33% of it goes to EPS pension and the rest to PF.",
-    "PF earns a declared rate each year, compounded, and is exempt on investment, interest and withdrawal if you have 5 years of service.",
-    "You can withdraw on job change by transferring, or after two months of unemployment. Partial withdrawal is allowed for specific needs like medical or housing.",
-    "The balance grows quietly and is often the largest single retirement asset for salaried people."
+    "Employee ka hissa basic plus DA ka 12%. Employer ka bhi 12%, par usme se 8.33% EPS pension me jata hai aur baaki PF me.",
+    "PF har saal declared rate par badhta hai, compound hota hai, aur 5 saal service ho to investment, interest aur withdrawal sab par tax nahi.",
+    "Job badalne par transfer kar sakte ho, ya 2 mahine berozgar rehne par withdraw. Medical ya ghar jaise khaas kharche par partial withdrawal milta hai.",
+    "Balance chupchap badhta hai aur salaried logon ke liye aksar sabse bada retirement asset hota hai."
   ],
   "numbers": {
-    "text": "On a 40,000 basic, 4,800 a month from you and 4,800 from the employer build the corpus, and it compounds every year.",
+    "text": "₹40,000 basic par: aapke ₹4,800 aur employer ke ₹4,800 har mahine corpus banate hain, aur ye har saal compound hota hai.",
     "toolId": "epf"
   },
   "suits": [
-    "Every salaried employee",
+    "Har salaried employee",
     "Long-term retirement planning",
-    "Anyone changing jobs and wondering about PF transfer"
+    "Job badal rahe ho aur PF transfer ka soch rahe ho"
   ],
   "notSuits": [
-    "Withdrawing early without a plan",
-    "Treating PF as an emergency fund"
+    "Bina plan ke jaldi withdraw karna",
+    "PF ko emergency fund samajhna"
   ],
   "watch": [
-    "EPS pension is carved out of the employer share",
-    "Interest is taxable if you withdraw before 5 years",
-    "Keep the UAN and transfer instead of withdrawing"
+    "EPS pension employer ke hisse me se nikalta hai",
+    "5 saal se pehle withdraw karo to interest taxable hai",
+    "UAN sambhalo aur withdraw ke bajaye transfer karo"
   ],
   "related": [
     "gratuity",

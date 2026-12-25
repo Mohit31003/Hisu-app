@@ -2,31 +2,31 @@
   "id": "gratuity",
   "category": "salary",
   "instrument": "Gratuity",
-  "title": "Gratuity: the 5-year rule",
-  "oneLine": "After five years of continuous service, your employer owes you a lump sum based on your last salary.",
+  "title": "Gratuity: 5 saal ka rule",
+  "oneLine": "5 saal lagataar service ke baad employer aapko aakhri salary ke hisaab se ek rakam deta hai.",
   "how": [
-    "For employers covered by the Payment of Gratuity Act, gratuity is 15/26 of last drawn basic plus DA for each year of service. Otherwise it is 15/30.",
-    "Part of a year above six months counts as a full year. Below that, it is ignored.",
-    "Up to 20 lakh of gratuity is tax-free. Above that, it is taxable.",
-    "The five-year rule is waived on death or disablement, and sometimes on termination without fault."
+    "Payment of Gratuity Act me aane wale employers ke liye gratuity = aakhri basic plus DA ka 15/26, har saal service ka. Warna 15/30.",
+    "Saal ke 6 mahine se zyada ka hissa poora saal ginta hai. Usse kam ignore hota hai.",
+    "₹20 lakh tak gratuity tax-free hai. Usse upar taxable.",
+    "Maut ya disability par 5 saal ka rule nahi lagta, aur kabhi bina galti ke termination par bhi nahi."
   ],
   "numbers": {
-    "text": "40,000 basic with 8 years of service under the Act gives about 1.85 lakh.",
+    "text": "₹40,000 basic aur 8 saal service (Act ke tehat): lagbhag ₹1.85 lakh.",
     "toolId": "gratuity"
   },
   "suits": [
-    "Anyone with 5+ years in one company",
-    "Planning a job change",
-    "Estimating final settlement"
+    "Ek company me 5+ saal ho gaye",
+    "Job change plan kar rahe ho",
+    "Final settlement ka andaza lagana hai"
   ],
   "notSuits": [
-    "Service under 5 years, except specific cases",
-    "Treating it as a monthly benefit"
+    "Service 5 saal se kam, khaas cases chhod kar",
+    "Ise mahine ka benefit samajhna"
   ],
   "watch": [
-    "Check whether your employer is covered by the Act",
-    "Basic plus DA is used, not full salary",
-    "Tax-free limit is 20 lakh in total, not per employer"
+    "Dekho employer Act me aata hai ya nahi",
+    "Basic plus DA use hota hai, poori salary nahi",
+    "₹20 lakh ki tax-free limit total hai, har employer ki nahi"
   ],
   "related": [
     "ctc",

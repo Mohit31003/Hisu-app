@@ -2,30 +2,30 @@
   "id": "rd",
   "category": "savings",
   "instrument": "Recurring Deposit",
-  "title": "RD: a fixed deposit built month by month",
-  "oneLine": "You commit to depositing a fixed amount every month, and the bank pays it back with interest at the end of the term.",
+  "title": "RD: mahine-mahine banne wali fixed deposit",
+  "oneLine": "Aap har mahine fix rakam jama karte ho, aur term ke ant me bank interest ke saath wapas deta hai.",
   "how": [
-    "Tenure ranges from 6 months to 10 years. Each monthly instalment earns interest for the time it stays in the account.",
-    "The rate is fixed at the start, like an FD. Interest is taxable at your slab.",
-    "Missing an instalment usually attracts a small penalty. Most banks let you set an auto-debit so you never miss one.",
-    "An RD is the easiest way to build the habit of saving a fixed amount from salary."
+    "Tenure 6 mahine se 10 saal. Har mahine ki kisht jitne samay account me rehti hai utna interest kamati hai.",
+    "Rate shuru me fix hota hai, FD ki tarah. Interest aapke slab par taxable.",
+    "Kisht chhootne par aksar chhoti penalty lagti hai. Zyadatar bank auto-debit set karne dete hain taaki koi kisht na chhoote.",
+    "Salary se fix rakam bachane ki aadat banane ka sabse aasan tarika RD hai."
   ],
   "numbers": {
-    "text": "5,000 a month for 5 years at 7% builds about 3.6 lakh, of which 3 lakh is your own money.",
+    "text": "5 saal tak har mahine ₹5,000, 7% par: lagbhag ₹3.6 lakh, jisme ₹3 lakh aapka khud ka paisa.",
     "toolId": "rd"
   },
   "suits": [
-    "Salaried savers building a habit",
-    "A goal 1 to 5 years away",
-    "You do not have a lump sum to start"
+    "Salaried savers jo aadat banana chahte hain",
+    "1 se 5 saal door ka goal",
+    "Shuru karne ke liye lump sum nahi hai"
   ],
   "notSuits": [
-    "You already have a lump sum ready",
-    "You want tax-free returns"
+    "Lump sum pehle se taiyar hai",
+    "Tax-free return chahiye"
   ],
   "watch": [
-    "Interest is taxable every year, even if you receive it at maturity",
-    "Compare with a SIP if your horizon is over 5 years"
+    "Interest har saal taxable hai, chahe maturity par mile",
+    "Horizon 5 saal se zyada ho to SIP se compare karo"
   ],
   "related": [
     "fd",

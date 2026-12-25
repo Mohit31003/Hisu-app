@@ -97,30 +97,30 @@ window.FHLearnContent = {
       "id": "advance-tax",
       "category": "tax",
       "instrument": "Advance tax",
-      "title": "Advance tax: paying tax before the year ends",
-      "oneLine": "If TDS does not cover your full tax, you pay it in four instalments during the year — or pay interest later.",
+      "title": "Advance tax: saal khatam hone se pehle tax bharo",
+      "oneLine": "Agar TDS aapka poora tax nahi kaat raha, to saal ke andar 4 kisht me tax bharna padta hai — warna baad me interest dena padta hai.",
       "how": [
-        "Instalments are 15% by 15 June, 45% by 15 September, 75% by 15 December and 100% by 15 March. Each is a percentage of your estimated annual tax, not of the income earned so far.",
-        "It applies when your total tax liability is ₹10,000 or more after TDS. Salaried people usually have TDS covering it, but freelance income, capital gains, rent and interest can push you over.",
-        "Missing an instalment attracts interest under sections 234B and 234C — roughly 1% per month. Paying late often costs more than the tax itself.",
-        "Estimate conservatively in June and correct in December. Overpaying is refundable; underpaying costs interest."
+        "Kisht: 15 June tak 15%, 15 September tak 45%, 15 December tak 75% aur 15 March tak 100%. Har kisht aapke anumaanit saalana tax ka hissa hai, ab tak ki kamai ka nahi.",
+        "Ye tab lagta hai jab TDS ke baad aapka total tax ₹10,000 ya zyada ho. Salaried logon ka TDS aksar poora cover kar deta hai, par freelance income, capital gains, rent aur interest isse zyada kar dete hain.",
+        "Kisht chhootne par section 234B aur 234C ke tehat interest lagta hai — lagbhag 1% mahina. Late bharna aksar tax se mehnga padta hai.",
+        "June me thoda zyada anumaan lagao aur December me theek karo. Zyada bhara paisa refund ho jata hai; kam bhara interest khata hai."
       ],
       "numbers": {
-        "text": "On ₹1,00,000 tax with ₹40,000 TDS, you must pay ₹9,000 by 15 June, ₹27,000 by 15 Sep, ₹45,000 by 15 Dec and ₹60,000 by 15 Mar.",
+        "text": "₹1,00,000 tax aur ₹40,000 TDS par: 15 June tak ₹9,000, 15 Sep tak ₹27,000, 15 Dec tak ₹45,000 aur 15 Mar tak ₹60,000 bharna hoga.",
         "toolId": "advance-tax"
       },
       "suits": [
-        "You have income without TDS: freelance, rent, capital gains",
-        "Your TDS is less than your actual liability"
+        "Aapki income par TDS nahi katta: freelance, rent, capital gains",
+        "Aapka TDS asli tax se kam hai"
       ],
       "notSuits": [
-        "Your employer TDS already covers the full liability",
-        "Your total tax is below ₹10,000"
+        "Employer ka TDS poora tax cover kar deta hai",
+        "Aapka total tax ₹10,000 se kam hai"
       ],
       "watch": [
-        "Interest is charged even if you pay in March instead of June",
-        "Capital gains tax is often due in the quarter you sold",
-        "Keep proof of every challan"
+        "March me bharne par bhi interest lagta hai — June se bharo",
+        "Capital gains tax aksar us quarter me due hota hai jab becha ho",
+        "Har challan ka proof rakho"
       ],
       "related": [
         "itr-filing",
@@ -131,30 +131,30 @@ window.FHLearnContent = {
       "id": "budget-50-30-20",
       "category": "basics",
       "instrument": "Budget rule",
-      "title": "50/30/20: a budget you can actually follow",
-      "oneLine": "Needs 50%, wants 30%, savings 20%. A starting point, not a law.",
+      "title": "50/30/20: aisa budget jo nibhaya ja sake",
+      "oneLine": "Zaroorat 50%, shauk 30%, bachat 20%. Shuruaat ka rule, koi kanoon nahi.",
       "how": [
-        "Needs are what you must pay to live: rent, groceries, utilities, school fees, EMIs, insurance. Wants are everything optional: eating out, subscriptions, travel, shopping. Savings is what you keep.",
-        "The rule is a diagnostic, not a target. If needs cross 60%, the problem is usually rent or EMIs, not your coffee. If wants cross 40%, that is the easiest place to cut.",
-        "Track for one month with the app's Budget tab. Most people are surprised by one category — often food delivery or subscriptions they forgot about.",
-        "Once savings reach 20%, the next step is not \"save more\" but \"save in the right place\": emergency fund first, then goals, then long-term investing."
+        "Needs wo hain jo jeevne ke liye zaroori hain: rent, rashan, bijli, school fees, EMI, insurance. Wants sab optional: bahar khana, subscriptions, travel, shopping. Savings wo jo aap bachate ho.",
+        "Ye rule ek jaanch hai, target nahi. Agar needs 60% se upar chale jayein, to galti aksar rent ya EMI me hoti hai, chai me nahi. Wants 40% se upar ho to wahin se kaato.",
+        "Ek mahina app ke Budget tab me track karo. Zyadatar log ek hi category par hairaan hote hain — aksar food delivery ya bhule hue subscriptions.",
+        "Savings 20% ho jaye to agla kadam 'aur bachao' nahi, 'sahi jagah bachao' hai: pehle emergency fund, phir goals, phir long-term investing."
       ],
       "numbers": {
-        "text": "On ₹60,000 income: needs ₹30,000, wants ₹18,000, savings ₹12,000. Saving ₹12,000 a month at 10% becomes about ₹23 lakh in 10 years.",
+        "text": "₹60,000 income par: needs ₹30,000, wants ₹18,000, savings ₹12,000. ₹12,000 mahina 10% par 10 saal me lagbhag ₹23 lakh ban jata hai.",
         "toolId": "goal-planner"
       },
       "suits": [
-        "You have never tracked spending",
-        "Your salary comes and disappears",
-        "You want one simple rule instead of an app full of categories"
+        "Aapne kabhi kharch track nahi kiya",
+        "Salary aati hai aur gayab ho jati hai",
+        "Aap ek simple rule chahte hain, categories se bhara app nahi"
       ],
       "notSuits": [
-        "Your income is irregular month to month — use a percentage of each payment instead"
+        "Income har mahine alag ho — har payment ka percentage use karo"
       ],
       "watch": [
-        "EMIs count as needs, which is why a big loan squeezes everything else",
-        "Savings is not \"whatever is left\" — move it out on salary day",
-        "The rule ignores irregular costs like insurance and school fees; spread them monthly"
+        "EMI needs me ginte hain — isliye bada loan baaki sabko daba deta hai",
+        "Savings 'jo bacha' wo nahi — salary ke din hi alag karo",
+        "Insurance aur school fees jaise saalana kharch is rule me nahi aate; unhe mahine me baant lo"
       ],
       "related": [
         "emergency-fund",
@@ -165,29 +165,29 @@ window.FHLearnContent = {
       "id": "capital-gains-tax",
       "category": "tax",
       "instrument": "Capital gains tax",
-      "title": "Capital gains: the tax depends on how long you held",
-      "oneLine": "Sell within the holding period and you pay a higher rate. Hold longer and the rate drops — or an exemption appears.",
+      "title": "Capital gains: tax is par ki aapne kitne din rakha",
+      "oneLine": "Holding period ke andar becho to zyada tax. Zyada rakho to rate kam — ya chhoot mil jati hai.",
       "how": [
-        "For equity shares and equity mutual funds, more than 12 months is long-term: gains above ₹1.25 lakh a year are taxed at 12.5%. Under 12 months it is short-term at 20%.",
-        "For property and gold, the long-term threshold is 24 months. Debt funds are always taxed at your slab, regardless of holding period.",
-        "Losses can be set off against gains of the same type, and carried forward for eight years if you file on time. That makes a loss year less painful than it looks.",
-        "Keep the purchase and sale statements. Without a cost basis, the entire sale value can be treated as gain."
+        "Equity shares aur equity mutual funds me 12 mahine se zyada = long-term: saal me ₹1.25 lakh se upar ke gain par 12.5% tax. 12 mahine se kam = short-term, 20%.",
+        "Property aur gold me long-term ki had 24 mahine hai. Debt funds par holding period chahe kuch bhi ho, tax aapke slab par hi lagta hai.",
+        "Loss ko usi type ke gain se mila sakte ho, aur time par return bharne par 8 saal tak aage le ja sakte ho. Isliye loss wala saal utna bura nahi hota.",
+        "Kharid aur bech ke statements sambhal ke rakho. Cost ka proof na ho to poori sale value gain maani ja sakti hai."
       ],
       "numbers": {
-        "text": "₹2 lakh invested, ₹3.5 lakh after 18 months: gain ₹1.5 lakh. As equity long-term, tax is 12.5% on ₹25,000 (after the ₹1.25 lakh exemption) = ₹3,125. Sell at 6 months and the tax is ₹30,000.",
+        "text": "₹2 lakh lagaye, 18 mahine baad ₹3.5 lakh: gain ₹1.5 lakh. Equity long-term me ₹25,000 par 12.5% tax (₹1.25 lakh chhoot ke baad) = ₹3,125. 6 mahine me becho to tax ₹30,000.",
         "toolId": "capital-gains"
       },
       "suits": [
-        "You sold shares, funds, gold or property this year",
-        "You have losses you want to set off"
+        "Aapne is saal shares, funds, gold ya property bechi",
+        "Aapke paas loss hai jise set off karna hai"
       ],
       "notSuits": [
-        "You only hold and have not sold anything — there is nothing to tax yet"
+        "Aapne sirf rakha hai, becha kuch nahi — abhi tax ka sawal hi nahi"
       ],
       "watch": [
-        "Each sale resets the holding period for the units sold",
-        "The exemption is per financial year, not per sale",
-        "Property indexation rules have changed — check the current rule before selling"
+        "Har sale beche gaye units ka holding period naya shuru karti hai",
+        "Chhoot har financial year ki hai, har sale ki nahi",
+        "Property ke indexation rules badle hain — bechne se pehle aaj ka rule dekho"
       ],
       "related": [
         "itr-filing",
@@ -198,30 +198,30 @@ window.FHLearnContent = {
       "id": "credit-card-basics",
       "category": "basics",
       "instrument": "Credit card",
-      "title": "Credit cards: the 45-day interest-free window",
-      "oneLine": "A card is a short loan with a free period. Used well it costs nothing; used badly it charges 36–42% a year.",
+      "title": "Credit card: 45 din ka interest-free window",
+      "oneLine": "Card ek chhota loan hai jisme kuch din free milte hain. Sahi use karo to kuch kharch nahi; galat use karo to 36-42% saalana.",
       "how": [
-        "Every purchase sits between your statement date and your due date — typically 20 to 50 days of free credit. Pay the full statement amount by the due date and you pay zero interest.",
-        "The moment you pay less than the full amount, interest starts from the purchase date (not the due date) on the entire outstanding, and cash withdrawals start charging from day one.",
-        "Rewards are worth 1–3% at best. Interest is 36–42% a year. One missed full payment wipes out years of reward points.",
-        "Never withdraw cash on a credit card unless it is an emergency. There is a fee plus interest from day one, and no free period."
+        "Har purchase statement date aur due date ke beech hoti hai — aam taur par 20 se 50 din free credit. Due date tak poora statement amount bharo to interest zero.",
+        "Poora amount na bharne par hi interest purchase date se (due date se nahi) poore outstanding par lagne lagta hai, aur cash withdrawal par pehle din se.",
+        "Rewards 1-3% tak hote hain. Interest 36-42% saalana hota hai. Ek baar poora payment chhoot gaya to saalon ke points ek jhatke me gayab.",
+        "Emergency ke bina credit card se cash kabhi na nikalo. Fees alag aur pehle din se interest, koi free period nahi."
       ],
       "numbers": {
-        "text": "A ₹40,000 balance carried for a year at 40% costs about ₹16,000 in interest — more than most people earn in rewards over three years.",
+        "text": "₹40,000 ka balance 40% par ek saal rahe to lagbhag ₹16,000 interest — teen saal me rewards se milne wale paise se zyada.",
         "toolId": "simple-compound-interest"
       },
       "suits": [
-        "You can pay the full statement every month",
-        "You want purchase protection and rewards on spending you already do"
+        "Aap har mahine poora statement bhar sakte ho",
+        "Aap pehle se jo kharch karte ho us par protection aur rewards chahiye"
       ],
       "notSuits": [
-        "You are using it to cover a shortfall in income",
-        "You cannot pay the full amount this month"
+        "Aap ise income ki kami bharne ke liye use kar rahe ho",
+        "Is mahine poora amount nahi bhar sakte"
       ],
       "watch": [
-        "Minimum due is a trap: it keeps the card alive, not your money safe",
-        "EMI conversion on a card is usually 15–18% a year, not \"0%\"",
-        "Autopay should be set to the full amount, never the minimum"
+        "Minimum due ek jaal hai: card chalta rehta hai, paisa safe nahi hota",
+        "Card ka EMI conversion aksar 15-18% saalana hota hai, '0%' nahi",
+        "Autopay poore amount ka set karo, minimum ka nahi"
       ],
       "related": [
         "credit-score",
@@ -232,27 +232,27 @@ window.FHLearnContent = {
       "id": "credit-card-fraud",
       "category": "basics",
       "instrument": "Card fraud",
-      "title": "Card fraud: what to do in the first hour",
-      "oneLine": "Block the card, report it, and remember: no bank ever asks for your OTP or CVV.",
+      "title": "Card fraud: pehle ghante me kya karo",
+      "oneLine": "Card block karo, report karo — aur yaad rakho: koi bank aapka OTP ya CVV kabhi nahi maangta.",
       "how": [
-        "Most card frauds start with a phone call, a link in a message, or a screen-sharing app. The fraudster needs one thing from you: the OTP, the CVV, or your PIN.",
-        "The moment you see an unknown transaction, block the card in the app and call the number on the back of the card. Then report on the national cyber-fraud helpline 1930.",
-        "Under RBI rules, if you report an unauthorised transaction within 3 working days, your liability is zero. Delay beyond that and the bank can hold you liable for part of the loss.",
-        "Keep the dispute reference number. Follow up in writing and ask for the chargeback status."
+        "Zyadatar card fraud ek phone call, message ke link ya screen-sharing app se shuru hote hain. Fraud ko aapse sirf ek cheez chahiye: OTP, CVV ya PIN.",
+        "Anjaan transaction dikhte hi app me card block karo aur card ke peeche wale number par call karo. Phir national cyber-fraud helpline 1930 par report karo.",
+        "RBI ke rules me agar unauthorised transaction 3 working days me report kar do to aapki liability zero. Isse der ho gayi to bank nuksan ka kuch hissa aap par daal sakta hai.",
+        "Dispute ka reference number le lo. Likh kar follow-up karo aur chargeback ka status poochho."
       ],
       "numbers": {
-        "text": "Reporting within 3 working days: zero liability. Reporting after that can leave you liable for part of the amount, depending on the bank's policy.",
+        "text": "3 working days me report: zero liability. Uske baad report karne par bank ki policy ke hisaab se kuch amount aap par aa sakta hai.",
         "toolId": null
       },
       "suits": [
-        "Anyone with a credit or debit card",
-        "You shop online or share card details on calls"
+        "Jiske paas credit ya debit card hai",
+        "Aap online shopping karte ho ya call par card details dete ho"
       ],
       "notSuits": [],
       "watch": [
-        "A \"refund\" that needs your CVV is a fraud",
-        "Never install a screen-sharing app for a bank call",
-        "OTP SMS says \"do not share\" for a reason"
+        "'Refund' ke liye CVV maangne wala fraud hai",
+        "Bank ke call ke liye screen-sharing app kabhi install na karo",
+        "OTP ke SMS me 'kisi ko na batao' likha hota hai — wajah hoti hai"
       ],
       "related": [
         "upi-safety",
@@ -263,30 +263,30 @@ window.FHLearnContent = {
       "id": "credit-score",
       "category": "basics",
       "instrument": "Credit score",
-      "title": "Credit score: the number that decides your loan",
-      "oneLine": "A 300–900 number built from how you repay borrowed money. Above 750 usually gets you the best rates.",
+      "title": "Credit score: wo number jo aapka loan tay karta hai",
+      "oneLine": "300-900 ka number, jo batata hai aap udhaar kaise chukate ho. 750 se upar aksar best rate milta hai.",
       "how": [
-        "Four things build it: paying on time, how much of your card limit you use, how long your accounts have been open, and how often you apply for new credit. Missed payments hurt the most.",
-        "Using under 30% of your card limit keeps the score healthy. Paying only the minimum due every month is the fastest way to damage it, because the balance keeps growing at 36–42% a year.",
-        "You can check your score free once a year from each credit bureau, and most banks show it in their app. Checking your own score does not lower it; a lender checking it does, slightly.",
-        "Errors are common. If a closed loan still shows as open, raise a dispute with the bureau — it is free and usually fixed in 30 days."
+        "Chaar cheezein ise banati hain: time par payment, card limit ka kitna use, accounts kitne purane hain, aur kitni baar naya credit maanga. Late payment sabse zyada nuksan karta hai.",
+        "Card limit ka 30% se kam use score healthy rakhta hai. Har mahine sirf minimum due bharna sabse tez tarika hai ise kharab karne ka, kyunki balance 36-42% saalana badhta rehta hai.",
+        "Har credit bureau se saal me ek baar score free dekh sakte ho, aur zyadatar bank app me dikhate hain. Apna score dekhne se wo kam nahi hota; lender ka check karna thoda kam karta hai.",
+        "Galtiyan aam hain. Band ho chuka loan bhi open dikhe to bureau me dispute daalo — free hai aur aksar 30 din me theek ho jata hai."
       ],
       "numbers": {
-        "text": "A ₹5 lakh loan at 9% costs about ₹1.04 lakh in interest over 5 years. At 12% (weaker score) the same loan costs ₹1.67 lakh — ₹63,000 more for the same money.",
+        "text": "₹5 lakh ka loan 9% par 5 saal me lagbhag ₹1.04 lakh interest. 12% (kamzor score) par wahi loan ₹1.67 lakh interest — usi paise par ₹63,000 zyada.",
         "toolId": "loan-eligibility"
       },
       "suits": [
-        "You are about to apply for a home or car loan",
-        "Your card balance stays above 30% of the limit",
-        "You were rejected once and do not know why"
+        "Aap home ya car loan lene wale ho",
+        "Aapka card balance limit ke 30% se upar rehta hai",
+        "Ek baar reject ho chuke ho aur wajah nahi pata"
       ],
       "notSuits": [
-        "You have no borrowing history at all — start with a small card or a secured card"
+        "Aapka koi borrowing history nahi — chhote ya secured card se shuru karo"
       ],
       "watch": [
-        "Closing an old card shortens your history and can lower the score",
-        "Multiple loan enquiries in one month look like desperation to lenders",
-        "A \"credit score improvement\" service that charges money is almost always unnecessary"
+        "Purana card band karne se history chhoti hoti hai aur score gir sakta hai",
+        "Ek mahine me kai loan enquiries lenders ko desperation jaisa lagti hain",
+        "'Credit score improvement' ke paise lene wali service aksar bekaar hoti hai"
       ],
       "related": [
         "credit-card-basics",
@@ -297,31 +297,31 @@ window.FHLearnContent = {
       "id": "ctc",
       "category": "salary",
       "instrument": "CTC",
-      "title": "CTC to in-hand: where your salary goes",
-      "oneLine": "CTC is the company cost, not your salary. PF, gratuity and insurance come out before the money reaches you.",
+      "title": "CTC se in-hand: aapki salary kahan jati hai",
+      "oneLine": "CTC company ka kharch hai, aapki salary nahi. PF, gratuity aur insurance paisa aap tak pahunchne se pehle nikal jate hain.",
       "how": [
-        "CTC includes your gross salary plus employer PF, gratuity provision and sometimes insurance premiums.",
-        "From gross salary, employee PF, professional tax and income tax (TDS) are deducted to reach in-hand.",
-        "Variable pay is not paid monthly, so your monthly in-hand can be lower than the annual figure divided by twelve.",
-        "Employer NPS contribution, if offered, is part of CTC and is deductible under both regimes."
+        "CTC me gross salary ke saath employer PF, gratuity ka provision aur kabhi insurance premium bhi hota hai.",
+        "Gross salary me se employee PF, professional tax aur income tax (TDS) katne ke baad in-hand banta hai.",
+        "Variable pay har mahine nahi milta, isliye monthly in-hand saalana figure ke 12 se bhaag se kam ho sakta hai.",
+        "Employer ka NPS contribution, agar milta hai, CTC ka hissa hai aur dono regimes me deduction milta hai."
       ],
       "numbers": {
-        "text": "A 12 lakh CTC with 40% basic can give roughly 79,000 a month in-hand when 10% is variable pay, before income tax.",
+        "text": "₹12 lakh CTC me 40% basic ho aur 10% variable pay ho, to income tax se pehle in-hand lagbhag ₹79,000 mahina.",
         "toolId": "ctc-inhand"
       },
       "suits": [
-        "Comparing two job offers",
-        "Understanding a payslip",
-        "Planning monthly budget from salary"
+        "Do job offers compare kar rahe ho",
+        "Payslip samajhna hai",
+        "Salary se mahine ka budget banana hai"
       ],
       "notSuits": [
-        "Comparing CTC numbers across companies without checking structure",
-        "Assuming the joining bonus is permanent"
+        "Structure dekhe bina CTC numbers compare karna",
+        "Joining bonus ko permanent maan lena"
       ],
       "watch": [
-        "Gratuity vests only after 5 years",
-        "Variable pay depends on performance",
-        "Income tax is deducted on top of PF and professional tax"
+        "Gratuity 5 saal ke baad hi vest hoti hai",
+        "Variable pay performance par depend karta hai",
+        "Income tax PF aur professional tax ke upar se katta hai"
       ],
       "related": [
         "epf",
@@ -332,30 +332,30 @@ window.FHLearnContent = {
       "id": "debt-funds",
       "category": "invest",
       "instrument": "Debt funds",
-      "title": "Debt funds: the middle ground between FD and equity",
-      "oneLine": "Funds that lend to governments and companies. Lower swings than equity, higher potential than a savings account.",
+      "title": "Debt funds: FD aur equity ke beech ka rasta",
+      "oneLine": "Wo funds jo government aur companies ko udhaar dete hain. Equity se kam utar-chadhav, savings account se zyada sambhavna.",
       "how": [
-        "A debt fund holds bonds. When interest rates fall, bond prices rise and the fund's NAV goes up; when rates rise, the opposite happens. So they are not risk-free, just less volatile than equity.",
-        "Credit risk matters: a fund holding AAA-rated paper is very different from one holding lower-rated paper for extra yield. Read the credit quality section of the factsheet.",
-        "Duration decides interest-rate sensitivity. Short-duration funds move little; long-duration funds can swing several percent when rates change.",
-        "Tax: gains are added to your income and taxed at your slab, regardless of how long you hold. That makes them less attractive than they look for high earners."
+        "Debt fund bonds rakhta hai. Interest rate gire to bond ka price badhta hai aur fund ki NAV upar jati hai; rate badhe to ulta. To ye risk-free nahi, sirf equity se kam volatile hain.",
+        "Credit risk maayne rakhta hai: AAA-rated paper wala fund aur kam rating wale fund me zameen-aasman ka farak hai. Factsheet ka credit quality section padho.",
+        "Duration interest-rate sensitivity tay karti hai. Short-duration funds kam hilte hain; long-duration funds rate badalne par kai percent hil sakte hain.",
+        "Tax: gain aapki income me judta hai aur slab par tax lagta hai, chahe kitna bhi rakho. Isliye high earners ke liye ye dikhne se kam faydemand hain."
       ],
       "numbers": {
-        "text": "A short-duration debt fund yielding 7% before tax gives about 4.9% after tax at a 30% slab — lower than a good FD. The advantage is liquidity and lower lock-in.",
+        "text": "7% dene wala short-duration debt fund 30% slab par tax ke baad lagbhag 4.9% — ek achhi FD se kam. Fayda liquidity aur kam lock-in ka hai.",
         "toolId": "fd"
       },
       "suits": [
-        "You need money in 1–3 years and want better than a savings account",
-        "You want to reduce equity risk in a portfolio"
+        "1-3 saal me paisa chahiye aur savings account se behtar chahiye",
+        "Portfolio me equity ka risk kam karna hai"
       ],
       "notSuits": [
-        "You are in the 30% slab and comparing purely on post-tax return with an FD",
-        "You need a guaranteed amount on a fixed date"
+        "Aap 30% slab me ho aur sirf post-tax return FD se compare kar rahe ho",
+        "Kisi fix date par pakka amount chahiye"
       ],
       "watch": [
-        "\"Credit risk funds\" can lose money when a company defaults",
-        "Do not assume debt funds are as safe as FDs",
-        "Exit loads apply in the first few months"
+        "'Credit risk funds' company default par paisa doob sakte hain",
+        "Debt funds ko FD jitna safe na maano",
+        "Shuruaati kuch mahino me exit load lagta hai"
       ],
       "related": [
         "fd",
@@ -366,29 +366,29 @@ window.FHLearnContent = {
       "id": "debt-payoff",
       "category": "basics",
       "instrument": "Debt payoff",
-      "title": "Snowball vs avalanche: the fastest way out of debt",
-      "oneLine": "Pay the highest interest rate first (avalanche) or the smallest balance first (snowball).",
+      "title": "Snowball vs avalanche: karze se nikalne ka tez rasta",
+      "oneLine": "Sabse zyada interest wala pehle chukao (avalanche) ya sabse chhota balance pehle (snowball).",
       "how": [
-        "Avalanche: list debts by interest rate, pay minimums on all, throw every spare rupee at the highest rate. It saves the most money.",
-        "Snowball: list by smallest balance, clear it fast for a quick win, then move to the next. It costs a little more but keeps people going.",
-        "Order matters more than method. Credit cards at 36–42% a year cost far more than a home loan at 8.75%, so cards go first.",
-        "Never borrow to invest. A 12% expected return cannot beat a 40% card rate."
+        "Avalanche: karzon ko interest rate ke hisaab se list karo, sab par minimum bharo, aur bacha hua har rupya sabse zyada rate wale par lagao. Isse sabse zyada paisa bachta hai.",
+        "Snowball: sabse chhote balance se shuru karo, jaldi khatam karke josh badhao, phir agla. Thoda mehnga padta hai par log isse tike rehte hain.",
+        "Method se zyada order maayne rakhta hai. 36-42% wale credit card, 8.75% wale home loan se bahut mehnge hain — to card pehle.",
+        "Invest karne ke liye udhaar kabhi na lo. 12% ka expected return 40% wale card rate ko nahi hara sakta."
       ],
       "numbers": {
-        "text": "₹2 lakh of credit card debt at 40% costs about ₹80,000 in interest in a year. The same ₹2 lakh as a personal loan at 14% costs about ₹28,000 — ₹52,000 less for the same money.",
+        "text": "₹2 lakh credit card debt 40% par ek saal me lagbhag ₹80,000 interest. Wahi ₹2 lakh 14% ke personal loan me lagbhag ₹28,000 — usi paise par ₹52,000 kam.",
         "toolId": "loan-emi"
       },
       "suits": [
-        "You have more than one loan or card balance",
-        "You can free up a fixed amount each month"
+        "Aapke paas ek se zyada loan ya card balance hai",
+        "Har mahine ek fix amount bacha sakte ho"
       ],
       "notSuits": [
-        "You have no emergency fund — one shock pushes you back into debt"
+        "Emergency fund nahi hai — ek jhatka aapko wapas karze me dhakel dega"
       ],
       "watch": [
-        "Minimum due keeps the card alive, not your money safe",
-        "Balance transfer fees can cancel the saving",
-        "Closing old cards can hurt your credit score"
+        "Minimum due card zinda rakhta hai, paisa safe nahi",
+        "Balance transfer ki fees bachat kha sakti hai",
+        "Purane card band karne se credit score gir sakta hai"
       ],
       "related": [
         "credit-card-basics",
@@ -399,31 +399,31 @@ window.FHLearnContent = {
       "id": "elss",
       "category": "invest",
       "instrument": "ELSS",
-      "title": "ELSS: equity with a 3-year lock-in",
-      "oneLine": "An equity mutual fund with the shortest lock-in among 80C options, and market-linked returns.",
+      "title": "ELSS: 3 saal lock-in wali equity",
+      "oneLine": "80C options me sabse kam lock-in wala equity mutual fund, market se juda return.",
       "how": [
-        "ELSS invests at least 80% in equity. The lock-in is 3 years per instalment, which is the shortest among tax-saving options.",
-        "It qualifies under Section 80C, but only in the old regime. In the new regime it gives no tax benefit.",
-        "Returns are not guaranteed. Over 10-year periods equity has historically done well, but short periods can be negative.",
-        "Gains are taxed like other equity funds: LTCG above 1.25 lakh at 12.5%."
+        "ELSS kam se kam 80% equity me lagata hai. Lock-in har kisht par 3 saal, jo tax-saving options me sabse kam hai.",
+        "Ye Section 80C me aata hai, par sirf purane regime me. Naye regime me iska koi tax fayda nahi.",
+        "Return guaranteed nahi. 10 saal se lambe time me equity acha kiya hai, par chhoti avadhi negative ho sakti hai.",
+        "Gain par baaki equity funds jaisa tax: ₹1.25 lakh se upar LTCG par 12.5%."
       ],
       "numbers": {
-        "text": "1,00,000 held for 3 years at an assumed 12% becomes about 1.40 lakh, before capital gains tax.",
+        "text": "₹1,00,000, 3 saal, maan lo 12% — capital gains tax se pehle lagbhag ₹1.40 lakh.",
         "toolId": "lumpsum"
       },
       "suits": [
-        "Old regime users who want 80C with equity exposure",
-        "A horizon of 5 years or more",
-        "Investors comfortable with volatility"
+        "Purana regime use karte ho aur 80C me equity chahiye",
+        "5 saal ya zyada ka samay hai",
+        "Utaar-chadhav se ghabrate nahi"
       ],
       "notSuits": [
-        "New regime users looking only for tax saving",
-        "Anyone who needs the money within 3 years"
+        "Naya regime use karte ho aur sirf tax bachana hai",
+        "3 saal ke andar paisa chahiye"
       ],
       "watch": [
-        "The lock-in is per investment, not per account",
-        "Do not choose a fund only for tax",
-        "Returns can be negative in a bad year"
+        "Lock-in har investment ka hai, account ka nahi",
+        "Sirf tax ke liye fund na chuno",
+        "Bure saal me return negative ho sakta hai"
       ],
       "related": [
         "sip",
@@ -434,31 +434,31 @@ window.FHLearnContent = {
       "id": "emergency-fund",
       "category": "basics",
       "instrument": "Emergency Fund",
-      "title": "Emergency fund: your first safety net",
-      "oneLine": "Three to six months of essential expenses kept in cash, so a shock never becomes a loan.",
+      "title": "Emergency fund: aapka pehla safety net",
+      "oneLine": "3 se 6 mahine ka zaroori kharch cash me rakho — taaki koi jhatka kabhi loan na bane.",
       "how": [
-        "Size it on essential expenses only: rent, EMIs, groceries, utilities, school fees, medicines. Skip holidays and shopping.",
-        "A stable salaried job needs about 3 months. A freelancer, a single earner, or a variable income household needs 6 to 12.",
-        "Keep it in a separate savings account or a sweep-in FD. Not in equity, not in a locked scheme.",
-        "Build it before increasing your SIP. It is what stops an emergency from breaking your investments."
+        "Size sirf zaroori kharch par lagao: rent, EMI, rashan, bijli, school fees, dawai. Holiday aur shopping chhod do.",
+        "Pakki salaried job me lagbhag 3 mahine. Freelancer, akela kamane wala ya badalti income wale ghar me 6 se 12 mahine.",
+        "Ise alag savings account ya sweep-in FD me rakho. Equity me nahi, locked scheme me nahi.",
+        "SIP badhane se pehle ise banao. Yahi cheez emergency ko aapke investments todne se rokta hai."
       ],
       "numbers": {
-        "text": "If essentials are 40,000 a month, six months means 2.40 lakh kept liquid.",
+        "text": "Agar zaroori kharch ₹40,000 mahina hai, to chhe mahine ka matlab ₹2.40 lakh liquid.",
         "toolId": "emergency-fund"
       },
       "suits": [
-        "Everyone, before any investing",
-        "Freelancers and single earners",
-        "Anyone with dependents"
+        "Sabke liye, investing se pehle",
+        "Freelancers aur akela kamane wale",
+        "Jinke ghar par depend karte hain"
       ],
       "notSuits": [
-        "Do not keep this money in market-linked products",
-        "Do not treat it as an investment"
+        "Ye paisa market-linked products me na rakho",
+        "Ise investment na samjho"
       ],
       "watch": [
-        "Refill it the moment you use it",
-        "Review the size when rent or EMIs change",
-        "Keep it separate from your spending account"
+        "Use karte hi wapas bharo",
+        "Rent ya EMI badle to size dobara dekho",
+        "Kharch wale account se alag rakho"
       ],
       "related": [
         "sip",
@@ -469,31 +469,31 @@ window.FHLearnContent = {
       "id": "emi",
       "category": "loans",
       "instrument": "Loan EMI",
-      "title": "EMI: what you actually pay every month",
-      "oneLine": "An EMI is part interest and part principal. In the early years, most of it is interest.",
+      "title": "EMI: har mahine aap asal me kitna dete ho",
+      "oneLine": "EMI ka kuch hissa interest hai aur kuch principal. Shuruaati saalon me zyada hissa interest hota hai.",
       "how": [
-        "The EMI is calculated so that the loan is fully repaid by the end of the tenure, with interest charged on the reducing balance each month.",
-        "Early EMIs are mostly interest because the outstanding balance is large. Later EMIs are mostly principal. This is why prepaying early saves far more than prepaying late.",
-        "A longer tenure lowers the EMI but raises the total interest. A shorter tenure does the opposite.",
-        "The formula: EMI = P x r x (1+r)^n / ((1+r)^n - 1), where r is the monthly rate and n is the number of months."
+        "EMI aise banti hai ki tenure khatam hone tak loan poora chuk jaye, aur har mahine bache hue balance par interest lagta hai.",
+        "Shuruaati EMI me interest zyada hota hai kyunki outstanding bada hai. Baad ki EMI me principal zyada. Isliye jaldi prepay karne se der se karne se bahut zyada bachta hai.",
+        "Lamba tenure EMI kam karta hai par total interest badha deta hai. Chhota tenure ulta karta hai.",
+        "Formula: EMI = P x r x (1+r)^n / ((1+r)^n - 1), jahan r mahine ka rate hai aur n mahino ki ginti."
       ],
       "numbers": {
-        "text": "A 10 lakh loan at 9% for 20 years means an EMI of about 9,000 and total interest of about 11.6 lakh — more than the loan itself.",
+        "text": "₹10 lakh ka loan 9% par 20 saal ke liye: EMI lagbhag ₹9,000 aur total interest lagbhag ₹11.6 lakh — loan se bhi zyada.",
         "toolId": "loan-emi"
       },
       "suits": [
-        "Choosing between tenures",
-        "Checking how much interest you will actually pay",
-        "Planning a home, car or personal loan"
+        "Tenure choose karna hai",
+        "Dekhna hai ki asal me kitna interest dena hoga",
+        "Home, car ya personal loan plan kar rahe ho"
       ],
       "notSuits": [
-        "Comparing loans with different fees: use total cost, not just EMI",
-        "Ignoring prepayment options"
+        "Alag fees wale loans compare karna: sirf EMI nahi, total cost dekho",
+        "Prepayment options ko ignore karna"
       ],
       "watch": [
-        "Processing fees and insurance are extra",
-        "A floating rate can change your EMI or tenure",
-        "Check the amortisation schedule, not just the EMI"
+        "Processing fee aur insurance alag se lagta hai",
+        "Floating rate aapki EMI ya tenure badal sakta hai",
+        "Sirf EMI nahi, amortisation schedule dekho"
       ],
       "related": [
         "prepayment",
@@ -504,31 +504,31 @@ window.FHLearnContent = {
       "id": "epf",
       "category": "salary",
       "instrument": "EPF",
-      "title": "EPF: the salary you do not see",
-      "oneLine": "12% of your basic goes into PF, and your employer adds another 12% — most of it into the same account.",
+      "title": "EPF: wo salary jo aapko dikhti nahi",
+      "oneLine": "Basic ka 12% aapke PF me jata hai, aur employer bhi 12% jodta hai — zyada hissa usi account me.",
       "how": [
-        "Employee contribution is 12% of basic plus DA. Employer contribution is also 12%, but 8.33% of it goes to EPS pension and the rest to PF.",
-        "PF earns a declared rate each year, compounded, and is exempt on investment, interest and withdrawal if you have 5 years of service.",
-        "You can withdraw on job change by transferring, or after two months of unemployment. Partial withdrawal is allowed for specific needs like medical or housing.",
-        "The balance grows quietly and is often the largest single retirement asset for salaried people."
+        "Employee ka hissa basic plus DA ka 12%. Employer ka bhi 12%, par usme se 8.33% EPS pension me jata hai aur baaki PF me.",
+        "PF har saal declared rate par badhta hai, compound hota hai, aur 5 saal service ho to investment, interest aur withdrawal sab par tax nahi.",
+        "Job badalne par transfer kar sakte ho, ya 2 mahine berozgar rehne par withdraw. Medical ya ghar jaise khaas kharche par partial withdrawal milta hai.",
+        "Balance chupchap badhta hai aur salaried logon ke liye aksar sabse bada retirement asset hota hai."
       ],
       "numbers": {
-        "text": "On a 40,000 basic, 4,800 a month from you and 4,800 from the employer build the corpus, and it compounds every year.",
+        "text": "₹40,000 basic par: aapke ₹4,800 aur employer ke ₹4,800 har mahine corpus banate hain, aur ye har saal compound hota hai.",
         "toolId": "epf"
       },
       "suits": [
-        "Every salaried employee",
+        "Har salaried employee",
         "Long-term retirement planning",
-        "Anyone changing jobs and wondering about PF transfer"
+        "Job badal rahe ho aur PF transfer ka soch rahe ho"
       ],
       "notSuits": [
-        "Withdrawing early without a plan",
-        "Treating PF as an emergency fund"
+        "Bina plan ke jaldi withdraw karna",
+        "PF ko emergency fund samajhna"
       ],
       "watch": [
-        "EPS pension is carved out of the employer share",
-        "Interest is taxable if you withdraw before 5 years",
-        "Keep the UAN and transfer instead of withdrawing"
+        "EPS pension employer ke hisse me se nikalta hai",
+        "5 saal se pehle withdraw karo to interest taxable hai",
+        "UAN sambhalo aur withdraw ke bajaye transfer karo"
       ],
       "related": [
         "gratuity",
@@ -539,30 +539,30 @@ window.FHLearnContent = {
       "id": "epf-withdrawal",
       "category": "salary",
       "instrument": "EPF withdrawal",
-      "title": "EPF withdrawal: when it is tax-free and when it is not",
-      "oneLine": "Five years of service makes the whole corpus tax-free. Before that, TDS applies.",
+      "title": "EPF withdrawal: kab tax-free hai aur kab nahi",
+      "oneLine": "5 saal service poore hone par poora corpus tax-free. Usse pehle TDS lagta hai.",
       "how": [
-        "You can withdraw your PF after two months of leaving a job. Form 19 covers the PF balance, Form 10C covers the pension part.",
-        "If you have 5 years of continuous service, the withdrawal is tax-free. With less, TDS at 10% applies when you have submitted PAN (higher without PAN).",
-        "While employed, you can take advances for a house, medical treatment, education or marriage — each has its own limit and conditions.",
-        "Do not withdraw just because you changed jobs. Transfer the PF to the new employer and let it keep compounding tax-free."
+        "Job chhodne ke 2 mahine baad PF withdraw kar sakte ho. Form 19 PF balance ke liye, Form 10C pension wale hisse ke liye.",
+        "5 saal lagataar service ho to withdrawal tax-free. Kam me PAN diya ho to 10% TDS lagta hai (PAN na ho to zyada).",
+        "Job me rehte hue ghar, ilaaj, padhai ya shaadi ke liye advance le sakte ho — har ek ki apni limit aur shart hai.",
+        "Sirf job badalne par withdraw na karo. PF naye employer me transfer karo aur tax-free compound hone do."
       ],
       "numbers": {
-        "text": "₹5 lakh PF withdrawn after 3 years of service: about ₹50,000 TDS at 10%. The same ₹5 lakh after 5 years of service: ₹0 tax.",
+        "text": "3 saal service ke baad ₹5 lakh PF withdraw: 10% par lagbhag ₹50,000 TDS. Wahi ₹5 lakh 5 saal service ke baad: ₹0 tax.",
         "toolId": "epf"
       },
       "suits": [
-        "You left a job and have no new PF account",
-        "You need money for a house or medical treatment"
+        "Job chhoda hai aur naya PF account nahi hai",
+        "Ghar ya ilaaj ke liye paisa chahiye"
       ],
       "notSuits": [
-        "You changed jobs — transfer it instead",
-        "You are close to 5 years of service"
+        "Job badli hai — transfer karo",
+        "5 saal service ke kareeb ho"
       ],
       "watch": [
-        "Withdrawing early resets your retirement savings",
-        "Multiple UANs are a common reason claims get rejected",
-        "Keep the passbook updated before applying"
+        "Jaldi withdrawal retirement ki bachat reset kar deti hai",
+        "Kai UAN hona claim reject hone ki aam wajah hai",
+        "Apply se pehle passbook update karo"
       ],
       "related": [
         "epf",
@@ -573,31 +573,31 @@ window.FHLearnContent = {
       "id": "eps",
       "category": "retirement",
       "instrument": "EPS pension",
-      "title": "EPS: the pension hidden inside your PF",
-      "oneLine": "8.33% of your employer PF contribution goes to a pension scheme that pays a fixed monthly amount after 58.",
+      "title": "EPS: aapke PF ke andar chhupi pension",
+      "oneLine": "Employer ke PF contribution ka 8.33% ek pension scheme me jata hai, jo 58 ke baad fix mahine ka paisa deta hai.",
       "how": [
-        "Pension is calculated as pensionable salary x years of service / 70, with a salary cap and minimum 10 years of service.",
-        "Pensionable salary is capped (currently 15,000 for most members), which is why the pension is modest.",
-        "You can take a reduced pension from 50 or wait until 60 for a higher one.",
-        "If you leave before 10 years, you can withdraw the EPS portion instead of taking a pension."
+        "Pension = pensionable salary x service ke saal / 70, jisme salary par cap hai aur kam se kam 10 saal service chahiye.",
+        "Pensionable salary par cap hai (zyadatar members ke liye 15,000), isliye pension chhota hota hai.",
+        "50 saal se kam pension le sakte ho ya 60 tak rok kar zyada le sakte ho.",
+        "10 saal se pehle chhod do to pension ke bajaye EPS ka hissa withdraw kar sakte ho."
       ],
       "numbers": {
-        "text": "15,000 pensionable salary with 20 years of service gives a pension of about 4,300 a month.",
+        "text": "₹15,000 pensionable salary aur 20 saal service par pension lagbhag ₹4,300 mahina.",
         "toolId": "eps-pension"
       },
       "suits": [
-        "Employees with 10+ years of PF service",
-        "Planning retirement income",
-        "Checking what your PF actually contains"
+        "10+ saal PF service wale employees",
+        "Retirement income plan kar rahe ho",
+        "Dekhna hai aapke PF me asal me kya hai"
       ],
       "notSuits": [
-        "Assuming EPS alone is enough to retire on",
-        "Those with less than 10 years of service"
+        "Maan lena ki sirf EPS se retirement ho jayegi",
+        "Jinki service 10 saal se kam hai"
       ],
       "watch": [
-        "The salary cap limits the pension",
-        "Past service before 1995 has separate rules",
-        "Higher pension options have their own conditions"
+        "Salary cap pension ko seemit karta hai",
+        "1995 se pehle ki service ke alag rules hain",
+        "Higher pension option ki apni shartein hain"
       ],
       "related": [
         "nps",
@@ -608,31 +608,31 @@ window.FHLearnContent = {
       "id": "fd",
       "category": "savings",
       "instrument": "Fixed Deposit",
-      "title": "FD: money locked for a fixed date",
-      "oneLine": "You lend a lump sum to a bank for a fixed period at a fixed rate, and get it back with interest at maturity.",
+      "title": "FD: fix date ke liye band paisa",
+      "oneLine": "Aap bank ko ek rakam fix time aur fix rate par udhaar dete ho, aur maturity par interest ke saath wapas milti hai.",
       "how": [
-        "Tenure can be as short as 7 days or as long as 10 years. The rate is fixed on the day you book, so later rate changes do not affect you.",
-        "Interest is usually compounded quarterly and paid at maturity. In a payout FD, the interest comes to your account monthly or quarterly instead.",
-        "Premature closure is allowed but usually costs 0.5% to 1% of the rate. A loan against the FD is cheaper than breaking it.",
-        "Interest is fully taxable at your slab, and TDS applies once interest crosses the bank threshold. Senior citizens usually get 0.5% extra."
+        "Tenure 7 din se 10 saal tak ho sakti hai. Rate booking wale din fix hota hai, baad ke rate badalne se aap par asar nahi.",
+        "Interest aksar quarterly compound hota hai aur maturity par milta hai. Payout FD me interest har mahine ya quarter me account me aata hai.",
+        "Premature closure hota hai par aksar rate ka 0.5% se 1% kat jata hai. FD todne se sasta FD ke against loan hai.",
+        "Interest poora aapke slab par taxable, aur interest bank ki limit paar karne par TDS. Seniors ko aksar 0.5% extra milta hai."
       ],
       "numbers": {
-        "text": "1,00,000 at 7.25% for 5 years becomes about 1.43 lakh. At a 30% slab, roughly 13,000 goes as tax, leaving 1.30 lakh.",
+        "text": "₹1,00,000, 7.25%, 5 saal: lagbhag ₹1.43 lakh. 30% slab par lagbhag ₹13,000 tax, haath me ₹1.30 lakh.",
         "toolId": "fd"
       },
       "suits": [
-        "Money you need on a known date",
-        "You want a guaranteed return",
-        "Parking a lump sum for 1 to 3 years"
+        "Paisa jiski fix date pata hai",
+        "Guaranteed return chahiye",
+        "1 se 3 saal ke liye rakam park karni hai"
       ],
       "notSuits": [
-        "You want the highest long-term return",
-        "You may need the money urgently"
+        "Sabse zyada long-term return chahiye",
+        "Paisa jaldi pad sakta hai"
       ],
       "watch": [
-        "Deposits are insured up to 5 lakh per bank per depositor",
-        "Compare the post-tax return, not just the headline rate",
-        "Auto-renewal can lock your money again at a lower rate"
+        "Har bank me per depositor ₹5 lakh tak insured hota hai",
+        "Sirf headline rate nahi, post-tax return compare karo",
+        "Auto-renewal aapka paisa kam rate par phir lock kar sakta hai"
       ],
       "related": [
         "ppf",
@@ -643,31 +643,31 @@ window.FHLearnContent = {
       "id": "fd-laddering",
       "category": "savings",
       "instrument": "FD laddering",
-      "title": "FD laddering: liquidity without giving up the rate",
-      "oneLine": "Split one large FD into several tenures so money frees up every year.",
+      "title": "FD laddering: rate chhode bina liquidity",
+      "oneLine": "Ek badi FD ko kai tenures me baanto — taaki har saal kuch paisa free ho.",
       "how": [
-        "Instead of ₹5 lakh in a single 5-year FD, open five FDs of ₹1 lakh each for 1, 2, 3, 4 and 5 years.",
-        "Every year one FD matures, so you get liquidity without breaking anything, and you reinvest at whatever rate is then available.",
-        "If rates rise, your maturing FD gets the higher rate. If rates fall, the longer FDs are already locked at the older, higher rate.",
-        "Laddering also helps with tax: interest is spread across years instead of bunching in one.",
-        "Keep the ladder simple — 3 to 5 rungs is enough for most people."
+        "₹5 lakh ek 5-saal ki FD me daalne ke bajaye ₹1 lakh ki 5 FD kholo: 1, 2, 3, 4 aur 5 saal ki.",
+        "Har saal ek FD mature hoti hai — bina kuch tode liquidity milti hai, aur aap us waqt ke rate par dobara lagate ho.",
+        "Rate badhe to mature hoti FD ko zyada rate milta hai. Rate gire to lambi FD purane zyada rate par pehle se locked hain.",
+        "Laddering tax me bhi madad karti hai: interest ek saal me thopne ke bajaye saalon me baant jata hai.",
+        "Ladder simple rakho — 3 se 5 rungs zyadatar logon ke liye kaafi hain."
       ],
       "numbers": {
-        "text": "₹5 lakh in one 5-year FD at 7% becomes about ₹7.01 lakh, but the money is locked. A 5-year ladder gives a similar return with ₹1 lakh becoming available every year.",
+        "text": "₹5 lakh ek 5-saal ki FD me 7% par lagbhag ₹7.01 lakh, par paisa locked. 5-saal ka ladder lagbhag wahi return deta hai aur har saal ₹1 lakh free hota hai.",
         "toolId": "fd"
       },
       "suits": [
-        "You have a large amount and may need part of it",
-        "You want to benefit from rising rates"
+        "Badi rakam hai aur uska kuch hissa kabhi bhi pad sakta hai",
+        "Badhte rate ka fayda lena hai"
       ],
       "notSuits": [
-        "The amount is small — one FD is simpler",
-        "You need the highest possible return and no liquidity"
+        "Rakam chhoti hai — ek FD aasan hai",
+        "Sabse zyada return chahiye aur liquidity nahi chahiye"
       ],
       "watch": [
-        "Each FD has its own rate and maturity date",
-        "Reinvesting at lower rates can reduce the overall return",
-        "Premature withdrawal still carries a penalty"
+        "Har FD ka apna rate aur maturity date hota hai",
+        "Kam rate par reinvest karne se overall return gir sakta hai",
+        "Premature withdrawal par penalty phir bhi lagti hai"
       ],
       "related": [
         "fd",
@@ -678,29 +678,29 @@ window.FHLearnContent = {
       "id": "fire-number",
       "category": "retirement",
       "instrument": "FIRE number",
-      "title": "Your FIRE number: how much is actually enough",
-      "oneLine": "The corpus you need so that withdrawals cover your expenses forever — usually 25–30 times your yearly expenses.",
+      "title": "Aapka FIRE number: kitna paisa asal me kaafi hai",
+      "oneLine": "Itna corpus ki withdrawal se aapka kharch hamesha chalta rahe — aam taur par saalana kharch ka 25-30 guna.",
       "how": [
-        "Start with yearly expenses, not income. If you spend ₹6 lakh a year, a 4% withdrawal rate needs about ₹1.5 crore. A safer 3.3% needs about ₹1.8 crore.",
-        "Expenses change: children's education front-loads costs, health costs rise with age, and some costs disappear after retirement. Model the actual curve, not one flat number.",
-        "Inflation is the silent killer. At 6% inflation, ₹50,000 a month today is about ₹1.6 lakh in 20 years for the same lifestyle.",
-        "The number is a target, not a finish line. Recalculate every year — a 10% change in expenses moves the target by a large amount."
+        "Saalana kharch se shuru karo, income se nahi. Agar saal me ₹6 lakh kharch hote hain, to 4% withdrawal rate par lagbhag ₹1.5 crore chahiye. Safe 3.3% par lagbhag ₹1.8 crore.",
+        "Kharch badalte hain: bacchon ki padhai shuruaat me bhaari, umar ke saath ilaaj ka kharch, aur retirement ke baad kuch kharch hat jate hain. Ek flat number nahi, asli curve socho.",
+        "Inflation chupchap nuksan karta hai. 6% mehnge par aaj ka ₹50,000 mahina 20 saal baad usi lifestyle ke liye lagbhag ₹1.6 lakh.",
+        "Number ek target hai, finish line nahi. Har saal dobara calculate karo — kharch ka 10% badalna target ko bahut hilata hai."
       ],
       "numbers": {
-        "text": "₹50,000 monthly expenses today, 6% inflation, retiring in 20 years: you need about ₹1.6 lakh a month then, which at a 4% withdrawal rate is roughly ₹4.8 crore.",
+        "text": "Aaj ₹50,000 mahina kharch, 6% inflation, 20 saal baad retire: tab lagbhag ₹1.6 lakh mahina chahiye, jo 4% withdrawal rate par lagbhag ₹4.8 crore hai.",
         "toolId": "retirement"
       },
       "suits": [
-        "You are planning early retirement or financial independence",
-        "You want to know if your current savings rate is enough"
+        "Early retirement ya financial independence plan kar rahe ho",
+        "Janna hai ki aaj ki bachat rate kaafi hai ya nahi"
       ],
       "notSuits": [
-        "You are within 2 years of a planned retirement and have not modelled health costs"
+        "Retirement 2 saal door hai aur health cost ka model nahi banaya"
       ],
       "watch": [
-        "4% is a rule of thumb from another country — many planners use 3–3.5% in India",
-        "Do not count your house as a withdrawal source unless you will sell it",
-        "Health insurance premiums are a large, rising retirement cost"
+        "4% doosre desh ka rule of thumb hai — India me kai planners 3-3.5% lete hain",
+        "Ghar ko withdrawal ka source na maano jab tak bechna na ho",
+        "Health insurance premium retirement ka bada, badhta kharch hai"
       ],
       "related": [
         "retirement-corpus",
@@ -711,30 +711,30 @@ window.FHLearnContent = {
       "id": "gold-sgb",
       "category": "invest",
       "instrument": "Gold and SGB",
-      "title": "Gold: jewellery, coins, ETF or SGB?",
-      "oneLine": "Gold protects against inflation and currency weakness, but the form you buy it in decides your return.",
+      "title": "Gold: jewellery, coin, ETF ya SGB?",
+      "oneLine": "Gold mehngai aur rupee ki kamzori se bachata hai, par kis form me khareedte ho wo aapka return tay karta hai.",
       "how": [
-        "Jewellery costs 8–25% in making charges and usually resells at a discount. Coins and bars cost 3–8% and need a locker. Neither is an investment in the strict sense.",
-        "Gold ETFs and gold funds track the price with about 1% annual cost, are easy to sell, and need no locker. This is the simplest route for most people.",
-        "Sovereign Gold Bonds (SGB) paid 2.5% interest on top of the gold price and were tax-free on maturity — the best form when issued. New issues are now limited, so buy from the secondary market only if you understand the price premium.",
-        "Gold should be 5–10% of a portfolio, not more. It produces nothing on its own; it is insurance against bad times."
+        "Jewellery me 8-25% making charges lagte hain aur wapas bechte waqt discount milta hai. Coin aur bar me 3-8% aur locker chahiye. Dono asli investment nahi.",
+        "Gold ETFs aur gold funds price ko follow karte hain, lagbhag 1% saalana kharch, bechna aasan, locker nahi chahiye. Zyadatar logon ke liye sabse aasan rasta.",
+        "Sovereign Gold Bonds (SGB) gold price ke upar 2.5% interest dete the aur maturity par tax-free the — jab nikalte the tab sabse behtar form. Naye issue ab seemit hain, secondary market se tabhi lo jab premium samajhte ho.",
+        "Portfolio me gold 5-10% se zyada nahi hona chahiye. Ye khud kuch kamata nahi; bure time ke against insurance hai."
       ],
       "numbers": {
-        "text": "₹1 lakh of gold jewellery bought and sold the same day can lose ₹10,000–20,000 in making charges and buyback spread. The same money in a gold ETF loses about ₹1,000.",
+        "text": "₹1 lakh ki gold jewellery kharid kar usi din becho to making charges aur buyback spread me ₹10,000-20,000 ja sakte hain. Wahi paisa gold ETF me lagbhag ₹1,000 khota hai.",
         "toolId": "lumpsum"
       },
       "suits": [
-        "You want a hedge against inflation and currency risk",
-        "You already hold a lot of equity and want balance"
+        "Mehngai aur currency risk se bachao chahiye",
+        "Pehle se zyada equity hai aur balance chahiye"
       ],
       "notSuits": [
-        "You are buying for a wedding — that is a purchase, not an investment",
-        "You need regular income"
+        "Shaadi ke liye khareed rahe ho — wo purchase hai, investment nahi",
+        "Regular income chahiye"
       ],
       "watch": [
-        "Making charges are not an investment",
-        "SGB secondary-market prices can carry a premium over the metal",
-        "Gold does not beat equity over long periods"
+        "Making charges investment nahi hain",
+        "SGB ka secondary market price metal se upar premium le sakta hai",
+        "Lambe samay me gold equity ko nahi haraata"
       ],
       "related": [
         "inflation",
@@ -745,31 +745,31 @@ window.FHLearnContent = {
       "id": "gratuity",
       "category": "salary",
       "instrument": "Gratuity",
-      "title": "Gratuity: the 5-year rule",
-      "oneLine": "After five years of continuous service, your employer owes you a lump sum based on your last salary.",
+      "title": "Gratuity: 5 saal ka rule",
+      "oneLine": "5 saal lagataar service ke baad employer aapko aakhri salary ke hisaab se ek rakam deta hai.",
       "how": [
-        "For employers covered by the Payment of Gratuity Act, gratuity is 15/26 of last drawn basic plus DA for each year of service. Otherwise it is 15/30.",
-        "Part of a year above six months counts as a full year. Below that, it is ignored.",
-        "Up to 20 lakh of gratuity is tax-free. Above that, it is taxable.",
-        "The five-year rule is waived on death or disablement, and sometimes on termination without fault."
+        "Payment of Gratuity Act me aane wale employers ke liye gratuity = aakhri basic plus DA ka 15/26, har saal service ka. Warna 15/30.",
+        "Saal ke 6 mahine se zyada ka hissa poora saal ginta hai. Usse kam ignore hota hai.",
+        "₹20 lakh tak gratuity tax-free hai. Usse upar taxable.",
+        "Maut ya disability par 5 saal ka rule nahi lagta, aur kabhi bina galti ke termination par bhi nahi."
       ],
       "numbers": {
-        "text": "40,000 basic with 8 years of service under the Act gives about 1.85 lakh.",
+        "text": "₹40,000 basic aur 8 saal service (Act ke tehat): lagbhag ₹1.85 lakh.",
         "toolId": "gratuity"
       },
       "suits": [
-        "Anyone with 5+ years in one company",
-        "Planning a job change",
-        "Estimating final settlement"
+        "Ek company me 5+ saal ho gaye",
+        "Job change plan kar rahe ho",
+        "Final settlement ka andaza lagana hai"
       ],
       "notSuits": [
-        "Service under 5 years, except specific cases",
-        "Treating it as a monthly benefit"
+        "Service 5 saal se kam, khaas cases chhod kar",
+        "Ise mahine ka benefit samajhna"
       ],
       "watch": [
-        "Check whether your employer is covered by the Act",
-        "Basic plus DA is used, not full salary",
-        "Tax-free limit is 20 lakh in total, not per employer"
+        "Dekho employer Act me aata hai ya nahi",
+        "Basic plus DA use hota hai, poori salary nahi",
+        "₹20 lakh ki tax-free limit total hai, har employer ki nahi"
       ],
       "related": [
         "ctc",
@@ -780,30 +780,30 @@ window.FHLearnContent = {
       "id": "health-insurance",
       "category": "basics",
       "instrument": "Health insurance",
-      "title": "Health insurance: the bill nobody plans for",
-      "oneLine": "A hospital stay can cost ₹2–10 lakh. Health cover turns that into a fixed yearly premium.",
+      "title": "Health insurance: wo bill jiska kisi ne plan nahi kiya",
+      "oneLine": "Hospital me ek baar ka kharch ₹2-10 lakh tak ja sakta hai. Health cover usse ek fix saalana premium bana deta hai.",
       "how": [
-        "A family floater of ₹10 lakh for two adults and a child typically costs ₹18,000–30,000 a year at age 30. Premiums rise sharply with age and with every claim-free year you miss.",
-        "Check three things before buying: waiting period for pre-existing conditions (2–4 years), room-rent limits (avoid capped policies), and whether the network hospital near you is covered.",
-        "Employer cover is a good start but it ends the day you leave the job, and it usually does not cover parents. Keep a personal policy running alongside.",
-        "Never hide a pre-existing condition. Insurers can reject the claim later, and the policy can be cancelled for non-disclosure."
+        "Do adults aur ek bacche ke liye ₹10 lakh ka family floater 30 ki umar me aam taur par ₹18,000-30,000 saalana padta hai. Umar ke saath aur har claim-free saal ke baad premium badhta hai.",
+        "Khareedne se pehle teen cheezein dekho: purani bimari ka waiting period (2-4 saal), room-rent limit (capped policies se bacho), aur aapke paas wala network hospital cover me hai ya nahi.",
+        "Employer ka cover achhi shuruaat hai par job chhodte hi khatam ho jata hai, aur aksar parents ko cover nahi karta. Saath me apni personal policy chalao.",
+        "Purani bimari kabhi na chhupao. Insurer baad me claim reject kar sakta hai, aur non-disclosure par policy cancel ho sakti hai."
       ],
       "numbers": {
-        "text": "A ₹10 lakh family floater at age 30 costs about ₹22,000 a year. One week in a private hospital ICU can cost ₹1.5–3 lakh — the policy pays for itself in a single event.",
+        "text": "30 ki umar me ₹10 lakh family floater lagbhag ₹22,000 saalana. Private hospital me ek hafta ICU ₹1.5-3 lakh tak — ek hi event me policy apni keemat nikal deti hai.",
         "toolId": "goal-planner"
       },
       "suits": [
-        "You are under 35 — premiums are lowest now",
-        "Your employer cover is your only cover",
-        "You have parents who depend on you"
+        "Aap 35 se kam ho — premium ab sabse kam hai",
+        "Employer ka cover hi aapka ekmatra cover hai",
+        "Aap par parents depend karte hain"
       ],
       "notSuits": [
-        "You already have a personal policy with adequate cover — a second one may just duplicate"
+        "Pehle se aapke paas theek cover wali personal policy hai — doosri sirf duplicate ho sakti hai"
       ],
       "watch": [
-        "Cheapest policy is often the one that rejects the claim",
-        "Sub-limits on cataract, maternity and modern treatments matter",
-        "Premium rises with age — budget for it"
+        "Sabse sasti policy aksar claim reject karne wali hoti hai",
+        "Cataract, maternity aur modern treatment ki sub-limits maayne rakhti hain",
+        "Premium umar ke saath badhta hai — budget banao"
       ],
       "related": [
         "term-insurance",
@@ -814,29 +814,29 @@ window.FHLearnContent = {
       "id": "home-loan-process",
       "category": "loans",
       "instrument": "Home loan",
-      "title": "Home loan: the numbers that decide your EMI",
-      "oneLine": "EMI depends on three things — amount, rate and tenure. Only one of them is worth stretching.",
+      "title": "Home loan: aapki EMI tay karne wale numbers",
+      "oneLine": "EMI teen cheezon par depend karti hai — amount, rate aur tenure. Inme se sirf ek ko kheenchne theek hai.",
       "how": [
-        "A ₹50 lakh loan at 8.75% for 20 years has an EMI of about ₹44,200 and total interest of about ₹56 lakh. Stretch to 25 years and the EMI falls to ₹41,000, but total interest rises to about ₹73 lakh.",
-        "Prepayment is the most powerful lever: paying just ₹5,000 extra a month on that loan can close it about 4 years early and save ₹15 lakh or more in interest.",
-        "Keep the EMI under 40% of take-home pay. Lenders may approve more; that does not make it affordable.",
-        "Floating-rate home loans usually have no prepayment penalty. Fixed-rate loans often do — check before you prepay."
+        "₹50 lakh ka loan 8.75% par 20 saal ke liye: EMI lagbhag ₹44,200 aur total interest lagbhag ₹56 lakh. 25 saal kar do to EMI ₹41,000 par aa jati hai, par total interest lagbhag ₹73 lakh.",
+        "Prepayment sabse taqatwar lever hai: usi loan me sirf ₹5,000 extra mahina dalo to loan lagbhag 4 saal pehle khatam aur ₹15 lakh ya zyada interest bachta hai.",
+        "EMI take-home pay ke 40% se kam rakho. Lender zyada approve kar sakta hai; iska matlab affordable nahi.",
+        "Floating-rate home loans me aksar prepayment penalty nahi hoti. Fixed-rate me hoti hai — prepay karne se pehle check karo."
       ],
       "numbers": {
-        "text": "₹50 lakh, 8.75%, 20 years: EMI ₹44,200, interest ₹56 lakh. Add ₹5,000 a month prepayment and the loan closes about 4 years earlier, saving roughly ₹15 lakh.",
+        "text": "₹50 lakh, 8.75%, 20 saal: EMI ₹44,200, interest ₹56 lakh. ₹5,000 mahina prepayment jodo to loan lagbhag 4 saal pehle khatam, lagbhag ₹15 lakh ki bachat.",
         "toolId": "loan-emi"
       },
       "suits": [
-        "You are buying your first home",
-        "You want to know how much loan is safe"
+        "Pehla ghar kharid rahe ho",
+        "Janna hai kitna loan safe hai"
       ],
       "notSuits": [
-        "You are buying as an investment and cannot cover the EMI from income"
+        "Investment ke liye kharid rahe ho aur EMI income se cover nahi hoti"
       ],
       "watch": [
-        "Processing fees and insurance add to the cost — ask for the total",
-        "A longer tenure feels cheaper monthly but costs much more overall",
-        "Check whether the rate is linked to an external benchmark"
+        "Processing fee aur insurance kharch badhate hain — total poochho",
+        "Lamba tenure mahine me sasta lagta hai par overall bahut mehnga",
+        "Dekho rate kisi external benchmark se juda hai ya nahi"
       ],
       "related": [
         "emi",
@@ -848,30 +848,30 @@ window.FHLearnContent = {
       "category": "loans",
       "instrument": "Home loan tax benefit",
       "title": "Home loan interest: Section 24(b)",
-      "oneLine": "Under the old regime, interest paid on a home loan can reduce your taxable income by up to 2 lakh a year.",
+      "oneLine": "Purane regime me home loan ka interest aapki taxable income saal me ₹2 lakh tak kam kar sakta hai.",
       "how": [
-        "Section 24(b) allows a deduction of up to 2 lakh on interest for a self-occupied house. On a let-out property, the rules are different.",
-        "Principal repayment qualifies under Section 80C within the 1.5 lakh overall limit.",
-        "Both benefits exist only in the old regime. In the new regime, the deduction is not available for a self-occupied house.",
-        "The total benefit over 20 years can be large, which is why the old regime sometimes wins for people with big home loans."
+        "Section 24(b) khud ke rehne wale ghar (self-occupied) par interest ka ₹2 lakh tak deduction deta hai. Kiraye par diye property ke rules alag hain.",
+        "Principal repayment Section 80C me ₹1.5 lakh ki overall limit ke andar aata hai.",
+        "Dono fayde sirf purane regime me hain. Naye regime me self-occupied ghar par ye deduction nahi milta.",
+        "20 saal me total fayda bada ho sakta hai, isliye bade home loan walon ke liye purana regime kabhi jeet jata hai."
       ],
       "numbers": {
-        "text": "With 2 lakh interest and 1.5 lakh principal a year, the old regime can save up to about 1.05 lakh in tax at a 30% slab.",
+        "text": "₹2 lakh interest aur ₹1.5 lakh principal par, 30% slab me purana regime lagbhag ₹1.05 lakh tax bacha sakta hai.",
         "toolId": "income-tax"
       },
       "suits": [
-        "Old regime users with a home loan",
-        "Anyone comparing the two regimes",
-        "Planning how much loan to take"
+        "Purana regime use karte ho aur home loan hai",
+        "Dono regimes compare kar rahe ho",
+        "Kitna loan lena hai wo plan kar rahe ho"
       ],
       "notSuits": [
-        "New regime users: this deduction does not apply",
-        "Loans on an under-construction property before possession"
+        "Naya regime use karte ho: ye deduction nahi lagta",
+        "Possession se pehle under-construction property ke loan"
       ],
       "watch": [
-        "The 2 lakh cap applies to self-occupied property",
-        "Keep interest certificates from the lender",
-        "The deduction is on interest actually paid, not on EMI"
+        "₹2 lakh ki cap self-occupied property par lagti hai",
+        "Lender se interest certificate lete raho",
+        "Deduction asal me bhare interest par hai, EMI par nahi"
       ],
       "related": [
         "emi",
@@ -882,30 +882,30 @@ window.FHLearnContent = {
       "id": "hra-rules",
       "category": "tax",
       "instrument": "HRA",
-      "title": "HRA: the three-rule test that decides your exemption",
-      "oneLine": "Exemption is the smallest of three numbers: HRA received, rent minus 10% of basic, and 50%/40% of basic.",
+      "title": "HRA: teen rule jo aapki chhoot tay karte hain",
+      "oneLine": "Chhoot teen numbers me sabse chhoti hoti hai: mila HRA, rent minus basic ka 10%, aur basic ka 50%/40%.",
       "how": [
-        "Metro cities (Delhi, Mumbai, Kolkata, Chennai) use 50% of basic salary; everywhere else uses 40%. The city is where you actually live and pay rent.",
-        "The test is monthly but reported annually. Salary here means basic plus dearness allowance, not your full CTC.",
-        "If you pay rent to a parent, it can be claimed — but they must declare it as income, and transfers should be traceable. Cash payments above ₹1 lakh a year need the landlord's PAN.",
-        "HRA exemption is available only under the old regime. The new regime gives lower slabs instead and does not allow HRA."
+        "Metro cities (Delhi, Mumbai, Kolkata, Chennai) me basic salary ka 50%; baaki jagah 40%. City wahi jahan aap asal me rehte ho aur kiraya dete ho.",
+        "Hisab mahine ka hota hai par report saalana. Yahan salary ka matlab basic plus DA hai, poora CTC nahi.",
+        "Parents ko kiraya de rahe ho to claim ho sakta hai — par unhe ise income batani hogi, aur payment traceable hona chahiye. Saal me ₹1 lakh se zyada cash par landlord ka PAN chahiye.",
+        "HRA chhoot sirf purane regime me milti hai. Naya regime kam slab deta hai, HRA nahi."
       ],
       "numbers": {
-        "text": "Basic ₹50,000, HRA received ₹20,000, rent ₹25,000: rule 1 = ₹20,000, rule 2 = ₹25,000 − ₹5,000 = ₹20,000, rule 3 = ₹25,000 (metro). Exemption is the smallest, ₹20,000 a month.",
+        "text": "Basic ₹50,000, mila HRA ₹20,000, rent ₹25,000: rule 1 = ₹20,000, rule 2 = ₹25,000 - ₹5,000 = ₹20,000, rule 3 = ₹25,000 (metro). Chhoot sabse chhoti, ₹20,000 mahina.",
         "toolId": "hra"
       },
       "suits": [
-        "You receive HRA as part of salary and pay rent",
-        "You are on the old regime"
+        "Salary me HRA milta hai aur aap kiraya dete ho",
+        "Aap purane regime me ho"
       ],
       "notSuits": [
-        "You own the house you live in",
-        "You are on the new regime"
+        "Jis ghar me rehte ho wo aapka hai",
+        "Aap naye regime me ho"
       ],
       "watch": [
-        "Claiming rent to a family member without their tax declaration is a common mistake",
-        "Rent receipts and a rent agreement are asked for during scrutiny",
-        "The 10% of basic deduction is often forgotten"
+        "Parivaar ko kiraya dikhana bina unke tax declaration ke aam galti hai",
+        "Scrutiny me rent agreement aur receipts maange jate hain",
+        "Basic ka 10% deduction aksar bhool jate hain"
       ],
       "related": [
         "tax-regime",
@@ -916,30 +916,30 @@ window.FHLearnContent = {
       "id": "index-funds",
       "category": "invest",
       "instrument": "Index funds",
-      "title": "Index funds: buy the market, not a guess",
-      "oneLine": "A fund that simply copies an index like the Nifty 50, at a very low fee.",
+      "title": "Index funds: market kharido, andaaza nahi",
+      "oneLine": "Ek fund jo Nifty 50 jaise index ki naql karta hai, bahut kam fee me.",
       "how": [
-        "Instead of a manager picking stocks, the fund buys the same shares in the same proportion as the index. If the index has Reliance at 9%, the fund holds 9% Reliance.",
-        "Cost is the main advantage. An index fund charges 0.1–0.3% a year; an active fund charges 1–2%. Over 20 years that gap compounds into a large difference.",
-        "Most active large-cap funds fail to beat the index over long periods after fees. That is why index funds are a sensible default for the core of a portfolio.",
-        "Choose by tracking error (how closely it follows the index) and expense ratio, not by last year's return. Both are in the fund's monthly factsheet."
+        "Manager ke stock chunne ke bajaye fund index ke wahi shares usi proportion me kharidta hai. Index me Reliance 9% ho to fund me bhi 9% Reliance.",
+        "Kharch main fayda hai. Index fund saalana 0.1-0.3% leta hai; active fund 1-2%. 20 saal me ye farak bahut bada ban jata hai.",
+        "Zyadatar active large-cap funds fees ke baad lambe samay me index ko nahi haraate. Isliye portfolio ke core ke liye index fund samajhdari hai.",
+        "Tracking error (index kitna closely follow karta hai) aur expense ratio dekh kar chuno, pichhle saal ke return se nahi. Dono monthly factsheet me hote hain."
       ],
       "numbers": {
-        "text": "₹10,000 a month at 12% for 20 years becomes about ₹99 lakh. A 1.5% higher fee reduces that by roughly ₹25 lakh over the same period.",
+        "text": "₹10,000 mahina 12% par 20 saal: lagbhag ₹99 lakh. 1.5% zyada fee isse usi samay me lagbhag ₹25 lakh kam kar deti hai.",
         "toolId": "sip"
       },
       "suits": [
-        "You want equity exposure without picking funds",
-        "You are investing for 10+ years"
+        "Equity exposure chahiye par fund chunna nahi hai",
+        "10+ saal ke liye invest kar rahe ho"
       ],
       "notSuits": [
-        "You need the money within 3 years",
-        "You cannot tolerate a 30% fall in value without selling"
+        "3 saal me paisa chahiye",
+        "30% girawat par bech diye bina nahi reh sakte"
       ],
       "watch": [
-        "Index funds are not \"safe\" — they fall as much as the market",
-        "Tracking error matters more than the fund's name",
-        "Do not chase a new fund just because it is new"
+        "Index funds 'safe' nahi hain — market jitna girte hain",
+        "Fund ke naam se zyada tracking error maayne rakhta hai",
+        "Naya fund sirf naya hone par na kharido"
       ],
       "related": [
         "sip",
@@ -950,30 +950,30 @@ window.FHLearnContent = {
       "id": "inflation",
       "category": "basics",
       "instrument": "Inflation",
-      "title": "Inflation: why 7% is not really 7%",
-      "oneLine": "Prices rise every year, so a return below inflation is not a real gain.",
+      "title": "Inflation: 7% asal me 7% nahi hota",
+      "oneLine": "Kimtein har saal badhti hain, isliye inflation se kam return asli fayda nahi.",
       "how": [
-        "If prices rise 6% a year, something costing 100 today costs 179 in ten years.",
-        "A fixed deposit at 7.1% taxed at 30% gives about 5% after tax. Against 6% inflation, that is a real loss.",
-        "Real return is roughly the return minus inflation. For accuracy, use the ratio: (1 + return) / (1 + inflation) - 1.",
-        "This is why long-term goals usually need some equity exposure, while short-term money needs safety."
+        "Agar kimtein 6% saalana badhti hain to aaj ki ₹100 ki cheez 10 saal me ₹179 ki ho jati hai.",
+        "7.1% wali FD 30% tax ke baad lagbhag 5% deti hai. 6% inflation ke saamne ye asli nuksan hai.",
+        "Real return lagbhag return minus inflation hota hai. Sahi hisab ke liye ratio use karo: (1 + return) / (1 + inflation) - 1.",
+        "Isliye lambe goals me aksar kuch equity chahiye, aur chhote time ke paise ko safety."
       ],
       "numbers": {
-        "text": "1,00,000 at 6% inflation becomes 1.79 lakh in 10 years just to buy the same things.",
+        "text": "6% inflation par ₹1,00,000 10 saal me ₹1.79 lakh ban jata hai — wahi cheezein kharidne ke liye.",
         "toolId": "inflation"
       },
       "suits": [
-        "Comparing two investments",
-        "Setting a goal amount for the future",
-        "Checking if your FD beats inflation"
+        "Do investments compare kar rahe ho",
+        "Future ke liye goal amount tay karna hai",
+        "Dekhna hai FD inflation ko hara rahi hai ya nahi"
       ],
       "notSuits": [
-        "Do not use it to predict exact prices",
-        "Inflation differs by category: education and medical rise faster"
+        "Isse exact price predict na karo",
+        "Inflation category ke hisaab se alag hota hai: padhai aur ilaaj tez badhte hain"
       ],
       "watch": [
-        "Education inflation often runs higher than headline inflation",
-        "Tax reduces your real return further"
+        "Education inflation aksar headline se zyada hota hai",
+        "Tax aapka real return aur kam kar deta hai"
       ],
       "related": [
         "fd",
@@ -984,29 +984,29 @@ window.FHLearnContent = {
       "id": "insurance-claim",
       "category": "basics",
       "instrument": "Health claim",
-      "title": "Health insurance claim: cashless vs reimbursement",
-      "oneLine": "Cashless needs pre-approval before treatment. Reimbursement needs every bill after it.",
+      "title": "Health insurance claim: cashless ya reimbursement",
+      "oneLine": "Cashless me ilaaj se pehle approval chahiye. Reimbursement me baad me har bill chahiye.",
       "how": [
-        "Inform the insurer early — usually within 24 hours for an emergency admission, and a few days ahead for planned treatment.",
-        "Cashless: use a network hospital, show the card, the hospital sends a pre-authorisation request. The insurer pays the hospital directly.",
-        "Reimbursement: you pay first, then submit bills, discharge summary, prescriptions and reports. Settlement usually takes 15–30 days.",
-        "Check exclusions and the room-rent limit before admission. A room above the cap can cut the whole claim proportionally."
+        "Insurer ko jaldi batana hota hai — emergency admission me aam taur par 24 ghante me, planned treatment me kuch din pehle.",
+        "Cashless: network hospital me jao, card dikhao, hospital pre-authorisation bhejta hai. Insurer seedha hospital ko paisa deta hai.",
+        "Reimbursement: pehle aap bharte ho, phir bills, discharge summary, prescriptions aur reports jama karte ho. Settlement aksar 15-30 din me.",
+        "Admission se pehle exclusions aur room-rent limit dekh lo. Cap se upar ka room poore claim ko proportionally kaat sakta hai."
       ],
       "numbers": {
-        "text": "On a ₹2 lakh hospital bill, cashless means you pay nothing upfront; reimbursement means you arrange ₹2 lakh yourself and get it back later.",
+        "text": "₹2 lakh ke hospital bill par cashless me aap aage kuch nahi dete; reimbursement me ₹2 lakh khud arrange karke baad me wapas milte hain.",
         "toolId": null
       },
       "suits": [
-        "You have a policy and a planned admission",
-        "You want to know what documents to keep"
+        "Aapke paas policy hai aur admission plan hai",
+        "Janna hai kaunse documents sambhalne hain"
       ],
       "notSuits": [
-        "You are choosing a policy — that is a different decision"
+        "Aap policy chun rahe ho — wo alag faisla hai"
       ],
       "watch": [
-        "Non-disclosure can void a claim years later",
-        "Keep original bills and the discharge summary",
-        "Ask for the claim rejection reason in writing"
+        "Non-disclosure saalon baad claim khatam kar sakta hai",
+        "Original bills aur discharge summary sambhalo",
+        "Claim rejection ki wajah likh kar maango"
       ],
       "related": [
         "health-insurance",
@@ -1017,27 +1017,27 @@ window.FHLearnContent = {
       "id": "investment-scams",
       "category": "basics",
       "instrument": "Investment scams",
-      "title": "Three red flags that catch almost every investment scam",
-      "oneLine": "Guaranteed high returns, urgency, and no SEBI or RBI registration.",
+      "title": "Teen red flags jo lagbhag har investment scam pakad lete hain",
+      "oneLine": "Guaranteed high return, jaldi ka dabaav, aur SEBI ya RBI registration nahi.",
       "how": [
-        "No legal product guarantees a high fixed return. If someone promises 3% a month, that is 42% a year — nothing legitimate pays that sustainably.",
-        "Check registration before you transfer money: SEBI for securities and advisors, RBI for deposits and NBFCs, IRDAI for insurance. The registration number should be verifiable on the regulator's site.",
-        "Ponzi schemes pay early investors with new investors' money. They collapse when new money stops — usually within 1–3 years.",
-        "Urgency is a weapon: \"only today\", \"limited slots\", \"my senior will call you\". Real investments do not need pressure."
+        "Koi legal product high fixed return guarantee nahi karta. Koi 3% mahina bole to wo 42% saalana hai — koi jaayaz cheez itna lagataar nahi deti.",
+        "Paisa bhejne se pehle registration check karo: securities aur advisors ke liye SEBI, deposits aur NBFC ke liye RBI, insurance ke liye IRDAI. Number regulator ki site par verify hona chahiye.",
+        "Ponzi schemes purane investors ko naye investors ke paise se dete hain. Naya paisa rukte hi wo dhaam se gir jate hain — aam taur par 1-3 saal me.",
+        "Jaldi ka dabaav ek hathiyar hai: 'sirf aaj', 'limited slots', 'mera senior aapko call karega'. Asli investment me pressure nahi hota."
       ],
       "numbers": {
-        "text": "₹1 lakh at \"3% monthly guaranteed\" is 42% a year. If it were real, ₹1 lakh would become ₹66 lakh in 10 years — no legal product does that.",
+        "text": "'3% monthly guaranteed' ₹1 lakh par 42% saalana hai. Asli hota to ₹1 lakh 10 saal me ₹66 lakh ban jata — koi legal product aisa nahi karta.",
         "toolId": "cagr-xirr"
       },
       "suits": [
-        "Someone approached you with an investment offer",
-        "You see high-return ads on social media"
+        "Kisi ne investment ka offer diya hai",
+        "Social media par high-return ads dikhte hain"
       ],
       "notSuits": [],
       "watch": [
-        "WhatsApp and Telegram \"trading groups\" are the most common trap",
-        "A fancy office and a website prove nothing",
-        "Never transfer to a personal account"
+        "WhatsApp aur Telegram ke 'trading groups' sabse aam jaal hain",
+        "Bada office aur website kuch sabit nahi karte",
+        "Kisi ke personal account me paisa kabhi na bhejo"
       ],
       "related": [
         "upi-safety",
@@ -1048,30 +1048,30 @@ window.FHLearnContent = {
       "id": "itr-filing",
       "category": "tax",
       "instrument": "ITR filing",
-      "title": "ITR filing: who must file, and what happens if you skip",
-      "oneLine": "Filing is not only for people who owe tax — refunds, loans and visas all depend on it.",
+      "title": "ITR filing: kisko karna hai, aur na karne par kya hota hai",
+      "oneLine": "Filing sirf tax dene walon ke liye nahi — refund, loan aur visa sab ispar depend karte hain.",
       "how": [
-        "You must file if your income crosses the basic exemption limit, if you have foreign assets, if you want a refund of TDS, or if you have capital gains or business income.",
-        "The usual deadline is 31 July for non-audit cases. A belated return can be filed until 31 December with a late fee of ₹1,000–5,000 and interest.",
-        "Keep three things ready: Form 16 or 26AS/AIS, bank interest certificates, and proof of deductions. AIS in the income tax portal shows most of what the department already knows.",
-        "Filing on time also lets you carry forward capital losses — which can save real tax in later years."
+        "Income basic exemption limit paar kare, foreign assets hon, TDS ka refund chahiye, ya capital gains ya business income ho to file karna padta hai.",
+        "Aam deadline non-audit cases ke liye 31 July hai. Belated return 31 December tak bhar sakte ho, ₹1,000-5,000 late fee aur interest ke saath.",
+        "Teen cheezein taiyar rakho: Form 16 ya 26AS/AIS, bank interest certificates, aur deductions ka proof. Income tax portal ka AIS batata hai ki department ko pehle se kya pata hai.",
+        "Time par filing se capital loss aage le ja sakte ho — jo baad ke saalon me asli tax bacha sakta hai."
       ],
       "numbers": {
-        "text": "A ₹50,000 TDS refund sitting unclaimed for two years is ₹50,000 of your own money not working for you — and after some years it becomes hard to claim.",
+        "text": "₹50,000 ka TDS refund do saal se claim nahi kiya to wo aapka hi paisa hai jo kaam nahi kar raha — aur kuch saal baad claim karna mushkil ho jata hai.",
         "toolId": "income-tax"
       },
       "suits": [
-        "TDS was deducted from your income",
-        "You sold shares, mutual funds or property",
-        "You are applying for a home loan or a visa"
+        "Aapki income par TDS kata hai",
+        "Aapne shares, mutual funds ya property bechi",
+        "Home loan ya visa ke liye apply kar rahe ho"
       ],
       "notSuits": [
-        "Your income is below the exemption limit and no TDS was cut — filing is optional but still useful"
+        "Income exemption limit se kam hai aur TDS nahi kata — filing optional hai par faydemand"
       ],
       "watch": [
-        "Not filing does not make income invisible — AIS already has it",
-        "Claiming deductions without proof invites a notice",
-        "Filing a revised return is normal; hiding income is not"
+        "File na karne se income chhupi nahi rehti — AIS me pehle se hai",
+        "Bina proof deduction maangne par notice aata hai",
+        "Revised return bharna normal hai; income chhupana nahi"
       ],
       "related": [
         "advance-tax",
@@ -1082,31 +1082,31 @@ window.FHLearnContent = {
       "id": "kvp",
       "category": "savings",
       "instrument": "Kisan Vikas Patra",
-      "title": "KVP: the certificate that doubles",
-      "oneLine": "A post office certificate where your money doubles over a fixed period, currently a little under 10 years.",
+      "title": "KVP: wo certificate jo double hota hai",
+      "oneLine": "Post office ka certificate jisme paisa ek fix samay me double ho jata hai — abhi lagbhag 10 saal se thoda kam.",
       "how": [
-        "You buy it at a post office for any amount above 1,000, with no upper limit. There is no fixed tenure input: the term is however long the money takes to double at the notified rate.",
-        "At the current rate it takes roughly 115 months, about 9 years 7 months.",
-        "It can be transferred to another person and can be pledged as security.",
-        "Interest is taxable at your slab. There is no 80C benefit on the deposit."
+        "Post office me ₹1,000 se upar kisi bhi rakam ka kharid sakte ho, koi upper limit nahi. Tenure aap nahi chunte: paisa notified rate par jitne samay me double hota hai, utni term.",
+        "Aaj ke rate par lagbhag 115 mahine, yaani 9 saal 7 mahine.",
+        "Ise doosre vyakti ko transfer kar sakte ho aur loan ke liye girvi rakh sakte ho.",
+        "Interest aapke slab par taxable. Deposit par 80C ka koi fayda nahi."
       ],
       "numbers": {
-        "text": "1,00,000 at 7.5% doubles to 2,00,000 in about 9 years 7 months. The 1,00,000 gain is taxable.",
+        "text": "₹1,00,000, 7.5% par lagbhag 9 saal 7 mahine me ₹2,00,000. ₹1,00,000 ka gain taxable hai.",
         "toolId": "kvp"
       },
       "suits": [
-        "You want a simple doubling target",
-        "No 80C need, just a safe lump sum",
-        "A horizon close to 10 years"
+        "Simple doubling target chahiye",
+        "80C ki zaroorat nahi, sirf safe rakam",
+        "Lagbhag 10 saal ka samay hai"
       ],
       "notSuits": [
-        "You want a defined maturity date you can choose",
-        "You need regular income"
+        "Maturity date khud chunna chahte ho",
+        "Regular income chahiye"
       ],
       "watch": [
-        "Premature encashment is allowed only in specific cases",
-        "No tax benefit on investment",
-        "Interest is taxable on accrual"
+        "Premature encashment sirf khaas cases me",
+        "Investment par tax fayda nahi",
+        "Interest accrual par taxable hai"
       ],
       "related": [
         "nsc",
@@ -1117,31 +1117,31 @@ window.FHLearnContent = {
       "id": "loan-eligibility",
       "category": "loans",
       "instrument": "Loan eligibility",
-      "title": "How banks decide how much you can borrow",
-      "oneLine": "Banks cap your total EMIs at roughly 40 to 55% of monthly income, and existing loans count against that limit.",
+      "title": "Bank kaise tay karta hai ki aap kitna udhaar le sakte ho",
+      "oneLine": "Bank aapki total EMI mahine ki income ke lagbhag 40-55% tak seemit karta hai, aur pehle se chal rahe loan usi limit me ginte hain.",
       "how": [
-        "The FOIR (fixed obligation to income ratio) is the share of income already committed to EMIs. Lenders usually allow a total of 40 to 55%.",
-        "Your eligible EMI is that cap minus existing EMIs. The loan amount then follows from the EMI, rate and tenure.",
-        "Credit score, employer category, age and co-applicant income all affect the final sanction. A co-applicant can raise the eligible amount.",
-        "A longer tenure increases eligibility but also increases total interest."
+        "FOIR (fixed obligation to income ratio) income ka wo hissa hai jo pehle se EMI me committed hai. Lender aam taur par total 40-55% tak allow karte hain.",
+        "Aapki eligible EMI = wo cap minus chal rahi EMI. Uske baad EMI, rate aur tenure se loan amount nikalta hai.",
+        "Credit score, employer ki category, umar aur co-applicant ki income sab final sanction par asar daalte hain. Co-applicant eligible amount badha sakta hai.",
+        "Lamba tenure eligibility badhata hai par total interest bhi badhata hai."
       ],
       "numbers": {
-        "text": "On 60,000 income with a 50% cap, the maximum EMI is 30,000, which supports about 33 lakh over 20 years at 9%.",
+        "text": "₹60,000 income aur 50% cap par maximum EMI ₹30,000, jo 9% par 20 saal me lagbhag ₹33 lakh ka loan deta hai.",
         "toolId": "loan-eligibility"
       },
       "suits": [
-        "Before house hunting",
-        "Adding a co-applicant",
-        "Checking if an existing loan is blocking a new one"
+        "Ghar dhoondhne se pehle",
+        "Co-applicant jodna hai",
+        "Dekhna hai koi purana loan naya block kar raha hai ya nahi"
       ],
       "notSuits": [
-        "Treating eligibility as affordability: your own comfort matters more",
-        "Borrowing the maximum just because the bank allows it"
+        "Eligibility ko affordability samajhna: aapki apni comfort zyada maayne rakhti hai",
+        "Sirf isliye maximum udhaar lena ki bank de raha hai"
       ],
       "watch": [
-        "A credit card limit or overdraft can also count",
-        "Processing fees are separate from eligibility",
-        "Your EMI should survive a job change"
+        "Credit card limit ya overdraft bhi ginti me aa sakti hai",
+        "Processing fee eligibility se alag hai",
+        "Aapki EMI job change ke baad bhi chalni chahiye"
       ],
       "related": [
         "emi",
@@ -1152,30 +1152,30 @@ window.FHLearnContent = {
       "id": "loan-transfer",
       "category": "loans",
       "instrument": "Balance transfer",
-      "title": "Balance transfer: when moving your loan actually saves money",
-      "oneLine": "Shifting a loan to a cheaper lender can save lakhs — but only if the saving beats the fees.",
+      "title": "Balance transfer: loan shift karne se asal me paisa bachta hai?",
+      "oneLine": "Saste lender par loan shift karne se lakhon bach sakte hain — par tabhi jab bachat fees se zyada ho.",
       "how": [
-        "The gain comes from the rate difference. A ₹40 lakh loan at 9.5% versus 8.75% saves about ₹2.2 lakh over 15 years — but only if the tenure stays the same.",
-        "Costs to add up: processing fee (0.5–1%), legal and valuation charges for home loans, and sometimes a prepayment penalty on the old loan (usually nil on floating-rate home loans).",
-        "A simple check: total interest saved must be at least three times the transfer cost. If the break-even is beyond four years, it is usually not worth it.",
-        "Transferring to a longer tenure lowers the EMI but can increase total interest. Compare total cost, not the monthly payment."
+        "Fayda rate ke farak se aata hai. ₹40 lakh ka loan 9.5% ke bajaye 8.75% par 15 saal me lagbhag ₹2.2 lakh bachata hai — par tabhi jab tenure same rahe.",
+        "Kharch jodo: processing fee (0.5-1%), home loan me legal aur valuation charges, aur kabhi purane loan par prepayment penalty (floating-rate home loan me aksar zero).",
+        "Aasan jaanch: bachaya gaya total interest transfer cost ka kam se kam teen guna ho. Agar break-even 4 saal se aage hai, to aam taur par fayda nahi.",
+        "Lambi tenure par transfer karne se EMI girti hai par total interest badh sakta hai. Mahine ka payment nahi, total cost compare karo."
       ],
       "numbers": {
-        "text": "₹40 lakh at 9.5% for 15 years: interest ≈ ₹37.5 lakh. At 8.75%: ≈ ₹33.9 lakh. Saving ≈ ₹3.6 lakh. If transfer costs ₹45,000, net gain is about ₹3.1 lakh.",
+        "text": "₹40 lakh 9.5% par 15 saal: interest lagbhag ₹37.5 lakh. 8.75% par: lagbhag ₹33.9 lakh. Bachat lagbhag ₹3.6 lakh. Transfer cost ₹45,000 ho to net fayda lagbhag ₹3.1 lakh.",
         "toolId": "loan-comparison"
       },
       "suits": [
-        "Your current rate is 0.5%+ above the market",
-        "You have 5+ years left on the loan"
+        "Aapka current rate market se 0.5%+ upar hai",
+        "Loan me 5+ saal baaki hain"
       ],
       "notSuits": [
-        "You have 2 years left — fees eat the gain",
-        "The new lender offers a teaser rate that resets after 2 years"
+        "Sirf 2 saal baaki hain — fees fayda kha jayegi",
+        "Naya lender 2 saal baad reset hone wala teaser rate de raha hai"
       ],
       "watch": [
-        "Teaser rates are not real savings",
-        "Reset the tenure only after checking total interest",
-        "Balance transfer plus top-up increases your debt — be careful"
+        "Teaser rate asli bachat nahi hota",
+        "Total interest dekh kar hi tenure reset karo",
+        "Balance transfer plus top-up karz badhata hai — dhyan rakho"
       ],
       "related": [
         "prepayment",
@@ -1186,31 +1186,31 @@ window.FHLearnContent = {
       "id": "lumpsum",
       "category": "invest",
       "instrument": "Lumpsum vs SIP",
-      "title": "Lumpsum or SIP: which one to use",
-      "oneLine": "SIP suits monthly income; lumpsum suits money you already have. Neither is automatically better.",
+      "title": "Lumpsum ya SIP: kaunsa use karein",
+      "oneLine": "SIP mahine ki income ke liye, lumpsum us paise ke liye jo aapke paas pehle se hai. Koi apne aap me behtar nahi.",
       "how": [
-        "A SIP spreads purchases over time, averaging your cost and removing the need to time the market.",
-        "A lumpsum invests everything at once. If the market rises, it does better; if it falls, the loss is immediate.",
-        "Money you already hold can be invested in instalments over 6 to 12 months through a liquid fund, which is a middle path.",
-        "The longer your horizon, the less the entry timing matters."
+        "SIP kharid ko samay par baant deta hai, average cost banata hai aur market time karne ki zaroorat hatata hai.",
+        "Lumpsum ek hi din sab kuch invest karta hai. Market upar gaya to fayda; gira to nuksan turant dikhta hai.",
+        "Jo paisa pehle se hai use 6-12 mahine me kishton me liquid fund se nikal kar lagaya ja sakta hai — beech ka rasta.",
+        "Samay jitna lamba ho, entry ka timing utna hi kam maayne rakhta hai."
       ],
       "numbers": {
-        "text": "1 lakh invested as a lumpsum for 10 years at 12% becomes about 3.1 lakh. The same 1 lakh through a 10-year SIP from monthly income depends on when each instalment went in.",
+        "text": "₹1 lakh lumpsum 12% par 10 saal: lagbhag ₹3.1 lakh. Wahi ₹1 lakh mahine ki income se 10 saal ke SIP me kitna banega wo har kisht ke time par depend karta hai.",
         "toolId": "lumpsum"
       },
       "suits": [
-        "Salaried investors: SIP from monthly income",
-        "Bonus or maturity proceeds: staged lumpsum",
-        "Long horizons where timing matters less"
+        "Salaried investors: mahine ki income se SIP",
+        "Bonus ya maturity ka paisa: thoda-thoda karke lumpsum",
+        "Lambe samay jahan timing kam maayne rakhta hai"
       ],
       "notSuits": [
-        "Investing a lumpsum into equity all at once without a buffer",
-        "Stopping a SIP during a market fall"
+        "Buffer ke bina poora lumpsum ek saath equity me daalna",
+        "Market girne par SIP band kar dena"
       ],
       "watch": [
-        "A 12% return is an assumption",
-        "Keep an emergency fund before any lumpsum",
-        "Tax treatment is the same for both"
+        "12% return ek anumaan hai",
+        "Kisi bhi lumpsum se pehle emergency fund rakho",
+        "Dono ka tax treatment same hai"
       ],
       "related": [
         "sip",
@@ -1221,31 +1221,31 @@ window.FHLearnContent = {
       "id": "mis",
       "category": "savings",
       "instrument": "Post Office Monthly Income Scheme",
-      "title": "MIS: a monthly cheque from the post office",
-      "oneLine": "A five-year post office deposit that pays interest every month, with a cap of 9 lakh for a single account.",
+      "title": "MIS: post office se har mahine ki cheque",
+      "oneLine": "5 saal ki post office deposit jo har mahine interest deti hai, single account me ₹9 lakh ki cap.",
       "how": [
-        "Deposit up to 9 lakh in a single account, or 15 lakh in a joint account. The term is 5 years and the rate is fixed at opening.",
-        "Interest is paid out monthly. The deposit itself comes back at maturity.",
-        "Interest is fully taxable at your slab. There is no 80C benefit.",
-        "It is often used together with SCSS by retirees to spread income across instruments."
+        "Single account me ₹9 lakh tak, joint account me ₹15 lakh tak. Term 5 saal aur rate kholte waqt fix.",
+        "Interest har mahine milta hai. Deposit khud maturity par wapas.",
+        "Interest poora aapke slab par taxable. 80C ka fayda nahi.",
+        "Retirees ise aksar SCSS ke saath use karte hain taaki income kai instruments me baant jaye."
       ],
       "numbers": {
-        "text": "9,00,000 at 7.4% pays 5,550 every month for 5 years, and the deposit returns at maturity.",
+        "text": "₹9,00,000, 7.4% par: 5 saal tak har mahine ₹5,550, aur deposit maturity par wapas.",
         "toolId": "post-office-mis"
       },
       "suits": [
-        "You want a monthly income, not quarterly",
-        "A retiree spreading deposits",
-        "You want post office safety"
+        "Har mahine ki income chahiye, quarterly nahi",
+        "Retiree jo deposits baant raha hai",
+        "Post office ki safety chahiye"
       ],
       "notSuits": [
-        "You want compounding growth",
-        "You need tax-free income"
+        "Compounding growth chahiye",
+        "Tax-free income chahiye"
       ],
       "watch": [
-        "Interest is taxable every year",
-        "No premature withdrawal in the first year",
-        "Monthly payout does not compound"
+        "Interest har saal taxable hai",
+        "Pehle saal premature withdrawal nahi",
+        "Mahine ka payout compound nahi hota"
       ],
       "related": [
         "scss",
@@ -1256,30 +1256,30 @@ window.FHLearnContent = {
       "id": "mutual-fund-types",
       "category": "invest",
       "instrument": "Mutual fund types",
-      "title": "Equity, debt, hybrid, index: what a mutual fund actually holds",
-      "oneLine": "The fund type decides the risk, not the fund house. Match it to your horizon.",
+      "title": "Equity, debt, hybrid, index: mutual fund me asal me kya hota hai",
+      "oneLine": "Risk fund ka type tay karta hai, fund house nahi. Ise apne samay se match karo.",
       "how": [
-        "Equity funds hold shares. Over 10+ years they have historically beaten inflation, but they can fall 30–40% in a bad year and take 2–3 years to recover.",
-        "Debt funds hold bonds and government paper. They move less, but they are not fixed deposits — when interest rates rise, their NAV can fall.",
-        "Hybrid funds mix both. Index funds copy a benchmark like the Nifty 50 at a very low fee, which is why they are a sensible core holding.",
-        "Rule of thumb: money needed within 3 years goes to debt or a fixed deposit. Money for 7+ years can go to equity."
+        "Equity funds shares rakhte hain. 10+ saal me inho ne aam taur par mehngai ko haraya hai, par bure saal me 30-40% gir sakte hain aur 2-3 saal me sambhalte hain.",
+        "Debt funds bonds aur government paper rakhte hain. Kam hilte hain, par FD nahi hain — interest rate badhne par NAV gir sakti hai.",
+        "Hybrid funds dono milate hain. Index funds Nifty 50 jaise benchmark ki naql bahut kam fee me karte hain, isliye core holding ke liye samajhdari hai.",
+        "Rule of thumb: 3 saal me chahiye paisa debt ya FD me. 7+ saal ka paisa equity me ja sakta hai."
       ],
       "numbers": {
-        "text": "₹10,000 a month for 10 years: at 12% (equity) about ₹23 lakh; at 7% (debt) about ₹17.3 lakh. The gap is the price of taking equity risk.",
+        "text": "₹10,000 mahina, 10 saal: 12% (equity) par lagbhag ₹23 lakh; 7% (debt) par lagbhag ₹17.3 lakh. Farak equity risk ki keemat hai.",
         "toolId": "sip"
       },
       "suits": [
-        "You are choosing your first fund",
-        "Your goal is 5+ years away"
+        "Pehla fund chun rahe ho",
+        "Aapka goal 5+ saal door hai"
       ],
       "notSuits": [
-        "You need the money within a year",
-        "You cannot watch the value fall 30% without selling"
+        "Ek saal me paisa chahiye",
+        "30% girawat dekh kar bina beche nahi reh sakte"
       ],
       "watch": [
-        "Last year's top fund is rarely next year's",
-        "Sectoral funds are concentrated bets, not diversification",
-        "Regular plans pay commission; direct plans cost less"
+        "Pichhle saal ka top fund agle saal aksar top nahi hota",
+        "Sectoral funds concentrated bets hain, diversification nahi",
+        "Regular plan commission deta hai; direct plan sasta hai"
       ],
       "related": [
         "index-funds",
@@ -1290,31 +1290,31 @@ window.FHLearnContent = {
       "id": "nps",
       "category": "retirement",
       "instrument": "NPS",
-      "title": "NPS: market-linked retirement savings",
-      "oneLine": "A retirement account where your money is invested in funds you choose, with extra tax benefit for employer contributions.",
+      "title": "NPS: market se juda retirement savings",
+      "oneLine": "Retirement account jisme paisa aapke chune funds me invest hota hai, aur employer contribution par extra tax fayda milta hai.",
       "how": [
-        "You contribute regularly and pick an allocation between equity, corporate debt, government bonds and alternative assets.",
-        "At 60, you can withdraw 60% tax-free and must use 40% to buy an annuity that pays a pension.",
-        "Employer contribution up to 14% of basic is deductible under both regimes, which makes NPS one of the few deductions that survives the new regime.",
-        "Returns are not guaranteed. Equity exposure means the corpus can fall in a bad year."
+        "Aap regularly paisa dalte ho aur equity, corporate debt, government bonds aur alternative assets me allocation chunte ho.",
+        "60 par 60% tax-free nikal sakte ho, aur 40% se annuity kharidni padti hai jo pension deti hai.",
+        "Basic ka 14% tak employer contribution dono regimes me deductible hai — isliye NPS un gine-chune deductions me hai jo naye regime me bhi bachte hain.",
+        "Return guaranteed nahi. Equity exposure ka matlab hai bure saal me corpus gir sakta hai."
       ],
       "numbers": {
-        "text": "10,000 a month for 25 years at an assumed 10% builds about 1.3 crore before annuitisation.",
+        "text": "₹10,000 mahina 25 saal, maan lo 10%: annuitisation se pehle lagbhag ₹1.3 crore.",
         "toolId": "nps"
       },
       "suits": [
-        "People with 15+ years to retirement",
-        "Those whose employer offers NPS contribution",
-        "Investors comfortable with market risk"
+        "Retirement se 15+ saal door",
+        "Jinke employer NPS contribution dete hain",
+        "Market risk se comfortable investors"
       ],
       "notSuits": [
-        "Anyone near retirement without a plan",
-        "People who need the money before 60"
+        "Bina plan ke retirement ke kareeb",
+        "Jinko 60 se pehle paisa chahiye"
       ],
       "watch": [
-        "Annuity rates at 60 decide your pension",
-        "Fund management charges apply",
-        "Review the allocation as you age"
+        "60 par annuity rate aapki pension tay karta hai",
+        "Fund management charges lagte hain",
+        "Umar ke saath allocation review karo"
       ],
       "related": [
         "eps",
@@ -1325,30 +1325,30 @@ window.FHLearnContent = {
       "id": "nps-details",
       "category": "retirement",
       "instrument": "NPS",
-      "title": "NPS in detail: tiers, tax sections and the 40% annuity",
-      "oneLine": "Two accounts, two tax sections, and at 60 you must put at least 40% into an annuity.",
+      "title": "NPS detail me: tiers, tax sections aur 40% annuity",
+      "oneLine": "Do account, do tax sections, aur 60 par kam se kam 40% annuity me dalna padta hai.",
       "how": [
-        "Tier-1 is the retirement account — locked until 60, with tax benefits. Tier-2 is a voluntary account you can withdraw from anytime.",
-        "Contributions qualify under 80CCD(1) inside the ₹1.5 lakh 80C limit, plus an extra ₹50,000 under 80CCD(1B) in the old regime. Employer contributions have their own limit.",
-        "At 60, at least 40% of the corpus must buy an annuity that pays a pension. The remaining 60% can be withdrawn, mostly tax-free.",
-        "You choose the equity/debt mix yourself (auto-choice if you do not). More equity means more ups and downs, and a bigger corpus if you stay invested."
+        "Tier-1 retirement account hai — 60 tak locked, tax fayda ke saath. Tier-2 voluntary account hai jisse kabhi bhi nikal sakte ho.",
+        "Contribution 80CCD(1) me ₹1.5 lakh 80C limit ke andar, plus purane regime me 80CCD(1B) me extra ₹50,000. Employer contribution ki apni limit hai.",
+        "60 par corpus ka kam se kam 40% annuity me dena padta hai jo pension deti hai. Baaki 60% nikal sakte ho, zyadatar tax-free.",
+        "Equity/debt mix aap chunte ho (na chuno to auto-choice). Zyada equity matlab zyada utar-chadhav, aur invested rahe to bada corpus."
       ],
       "numbers": {
-        "text": "₹50,000 a year for 25 years at 10% grows to about ₹49 lakh. Of that, at least ₹19.6 lakh must go into an annuity at 60.",
+        "text": "₹50,000 saalana 25 saal 10% par lagbhag ₹49 lakh. Usme se kam se kam ₹19.6 lakh 60 par annuity me jana hoga.",
         "toolId": "nps"
       },
       "suits": [
-        "You want an extra ₹50,000 deduction",
-        "You are 10+ years from retirement"
+        "Extra ₹50,000 deduction chahiye",
+        "Retirement se 10+ saal door ho"
       ],
       "notSuits": [
-        "You may need the money before 60",
-        "You already have a pension from EPS and want liquidity"
+        "60 se pehle paisa pad sakta hai",
+        "EPS se pension already hai aur liquidity chahiye"
       ],
       "watch": [
-        "Annuity rates at retirement are out of your control",
-        "Premature exit rules are strict",
-        "Do not put everything in one product"
+        "Retirement ke waqt annuity rate aapke haath me nahi",
+        "Premature exit ke rules sakht hain",
+        "Sab kuch ek product me na dalo"
       ],
       "related": [
         "nps-vs-ppf",
@@ -1359,29 +1359,29 @@ window.FHLearnContent = {
       "id": "nps-vs-ppf",
       "category": "retirement",
       "instrument": "NPS vs PPF",
-      "title": "NPS vs PPF: which one for retirement?",
-      "oneLine": "PPF is a guaranteed, tax-free savings account. NPS is a market-linked pension with an extra tax deduction and a locked annuity.",
+      "title": "NPS vs PPF: retirement ke liye kaunsa?",
+      "oneLine": "PPF guaranteed, tax-free savings account hai. NPS market se judi pension hai, extra tax deduction aur locked annuity ke saath.",
       "how": [
-        "PPF: government rate (currently ~7.1%), fully tax-free at all three stages, 15-year lock-in with partial withdrawal from year 7. No market risk.",
-        "NPS: you choose equity/debt mix, so returns vary. At exit, at least 40% must buy an annuity that pays a pension; the rest can be withdrawn. Contributions get an extra ₹50,000 deduction under 80CCD(1B) in the old regime.",
-        "If you want certainty and simplicity, PPF. If you want higher expected returns and can accept market risk plus a locked annuity, NPS.",
-        "Most people do not need to choose one: PPF for the safe part of retirement money, NPS or equity funds for the growth part."
+        "PPF: sarkari rate (abhi lagbhag 7.1%), teeno stage par tax-free, 15 saal lock-in, 7 saal se partial withdrawal. Market risk nahi.",
+        "NPS: aap equity/debt mix chunte ho, isliye return badalta hai. Exit par kam se kam 40% annuity me, baaki nikal sakte ho. Purane regime me 80CCD(1B) me extra ₹50,000 deduction.",
+        "Pakka aur simple chahiye to PPF. Zyada expected return chahiye aur market risk plus locked annuity maan sakte ho to NPS.",
+        "Zyadatar logon ko ek chunna nahi padta: retirement ke safe hisse ke liye PPF, growth ke liye NPS ya equity funds."
       ],
       "numbers": {
-        "text": "₹1.5 lakh a year for 25 years: PPF at 7.1% gives about ₹1 crore, fully tax-free. NPS at 10% gives about ₹1.65 crore, of which 40% must go into an annuity.",
+        "text": "₹1.5 lakh saalana 25 saal: PPF 7.1% par lagbhag ₹1 crore, poora tax-free. NPS 10% par lagbhag ₹1.65 crore, jisme 40% annuity me jana hoga.",
         "toolId": "nps"
       },
       "suits": [
-        "You are 5+ years from retirement",
-        "You want a tax deduction beyond 80C"
+        "Retirement se 5+ saal door",
+        "80C se aage tax deduction chahiye"
       ],
       "notSuits": [
-        "You need the money before 15 years (PPF) or 60 (NPS)"
+        "15 saal (PPF) ya 60 (NPS) se pehle paisa chahiye"
       ],
       "watch": [
-        "NPS annuity rates at retirement are outside your control",
-        "PPF rate changes every quarter",
-        "Do not lock everything in one product"
+        "NPS ka annuity rate aapke control me nahi",
+        "PPF rate har quarter badalta hai",
+        "Sab kuch ek product me lock na karo"
       ],
       "related": [
         "retirement-corpus",
@@ -1392,29 +1392,29 @@ window.FHLearnContent = {
       "id": "nri-basics",
       "category": "tax",
       "instrument": "NRI accounts",
-      "title": "NRE, NRO or FCNR: which account for which money",
-      "oneLine": "NRE is for foreign earnings and is tax-free in India. NRO is for India income and is taxable.",
+      "title": "NRE, NRO ya FCNR: kaunsa account kis paise ke liye",
+      "oneLine": "NRE videsh ki kamai ke liye, India me tax-free. NRO India ki income ke liye, taxable.",
       "how": [
-        "NRE account: money you earn abroad, kept in rupees. Interest is tax-free in India and the balance is fully repatriable.",
-        "NRO account: income earned in India — rent, pension, dividends. Interest is taxable and TDS applies; repatriation has limits and needs a certificate.",
-        "FCNR: a foreign-currency deposit, so it protects you from rupee movement. Interest is tax-free in India.",
-        "If you are an NRI with Indian income, you still file an ITR in India. DTAA can reduce double taxation — keep the tax residency certificate."
+        "NRE account: videsh me kamaya paisa, rupee me. India me interest tax-free aur balance poora repatriable.",
+        "NRO account: India me kamayi income — kiraya, pension, dividend. Interest taxable aur TDS lagta hai; repatriation par limit aur certificate chahiye.",
+        "FCNR: foreign currency deposit, isliye rupee ke badlav se bachata hai. India me interest tax-free.",
+        "Agar aap NRI ho aur India me income hai, to India me ITR file karna hota hai. DTAA double tax kam kar sakta hai — tax residency certificate sambhalo."
       ],
       "numbers": {
-        "text": "₹10 lakh in an NRO FD at 7% earns ₹70,000 interest; TDS at 30% is about ₹21,000, though a DTAA benefit can lower it. The same money in NRE earns tax-free interest.",
+        "text": "₹10 lakh NRO FD me 7% par ₹70,000 interest; 30% TDS lagbhag ₹21,000, jisme DTAA ka fayda kam kar sakta hai. Wahi paisa NRE me tax-free interest deta hai.",
         "toolId": "fd"
       },
       "suits": [
-        "You moved abroad but have Indian income",
-        "You want to keep money in India tax-efficiently"
+        "Aap videsh shift ho gaye par India me income hai",
+        "Paisa India me tax-efficient rakhna hai"
       ],
       "notSuits": [
-        "You are a resident Indian — NRE/NRO are not for you"
+        "Aap resident Indian ho — NRE/NRO aapke liye nahi"
       ],
       "watch": [
-        "NRO repatriation needs Form 15CA/15CB",
-        "Residential status changes your tax treatment",
-        "Joint NRE accounts with residents have rules"
+        "NRO repatriation ke liye Form 15CA/15CB chahiye",
+        "Residential status aapka tax treatment badal deta hai",
+        "Residents ke saath joint NRE account ke apne rules hain"
       ],
       "related": [
         "fd",
@@ -1425,31 +1425,31 @@ window.FHLearnContent = {
       "id": "nsc",
       "category": "savings",
       "instrument": "National Savings Certificate",
-      "title": "NSC: a 5-year post office certificate",
-      "oneLine": "A five-year post office certificate with a fixed rate, where the interest counts as a fresh 80C investment each year.",
+      "title": "NSC: 5 saal ka post office certificate",
+      "oneLine": "5 saal ka post office certificate fix rate par, jisme har saal ka interest nayi 80C investment ginta hai.",
       "how": [
-        "You buy the certificate at a post office for any amount from 1,000 upwards. The term is 5 years and the rate is fixed at purchase.",
-        "Interest is compounded annually but paid at maturity. Because it is treated as reinvested, that interest also qualifies under Section 80C in the following years.",
-        "There is no premature withdrawal, but you can pledge it as security for a loan.",
-        "Interest is taxable at your slab. The 80C benefit applies only if you use the old regime."
+        "Post office me ₹1,000 se upar kisi bhi rakam ka certificate milta hai. Term 5 saal aur rate kharidte waqt fix.",
+        "Interest saalana compound hota hai par maturity par milta hai. Kyunki ise reinvested maana jata hai, wo interest agle saalon me 80C me bhi ginta hai.",
+        "Premature withdrawal nahi hota, par loan ke liye girvi rakh sakte ho.",
+        "Interest aapke slab par taxable. 80C ka fayda sirf purane regime me."
       ],
       "numbers": {
-        "text": "1,00,000 for 5 years at 7.7% becomes about 1.45 lakh, and roughly 45,000 of interest is taxable.",
+        "text": "₹1,00,000, 5 saal, 7.7% par lagbhag ₹1.45 lakh, aur lagbhag ₹45,000 interest taxable.",
         "toolId": "nsc"
       },
       "suits": [
-        "A 5-year goal",
-        "Old regime users looking to fill 80C",
-        "You want a post office instrument shorter than PPF"
+        "5 saal ka goal",
+        "Purana regime use karte ho aur 80C bharna hai",
+        "PPF se chhota post office instrument chahiye"
       ],
       "notSuits": [
-        "You may need the money early",
-        "You are on the new regime and want tax-free returns"
+        "Paisa jaldi pad sakta hai",
+        "Naya regime use karte ho aur tax-free return chahiye"
       ],
       "watch": [
-        "Physical certificate must be kept safe and pledged carefully",
-        "No partial withdrawal",
-        "Interest is taxable even though you receive it at maturity"
+        "Physical certificate sambhal ke rakho aur girvi dhyan se",
+        "Partial withdrawal nahi",
+        "Maturity par milne par bhi interest taxable hai"
       ],
       "related": [
         "kvp",
@@ -1460,31 +1460,31 @@ window.FHLearnContent = {
       "id": "ppf",
       "category": "savings",
       "instrument": "Public Provident Fund",
-      "title": "PPF: the 15-year tax-free account",
-      "oneLine": "A government savings account where the money you put in, the interest it earns, and the final amount are all tax-free.",
+      "title": "PPF: 15 saal ka tax-free account",
+      "oneLine": "Sarkari savings account jisme aapka paisa, uska interest aur maturity ki rakam — teeno tax-free.",
       "how": [
-        "You open a PPF account at a bank or post office and deposit between 500 and 1.5 lakh in a financial year. The account runs for 15 years, and you can extend it in blocks of 5 years.",
-        "Interest is credited once a year and compounds. The rate is set by the government every quarter, so it changes slightly over time.",
-        "Partial withdrawal is allowed from the 7th year. A loan against the balance is possible between the 3rd and 6th year. You cannot close it early except on specific grounds such as serious illness or education.",
-        "It falls in the EEE category: the deposit qualifies under Section 80C (old regime), the interest is exempt, and the maturity amount is exempt."
+        "PPF account bank ya post office me kholte ho aur ek financial year me ₹500 se ₹1.5 lakh tak jama karte ho. Account 15 saal chalta hai, aur 5-5 saal ke block me badha sakte ho.",
+        "Interest saal me ek baar credit hota hai aur compound hota hai. Rate sarkar har quarter tay karti hai, isliye samay ke saath thoda badalta hai.",
+        "7 saal se partial withdrawal milta hai. 3 se 6 saal ke beech balance par loan mil sakta hai. Serious bimari ya padhai jaise khaas karan ke bina jaldi band nahi kar sakte.",
+        "Ye EEE category me aata hai: deposit Section 80C me (purana regime), interest exempt, aur maturity amount bhi exempt."
       ],
       "numbers": {
-        "text": "1,00,000 every year for 15 years at 7.1% grows to about 27 lakh, and none of it is taxed.",
+        "text": "15 saal tak har saal ₹1,00,000, 7.1% par: lagbhag ₹27 lakh, aur usme se ek rupya tax nahi.",
         "toolId": "ppf"
       },
       "suits": [
-        "A goal that is at least 10 years away",
-        "You want zero market risk",
-        "You already use the old tax regime and want 80C"
+        "Goal kam se kam 10 saal door hai",
+        "Market risk bilkul nahi chahiye",
+        "Purana tax regime use karte ho aur 80C bharna hai"
       ],
       "notSuits": [
-        "You may need the money within 5 years",
-        "You are on the new tax regime and only want a tax benefit"
+        "5 saal me paisa chahiye",
+        "Naya tax regime use karte ho aur sirf tax fayda chahiye"
       ],
       "watch": [
-        "Only one account per person (a minor can have one too)",
-        "Deposits above 1.5 lakh a year earn no interest and no deduction",
-        "The rate is revised every quarter, so projections are estimates"
+        "Ek vyakti ka ek hi account (minor ka alag ho sakta hai)",
+        "Saal me ₹1.5 lakh se upar ka deposit interest aur deduction dono nahi deta",
+        "Rate har quarter revise hota hai, isliye andaze andaze hain"
       ],
       "related": [
         "fd",
@@ -1495,30 +1495,30 @@ window.FHLearnContent = {
       "id": "ppf-vs-fd",
       "category": "savings",
       "instrument": "PPF vs FD",
-      "title": "PPF vs FD: same safety, very different tax",
-      "oneLine": "Both are government-backed. The difference is tax and lock-in, and tax decides the winner.",
+      "title": "PPF vs FD: same safety, tax me zameen-aasman ka farak",
+      "oneLine": "Dono sarkar se backed hain. Farak tax aur lock-in ka hai, aur tax hi jeet tay karta hai.",
       "how": [
-        "FD interest is taxed at your slab every year, even if you do not withdraw it. At a 30% slab, a 7% FD gives about 4.9% after tax.",
-        "PPF is exempt at all three stages — deposit, interest and maturity. At 7.1%, you keep the full 7.1%.",
-        "The price is lock-in: PPF runs 15 years with partial withdrawal from year 7. FD can be broken anytime, usually with a small rate penalty.",
-        "So: money you may need soon goes to an FD. Money for 10+ years goes to PPF, especially in the 20–30% slab."
+        "FD ka interest har saal aapke slab par taxable hai, chahe nikalna ya nahi. 30% slab par 7% ki FD tax ke baad lagbhag 4.9% deti hai.",
+        "PPF teeno stage par exempt hai — deposit, interest aur maturity. 7.1% par poora 7.1% aapke paas rehta hai.",
+        "Keemat lock-in hai: PPF 15 saal chalta hai, 7 saal se partial withdrawal. FD kabhi bhi tod sakte ho, aksar chhoti rate penalty ke saath.",
+        "To: jo paisa jaldi chahiye FD me. 10+ saal ka paisa PPF me, khaas kar 20-30% slab me."
       ],
       "numbers": {
-        "text": "₹1 lakh for 5 years: FD at 7% becomes ₹1.40 lakh before tax, about ₹1.29 lakh after 30% tax. PPF at 7.1% becomes ₹1.41 lakh, fully tax-free — and it keeps compounding for 15 years.",
+        "text": "₹1 lakh, 5 saal: FD 7% par tax se pehle ₹1.40 lakh, 30% tax ke baad lagbhag ₹1.29 lakh. PPF 7.1% par ₹1.41 lakh, poora tax-free — aur 15 saal tak compound hota rehta hai.",
         "toolId": "ppf"
       },
       "suits": [
-        "You are in the 20% or 30% slab",
-        "You have money you will not touch for 10+ years"
+        "Aap 20% ya 30% slab me ho",
+        "Paisa 10+ saal tak haath nahi lagayenge"
       ],
       "notSuits": [
-        "You may need the money within 5 years",
-        "You have already used your ₹1.5 lakh 80C limit and want liquidity"
+        "5 saal me paisa chahiye",
+        "80C ki ₹1.5 lakh limit use kar chuke ho aur liquidity chahiye"
       ],
       "watch": [
-        "PPF deposits above ₹1.5 lakh a year earn no interest",
-        "FD TDS applies above the bank threshold even if you are below the taxable limit — claim it back",
-        "Both rates change; do not lock based on today's rate alone"
+        "PPF me saal me ₹1.5 lakh se upar deposit par interest nahi milta",
+        "FD ka TDS bank threshold ke upar lagta hai, chahe aap taxable limit se neeche ho — refund claim karo",
+        "Dono rate badalte hain; aaj ke rate par lock na karo"
       ],
       "related": [
         "ppf",
@@ -1529,29 +1529,29 @@ window.FHLearnContent = {
       "id": "ppf-withdrawal",
       "category": "savings",
       "instrument": "PPF withdrawal",
-      "title": "PPF: loan from year 3, partial withdrawal from year 7",
-      "oneLine": "PPF is locked for 15 years, but you can borrow against it early and withdraw part of it later.",
+      "title": "PPF: 3 saal se loan, 7 saal se partial withdrawal",
+      "oneLine": "PPF 15 saal ke liye locked hai, par jaldi loan le sakte ho aur baad me thoda nikal sakte ho.",
       "how": [
-        "From the 3rd financial year you can take a loan against your PPF balance, up to 25% of the balance at the end of the 2nd year.",
-        "From the 7th year you can make one partial withdrawal per year, up to 50% of the balance at the end of the 4th year.",
-        "The account matures after 15 years. You can extend it in 5-year blocks, with or without fresh deposits.",
-        "Interest is calculated on the lowest balance between the 5th and the last day of each month — so depositing before the 5th earns more."
+        "3rd financial year se PPF balance par loan le sakte ho — 2nd saal ke ant ke balance ka 25% tak.",
+        "7th saal se saal me ek partial withdrawal, 4th saal ke ant ke balance ka 50% tak.",
+        "Account 15 saal baad mature hota hai. Ise 5-5 saal ke block me badha sakte ho, naye deposit ke saath ya bina.",
+        "Interest har mahine ki 5 tarikh aur aakhri din ke beech ke sabse kam balance par lagta hai — isliye 5 tarikh se pehle jama karo to zyada interest."
       ],
       "numbers": {
-        "text": "Depositing ₹1.5 lakh a year for 4 years at 7.1% builds roughly ₹6.8 lakh. From year 7 you can withdraw up to half of that — about ₹3.4 lakh.",
+        "text": "4 saal tak har saal ₹1.5 lakh, 7.1% par: lagbhag ₹6.8 lakh. 7th saal se uska aadha tak nikal sakte ho — lagbhag ₹3.4 lakh.",
         "toolId": "ppf"
       },
       "suits": [
-        "You need money for a house or education in year 7+",
-        "You want liquidity inside a long lock-in"
+        "7th saal ke baad ghar ya padhai ke liye paisa chahiye",
+        "Lambe lock-in ke andar liquidity chahiye"
       ],
       "notSuits": [
-        "You need the full amount before 15 years"
+        "15 saal se pehle poora amount chahiye"
       ],
       "watch": [
-        "Deposits after the 5th of the month lose that month's interest",
-        "A partial withdrawal is once per year",
-        "Premature closure has conditions and a penalty"
+        "5 tarikh ke baad deposit karne par us mahine ka interest chhoot jata hai",
+        "Partial withdrawal saal me ek baar",
+        "Premature closure ki shartein aur penalty hai"
       ],
       "related": [
         "ppf",
@@ -1562,31 +1562,31 @@ window.FHLearnContent = {
       "id": "prepayment",
       "category": "loans",
       "instrument": "Loan prepayment",
-      "title": "Prepayment: the safest high return you can get",
-      "oneLine": "Every rupee you prepay saves interest at your loan rate, guaranteed — which usually beats a fixed deposit.",
+      "title": "Prepayment: sabse safe high return jo mil sakta hai",
+      "oneLine": "Har rupya jo prepay karte ho, loan rate par interest bachata hai — guaranteed. Ye aksar FD se behtar hai.",
       "how": [
-        "When you prepay, the amount goes straight to the principal, so future interest is calculated on a smaller balance.",
-        "You can choose to reduce the EMI or keep the EMI and cut the tenure. Cutting the tenure saves much more interest.",
-        "The earlier you prepay, the bigger the saving, because early EMIs are mostly interest.",
-        "Compare the loan rate with what your money would earn after tax elsewhere. If the loan costs 9% and an FD pays 5% after tax, prepaying is better."
+        "Prepay karne par rakam seedha principal me jati hai, isliye aage ka interest chhote balance par lagta hai.",
+        "Aap chun sakte ho: EMI kam karo, ya EMI wahi rakho aur tenure kaato. Tenure katne se bahut zyada interest bachta hai.",
+        "Jitna pehle prepay, utni badi bachat, kyunki shuruaati EMI me interest zyada hota hai.",
+        "Loan rate ko doosri jagah tax ke baad milne wale return se compare karo. Loan 9% ka hai aur FD tax ke baad 5% deti hai, to prepay behtar hai."
       ],
       "numbers": {
-        "text": "On a 20 lakh loan at 9% for 20 years, paying 5,000 extra every month can save about 10.7 lakh in interest and close the loan around 8 years early.",
+        "text": "₹20 lakh ka loan 9% par 20 saal: har mahine ₹5,000 extra dalo to lagbhag ₹10.7 lakh interest bachta hai aur loan lagbhag 8 saal pehle khatam.",
         "toolId": "prepayment-savings"
       },
       "suits": [
-        "Loans above 8% interest",
-        "You have spare cash and no better use for it",
-        "You want a guaranteed saving"
+        "8% se upar interest wale loan",
+        "Kuch extra paisa hai aur behtar use nahi",
+        "Guaranteed bachat chahiye"
       ],
       "notSuits": [
-        "You have no emergency fund yet",
-        "The loan rate is lower than your post-tax investment return"
+        "Emergency fund nahi hai",
+        "Loan rate aapke post-tax investment return se kam hai"
       ],
       "watch": [
-        "Some loans charge a prepayment fee",
-        "Keep the emergency fund intact first",
-        "Tell the bank to reduce tenure, not EMI, if you want maximum saving"
+        "Kuch loans par prepayment fee hai",
+        "Pehle emergency fund ko chhedo mat",
+        "Zyada bachat chahiye to bank ko tenure kaatne ko bolo, EMI nahi"
       ],
       "related": [
         "emi",
@@ -1597,30 +1597,30 @@ window.FHLearnContent = {
       "id": "rd",
       "category": "savings",
       "instrument": "Recurring Deposit",
-      "title": "RD: a fixed deposit built month by month",
-      "oneLine": "You commit to depositing a fixed amount every month, and the bank pays it back with interest at the end of the term.",
+      "title": "RD: mahine-mahine banne wali fixed deposit",
+      "oneLine": "Aap har mahine fix rakam jama karte ho, aur term ke ant me bank interest ke saath wapas deta hai.",
       "how": [
-        "Tenure ranges from 6 months to 10 years. Each monthly instalment earns interest for the time it stays in the account.",
-        "The rate is fixed at the start, like an FD. Interest is taxable at your slab.",
-        "Missing an instalment usually attracts a small penalty. Most banks let you set an auto-debit so you never miss one.",
-        "An RD is the easiest way to build the habit of saving a fixed amount from salary."
+        "Tenure 6 mahine se 10 saal. Har mahine ki kisht jitne samay account me rehti hai utna interest kamati hai.",
+        "Rate shuru me fix hota hai, FD ki tarah. Interest aapke slab par taxable.",
+        "Kisht chhootne par aksar chhoti penalty lagti hai. Zyadatar bank auto-debit set karne dete hain taaki koi kisht na chhoote.",
+        "Salary se fix rakam bachane ki aadat banane ka sabse aasan tarika RD hai."
       ],
       "numbers": {
-        "text": "5,000 a month for 5 years at 7% builds about 3.6 lakh, of which 3 lakh is your own money.",
+        "text": "5 saal tak har mahine ₹5,000, 7% par: lagbhag ₹3.6 lakh, jisme ₹3 lakh aapka khud ka paisa.",
         "toolId": "rd"
       },
       "suits": [
-        "Salaried savers building a habit",
-        "A goal 1 to 5 years away",
-        "You do not have a lump sum to start"
+        "Salaried savers jo aadat banana chahte hain",
+        "1 se 5 saal door ka goal",
+        "Shuru karne ke liye lump sum nahi hai"
       ],
       "notSuits": [
-        "You already have a lump sum ready",
-        "You want tax-free returns"
+        "Lump sum pehle se taiyar hai",
+        "Tax-free return chahiye"
       ],
       "watch": [
-        "Interest is taxable every year, even if you receive it at maturity",
-        "Compare with a SIP if your horizon is over 5 years"
+        "Interest har saal taxable hai, chahe maturity par mile",
+        "Horizon 5 saal se zyada ho to SIP se compare karo"
       ],
       "related": [
         "fd",
@@ -1631,31 +1631,31 @@ window.FHLearnContent = {
       "id": "retirement-corpus",
       "category": "retirement",
       "instrument": "Retirement corpus",
-      "title": "How much corpus do you actually need?",
-      "oneLine": "Corpus = annual expenses at retirement, divided by a real return you can rely on, adjusted for inflation.",
+      "title": "Retirement ke liye asal me kitna corpus chahiye?",
+      "oneLine": "Corpus = retirement ke waqt ka saalana kharch, us real return se bhaag jo aap bharosa kar sakein, inflation ka hisab lagakar.",
       "how": [
-        "Start with today monthly expenses, add inflation until retirement, then multiply by the number of years you will need income.",
-        "The safe rule of thumb is 25 to 30 times your annual expenses, which assumes a 4% withdrawal rate.",
-        "The gap between your expenses and your corpus is what your SIP must fill. Start early and the monthly number shrinks dramatically.",
-        "Medical inflation runs higher than headline inflation, so keep a separate buffer."
+        "Aaj ke mahine ke kharch se shuru karo, retirement tak inflation jodo, phir us number ko un saalon se guna karo jitne saal income chahiye.",
+        "Safe rule of thumb saalana kharch ka 25 se 30 guna hai, jo 4% withdrawal rate maanta hai.",
+        "Aapke kharch aur corpus ka gap wahi hai jo aapke SIP ko bharna hai. Jaldi shuru karo to mahine ka number bahut kam ho jata hai.",
+        "Medical inflation headline se zyada hota hai, isliye alag buffer rakho."
       ],
       "numbers": {
-        "text": "35,000 monthly expenses today, 6% inflation and 31 years to retirement needs a corpus of about 6.6 crore.",
+        "text": "Aaj ₹35,000 mahina kharch, 6% inflation, retirement 31 saal door: lagbhag ₹6.6 crore ka corpus chahiye.",
         "toolId": "retirement"
       },
       "suits": [
-        "Anyone with 10+ years to retirement",
-        "Checking whether your SIP is enough",
-        "Planning a FIRE number"
+        "Retirement se 10+ saal door",
+        "Dekhna hai aapka SIP kaafi hai ya nahi",
+        "FIRE number plan karna hai"
       ],
       "notSuits": [
-        "Using a single return assumption for 30 years without review",
-        "Ignoring health cover"
+        "30 saal tak ek hi return assumption bina review ke",
+        "Health cover ignore karna"
       ],
       "watch": [
-        "Post-retirement return matters as much as the corpus",
-        "Review every 3 years",
-        "Keep 2 years of expenses liquid in retirement"
+        "Retirement ke baad ka return bhi corpus jitna maayne rakhta hai",
+        "Har 3 saal me review karo",
+        "Retirement me 2 saal ka kharch liquid rakho"
       ],
       "related": [
         "nps",
@@ -1666,29 +1666,29 @@ window.FHLearnContent = {
       "id": "salary-negotiation",
       "category": "salary",
       "instrument": "Salary negotiation",
-      "title": "Negotiate fixed pay, not CTC",
-      "oneLine": "CTC includes employer PF and gratuity. Variable pay may never arrive. Ask for fixed.",
+      "title": "CTC nahi, fixed pay negotiate karo",
+      "oneLine": "CTC me employer PF aur gratuity bhi hote hain. Variable pay kabhi na aaye. Fixed maango.",
       "how": [
-        "Get the full breakdown in writing before you accept: basic, HRA, special allowance, variable, joining bonus, employer PF and gratuity.",
-        "A high CTC with 20% variable can pay much less every month than a lower CTC that is all fixed. Compare in-hand, not the headline.",
-        "Ask for a higher fixed component instead of a bigger variable. Fixed pay also raises PF and gratuity, which are computed on basic.",
-        "Joining bonuses are one-time. Do not treat them as part of your monthly budget or your home-loan eligibility."
+        "Ha bolne se pehle poora breakup likh kar lo: basic, HRA, special allowance, variable, joining bonus, employer PF aur gratuity.",
+        "20% variable wala high CTC har mahine kam de sakta hai, poori fixed wale kam CTC se. In-hand compare karo, headline nahi.",
+        "Bade variable ke bajaye zyada fixed maango. Fixed pay se PF aur gratuity bhi badhte hain, kyunki wo basic par bante hain.",
+        "Joining bonus ek baar milta hai. Ise mahine ke budget ya home loan eligibility me na gino."
       ],
       "numbers": {
-        "text": "₹18 lakh CTC with 20% variable versus ₹16 lakh all-fixed: monthly in-hand can differ by ₹15,000+, and the variable may pay zero if targets are missed.",
+        "text": "₹18 lakh CTC me 20% variable versus ₹16 lakh poori fixed: mahine ka in-hand ₹15,000+ alag ho sakta hai, aur target miss hone par variable zero.",
         "toolId": "ctc-inhand"
       },
       "suits": [
-        "You have an offer in hand",
-        "You are switching jobs for a hike"
+        "Haath me offer hai",
+        "Job badal kar hike le rahe ho"
       ],
       "notSuits": [
-        "You are a freelancer negotiating project rates"
+        "Aap freelancer ho aur project rate negotiate karte ho"
       ],
       "watch": [
-        "Verbal promises mean nothing without a letter",
-        "A hike on CTC can be smaller on fixed pay",
-        "Notice-period buyout terms matter"
+        "Letter ke bina zubaani vaade kuch nahi",
+        "CTC par hike, fixed par kam ho sakti hai",
+        "Notice-period buyout ki shartein maayne rakhti hain"
       ],
       "related": [
         "ctc",
@@ -1699,29 +1699,29 @@ window.FHLearnContent = {
       "id": "salary-structure",
       "category": "salary",
       "instrument": "Salary structure",
-      "title": "Salary structure: why CTC is not your salary",
-      "oneLine": "CTC includes the employer's PF and gratuity — money you never see in your bank account this month.",
+      "title": "Salary structure: CTC aapki salary kyun nahi hai",
+      "oneLine": "CTC me employer ka PF aur gratuity bhi hai — wo paisa jo is mahine aapke bank me nahi aata.",
       "how": [
-        "CTC = gross salary + employer PF + gratuity + insurance premiums. Your in-hand is gross minus employee PF, professional tax, TDS and any salary components paid later.",
-        "Basic is usually 40–50% of CTC. A higher basic means more PF (good for retirement, less cash now) and more HRA exemption if you rent.",
-        "Variable pay and joining bonuses are usually conditional. Treat them as zero when planning a monthly budget or a home loan EMI.",
-        "When comparing offers, compare in-hand and total fixed pay — not CTC. A ₹2 lakh higher CTC with a big variable component can pay less every month."
+        "CTC = gross salary + employer PF + gratuity + insurance premium. Aapka in-hand = gross minus employee PF, professional tax, TDS aur baad me milne wale components.",
+        "Basic aksar CTC ka 40-50% hota hai. Zyada basic matlab zyada PF (retirement ke liye acha, abhi kam cash) aur kiraya dete ho to zyada HRA chhoot.",
+        "Variable pay aur joining bonus aksar conditional hote hain. Mahine ka budget ya home loan EMI plan karte waqt inhe zero maano.",
+        "Offers compare karte waqt in-hand aur total fixed pay compare karo — CTC nahi. ₹2 lakh zyada CTC me bada variable ho to har mahine kam mil sakta hai."
       ],
       "numbers": {
-        "text": "₹12 lakh CTC with 40% basic: in-hand is roughly ₹85,000–90,000 a month after PF and tax. The gap of ₹10,000+ is PF, gratuity and insurance — savings, not loss.",
+        "text": "₹12 lakh CTC, 40% basic: PF aur tax ke baad in-hand lagbhag ₹85,000-90,000 mahina. ₹10,000+ ka gap PF, gratuity aur insurance hai — bachat hai, nuksan nahi.",
         "toolId": "ctc-inhand"
       },
       "suits": [
-        "You are comparing two job offers",
-        "You are planning a home loan on your salary"
+        "Do job offers compare kar rahe ho",
+        "Salary par home loan plan kar rahe ho"
       ],
       "notSuits": [
-        "You are a freelancer or business owner — income works differently"
+        "Aap freelancer ya business owner ho — income alag tarah chalti hai"
       ],
       "watch": [
-        "Gratuity is paid only after 5 years of service",
-        "A high basic reduces take-home but raises retirement savings",
-        "Reimbursements are tax-free only with bills"
+        "Gratuity 5 saal service ke baad hi milti hai",
+        "Zyada basic take-home kam karta hai par retirement bachat badhata hai",
+        "Reimbursement sirf bills ke saath tax-free hote hain"
       ],
       "related": [
         "ctc",
@@ -1732,31 +1732,31 @@ window.FHLearnContent = {
       "id": "scss",
       "category": "savings",
       "instrument": "Senior Citizens Savings Scheme",
-      "title": "SCSS: quarterly income for 60+",
-      "oneLine": "A five-year deposit for people aged 60 and above that pays interest every quarter, with a 80C benefit.",
+      "title": "SCSS: 60+ walon ke liye quarterly income",
+      "oneLine": "60 ya usse zyada umar walon ke liye 5 saal ki deposit jo har quarter interest deti hai, 80C fayde ke saath.",
       "how": [
-        "Anyone aged 60 or above can open one, and early retirees between 55 and 60 can open with retirement benefits. The deposit limit is 30 lakh.",
-        "Interest is paid every quarter at a fixed rate and is fully taxable at your slab. TDS applies above the threshold.",
-        "The term is 5 years and can be extended once for 3 more years.",
-        "The deposit qualifies under Section 80C in the year you open it, if you use the old regime."
+        "60 ya usse zyada umar koi bhi khol sakta hai, aur 55-60 ke beech early retiree retirement benefits ke saath khol sakte hain. Deposit limit ₹30 lakh.",
+        "Interest har quarter fix rate par milta hai aur aapke slab par poora taxable. Threshold ke upar TDS lagta hai.",
+        "Term 5 saal hai aur ek baar 3 saal ke liye badha sakte ho.",
+        "Purana regime me kholte saal Section 80C me aata hai."
       ],
       "numbers": {
-        "text": "10,00,000 at 8.2% pays about 20,500 every quarter, and that interest is taxed at your slab.",
+        "text": "₹10,00,000, 8.2% par: har quarter lagbhag ₹20,500, aur wo interest aapke slab par taxable.",
         "toolId": "scss"
       },
       "suits": [
-        "A retiree who wants regular income",
-        "You want the highest small-savings rate",
-        "You have a lump sum after retirement"
+        "Retiree jo regular income chahta hai",
+        "Sabse zyada small-savings rate chahiye",
+        "Retirement ke baad ek rakam hai"
       ],
       "notSuits": [
-        "You are below 60 and not an early retiree",
-        "You do not need regular payouts"
+        "Aap 60 se kam ho aur early retiree nahi",
+        "Regular payout ki zaroorat nahi"
       ],
       "watch": [
-        "Premature closure has a penalty in the first year",
-        "Interest is taxable, so plan TDS",
-        "Only one account per person"
+        "Pehle saal premature closure par penalty",
+        "Interest taxable hai, TDS plan karo",
+        "Ek vyakti ka ek hi account"
       ],
       "related": [
         "mis",
@@ -1767,31 +1767,31 @@ window.FHLearnContent = {
       "id": "sip",
       "category": "invest",
       "instrument": "SIP",
-      "title": "SIP: investing a fixed amount every month",
-      "oneLine": "A fixed monthly investment into a mutual fund, which averages your purchase price over time.",
+      "title": "SIP: har mahine fix rakam invest karna",
+      "oneLine": "Mutual fund me har mahine fix investment, jo samay ke saath aapki kharid ka average nikalta hai.",
       "how": [
-        "You choose a fund and an amount, and it is debited on a fixed date each month. You get units at that day's NAV.",
-        "When prices fall you buy more units, and when they rise you buy fewer. Over time this averages your cost.",
-        "A SIP is a method, not a product. What you own is still a mutual fund, with market risk.",
-        "Gains are taxed as capital gains: equity LTCG above 1.25 lakh at 12.5% after one year, and 20% STCG within a year."
+        "Aap fund aur rakam chunte ho, aur wo har mahine fix date par kat jati hai. Us din ki NAV par units milti hain.",
+        "Kimtein girti hain to zyada units milti hain, badhti hain to kam. Samay ke saath ye aapka average cost ban jata hai.",
+        "SIP ek tarika hai, product nahi. Aapke paas mutual fund hi hota hai, market risk ke saath.",
+        "Gain par capital gains tax: equity me ek saal baad ₹1.25 lakh se upar LTCG 12.5%, ek saal ke andar STCG 20%."
       ],
       "numbers": {
-        "text": "10,000 a month at an assumed 12% becomes about 23 lakh in 10 years, of which 12 lakh is your money.",
+        "text": "₹10,000 mahina, maan lo 12%: 10 saal me lagbhag ₹23 lakh, jisme ₹12 lakh aapka paisa.",
         "toolId": "sip"
       },
       "suits": [
-        "Salaried investors building a corpus",
-        "Long horizons of 7 years or more",
-        "Anyone who wants to avoid timing the market"
+        "Salaried investors jo corpus bana rahe hain",
+        "7 saal ya zyada ka samay",
+        "Jo market timing se bachna chahte hain"
       ],
       "notSuits": [
-        "Money needed within 2 to 3 years",
-        "Anyone who cannot tolerate a fall in value"
+        "2-3 saal me paisa chahiye",
+        "Girawat dekh kar beche bina nahi reh sakte"
       ],
       "watch": [
-        "A 12% return is an assumption, not a promise",
-        "Step up the amount as income rises",
-        "Review the fund, not just the return"
+        "12% return anumaan hai, vaada nahi",
+        "Income badhne par amount step-up karo",
+        "Sirf return nahi, fund bhi review karo"
       ],
       "related": [
         "lumpsum",
@@ -1802,29 +1802,29 @@ window.FHLearnContent = {
       "id": "sip-vs-lumpsum",
       "category": "invest",
       "instrument": "SIP vs lumpsum",
-      "title": "SIP vs lumpsum: which one actually wins",
-      "oneLine": "SIP averages your buying price. Lumpsum wins only if the market rises and you can hold through a fall.",
+      "title": "SIP vs lumpsum: asal me kaun jeetta hai",
+      "oneLine": "SIP aapki kharid ka average nikalta hai. Lumpsum tabhi jeetta hai jab market upar jaye aur aap girawat seh sako.",
       "how": [
-        "A SIP invests a fixed amount every month. You buy more units when prices are low and fewer when they are high, so your average cost smooths out.",
-        "A lumpsum invests everything on one day. If the market rises from there, it wins — because all the money stays invested for the full period.",
-        "The comparison is often unfair: a ₹12 lakh lumpsum and a ₹10,000 monthly SIP both put in ₹12 lakh, but the lumpsum money is invested for years longer.",
-        "If you have a large amount and are nervous about timing, an STP moves it from a debt fund into equity over 6–12 months — the middle path."
+        "SIP har mahine fix rakam lagata hai. Kimat kam ho to zyada units, zyada ho to kam — average cost smooth ho jata hai.",
+        "Lumpsum ek din sab lagata hai. Agar market wahan se upar gaya to wo jeetta hai — kyunki poora paisa poori avadhi invested rehta hai.",
+        "Comparison aksar na-insaafi wala hota hai: ₹12 lakh lumpsum aur ₹10,000 mahine ka SIP dono ₹12 lakh daalte hain, par lumpsum ka paisa kai saal zyada invested rehta hai.",
+        "Badi rakam hai aur timing ka dar hai to STP use karo — 6-12 mahine me debt fund se equity me shift — beech ka rasta."
       ],
       "numbers": {
-        "text": "₹12 lakh invested at once at 12% for 10 years grows to about ₹37 lakh. ₹10,000 a month for the same 10 years grows to about ₹23 lakh — the same money, invested later.",
+        "text": "₹12 lakh ek saath 12% par 10 saal: lagbhag ₹37 lakh. Wahi 10 saal me ₹10,000 mahina: lagbhag ₹23 lakh — wahi paisa, par baad me lagaya.",
         "toolId": "lumpsum"
       },
       "suits": [
-        "You received a bonus or maturity amount",
-        "You want to remove timing decisions"
+        "Bonus ya maturity ka paisa mila hai",
+        "Timing ka faisla hatana hai"
       ],
       "notSuits": [
-        "You have no emergency fund yet — build that first"
+        "Emergency fund abhi nahi hai — pehle wo banao"
       ],
       "watch": [
-        "A SIP in a falling market still shows a loss for months",
-        "Stopping the SIP during a crash locks in the loss",
-        "Past SIP returns are not a promise"
+        "Girte market me SIP kuch mahine loss dikhati hai",
+        "Crash me SIP band karne se loss pakka ho jata hai",
+        "Pichhle SIP returns vaada nahi hain"
       ],
       "related": [
         "sip",
@@ -1835,31 +1835,31 @@ window.FHLearnContent = {
       "id": "ssy",
       "category": "savings",
       "instrument": "Sukanya Samriddhi Yojana",
-      "title": "SSY: a daughter savings account",
-      "oneLine": "A government scheme for a girl child under 10, with the highest small-savings rate and fully tax-free returns.",
+      "title": "SSY: beti ka savings account",
+      "oneLine": "10 saal se kam umar ki beti ke liye sarkari scheme, sabse zyada small-savings rate aur poora tax-free return.",
       "how": [
-        "The account is opened for a girl below 10 years. Deposits run for 15 years, and the account matures 21 years after opening.",
-        "You can deposit 250 to 1.5 lakh a year. Interest compounds annually and is fully exempt, along with the deposit and maturity amount.",
-        "Up to 50% can be withdrawn for higher education once the girl turns 18. The account can be closed early for marriage after 18.",
-        "One account per girl, and a family can open for up to two girls (three in the case of twins)."
+        "Account 10 saal se kam umar ki beti ke liye khulta hai. Deposit 15 saal tak, aur account kholne ke 21 saal baad mature hota hai.",
+        "Saal me ₹250 se ₹1.5 lakh tak jama kar sakte ho. Interest saalana compound hota hai aur poora exempt — deposit aur maturity amount ke saath.",
+        "Beti 18 ki ho jaye to higher education ke liye 50% tak nikal sakte ho. 18 ke baad shaadi ke liye jaldi band kar sakte ho.",
+        "Ek beti ka ek account, aur parivaar do betiyon tak khol sakta hai (twins me teen)."
       ],
       "numbers": {
-        "text": "1,00,000 a year for 15 years at 8.2% becomes roughly 48 lakh at the 21-year mark, entirely tax-free.",
+        "text": "15 saal tak har saal ₹1,00,000, 8.2% par: 21 saal par lagbhag ₹48 lakh, poora tax-free.",
         "toolId": "ssy"
       },
       "suits": [
-        "A daughter under 10 years old",
-        "A 15 to 21 year horizon",
-        "You want the safest option with the best rate"
+        "10 saal se kam umar ki beti hai",
+        "15 se 21 saal ka samay hai",
+        "Sabse safe option sabse achhe rate ke saath chahiye"
       ],
       "notSuits": [
-        "The girl is already above 10",
-        "You need money before 15 years"
+        "Beti 10 se upar ho chuki hai",
+        "15 saal se pehle paisa chahiye"
       ],
       "watch": [
-        "Deposits after 15 years do not earn the scheme rate",
-        "Rate is revised quarterly",
-        "Keep the birth certificate and guardian documents safe"
+        "15 saal ke baad deposit par scheme rate nahi milta",
+        "Rate har quarter revise hota hai",
+        "Birth certificate aur guardian documents sambhalo"
       ],
       "related": [
         "ppf",
@@ -1870,30 +1870,30 @@ window.FHLearnContent = {
       "id": "stepup-sip",
       "category": "invest",
       "instrument": "Step-up SIP",
-      "title": "Step-up SIP: raise your investment with your salary",
-      "oneLine": "Increase your SIP by a fixed percentage every year instead of keeping it flat for a decade.",
+      "title": "Step-up SIP: salary ke saath investment badhao",
+      "oneLine": "Har saal SIP ek fix percentage badhao, ek hi rakam par dashak tak mat chhodo.",
       "how": [
-        "A ₹10,000 SIP stepped up 10% every year invests far more over 20 years than a flat ₹10,000, because your income usually rises too.",
-        "The step-up happens automatically on a chosen date. Set it at 5–10% — enough to matter, small enough that you do not stop it in a tight month.",
-        "This is the single easiest fix for people whose SIP has not changed in five years while their salary has doubled.",
-        "Keep the step-up below your expected annual raise, so a bad year does not force you to pause the SIP entirely."
+        "₹10,000 ki SIP har saal 10% badhe to 20 saal me flat ₹10,000 se kaafi zyada invest hota hai, kyunki income bhi aksar badhti hai.",
+        "Step-up chuni hui date par apne aap hota hai. 5-10% rakho — itna ki farak dikhe, itna kam ki tight mahine me band na karna pade.",
+        "Jinki SIP paanch saal se nahi badli aur salary dugni ho gayi, unke liye sabse aasan sudhaar yahi hai.",
+        "Step-up expected saalana raise se kam rakho, taaki bura saal SIP poori tarah rokne par majboor na kare."
       ],
       "numbers": {
-        "text": "₹10,000 a month at 12% for 20 years: flat SIP gives about ₹99 lakh. A 10% yearly step-up gives about ₹2.5 crore for the same starting amount.",
+        "text": "₹10,000 mahina, 12%, 20 saal: flat SIP lagbhag ₹99 lakh. 10% saalana step-up se lagbhag ₹2.5 crore, utni hi shuruaati rakam par.",
         "toolId": "stepup-sip"
       },
       "suits": [
-        "Your income rises every year",
-        "Your SIP amount has not changed in 3+ years"
+        "Income har saal badhti hai",
+        "SIP ki rakam 3+ saal se nahi badli"
       ],
       "notSuits": [
-        "Your income is irregular or falling",
-        "You have not yet built an emergency fund"
+        "Income aniyamit hai ya gir rahi hai",
+        "Emergency fund abhi nahi bana"
       ],
       "watch": [
-        "A step-up you cannot sustain is worse than a smaller flat SIP",
-        "Review the step-up every year, not every five",
-        "Do not step up by borrowing"
+        "Jo step-up aap nibha nahi sakte wo chhoti flat SIP se bura hai",
+        "Step-up har saal review karo, paanch saal me nahi",
+        "Udhaar le kar step-up na karo"
       ],
       "related": [
         "sip",
@@ -1904,29 +1904,29 @@ window.FHLearnContent = {
       "id": "swp",
       "category": "invest",
       "instrument": "SWP",
-      "title": "SWP: turning a corpus into a monthly income",
-      "oneLine": "A systematic withdrawal plan sells a fixed amount from your fund every month, instead of paying you interest.",
+      "title": "SWP: corpus ko mahine ki income me badalna",
+      "oneLine": "Systematic withdrawal plan har mahine fund se fix rakam bechta hai — interest dene ke bajaye.",
       "how": [
-        "You invest a lump sum and set a monthly withdrawal. Units are sold each month to fund it, so the balance keeps changing with the market.",
-        "A safe withdrawal rate for a long retirement is usually considered 4–6% a year. Withdrawing 10% a year from a volatile fund can empty it during a bad market phase.",
-        "The sequence of returns matters: two portfolios with the same average return can end very differently depending on whether the bad years come first.",
-        "Each withdrawal may trigger capital gains tax. Equity gains above ₹1.25 lakh a year are taxed at 12.5% long-term, so plan withdrawals across financial years."
+        "Ek rakam invest karke mahine ki withdrawal set karte ho. Har mahine units bikte hain, isliye balance market ke saath badalta rehta hai.",
+        "Lambe retirement ke liye safe withdrawal rate aam taur par 4-6% saalana maana jata hai. Volatile fund se 10% saalana nikalna bure market phase me corpus khaali kar sakta hai.",
+        "Returns ka order maayne rakhta hai: do portfolios jinka average return same ho, bure saal pehle aayein to anjaam bilkul alag ho sakta hai.",
+        "Har withdrawal par capital gains tax lag sakta hai. Equity me saal me ₹1.25 lakh se upar long-term gain par 12.5%, isliye withdrawal financial years me baanto."
       ],
       "numbers": {
-        "text": "₹50 lakh at 9% with ₹30,000 a month withdrawn lasts about 22 years if returns are steady. Two bad years at the start can cut that by 4–5 years.",
+        "text": "₹50 lakh, 9% par, ₹30,000 mahina withdrawal: returns steady hon to lagbhag 22 saal chalta hai. Shuruaat me do bure saal isse 4-5 saal kam kar sakte hain.",
         "toolId": "swp"
       },
       "suits": [
-        "You have a corpus and need regular income",
-        "You want control over how much you withdraw each month"
+        "Corpus hai aur regular income chahiye",
+        "Har mahine kitna nikalna hai uska control chahiye"
       ],
       "notSuits": [
-        "You need a guaranteed fixed income — an annuity does that better"
+        "Guaranteed fixed income chahiye — annuity wo behtar karti hai"
       ],
       "watch": [
-        "Withdrawing too fast in a falling market locks in losses",
-        "Tax applies to each withdrawal, not just the profit",
-        "Do not confuse SWP with a pension"
+        "Girte market me tez withdrawal loss pakka karta hai",
+        "Tax har withdrawal par lagta hai, sirf profit par nahi",
+        "SWP ko pension na samjho"
       ],
       "related": [
         "retirement-corpus",
@@ -1937,29 +1937,29 @@ window.FHLearnContent = {
       "id": "tax-notice",
       "category": "tax",
       "instrument": "Tax notice",
-      "title": "Got an income tax notice? Read it before you panic",
-      "oneLine": "Most notices are information mismatches, not accusations — reply within the deadline with proof.",
+      "title": "Income tax notice aaya? Ghabrane se pehle padho",
+      "oneLine": "Zyadatar notices jaankari ka mismatch hote hain, aarop nahi — deadline me proof ke saath jawab do.",
       "how": [
-        "Check the notice type first. A 143(1) intimation is usually a small mismatch; 139(9) means your return was defective; 148 is a reassessment and needs professional help.",
-        "Open the e-proceedings tab on the income tax portal and see exactly what is being asked. The deadline is written there — usually 15–30 days.",
-        "Common causes: interest income not reported, TDS mismatch with Form 26AS/AIS, or a deduction claimed without proof.",
-        "Reply with documents, not explanations. Form 16, bank interest certificates, rent receipts and the deduction proofs usually close a mismatch notice."
+        "Pehle notice ka type dekho. 143(1) intimation aksar chhota mismatch hota hai; 139(9) matlab return defective; 148 reassessment hai aur usme professional madad chahiye.",
+        "Income tax portal par e-proceedings tab kholo aur dekho kya poochha gaya hai. Deadline wahin likhi hoti hai — aam taur par 15-30 din.",
+        "Aam karan: interest income report nahi hui, Form 26AS/AIS se TDS mismatch, ya bina proof deduction claim.",
+        "Documents se jawab do, bhashan se nahi. Form 16, bank interest certificate, rent receipts aur deduction proof aksar mismatch notice band kar dete hain."
       ],
       "numbers": {
-        "text": "A ₹50,000 TDS mismatch is often closed by uploading Form 16 and the bank interest certificate — no tax, just proof.",
+        "text": "₹50,000 ka TDS mismatch aksar Form 16 aur bank interest certificate upload karke band ho jata hai — tax nahi, sirf proof.",
         "toolId": "income-tax"
       },
       "suits": [
-        "You received any notice on the portal",
-        "Your AIS shows income you did not report"
+        "Portal par koi notice aaya hai",
+        "AIS me aisi income dikh rahi hai jo aapne report nahi ki"
       ],
       "notSuits": [
-        "You have ignored it for months — get help quickly"
+        "Mahino se ignore kiya hai — jaldi madad lo"
       ],
       "watch": [
-        "Do not ignore a notice; penalties grow",
-        "Reply only on the portal, not to random emails",
-        "Keep the acknowledgement of every submission"
+        "Notice ignore na karo; penalty badhti hai",
+        "Sirf portal par jawab do, random email par nahi",
+        "Har submission ka acknowledgement sambhalo"
       ],
       "related": [
         "itr-filing",
@@ -1970,31 +1970,31 @@ window.FHLearnContent = {
       "id": "tax-regime",
       "category": "tax",
       "instrument": "Old vs New Tax Regime",
-      "title": "Old vs new regime: the 2026 reality",
-      "oneLine": "The new regime is the default and gives lower rates but almost no deductions. Most deductions like 80C only help in the old regime.",
+      "title": "Purana vs naya regime: 2026 ki haqeeqat",
+      "oneLine": "Naya regime default hai aur kam rate deta hai par lagbhag koi deduction nahi. 80C jaise zyadatar deductions sirf purane regime me fayda dete hain.",
       "how": [
-        "Under the new regime you get lower slab rates and a higher basic exemption, but you give up most deductions, including 80C, 80D and HRA.",
-        "Under the old regime the rates are higher, but you can subtract 80C, 80D, HRA and home loan interest before tax is calculated.",
-        "Because the new regime is the default, \"invest 1.5 lakh in ELSS to save tax\" is no longer good advice for most salaried people. PPF and ELSS are still fine as savings, just not as a tax move.",
-        "The old regime can still win if your deductions are large, usually from high rent or a big home loan interest bill. It is a calculation, not a default."
+        "Naye regime me slab rate kam aur basic exemption zyada hai, par 80C, 80D aur HRA samet zyadatar deductions chhoot jate hain.",
+        "Purane regime me rate zyada hai, par tax nikalne se pehle 80C, 80D, HRA aur home loan interest ghata sakte ho.",
+        "Naya regime default hone ki wajah se 'tax bachane ke liye ELSS me 1.5 lakh daalo' ab zyadatar salaried logon ke liye sahi salah nahi. PPF aur ELSS bachat ke liye theek hain, tax move ke liye nahi.",
+        "Purana regime tab bhi jeet sakta hai jab deductions bade hon, aksar zyada rent ya bade home loan interest se. Ye hisab hai, default nahi."
       ],
       "numbers": {
-        "text": "Run your own income and deductions in the Income Tax tool, once under each regime, and compare the tax.",
+        "text": "Apni income aur deductions Income Tax tool me ek baar har regime me daal kar tax compare karo.",
         "toolId": "income-tax"
       },
       "suits": [
-        "Checking which regime is cheaper for you this year",
-        "Salaried users with HRA or home loan interest",
-        "Anyone told to \"invest for tax saving\""
+        "Is saal kaunsa regime sasta hai wo dekhna hai",
+        "HRA ya home loan interest wale salaried log",
+        "Jinko 'tax saving ke liye invest karo' bola gaya hai"
       ],
       "notSuits": [
-        "Do not copy someone else's choice: it depends on your numbers",
-        "Do not skip deductions you actually have"
+        "Kisi aur ka chunav na copy karo: aapke numbers par depend karta hai",
+        "Jo deduction sach me hai use na chhodo"
       ],
       "watch": [
-        "Slabs and rebate limits change every Budget",
-        "Employer NPS contribution is deductible in both regimes",
-        "Keep proofs if you claim deductions"
+        "Slabs aur rebate limit har Budget me badalte hain",
+        "Employer NPS contribution dono regimes me deductible hai",
+        "Deduction claim karo to proof rakho"
       ],
       "related": [
         "ppf",
@@ -2005,30 +2005,30 @@ window.FHLearnContent = {
       "id": "tax-saver-fd",
       "category": "savings",
       "instrument": "Tax saver FD",
-      "title": "Tax saver FD: 80C deduction with a 5-year lock",
-      "oneLine": "A fixed deposit that gives a Section 80C deduction — but the interest is still taxed, and the money is locked for 5 years.",
+      "title": "Tax saver FD: 80C deduction, 5 saal ka lock",
+      "oneLine": "Wo fixed deposit jo Section 80C deduction deti hai — par interest par tax phir bhi lagta hai, aur paisa 5 saal locked.",
       "how": [
-        "You get a deduction up to ₹1.5 lakh under 80C in the old regime. The FD runs 5 years and cannot be broken early, not even with a penalty.",
-        "Interest is taxable at your slab every year, and TDS applies. So the effective return at a 30% slab is roughly the rate minus 30%.",
-        "Compare with ELSS: same 80C benefit, 3-year lock-in, market-linked returns, and gains taxed at 12.5% above ₹1.25 lakh. ELSS usually wins over 5+ years, but with market risk.",
-        "If you are on the new regime, there is no 80C benefit — a normal FD or a debt fund makes more sense."
+        "Purane regime me 80C me ₹1.5 lakh tak deduction. FD 5 saal ki hoti hai aur jaldi nahi toot sakti, penalty de kar bhi nahi.",
+        "Interest har saal aapke slab par taxable, aur TDS lagta hai. To 30% slab par asli return lagbhag rate minus 30%.",
+        "ELSS se compare karo: wahi 80C fayda, 3 saal lock-in, market se juda return, aur ₹1.25 lakh se upar gain par 12.5%. 5+ saal me ELSS aksar jeetta hai, par market risk ke saath.",
+        "Naye regime me 80C ka fayda nahi — normal FD ya debt fund zyada samajhdari hai."
       ],
       "numbers": {
-        "text": "₹1.5 lakh at 7% for 5 years: maturity ≈ ₹2.10 lakh, interest ₹60,000. At a 30% slab, tax on interest is about ₹18,000, so the post-tax value is roughly ₹1.92 lakh — about 5% a year.",
+        "text": "₹1.5 lakh, 7%, 5 saal: maturity lagbhag ₹2.10 lakh, interest ₹60,000. 30% slab par interest par tax lagbhag ₹18,000, to post-tax value lagbhag ₹1.92 lakh — saalana lagbhag 5%.",
         "toolId": "tax-saver-fd"
       },
       "suits": [
-        "You are on the old regime and have unused 80C limit",
-        "You want zero market risk with a tax benefit"
+        "Purana regime use karte ho aur 80C limit bachi hai",
+        "Zero market risk chahiye tax fayde ke saath"
       ],
       "notSuits": [
-        "You are on the new regime",
-        "You may need the money within 5 years"
+        "Naya regime use karte ho",
+        "5 saal me paisa chahiye"
       ],
       "watch": [
-        "The 5-year lock is absolute",
-        "Interest is taxed every year, not at maturity",
-        "Do not buy it only for the deduction — compare the post-tax return"
+        "5 saal ka lock pakka hai",
+        "Interest har saal taxable hai, maturity par nahi",
+        "Sirf deduction ke liye na kharido — post-tax return compare karo"
       ],
       "related": [
         "elss",
@@ -2039,30 +2039,30 @@ window.FHLearnContent = {
       "id": "term-insurance",
       "category": "basics",
       "instrument": "Term insurance",
-      "title": "Term insurance: pure protection, nothing else",
-      "oneLine": "A large cover for a small premium. If you die during the term, your family gets the money. No maturity value.",
+      "title": "Term insurance: sirf protection, aur kuch nahi",
+      "oneLine": "Kam premium me bada cover. Term me aap na rahe to parivaar ko paisa milta hai. Maturity par kuch nahi milta.",
       "how": [
-        "A 30-year-old non-smoker can get about ₹1 crore of cover for roughly ₹10,000–15,000 a year for 30 years. The premium is low because there is no investment component.",
-        "Cover should be 10–15 times your annual income plus your outstanding loans. If you earn ₹12 lakh and have a ₹40 lakh home loan, you need about ₹1.5–2 crore.",
-        "Buy it early: the premium is locked at your age and health at purchase. Buying at 40 instead of 30 can cost two to three times more for the same cover.",
-        "Declare everything honestly — smoking, health history, other policies. A claim can be rejected years later if the proposal form was wrong."
+        "30 saal ka non-smoker lagbhag ₹1 crore ka cover 30 saal ke liye ₹10,000-15,000 saalana me le sakta hai. Premium kam hai kyunki investment ka hissa nahi hai.",
+        "Cover aapki saalana income ka 10-15 guna plus chal rahe loans hona chahiye. ₹12 lakh kamate ho aur ₹40 lakh home loan hai to lagbhag ₹1.5-2 crore chahiye.",
+        "Jaldi lo: premium kharidte waqt ki umar aur health par lock hota hai. 40 par lene se 30 par lene se do-teen guna mehnga pad sakta hai.",
+        "Sab sach batao — smoking, health history, doosri policies. Proposal form galat ho to saalon baad claim reject ho sakta hai."
       ],
       "numbers": {
-        "text": "₹1 crore cover for a 30-year-old, 30-year term, costs roughly ₹12,000 a year — about 1% of the cover. The same cover at 45 can cost ₹35,000–45,000 a year.",
+        "text": "30 saal ke vyakti ka ₹1 crore cover, 30 saal: lagbhag ₹12,000 saalana — cover ka lagbhag 1%. Wahi cover 45 ki umar me ₹35,000-45,000 saalana pad sakta hai.",
         "toolId": "goal-planner"
       },
       "suits": [
-        "You have dependents who rely on your income",
-        "You have a home loan or other large liabilities"
+        "Aap par depend karne wale log hain",
+        "Home loan ya bade karz hain"
       ],
       "notSuits": [
-        "Nobody depends on your income and you have no debt",
-        "You are looking for savings or investment — that is a different product"
+        "Aapki income par koi depend nahi aur karz bhi nahi",
+        "Bachat ya investment chahiye — wo alag product hai"
       ],
       "watch": [
-        "ULIP and endowment plans mix insurance with investment and usually do both poorly",
-        "A rider that doubles the premium is rarely worth it",
-        "Claim settlement ratio alone does not tell you about a company's service"
+        "ULIP aur endowment insurance ko investment ke saath milate hain aur aksar dono me kamzor hote hain",
+        "Premium dugna karne wala rider aksar keemat ke laayak nahi",
+        "Sirf claim settlement ratio company ki service nahi batata"
       ],
       "related": [
         "health-insurance",
@@ -2073,27 +2073,27 @@ window.FHLearnContent = {
       "id": "upi-safety",
       "category": "basics",
       "instrument": "UPI safety",
-      "title": "UPI safety: the five rules that stop most frauds",
-      "oneLine": "Almost every UPI fraud works because the victim approved a request. Approving is never required to receive money.",
+      "title": "UPI safety: paanch rule jo zyadatar fraud rok dete hain",
+      "oneLine": "Lagbhag har UPI fraud isliye hota hai ki victim ne request approve kar di. Paise lene ke liye approve karna kabhi zaroori nahi hota.",
       "how": [
-        "Rule one: you never need to enter a PIN or approve a request to receive money. Any request to \"receive\" a payment is a fraud.",
-        "Rule two: a QR code is only for paying. Scanning a QR to receive a refund is a fraud pattern, not a feature.",
-        "Rule three: nobody from a bank, UPI app, police or government will ask for your PIN, OTP or screen share. Not ever.",
-        "Rule four: keep a separate UPI ID or bank account for online payments, with a small balance. Rule five: if money leaves wrongly, report in the app within 24 hours and call 1930 — the sooner you report, the better the chance of a freeze."
+        "Rule ek: paisa lene ke liye PIN dalna ya request approve karna kabhi nahi padta. 'Receive' karne ke liye koi request ho to wo fraud hai.",
+        "Rule do: QR code sirf paisa dene ke liye hota hai. Refund lene ke liye QR scan karna fraud ka pattern hai, feature nahi.",
+        "Rule teen: bank, UPI app, police ya government se koi bhi aapka PIN, OTP ya screen share nahi maangega. Kabhi nahi.",
+        "Rule chaar: online payment ke liye alag UPI ID ya bank account rakho, chhote balance ke saath. Rule paanch: paisa galat nikal jaye to 24 ghante me app me report karo aur 1930 par call karo — jitni jaldi report, freeze ka chance utna behtar."
       ],
       "numbers": {
-        "text": "RBI data shows the average fraud amount on UPI is in the tens of thousands, and recovery falls sharply after the first 24 hours.",
+        "text": "RBI ke data ke hisaab se UPI par average fraud rakam hazaaron me hai, aur pehle 24 ghante ke baad recovery tezi se girti hai.",
         "toolId": null
       },
       "suits": [
-        "Anyone using UPI daily",
-        "You pay strangers on marketplaces or social media"
+        "Jo roz UPI use karte hain",
+        "Marketplace ya social media par anjaanon ko pay karte ho"
       ],
       "notSuits": [],
       "watch": [
-        "\"Collect request\" from an unknown ID is a payment request, not a refund",
-        "Screen-sharing apps during a \"bank call\" give the fraudster your phone",
-        "A missed call from a bank number proves nothing — numbers can be spoofed"
+        "Anjaan ID se 'collect request' payment request hai, refund nahi",
+        "'Bank call' ke waqt screen-sharing app fraud ko aapka phone de deti hai",
+        "Bank ke number se missed call kuch sabit nahi karta — number spoof ho sakte hain"
       ],
       "related": [
         "credit-card-basics",
@@ -2104,31 +2104,31 @@ window.FHLearnContent = {
       "id": "xirr",
       "category": "invest",
       "instrument": "XIRR",
-      "title": "XIRR: the honest return number",
-      "oneLine": "XIRR gives one annual return for money invested on many different dates, like a SIP.",
+      "title": "XIRR: imaandaar return number",
+      "oneLine": "XIRR ek hi saalana return deta hai un paise ka jo alag-alag dates par lagaye gaye, jaise SIP.",
       "how": [
-        "CAGR works for a single lump sum. For SIPs, each instalment stays invested for a different length of time, so CAGR cannot be applied directly.",
-        "XIRR solves for the annual rate that makes all your cash flows add up to the current value.",
-        "It is the only fair way to compare a SIP with an FD or a lumpsum investment.",
-        "A SIP of 10,000 for 10 years totalling 12 lakh that becomes 23 lakh has an XIRR of about 12%, not 92%."
+        "CAGR ek hi lumpsum ke liye chalta hai. SIP me har kisht alag samay tak invested rehti hai, isliye CAGR seedha nahi lagta.",
+        "XIRR wo saalana rate nikalta hai jisse aapke saare cash flows ka jod aaj ki value ke barabar ho jaye.",
+        "SIP ko FD ya lumpsum se compare karne ka yahi ek imaandaar tarika hai.",
+        "10 saal tak ₹10,000 ki SIP, total ₹12 lakh, jo ₹23 lakh ban jaye — uska XIRR lagbhag 12% hai, 92% nahi."
       ],
       "numbers": {
-        "text": "Use the CAGR / XIRR tool to convert a total gain into an annual rate you can compare with any other option.",
+        "text": "CAGR / XIRR tool use karo aur total gain ko saalana rate me badlo, jise aap kisi bhi doosre option se compare kar sako.",
         "toolId": "cagr-xirr"
       },
       "suits": [
-        "Comparing SIP returns with FDs",
-        "Reviewing a portfolio with many purchases",
-        "Checking a fund fact sheet claim"
+        "SIP return ko FD se compare karna",
+        "Kai kharidon wale portfolio ka review",
+        "Fund factsheet ka claim check karna"
       ],
       "notSuits": [
-        "Comparing two investments over different periods without annualising",
-        "Using absolute returns for multi-year holdings"
+        "Do investments ko alag-alag avadhi me bina annualise kiye compare karna",
+        "Kai saal ke holding par absolute return use karna"
       ],
       "watch": [
-        "XIRR assumes reinvestment at the same rate",
-        "Include all cash flows, including withdrawals",
-        "Tax reduces the real number"
+        "XIRR same rate par reinvestment maan leta hai",
+        "Saare cash flows, withdrawals samet, dalo",
+        "Tax asli number kam kar deta hai"
       ],
       "related": [
         "sip",
@@ -2140,2130 +2140,4621 @@ window.FHLearnContent = {
 window.FHQuizData = {
   "advance-tax": [
     {
-      "q": "Advance tax applies when your tax liability is…",
+      "q": "Advance tax tab lagta hai jab aapka tax liability ho…",
       "options": [
-        "Above ₹1,000",
-        "Above ₹10,000 after TDS",
-        "Any amount"
+        "₹1,000 se upar",
+        "TDS ke baad ₹10,000 se upar",
+        "Koi bhi rakam"
       ],
       "a": 1,
-      "why": "₹10,000 or more of tax after TDS requires advance tax."
+      "why": "TDS ke baad ₹10,000 ya zyada tax bache to advance tax bharna padta hai."
     },
     {
-      "q": "The first instalment, due 15 June, is what percentage?",
+      "q": "Pehli kisht, 15 June tak, kitna percent hoti hai?",
       "options": [
         "10%",
         "15%",
         "45%"
       ],
       "a": 1,
-      "why": "15%, then 45% by September, 75% by December and 100% by March."
+      "why": "15%, phir September tak 45%, December tak 75% aur March tak 100%."
     },
     {
-      "q": "Paying late attracts interest of about…",
+      "q": "Late bharna lagbhag kitna interest laata hai…",
       "options": [
-        "1% per month",
-        "10% per month",
-        "Nothing"
+        "1% mahina",
+        "10% mahina",
+        "Kuch nahi"
       ],
       "a": 0,
-      "why": "Sections 234B and 234C charge roughly 1% a month."
+      "why": "Section 234B aur 234C lagbhag 1% mahina charge karte hain."
     }
   ],
   "budget-50-30-20": [
     {
-      "q": "In 50/30/20, the 20% is for…",
+      "q": "50/30/20 me 20% kis cheez ke liye hai…",
       "options": [
-        "Wants",
-        "Savings",
+        "Shauk",
+        "Bachat",
         "Rent"
       ],
       "a": 1,
-      "why": "Needs 50%, wants 30%, savings 20%."
+      "why": "Zaroorat 50%, shauk 30%, bachat 20%."
     },
     {
-      "q": "Home loan EMIs count as…",
+      "q": "Home loan EMI kis me ginti hai…",
       "options": [
-        "Wants",
-        "Needs",
-        "Savings"
+        "Shauk",
+        "Zaroorat",
+        "Bachat"
       ],
       "a": 1,
-      "why": "EMIs are a committed obligation, so they sit under needs."
+      "why": "EMI pehle se tay obligation hai, isliye wo needs me aati hai."
     },
     {
-      "q": "If needs cross 60% of income, the usual cause is…",
+      "q": "Needs 60% se upar chale jayein to aam wajah hoti hai…",
       "options": [
-        "Groceries",
-        "Rent or EMIs",
+        "Rashan",
+        "Rent ya EMI",
         "Subscriptions"
       ],
       "a": 1,
-      "why": "Housing and debt usually dominate; those are the levers that matter."
+      "why": "Ghar ka kiraya aur karz sabse bhaari hote hain — wahi asli lever hain."
     }
   ],
   "capital-gains-tax": [
     {
-      "q": "For equity, long-term means holding for more than…",
+      "q": "Equity me long-term ka matlab hai kitne time se zyada rakhna…",
       "options": [
-        "6 months",
-        "12 months",
-        "24 months"
+        "6 mahine",
+        "12 mahine",
+        "24 mahine"
       ],
       "a": 1,
-      "why": "Twelve months for equity shares and equity mutual funds."
+      "why": "Equity shares aur equity mutual funds me 12 mahine."
     },
     {
-      "q": "Equity long-term gains above ₹1.25 lakh are taxed at…",
+      "q": "Equity ke long-term gain ₹1.25 lakh se upar par tax kitna hai…",
       "options": [
         "10%",
         "12.5%",
         "30%"
       ],
       "a": 1,
-      "why": "12.5% on the gain above the ₹1.25 lakh annual exemption."
+      "why": "₹1.25 lakh saalana chhoot ke upar ke gain par 12.5%."
     },
     {
-      "q": "Debt fund gains are taxed…",
+      "q": "Debt fund ke gain par tax lagta hai…",
       "options": [
-        "At 12.5% if held 3 years",
-        "At your slab regardless of holding period",
-        "Not at all"
+        "3 saal rakho to 12.5%",
+        "Holding period chahe kuch bhi ho, aapke slab par",
+        "Bilkul nahi"
       ],
       "a": 1,
-      "why": "Debt funds follow slab rates now, whatever the holding period."
+      "why": "Debt funds par ab slab rate hi lagta hai, holding period koi bhi ho."
     }
   ],
   "credit-card-basics": [
     {
-      "q": "The interest-free period ends on…",
+      "q": "Interest-free period khatam hota hai…",
       "options": [
-        "The statement date",
-        "The payment due date",
-        "The purchase date"
+        "Statement date par",
+        "Payment due date par",
+        "Purchase date par"
       ],
       "a": 1,
-      "why": "Pay the full statement amount by the due date and you pay no interest."
+      "why": "Due date tak poora statement amount bharo to interest zero."
     },
     {
-      "q": "Paying only the minimum due means…",
+      "q": "Sirf minimum due bharna matlab…",
       "options": [
-        "No interest",
-        "Interest on the full outstanding from the purchase date",
-        "A small fixed fee"
+        "Koi interest nahi",
+        "Purchase date se poore outstanding par interest",
+        "Ek chhoti fix fee"
       ],
       "a": 1,
-      "why": "That is why minimum due is the most expensive habit on a card."
+      "why": "Isliye minimum due card ki sabse mehngi aadat hai."
     },
     {
-      "q": "Cash withdrawal on a credit card…",
+      "q": "Credit card se cash nikalna…",
       "options": [
-        "Is free",
-        "Has a fee plus interest from day one",
-        "Works like a purchase"
+        "Free hai",
+        "Fees alag aur pehle din se interest",
+        "Purchase jaisa hi hai"
       ],
       "a": 1,
-      "why": "There is no interest-free period on cash advances."
+      "why": "Cash advance par koi interest-free period nahi hota."
     }
   ],
   "credit-card-fraud": [
     {
-      "q": "To reverse an unauthorised card transaction, report within…",
+      "q": "Unauthorised card transaction reverse karane ke liye report karo…",
       "options": [
-        "3 working days",
-        "30 days",
-        "6 months"
+        "3 working days me",
+        "30 din me",
+        "6 mahine me"
       ],
       "a": 0,
-      "why": "Zero liability applies if you report within 3 working days."
+      "why": "3 working days me report karo to zero liability milti hai."
     },
     {
-      "q": "Which helpline handles financial cyber-fraud?",
+      "q": "Financial cyber-fraud ke liye kaunsi helpline hai?",
       "options": [
         "1930",
         "100",
         "181"
       ],
       "a": 0,
-      "why": "1930 is the national cyber-fraud reporting number."
+      "why": "1930 national cyber-fraud reporting number hai."
     },
     {
-      "q": "A caller claiming to be from your bank asks for the CVV. You should…",
+      "q": "Bank se hone ka dawa karne wala caller CVV maangta hai. Aapko…",
       "options": [
-        "Share it",
-        "Never share it",
-        "Share only 3 digits"
+        "Share karna chahiye",
+        "Kabhi share nahi karna",
+        "Sirf 3 digits share karna"
       ],
       "a": 1,
-      "why": "No bank asks for CVV, OTP or PIN — ever."
+      "why": "Koi bank CVV, OTP ya PIN kabhi nahi maangta."
     }
   ],
   "credit-score": [
     {
-      "q": "Credit score ranges from…",
+      "q": "Credit score kitne se kitne tak hota hai…",
       "options": [
-        "0 to 100",
-        "300 to 900",
-        "1 to 10"
+        "0 se 100",
+        "300 se 900",
+        "1 se 10"
       ],
       "a": 1,
-      "why": "Bureaus like CIBIL use 300–900."
+      "why": "CIBIL jaise bureaus 300–900 use karte hain."
     },
     {
-      "q": "Which score usually gets the best loan rates?",
+      "q": "Kaunsa score aksar best loan rate deta hai?",
       "options": [
         "650+",
         "750+",
         "850+"
       ],
       "a": 1,
-      "why": "750 and above is treated as a low-risk borrower by most lenders."
+      "why": "750 aur upar ko zyadatar lenders low-risk maante hain."
     },
     {
-      "q": "Card utilisation should ideally stay under…",
+      "q": "Card utilisation ideally kitna rakhna chahiye…",
       "options": [
-        "30%",
+        "30% se kam",
         "70%",
         "100%"
       ],
       "a": 0,
-      "why": "Using under 30% of your limit keeps the score healthy."
+      "why": "Limit ka 30% se kam use score healthy rakhta hai."
     }
   ],
   "ctc": [
     {
-      "q": "CTC includes the employer's PF contribution?",
+      "q": "CTC me employer ka PF contribution bhi hota hai?",
       "options": [
-        "Yes",
-        "No",
-        "Only for government jobs"
+        "Haan",
+        "Nahi",
+        "Sirf sarkari naukri me"
       ],
       "a": 0,
-      "why": "CTC = gross salary + employer PF + gratuity + insurance premiums."
+      "why": "CTC = gross salary + employer PF + gratuity + insurance premium."
     },
     {
-      "q": "Gratuity is paid after how many years of service?",
+      "q": "Gratuity kitne saal service ke baad milti hai?",
       "options": [
-        "1 year",
-        "5 years",
-        "10 years"
+        "1 saal",
+        "5 saal",
+        "10 saal"
       ],
       "a": 1,
-      "why": "Five continuous years, with limited exceptions such as death or disability."
+      "why": "5 saal lagataar service, kuch khaas cases chhod kar (maut ya disability)."
     },
     {
-      "q": "Your in-hand salary is…",
+      "q": "Aapki in-hand salary hoti hai…",
       "options": [
-        "CTC minus tax only",
-        "CTC minus PF, tax and other deductions",
-        "The same as CTC"
+        "CTC minus sirf tax",
+        "CTC minus PF, tax aur baaki deductions",
+        "CTC ke barabar"
       ],
       "a": 1,
-      "why": "Employer PF and gratuity never reach your bank account this month."
+      "why": "Employer PF aur gratuity is mahine aapke bank me nahi aate."
     }
   ],
   "debt-funds": [
     {
-      "q": "Debt fund gains are taxed…",
+      "q": "Debt fund ke gain par tax lagta hai…",
       "options": [
-        "At 12.5% long-term",
-        "At your income slab",
-        "Not at all"
+        "Long-term par 12.5%",
+        "Aapke income slab par",
+        "Bilkul nahi"
       ],
       "a": 1,
-      "why": "Debt fund gains are added to income and taxed at your slab."
+      "why": "Debt fund ke gain income me judte hain aur slab par tax lagta hai."
     },
     {
-      "q": "When interest rates rise, debt fund NAVs usually…",
+      "q": "Interest rate badhne par debt fund ki NAV aksar…",
       "options": [
-        "Rise",
-        "Fall",
-        "Stay flat"
+        "Badhti hai",
+        "Girti hai",
+        "Wahi rehti hai"
       ],
       "a": 1,
-      "why": "Bond prices and yields move in opposite directions."
+      "why": "Bond ka price aur yield ulta chalta hai."
     },
     {
-      "q": "The main extra risk in a credit risk fund is…",
+      "q": "Credit risk fund me sabse bada extra risk kya hai…",
       "options": [
         "Currency risk",
-        "A company defaulting on its bonds",
-        "Liquidity risk only"
+        "Koi company apna bond default kar de",
+        "Sirf liquidity risk"
       ],
       "a": 1,
-      "why": "Higher yields usually mean lower-rated paper and more default risk."
+      "why": "Zyada yield ka matlab aksar kam rating wala paper aur zyada default risk."
     }
   ],
   "debt-payoff": [
     {
-      "q": "The avalanche method pays off first…",
+      "q": "Avalanche method sabse pehle kis karz ko chukati hai…",
       "options": [
-        "The smallest balance",
-        "The highest interest rate",
-        "The newest loan"
+        "Sabse chhota balance",
+        "Sabse zyada interest rate",
+        "Naya loan"
       ],
       "a": 1,
-      "why": "It targets the most expensive debt, saving the most interest."
+      "why": "Ye sabse mehnga karz nishana banati hai, sabse zyada interest bachta hai."
     },
     {
-      "q": "The snowball method pays off first…",
+      "q": "Snowball method sabse pehle kis karz ko chukati hai…",
       "options": [
-        "The smallest balance",
-        "The highest rate",
-        "The largest loan"
+        "Sabse chhota balance",
+        "Sabse zyada rate",
+        "Sabse bada loan"
       ],
       "a": 0,
-      "why": "Quick wins keep motivation going."
+      "why": "Jaldi jeet se motivation bana rehta hai."
     },
     {
-      "q": "Which debt should almost always go first?",
+      "q": "Sabse pehle aksar kaunsa karz chukna chahiye?",
       "options": [
         "Home loan",
         "Credit card balance",
         "Education loan"
       ],
       "a": 1,
-      "why": "Cards charge 36–42% a year — far more than any other loan."
+      "why": "Card 36–42% saalana lete hain — kisi bhi doosre loan se bahut zyada."
     }
   ],
   "elss": [
     {
-      "q": "ELSS lock-in is…",
+      "q": "ELSS ka lock-in hai…",
       "options": [
-        "1 year",
-        "3 years",
-        "5 years"
+        "1 saal",
+        "3 saal",
+        "5 saal"
       ],
       "a": 1,
-      "why": "Three years from the date of each purchase."
+      "why": "Har kharid ki date se 3 saal."
     },
     {
-      "q": "ELSS qualifies for deduction under…",
+      "q": "ELSS kis section me deduction deta hai…",
       "options": [
         "80C",
         "80D",
         "80CCD(1B)"
       ],
       "a": 0,
-      "why": "ELSS is an 80C instrument, within the ₹1.5 lakh limit."
+      "why": "ELSS 80C ka instrument hai, ₹1.5 lakh limit ke andar."
     },
     {
-      "q": "ELSS invests mainly in…",
+      "q": "ELSS mainly kahan invest karta hai…",
       "options": [
         "Debt",
         "Equity",
         "Gold"
       ],
       "a": 1,
-      "why": "It is an equity-linked savings scheme, so it carries market risk."
+      "why": "Ye equity-linked savings scheme hai, isliye market risk hai."
     }
   ],
   "emergency-fund": [
     {
-      "q": "How many months of expenses should an emergency fund usually cover?",
+      "q": "Emergency fund aam taur par kitne mahine ka kharch cover kare…",
       "options": [
-        "1–2 months",
-        "About 6 months",
-        "3 years"
+        "1–2 mahine",
+        "Lagbhag 6 mahine",
+        "3 saal"
       ],
       "a": 1,
-      "why": "Most planners suggest 6 months; freelancers and single earners often keep 9–12."
+      "why": "Zyadatar planners 6 mahine bolte hain; freelancer aur akela kamane wala 9–12 rakhta hai."
     },
     {
-      "q": "Where should the emergency fund sit?",
+      "q": "Emergency fund kahan rakhna chahiye?",
       "options": [
         "Equity mutual funds",
         "Savings account + short FD",
-        "A 5-year locked FD"
+        "5 saal ki locked FD"
       ],
       "a": 1,
-      "why": "It must be reachable within a day, without market risk or penalty."
+      "why": "Ek din me nikal sake — bina market risk ya penalty."
     },
     {
-      "q": "Which of these counts as an emergency?",
+      "q": "Inme se emergency kya hai?",
       "options": [
-        "A wedding you planned for",
-        "Job loss or a hospital bill",
-        "A phone upgrade"
+        "Jo shaadi pehle se plan thi",
+        "Job chhutna ya hospital ka bill",
+        "Naya phone lena"
       ],
       "a": 1,
-      "why": "Emergencies are unexpected and unavoidable. Planned events belong in goals."
+      "why": "Emergency achaanak aur na-taalne wali hoti hai. Plan ki hui cheezein goals me aati hain."
     }
   ],
   "emi": [
     {
-      "q": "A longer tenure means…",
+      "q": "Lamba tenure matlab…",
       "options": [
-        "Lower EMI and lower total interest",
-        "Lower EMI and higher total interest",
-        "Higher EMI and lower interest"
+        "Kam EMI aur kam total interest",
+        "Kam EMI par zyada total interest",
+        "Zyada EMI aur kam interest"
       ],
       "a": 1,
-      "why": "The monthly payment falls, but you pay interest for many more months."
+      "why": "Mahine ka payment girta hai, par interest kai mahine zyada bharna padta hai."
     },
     {
-      "q": "EMI depends on…",
+      "q": "EMI kis par depend karti hai…",
       "options": [
-        "Only the loan amount",
-        "Amount, interest rate and tenure",
-        "Only the bank"
+        "Sirf loan amount",
+        "Amount, interest rate aur tenure",
+        "Sirf bank"
       ],
       "a": 1,
-      "why": "All three decide the EMI; change any one and it moves."
+      "why": "Teeno milkar EMI tay karte hain; ek badlo to EMI hilegi."
     },
     {
-      "q": "Prepayment on a loan reduces…",
+      "q": "Prepayment se kya ghatta hai…",
       "options": [
-        "Only the EMI",
-        "The principal, and then the tenure or EMI",
-        "Nothing"
+        "Sirf EMI",
+        "Principal, phir tenure ya EMI",
+        "Kuch nahi"
       ],
       "a": 1,
-      "why": "The money cuts the principal first; you choose whether the EMI or tenure shrinks."
+      "why": "Paisa pehle principal kaat-ta hai; aap chunte ho EMI ghatana hai ya tenure."
     }
   ],
   "epf": [
     {
-      "q": "The employee contributes what percentage of basic to EPF?",
+      "q": "Employee basic ka kitna percent EPF me deta hai?",
       "options": [
         "8%",
         "12%",
         "15%"
       ],
       "a": 1,
-      "why": "12% of basic plus dearness allowance, matched by the employer."
+      "why": "Basic plus DA ka 12%, aur employer bhi utna hi deta hai."
     },
     {
-      "q": "Does the employer also contribute?",
+      "q": "Employer bhi contribution deta hai?",
       "options": [
-        "Yes, 12%",
-        "No",
-        "Only 5%"
+        "Haan, 12%",
+        "Nahi",
+        "Sirf 5%"
       ],
       "a": 0,
-      "why": "Employer contributes 12%, of which 8.33% goes to EPS (pension)."
+      "why": "Employer 12% deta hai, jisme 8.33% EPS (pension) me jata hai."
     },
     {
-      "q": "EPF maturity is taxed how?",
+      "q": "EPF maturity par tax kaise lagta hai?",
       "options": [
-        "Fully taxable",
-        "Exempt after 5 years of service",
-        "Always 30%"
+        "Poora taxable",
+        "5 saal service ke baad exempt",
+        "Hamesha 30%"
       ],
       "a": 1,
-      "why": "With 5+ years of service, the corpus is tax-free."
+      "why": "5+ saal service par corpus tax-free."
     }
   ],
   "epf-withdrawal": [
     {
-      "q": "PF withdrawal is fully tax-free after how many years of service?",
+      "q": "PF withdrawal kitne saal service ke baad poori tarah tax-free hai?",
       "options": [
-        "2 years",
-        "5 years",
-        "10 years"
+        "2 saal",
+        "5 saal",
+        "10 saal"
       ],
       "a": 1,
-      "why": "Five continuous years makes the corpus tax-free."
+      "why": "5 saal lagataar service corpus ko tax-free bana dete hain."
     },
     {
-      "q": "Form 10C is used for…",
+      "q": "Form 10C kis cheez ke liye hota hai…",
       "options": [
         "PF balance",
         "Pension (EPS) withdrawal",
         "Income tax return"
       ],
       "a": 1,
-      "why": "Form 19 is PF, Form 10C is the pension component."
+      "why": "Form 19 PF ke liye, Form 10C pension wale hisse ke liye."
     },
     {
-      "q": "If you change jobs, the better option is…",
+      "q": "Job badalne par behtar option hai…",
       "options": [
-        "Withdraw the PF",
-        "Transfer it to the new employer",
-        "Leave it dormant forever"
+        "PF withdraw kar lena",
+        "Naye employer me transfer karna",
+        "Hamesha dormant chhod dena"
       ],
       "a": 1,
-      "why": "Transfer keeps the money compounding tax-free."
+      "why": "Transfer se paisa tax-free compound hota rehta hai."
     }
   ],
   "eps": [
     {
-      "q": "What share of the employer's PF contribution goes to EPS?",
+      "q": "Employer ke PF contribution ka kitna hissa EPS me jata hai?",
       "options": [
         "3.67%",
         "8.33%",
         "12%"
       ],
       "a": 1,
-      "why": "8.33% of salary goes to the pension fund; 3.67% goes to EPF."
+      "why": "Salary ka 8.33% pension fund me, aur 3.67% EPF me."
     },
     {
-      "q": "EPS pension requires at least how many years of service?",
+      "q": "EPS pension ke liye kam se kam kitne saal service chahiye?",
       "options": [
-        "5 years",
-        "10 years",
-        "20 years"
+        "5 saal",
+        "10 saal",
+        "20 saal"
       ],
       "a": 1,
-      "why": "Ten years of pensionable service for a monthly pension."
+      "why": "Mahine ki pension ke liye 10 saal ki pensionable service."
     },
     {
-      "q": "The pensionable salary for EPS is capped at…",
+      "q": "EPS ki pensionable salary par cap hai…",
       "options": [
-        "₹15,000 a month",
-        "₹50,000 a month",
-        "No cap"
+        "₹15,000 mahina",
+        "₹50,000 mahina",
+        "Koi cap nahi"
       ],
       "a": 0,
-      "why": "The statutory ceiling is ₹15,000, though courts have allowed higher in some cases."
+      "why": "Kanuni ceiling ₹15,000 hai, halanki kuch cases me court ne zyada allow kiya."
     }
   ],
   "fd": [
     {
-      "q": "FD interest is taxed…",
+      "q": "FD ke interest par tax lagta hai…",
       "options": [
-        "Only at maturity",
-        "Every year at your slab",
-        "Not at all"
+        "Sirf maturity par",
+        "Har saal aapke slab par",
+        "Bilkul nahi"
       ],
       "a": 1,
-      "why": "Interest is added to your income each year, even if you do not withdraw it."
+      "why": "Interest har saal income me judta hai, chahe aap nikalna ya nahi."
     },
     {
-      "q": "Breaking an FD before maturity usually…",
+      "q": "FD time se pehle todne par aksar…",
       "options": [
-        "Costs nothing",
-        "Costs a small rate penalty",
-        "Forfeits all interest"
+        "Kuch nahi lagta",
+        "Thodi rate penalty lagti hai",
+        "Poora interest chala jata hai"
       ],
       "a": 1,
-      "why": "Banks typically cut the rate by 0.5–1% for the period already run."
+      "why": "Bank aam taur par 0.5–1% rate kaat leta hai us avadhi ke liye."
     },
     {
-      "q": "Senior citizen FD rates are usually…",
+      "q": "Senior citizens ko FD rate aksar milta hai…",
       "options": [
-        "The same",
-        "0.25–0.5% higher",
-        "Double"
+        "Wahi",
+        "0.25–0.5% zyada",
+        "Dugna"
       ],
       "a": 1,
-      "why": "Most banks add 0.25–0.5% for senior citizens on select tenures."
+      "why": "Zyadatar bank seniors ko chuni hui tenure par 0.25–0.5% extra dete hain."
     }
   ],
   "fd-laddering": [
     {
-      "q": "FD laddering means…",
+      "q": "FD laddering ka matlab hai…",
       "options": [
-        "One large long FD",
-        "Several FDs with different tenures",
-        "Only overnight FDs"
+        "Ek badi lambi FD",
+        "Alag-alag tenure ki kai FD",
+        "Sirf overnight FD"
       ],
       "a": 1,
-      "why": "Multiple tenures create regular maturity dates."
+      "why": "Kai tenure milkar har saal ek maturity date banate hain."
     },
     {
-      "q": "The main benefit of a ladder is…",
+      "q": "Ladder ka main fayda hai…",
       "options": [
-        "Higher guaranteed rate",
-        "Liquidity without breaking an FD",
+        "Zyada guaranteed rate",
+        "FD tode bina liquidity",
         "Zero tax"
       ],
       "a": 1,
-      "why": "One rung matures every year."
+      "why": "Har saal ek rung mature hoti hai."
     },
     {
-      "q": "If interest rates rise, a ladder helps because…",
+      "q": "Rate badhne par ladder madad karta hai kyunki…",
       "options": [
-        "All FDs reset automatically",
-        "Maturing FDs can be reinvested at higher rates",
-        "It avoids penalty"
+        "Saari FD apne aap reset ho jati hain",
+        "Mature hoti FD zyada rate par reinvest ho sakti hai",
+        "Penalty nahi lagti"
       ],
       "a": 1,
-      "why": "Each maturity is a chance to lock a better rate."
+      "why": "Har maturity ek mauka hai behtar rate lock karne ka."
     }
   ],
   "fire-number": [
     {
-      "q": "The FIRE number is usually…",
+      "q": "FIRE number aam taur par hota hai…",
       "options": [
-        "10 times annual expenses",
-        "25–30 times annual expenses",
-        "50 times annual income"
+        "Saalana kharch ka 10 guna",
+        "Saalana kharch ka 25–30 guna",
+        "Saalana income ka 50 guna"
       ],
       "a": 1,
-      "why": "Based on a 3.3–4% withdrawal rate."
+      "why": "3.3–4% withdrawal rate par based."
     },
     {
-      "q": "A 4% withdrawal rate means…",
+      "q": "4% withdrawal rate ka matlab hai…",
       "options": [
-        "You withdraw 4% of your salary",
-        "You withdraw 4% of the corpus a year",
-        "You earn 4% interest"
+        "Salary ka 4% nikalna",
+        "Corpus ka 4% saal me nikalna",
+        "4% interest kamana"
       ],
       "a": 1,
-      "why": "Withdrawals are a percentage of the corpus, adjusted for inflation."
+      "why": "Withdrawal corpus ka percentage hota hai, inflation ke hisaab se."
     },
     {
-      "q": "If expenses rise 6% a year, your target corpus…",
+      "q": "Agar kharch 6% saalana badhe, to target corpus…",
       "options": [
-        "Stays the same",
-        "Rises over time",
-        "Falls"
+        "Wahi rehta hai",
+        "Samay ke saath badhta hai",
+        "Ghatta hai"
       ],
       "a": 1,
-      "why": "Higher future expenses need a bigger corpus."
+      "why": "Aage zyada kharch ke liye bada corpus chahiye."
     },
     {
-      "q": "Which cost is usually missed in FIRE calculations?",
+      "q": "FIRE ke hisaab me aksar kaunsa kharch chhoot jata hai?",
       "options": [
         "Rent",
-        "Health insurance premiums and medical costs",
-        "Food"
+        "Health insurance premium aur ilaaj ka kharch",
+        "Khana"
       ],
       "a": 1,
-      "why": "These rise with age and are often left out of early calculations."
+      "why": "Ye umar ke saath badhte hain aur aksar shuruaati hisaab me nahi aate."
     }
   ],
   "gold-sgb": [
     {
-      "q": "Gold jewellery usually costs extra in…",
+      "q": "Gold jewellery me aksar extra lagta hai…",
       "options": [
-        "GST only",
-        "Making charges and buyback loss",
-        "Nothing"
+        "Sirf GST",
+        "Making charges aur buyback nuksan",
+        "Kuch nahi"
       ],
       "a": 1,
-      "why": "Making charges of 8–25% plus a resale discount make it a poor investment form."
+      "why": "8–25% making charges plus resale discount isse kamzor investment banate hain."
     },
     {
-      "q": "Sovereign Gold Bonds paid interest of…",
+      "q": "Sovereign Gold Bonds interest dete the…",
       "options": [
         "0%",
-        "2.5% a year on top of the gold price",
-        "10% a year"
+        "Gold price ke upar 2.5% saalana",
+        "10% saalana"
       ],
       "a": 1,
-      "why": "That extra interest is what made SGBs the best form of gold investment."
+      "why": "Yahi extra interest SGB ko gold ka sabse behtar form banata tha."
     },
     {
-      "q": "A sensible gold allocation in a portfolio is about…",
+      "q": "Portfolio me gold ka samajhdari wala hissa hai…",
       "options": [
         "30–40%",
         "5–10%",
         "50%"
       ],
       "a": 1,
-      "why": "Gold is a hedge, not the main engine of returns."
+      "why": "Gold ek hedge hai, return ka main engine nahi."
     }
   ],
   "gratuity": [
     {
-      "q": "Gratuity is calculated as…",
+      "q": "Gratuity kaise nikalti hai…",
       "options": [
-        "Basic × years",
-        "15/26 × last salary × years of service",
-        "One month salary per year"
+        "Basic × saal",
+        "15/26 × aakhri salary × saal",
+        "Har saal ek mahine ki salary"
       ],
       "a": 1,
-      "why": "15 days of salary per year, using 26 working days as the base."
+      "why": "Har saal 15 din ki salary, base 26 working days."
     },
     {
-      "q": "Gratuity requires continuous service of at least…",
+      "q": "Gratuity ke liye kam se kam kitni lagataar service chahiye…",
       "options": [
-        "1 year",
-        "5 years",
-        "10 years"
+        "1 saal",
+        "5 saal",
+        "10 saal"
       ],
       "a": 1,
-      "why": "Five years, with exceptions such as death or disability."
+      "why": "5 saal, kuch exceptions jaise maut ya disability chhod kar."
     },
     {
-      "q": "Gratuity up to what amount is tax-exempt for private employees?",
+      "q": "Private employees ke liye gratuity kitni rakam tak tax-free hai?",
       "options": [
         "₹5 lakh",
         "₹10 lakh",
         "₹20 lakh"
       ],
       "a": 2,
-      "why": "Up to ₹20 lakh in a lifetime under the current limit."
+      "why": "Abhi ki limit me zindagi bhar ₹20 lakh tak."
     }
   ],
   "health-insurance": [
     {
-      "q": "Pre-existing conditions are usually covered after…",
+      "q": "Purani bimari (pre-existing) aksar kab se cover hoti hai…",
       "options": [
-        "Day one",
-        "A waiting period of 2–4 years",
-        "Never"
+        "Pehle din se",
+        "2–4 saal ke waiting period ke baad",
+        "Kabhi nahi"
       ],
       "a": 1,
-      "why": "Most policies have a waiting period, which is why buying early matters."
+      "why": "Zyadatar policies me waiting period hota hai, isliye jaldi lena zaroori hai."
     },
     {
-      "q": "A \"room rent cap\" in a policy means…",
+      "q": "Policy me 'room rent cap' ka matlab hai…",
       "options": [
-        "You can take any room",
-        "Your claim is limited by room category",
-        "Room rent is free"
+        "Koi bhi room le sakte ho",
+        "Claim room category tak seemit hai",
+        "Room rent free hai"
       ],
       "a": 1,
-      "why": "Caps can reduce the whole claim proportionally — avoid capped policies if you can."
+      "why": "Cap poore claim ko proportionally kaat sakta hai — capped policies se bacho."
     },
     {
-      "q": "Employer health cover is…",
+      "q": "Employer ka health cover hota hai…",
       "options": [
-        "Enough for life",
-        "Useful but ends when you leave the job",
-        "Always better than a personal policy"
+        "Zindagi bhar kaafi",
+        "Kaam ka par job chhodte hi khatam",
+        "Hamesha personal policy se behtar"
       ],
       "a": 1,
-      "why": "A personal policy continues after a job change and covers what the employer plan does not."
+      "why": "Personal policy job badalne ke baad bhi chalti hai aur wo bhi cover karti hai jo employer plan nahi karta."
     }
   ],
   "home-loan-process": [
     {
-      "q": "A safe EMI limit is usually what share of take-home pay?",
+      "q": "Safe EMI limit aam taur par take-home pay ka kitna hota hai?",
       "options": [
-        "Under 40%",
-        "Under 70%",
-        "Any amount"
+        "40% se kam",
+        "70% se kam",
+        "Koi bhi rakam"
       ],
       "a": 0,
-      "why": "Banks may approve more, but 40% keeps room for everything else."
+      "why": "Bank zyada approve kar sakta hai, par 40% baaki sab ke liye jagah rakhta hai."
     },
     {
-      "q": "On a floating-rate home loan, prepayment penalty is usually…",
+      "q": "Floating-rate home loan par prepayment penalty aksar…",
       "options": [
         "2%",
-        "Nil for individuals",
+        "Individuals ke liye nil",
         "5%"
       ],
       "a": 1,
-      "why": "RBI does not permit a penalty on floating-rate home loans for individuals."
+      "why": "RBI individuals ke floating-rate home loan par penalty allow nahi karta."
     },
     {
-      "q": "Stretching the tenure from 20 to 25 years…",
+      "q": "Tenure 20 se 25 saal karna…",
       "options": [
-        "Lowers EMI and total interest",
-        "Lowers EMI but raises total interest",
-        "Raises both"
+        "EMI aur total interest dono kam",
+        "EMI kam par total interest zyada",
+        "Dono zyada"
       ],
       "a": 1,
-      "why": "The monthly burden falls, but you pay interest for five more years."
+      "why": "Mahine ka bojh girta hai, par paanch saal extra interest bharna padta hai."
     }
   ],
   "home-loan-tax": [
     {
-      "q": "Under Section 24(b), the home loan interest deduction is up to…",
+      "q": "Section 24(b) ke tehat home loan interest deduction kitna hai…",
       "options": [
         "₹1.5 lakh",
         "₹2 lakh",
         "₹3 lakh"
       ],
       "a": 1,
-      "why": "₹2 lakh a year for a self-occupied property, in the old regime."
+      "why": "Purane regime me self-occupied property par saalana ₹2 lakh."
     },
     {
-      "q": "Principal repayment of a home loan qualifies under…",
+      "q": "Home loan ka principal repayment kis section me aata hai…",
       "options": [
         "80C",
         "80D",
         "24(b)"
       ],
       "a": 0,
-      "why": "Principal is part of the ₹1.5 lakh 80C limit; interest is separate under 24(b)."
+      "why": "Principal 80C ki ₹1.5 lakh limit ka hissa hai; interest 24(b) me alag hai."
     },
     {
-      "q": "Are these deductions available in the new tax regime?",
+      "q": "Ye deductions naye tax regime me milte hain?",
       "options": [
-        "Yes, all of them",
-        "No, the new regime removes most deductions",
-        "Only for first-time buyers"
+        "Haan, sab",
+        "Nahi, naya regime zyadatar deductions hata deta hai",
+        "Sirf first-time buyers ko"
       ],
       "a": 1,
-      "why": "The new regime offers lower slabs but not 80C or 24(b) deductions."
+      "why": "Naya regime kam slab deta hai par 80C ya 24(b) deduction nahi."
     },
     {
-      "q": "For a let-out property, the interest deduction is…",
+      "q": "Kiraye par di property ke liye interest deduction…",
       "options": [
-        "Also capped at ₹2 lakh",
-        "Not capped the same way, with loss set-off limits",
-        "Not allowed"
+        "₹2 lakh par capped hai",
+        "Us tarah capped nahi, loss set-off ki limit hai",
+        "Allowed nahi"
       ],
       "a": 1,
-      "why": "Let-out property follows different rules, with limits on setting off the loss against other income."
+      "why": "Let-out property ke alag rules hain, loss ko doosri income se set off karne ki limit hai."
     }
   ],
   "hra-rules": [
     {
-      "q": "For metro cities, the HRA percentage of basic salary is…",
+      "q": "Metro cities me basic salary ka kitna percent HRA hota hai…",
       "options": [
         "40%",
         "50%",
         "60%"
       ],
       "a": 1,
-      "why": "50% for Delhi, Mumbai, Kolkata and Chennai; 40% elsewhere."
+      "why": "Delhi, Mumbai, Kolkata aur Chennai me 50%; baaki jagah 40%."
     },
     {
-      "q": "The exemption is the…",
+      "q": "Exemption hoti hai…",
       "options": [
-        "Highest of three amounts",
-        "Lowest of three amounts",
-        "Average of three"
+        "Teen rakam me sabse zyada",
+        "Teen rakam me sabse kam",
+        "Teeno ka average"
       ],
       "a": 1,
-      "why": "Smallest of: HRA received, rent minus 10% of basic, and 50%/40% of basic."
+      "why": "Sabse chhoti: mila HRA, rent minus basic ka 10%, aur basic ka 50%/40%."
     },
     {
-      "q": "HRA exemption is available in…",
+      "q": "HRA exemption kis regime me milti hai…",
       "options": [
-        "Both regimes",
-        "Only the old regime",
-        "Only the new regime"
+        "Dono me",
+        "Sirf purane me",
+        "Sirf naye me"
       ],
       "a": 1,
-      "why": "The new regime does not allow HRA."
+      "why": "Naya regime HRA allow nahi karta."
     }
   ],
   "index-funds": [
     {
-      "q": "An index fund…",
+      "q": "Index fund…",
       "options": [
-        "Beats the market by picking stocks",
-        "Copies an index at low cost",
-        "Invests only in bonds"
+        "Stocks chun kar market ko harata hai",
+        "Kam cost par index ki naql karta hai",
+        "Sirf bonds me lagata hai"
       ],
       "a": 1,
-      "why": "It mirrors the index instead of trying to beat it."
+      "why": "Ye index ko beat karne ki koshish nahi karta, uski naql karta hai."
     },
     {
-      "q": "The most important thing to check in an index fund is…",
+      "q": "Index fund me sabse zaroori cheez dekhni hai…",
       "options": [
-        "Last year's return",
-        "Tracking error and expense ratio",
-        "The fund manager's name"
+        "Pichhle saal ka return",
+        "Tracking error aur expense ratio",
+        "Fund manager ka naam"
       ],
       "a": 1,
-      "why": "Low cost and close tracking matter more than past returns."
+      "why": "Kam cost aur index ka close tracking past return se zyada maayne rakhte hain."
     },
     {
-      "q": "Are index funds safe from falls?",
+      "q": "Index funds girawat se safe hain?",
       "options": [
-        "Yes",
-        "No, they fall with the market",
-        "Only in a crash"
+        "Haan",
+        "Nahi, ye market ke saath girte hain",
+        "Sirf crash me"
       ],
       "a": 1,
-      "why": "They carry full market risk — the index can fall 30% or more in a bad year."
+      "why": "Inme poora market risk hai — index bure saal me 30% ya zyada gir sakta hai."
     }
   ],
   "inflation": [
     {
-      "q": "At 6% inflation, how long does it take for prices to roughly double?",
+      "q": "6% inflation par kimtein lagbhag dugni hone me kitna samay lagta hai?",
       "options": [
-        "About 6 years",
-        "About 12 years",
-        "About 25 years"
+        "Lagbhag 6 saal",
+        "Lagbhag 12 saal",
+        "Lagbhag 25 saal"
       ],
       "a": 1,
-      "why": "Using the rule of 72: 72 ÷ 6 = 12 years."
+      "why": "Rule of 72: 72 ÷ 6 = 12 saal."
     },
     {
-      "q": "If your FD earns 7% and inflation is 6%, your real return is about…",
+      "q": "FD 7% deti hai aur inflation 6% hai, to real return lagbhag…",
       "options": [
         "13%",
         "1%",
         "7%"
       ],
       "a": 1,
-      "why": "Real return ≈ nominal return minus inflation. That is why post-tax real returns matter."
+      "why": "Real return ≈ nominal return minus inflation. Isliye post-tax real return maayne rakhta hai."
     },
     {
-      "q": "Which of these usually beats inflation over 15 years?",
+      "q": "15 saal me inme se aksar inflation ko kaun harata hai?",
       "options": [
         "Savings account",
         "Equity index funds",
-        "Cash at home"
+        "Ghar par cash"
       ],
       "a": 1,
-      "why": "Equity has historically grown faster than inflation over long periods, with more ups and downs."
+      "why": "Lambe samay me equity aksar inflation se tez badhi hai, thoda utar-chadhav ke saath."
     }
   ],
   "insurance-claim": [
     {
-      "q": "Cashless claims require…",
+      "q": "Cashless claim ke liye chahiye…",
       "options": [
-        "Pre-authorisation from the insurer",
-        "Only a bill after discharge",
-        "Nothing"
+        "Insurer ki pre-authorisation",
+        "Discharge ke baad sirf bill",
+        "Kuch nahi"
       ],
       "a": 0,
-      "why": "The hospital requests pre-auth and the insurer approves before treatment."
+      "why": "Hospital pre-auth bhejta hai aur insurer ilaaj se pehle approve karta hai."
     },
     {
-      "q": "In reimbursement, who pays the hospital first?",
+      "q": "Reimbursement me hospital ko pehle kaun bharta hai?",
       "options": [
-        "The insurer",
-        "You do",
-        "The government"
+        "Insurer",
+        "Aap",
+        "Sarkar"
       ],
       "a": 1,
-      "why": "You pay and then claim the amount back."
+      "why": "Aap bharte ho, phir rakam claim karke wapas lete ho."
     },
     {
-      "q": "A room-rent cap can…",
+      "q": "Room-rent cap kya kar sakta hai…",
       "options": [
-        "Increase the claim",
-        "Reduce the claim proportionally",
-        "Have no effect"
+        "Claim badha de",
+        "Claim ko proportionally kam kar de",
+        "Koi asar nahi"
       ],
       "a": 1,
-      "why": "Exceeding the cap can cut the payable amount."
+      "why": "Cap se upar ka room payable amount kaat sakta hai."
     }
   ],
   "investment-scams": [
     {
-      "q": "A promise of 3% per month works out to roughly…",
+      "q": "3% mahina ka vaada saalana lagbhag kitna hota hai…",
       "options": [
-        "12% a year",
-        "42% a year",
-        "3% a year"
+        "12% saalana",
+        "42% saalana",
+        "3% saalana"
       ],
       "a": 1,
-      "why": "3% × 12 = 36% simple, and about 42% compounded — no legal product sustains that."
+      "why": "3% × 12 = 36% simple, aur lagbhag 42% compounded — koi legal product itna nahi deta."
     },
     {
-      "q": "Which regulator covers securities and investment advisors?",
+      "q": "Securities aur investment advisors ka regulator kaun hai?",
       "options": [
         "SEBI",
         "IRDAI",
         "RBI"
       ],
       "a": 0,
-      "why": "SEBI regulates securities markets and registered advisors."
+      "why": "SEBI securities market aur registered advisors ko regulate karta hai."
     },
     {
-      "q": "A Ponzi scheme pays early investors with…",
+      "q": "Ponzi scheme purane investors ko kis paise se deti hai…",
       "options": [
-        "Profits from real assets",
-        "Money from new investors",
-        "Government funds"
+        "Asli assets ke munafe se",
+        "Naye investors ke paise se",
+        "Sarkari funds se"
       ],
       "a": 1,
-      "why": "There is no real business — it collapses when new money stops."
+      "why": "Koi asli business nahi hota — naya paisa rukte hi dhah jati hai."
     }
   ],
   "itr-filing": [
     {
-      "q": "The usual ITR deadline for non-audit cases is…",
+      "q": "Non-audit cases ke liye ITR ki aam deadline hai…",
       "options": [
         "31 March",
         "31 July",
         "31 December"
       ],
       "a": 1,
-      "why": "31 July; a belated return can be filed until 31 December with a fee."
+      "why": "31 July; belated return 31 December tak fee ke saath bhar sakte ho."
     },
     {
-      "q": "Which document shows most income the tax department already knows about?",
+      "q": "Kaunsa document batata hai ki department ko kya pehle se pata hai?",
       "options": [
         "Form 16",
         "AIS",
         "Bank statement"
       ],
       "a": 1,
-      "why": "The Annual Information Statement lists interest, dividends and other reported income."
+      "why": "Annual Information Statement me interest, dividend aur doosri reported income hoti hai."
     },
     {
-      "q": "Filing on time lets you…",
+      "q": "Time par filing se aap…",
       "options": [
-        "Avoid all tax",
-        "Carry forward capital losses",
-        "Skip TDS next year"
+        "Saara tax bacha lete ho",
+        "Capital loss aage le ja sakte ho",
+        "Agle saal TDS se bach jate ho"
       ],
       "a": 1,
-      "why": "Losses can be carried forward for eight years only if you file on time."
+      "why": "Loss 8 saal tak aage ja sakta hai, par sirf time par file karo to."
     }
   ],
   "kvp": [
     {
-      "q": "KVP is designed so that your money…",
+      "q": "KVP aisa banaya gaya hai ki paisa…",
       "options": [
-        "Doubles in about 9 years 7 months",
-        "Triples in 10 years",
-        "Stays flat"
+        "Lagbhag 9 saal 7 mahine me double",
+        "10 saal me teen guna",
+        "Wahi rehta hai"
       ],
       "a": 0,
-      "why": "KVP doubles the invested amount over its tenure of roughly 115 months."
+      "why": "KVP lagbhag 115 mahine ki tenure me rakam double kar deta hai."
     },
     {
-      "q": "KVP qualifies for 80C deduction?",
+      "q": "KVP par 80C deduction milta hai?",
       "options": [
-        "Yes",
-        "No"
+        "Haan",
+        "Nahi"
       ],
       "a": 1,
-      "why": "KVP does not give an 80C deduction, though interest is tax-free."
+      "why": "KVP 80C deduction nahi deta, halanki interest tax-free hai."
     }
   ],
   "loan-eligibility": [
     {
-      "q": "Lenders usually keep total EMIs within what share of income?",
+      "q": "Lenders total EMI ko income ke kitne hisse tak rakhte hain…",
       "options": [
-        "About 20%",
-        "About 40–50%",
-        "About 80%"
+        "Lagbhag 20%",
+        "Lagbhag 40–50%",
+        "Lagbhag 80%"
       ],
       "a": 1,
-      "why": "The FOIR is usually 40–55% of net income, including all existing EMIs."
+      "why": "FOIR aam taur par net income ka 40–55% hota hai, jisme chal rahi saari EMI shaamil."
     },
     {
-      "q": "A longer tenure makes you eligible for…",
+      "q": "Lamba tenure aapko kis loan ke liye eligible banata hai…",
       "options": [
-        "A smaller loan",
-        "A larger loan, but more total interest",
-        "The same loan"
+        "Chhota loan",
+        "Bada loan, par zyada total interest",
+        "Wahi loan"
       ],
       "a": 1,
-      "why": "A longer tenure lowers the EMI, so the bank can lend more — at a higher total cost."
+      "why": "Lamba tenure EMI ghatata hai, to bank zyada de sakta hai — zyada total cost par."
     },
     {
-      "q": "Which of these most improves eligibility?",
+      "q": "Eligibility sabse zyada inme se kaun badhata hai?",
       "options": [
-        "A higher credit score and lower existing EMIs",
-        "A bigger car",
-        "More credit cards"
+        "Upar credit score aur kam existing EMI",
+        "Badi gaadi",
+        "Zyada credit cards"
       ],
       "a": 0,
-      "why": "Score and existing obligations are the two biggest factors."
+      "why": "Score aur existing obligations hi do sabse bade factors hain."
     }
   ],
   "loan-transfer": [
     {
-      "q": "A balance transfer makes sense when…",
+      "q": "Balance transfer tab samajh aata hai jab…",
       "options": [
-        "The rate difference is small",
-        "The interest saved beats the fees by a wide margin",
-        "The new bank has a nicer app"
+        "Rate ka farak chhota ho",
+        "Bachaya interest fees se bahut zyada ho",
+        "Naye bank ka app accha ho"
       ],
       "a": 1,
-      "why": "A common test is that interest saved should be at least 3 times the transfer cost."
+      "why": "Aam jaanch: bachaya interest transfer cost ka kam se kam 3 guna ho."
     },
     {
-      "q": "Which cost is often forgotten in a balance transfer?",
+      "q": "Balance transfer me kaunsa kharch aksar bhool jate hain?",
       "options": [
-        "Processing and legal fees",
-        "The EMI",
-        "GST on the loan"
+        "Processing aur legal fees",
+        "EMI",
+        "Loan par GST"
       ],
       "a": 0,
-      "why": "Processing, valuation and legal charges add up and delay the break-even."
+      "why": "Processing, valuation aur legal charges jud jaate hain aur break-even late karte hain."
     },
     {
-      "q": "A teaser rate loan…",
+      "q": "Teaser rate loan…",
       "options": [
-        "Stays low forever",
-        "Resets to a higher rate later",
-        "Is illegal"
+        "Hamesha kam rehta hai",
+        "Baad me zyada rate par reset ho jata hai",
+        "Illegal hai"
       ],
       "a": 1,
-      "why": "The low rate applies only for an initial period."
+      "why": "Kam rate sirf shuruaati avadhi ke liye hota hai."
     }
   ],
   "lumpsum": [
     {
-      "q": "The main risk in a lumpsum investment is…",
+      "q": "Lumpsum investment me main risk kya hai…",
       "options": [
         "Tax",
-        "Investing just before a market fall",
-        "Low returns"
+        "Market girne se theek pehle invest karna",
+        "Kam return"
       ],
       "a": 1,
-      "why": "A single entry point exposes you to the market level on that day."
+      "why": "Ek hi entry point aapko us din ke market level par le aata hai."
     },
     {
-      "q": "Splitting a lumpsum over a few months is called…",
+      "q": "Lumpsum ko kuch mahino me baant kar lagana kehlata hai…",
       "options": [
         "SWP",
         "STP (systematic transfer)",
         "SIP"
       ],
       "a": 1,
-      "why": "An STP moves money from a debt fund into equity in instalments."
+      "why": "STP paisa debt fund se equity me kishton me le jata hai."
     },
     {
-      "q": "Over 15+ years, lumpsum versus SIP usually differs mainly because of…",
+      "q": "15+ saal me lumpsum aur SIP me farak mainly kis wajah se hota hai…",
       "options": [
         "Tax",
-        "The entry price and time in the market",
+        "Entry price aur market me samay",
         "Fees"
       ],
       "a": 1,
-      "why": "Long horizons reduce timing risk, but entry price still matters."
+      "why": "Lamba samay timing risk kam karta hai, par entry price phir bhi maayne rakhta hai."
     }
   ],
   "mis": [
     {
-      "q": "Post Office MIS pays interest…",
+      "q": "Post Office MIS interest deta hai…",
       "options": [
-        "Monthly",
-        "Quarterly",
-        "At maturity"
+        "Har mahine",
+        "Har quarter",
+        "Maturity par"
       ],
       "a": 0,
-      "why": "Monthly payout, which is why it is used as regular income."
+      "why": "Mahine ka payout, isliye ise regular income ke liye use karte hain."
     },
     {
-      "q": "In MIS, the deposit amount itself…",
+      "q": "MIS me deposit ki rakam khud…",
       "options": [
-        "Grows with interest",
-        "Stays the same and is returned at maturity",
-        "Is lost"
+        "Interest ke saath badhti hai",
+        "Wahi rehti hai aur maturity par wapas milti hai",
+        "Khatam ho jati hai"
       ],
       "a": 1,
-      "why": "Only the interest is paid out; the principal comes back after 5 years."
+      "why": "Sirf interest milta hai; principal 5 saal baad wapas aata hai."
     }
   ],
   "mutual-fund-types": [
     {
-      "q": "Equity funds mainly hold…",
+      "q": "Equity funds mainly kya rakhte hain…",
       "options": [
         "Bonds",
         "Shares",
         "Gold"
       ],
       "a": 1,
-      "why": "Equity funds own company shares, so they carry market risk."
+      "why": "Equity funds company ke shares rakhte hain, isliye market risk hota hai."
     },
     {
-      "q": "Money you need within a year should go to…",
+      "q": "Ek saal me chahiye paisa kahan jana chahiye…",
       "options": [
         "Equity funds",
-        "Debt funds or an FD",
+        "Debt funds ya FD",
         "Sectoral funds"
       ],
       "a": 1,
-      "why": "Short horizons cannot absorb a market fall."
+      "why": "Chhota samay market ki girawat nahi jhel sakta."
     },
     {
-      "q": "An index fund…",
+      "q": "Index fund…",
       "options": [
-        "Tries to beat the market",
-        "Copies a benchmark at low cost",
-        "Only holds bonds"
+        "Market ko beat karne ki koshish karta hai",
+        "Kam cost par benchmark ki naql karta hai",
+        "Sirf bonds rakhta hai"
       ],
       "a": 1,
-      "why": "It mirrors an index instead of picking stocks."
+      "why": "Ye stock chunne ke bajaye index ki naql karta hai."
     }
   ],
   "nps": [
     {
-      "q": "At NPS exit, at least what percentage must buy an annuity?",
+      "q": "NPS exit par kam se kam kitna percent annuity me jana chahiye?",
       "options": [
         "40%",
         "60%",
         "100%"
       ],
       "a": 0,
-      "why": "At least 40% of the corpus must buy an annuity that pays a pension."
+      "why": "Corpus ka kam se kam 40% annuity me, jo pension deti hai."
     },
     {
-      "q": "The extra NPS deduction under 80CCD(1B) is…",
+      "q": "80CCD(1B) ke tehat extra NPS deduction hai…",
       "options": [
         "₹25,000",
         "₹50,000",
         "₹1.5 lakh"
       ],
       "a": 1,
-      "why": "₹50,000 over and above the ₹1.5 lakh 80C limit, in the old regime."
+      "why": "Purane regime me ₹1.5 lakh 80C limit ke upar ₹50,000."
     },
     {
-      "q": "NPS returns are…",
+      "q": "NPS ke return hote hain…",
       "options": [
         "Fixed",
-        "Market-linked",
-        "Guaranteed by the government"
+        "Market se jude",
+        "Sarkar se guaranteed"
       ],
       "a": 1,
-      "why": "You choose the equity/debt mix, so returns vary with the market."
+      "why": "Aap equity/debt mix chunte ho, isliye return market ke saath badalta hai."
     }
   ],
   "nps-details": [
     {
-      "q": "At 60, what share of NPS must buy an annuity?",
+      "q": "60 par NPS ka kitna hissa annuity me jana chahiye?",
       "options": [
         "20%",
         "40%",
         "100%"
       ],
       "a": 1,
-      "why": "At least 40% goes into an annuity; 60% can be withdrawn."
+      "why": "Kam se kam 40% annuity me; 60% nikal sakte ho."
     },
     {
-      "q": "The extra NPS deduction is under…",
+      "q": "Extra NPS deduction kis section me hai…",
       "options": [
         "80C",
         "80CCD(1B)",
         "80D"
       ],
       "a": 1,
-      "why": "₹50,000 extra under 80CCD(1B), in the old regime."
+      "why": "Purane regime me 80CCD(1B) me ₹50,000 extra."
     },
     {
-      "q": "Tier-2 of NPS is…",
+      "q": "NPS ka Tier-2 hota hai…",
       "options": [
-        "Locked till 60",
-        "Withdrawable anytime",
-        "Only for employers"
+        "60 tak locked",
+        "Kabhi bhi nikal sakte ho",
+        "Sirf employers ke liye"
       ],
       "a": 1,
-      "why": "Tier-2 is voluntary and has no lock-in."
+      "why": "Tier-2 voluntary hai aur isme koi lock-in nahi."
     }
   ],
   "nps-vs-ppf": [
     {
-      "q": "In NPS, at least what percentage must buy an annuity?",
+      "q": "NPS me kam se kam kitna percent annuity me jana chahiye?",
       "options": [
         "20%",
         "40%",
         "60%"
       ],
       "a": 1,
-      "why": "At least 40% goes into an annuity that pays a pension."
+      "why": "Kam se kam 40% annuity me, jo pension deti hai."
     },
     {
-      "q": "PPF is taxed how?",
+      "q": "PPF par tax kaise lagta hai?",
       "options": [
-        "Exempt at all three stages",
-        "Only interest exempt",
-        "Fully taxable"
+        "Teeno stage par exempt",
+        "Sirf interest exempt",
+        "Poora taxable"
       ],
       "a": 0,
-      "why": "Deposit, interest and maturity are all exempt."
+      "why": "Deposit, interest aur maturity teeno exempt hain."
     },
     {
-      "q": "Which offers an extra deduction beyond 80C?",
+      "q": "80C ke aage extra deduction kaun deta hai?",
       "options": [
         "PPF",
-        "NPS under 80CCD(1B)",
-        "Both"
+        "NPS (80CCD(1B))",
+        "Dono"
       ],
       "a": 1,
-      "why": "NPS allows ₹50,000 extra in the old regime."
+      "why": "Purane regime me NPS ₹50,000 extra allow karta hai."
     }
   ],
   "nri-basics": [
     {
-      "q": "Interest on an NRE account is…",
+      "q": "NRE account ka interest…",
       "options": [
-        "Taxable at slab",
-        "Tax-free in India",
-        "Taxed at 30%"
+        "Slab par taxable",
+        "India me tax-free",
+        "30% par taxed"
       ],
       "a": 1,
-      "why": "NRE interest is exempt in India."
+      "why": "NRE interest India me exempt hai."
     },
     {
-      "q": "Income earned in India by an NRI goes into…",
+      "q": "NRI ki India me kamayi income kis account me aati hai…",
       "options": [
         "NRE",
         "NRO",
         "FCNR"
       ],
       "a": 1,
-      "why": "NRO is for India-sourced income and is taxable."
+      "why": "NRO India-sourced income ke liye hai aur wo taxable hai."
     },
     {
-      "q": "FCNR deposits are held in…",
+      "q": "FCNR deposit kis me hoti hai…",
       "options": [
-        "Rupees",
+        "Rupee",
         "Foreign currency",
         "Gold"
       ],
       "a": 1,
-      "why": "FCNR is a foreign-currency deposit, protecting against rupee movement."
+      "why": "FCNR foreign-currency deposit hai, jo rupee ke badlav se bachata hai."
     }
   ],
   "nsc": [
     {
-      "q": "NSC has a fixed tenure of…",
+      "q": "NSC ki fix tenure hai…",
       "options": [
-        "3 years",
-        "5 years",
-        "10 years"
+        "3 saal",
+        "5 saal",
+        "10 saal"
       ],
       "a": 1,
-      "why": "NSC is a 5-year instrument with annual compounding."
+      "why": "NSC 5 saal ka instrument hai, saalana compounding ke saath."
     },
     {
-      "q": "NSC qualifies for deduction under…",
+      "q": "NSC kis section me deduction deta hai…",
       "options": [
         "80C",
         "80D",
         "80CCD"
       ],
       "a": 0,
-      "why": "It counts within the ₹1.5 lakh 80C limit, but the interest is taxable."
+      "why": "₹1.5 lakh 80C limit me ginta hai, par interest taxable hai."
     }
   ],
   "ppf": [
     {
-      "q": "PPF has a lock-in of…",
+      "q": "PPF ka lock-in hai…",
       "options": [
-        "10 years",
-        "15 years",
-        "20 years"
+        "10 saal",
+        "15 saal",
+        "20 saal"
       ],
       "a": 1,
-      "why": "15 years, extendable in 5-year blocks. Partial withdrawal starts from year 7."
+      "why": "15 saal, 5-5 saal ke block me badha sakte ho. Partial withdrawal 7th saal se."
     },
     {
-      "q": "How much can you deposit in PPF each year?",
+      "q": "PPF me har saal kitna jama kar sakte ho?",
       "options": [
         "₹1 lakh",
         "₹1.5 lakh",
         "₹2.5 lakh"
       ],
       "a": 1,
-      "why": "₹1.5 lakh is the maximum that earns interest; extra deposits earn nothing."
+      "why": "₹1.5 lakh max hai jis par interest milta hai; upar ka deposit interest nahi deta."
     },
     {
-      "q": "PPF is taxed how?",
+      "q": "PPF par tax kaise lagta hai?",
       "options": [
-        "Exempt at all three stages",
-        "Only interest is exempt",
-        "Fully taxable"
+        "Teeno stage par exempt",
+        "Sirf interest exempt",
+        "Poora taxable"
       ],
       "a": 0,
-      "why": "Deposit, interest and maturity are all exempt — the EEE status."
+      "why": "Deposit, interest aur maturity teeno exempt — EEE status."
     }
   ],
   "ppf-vs-fd": [
     {
-      "q": "FD interest is taxed…",
+      "q": "FD ka interest taxable hai…",
       "options": [
-        "Every year at your slab",
-        "At maturity",
-        "Not at all"
+        "Har saal slab par",
+        "Maturity par",
+        "Bilkul nahi"
       ],
       "a": 0,
-      "why": "It is added to income each year, even if not withdrawn."
+      "why": "Har saal income me judta hai, chahe nikalna ya nahi."
     },
     {
-      "q": "PPF has a lock-in of…",
+      "q": "PPF ka lock-in hai…",
       "options": [
-        "5 years",
-        "10 years",
-        "15 years"
+        "5 saal",
+        "10 saal",
+        "15 saal"
       ],
       "a": 2,
-      "why": "Fifteen years, with partial withdrawal from year 7."
+      "why": "15 saal, 7th saal se partial withdrawal."
     },
     {
-      "q": "For a 30% slab taxpayer with a 10-year horizon, which usually wins?",
+      "q": "30% slab wale ke liye 10 saal ke samay me aksar kaun jeetta hai?",
       "options": [
         "FD",
         "PPF",
-        "Both equal"
+        "Dono barabar"
       ],
       "a": 1,
-      "why": "PPF is fully tax-free, so the post-tax return is higher."
+      "why": "PPF poora tax-free hai, isliye post-tax return zyada."
     }
   ],
   "ppf-withdrawal": [
     {
-      "q": "A loan against PPF is available from…",
+      "q": "PPF par loan kab se milta hai…",
       "options": [
-        "Year 3",
-        "Year 7",
-        "Year 15"
+        "3rd saal",
+        "7th saal",
+        "15th saal"
       ],
       "a": 0,
-      "why": "From the third financial year, up to 25% of the second-year balance."
+      "why": "3rd financial year se, 2nd saal ke balance ka 25% tak."
     },
     {
-      "q": "Partial withdrawal starts from…",
+      "q": "Partial withdrawal kab se shuru hota hai…",
       "options": [
-        "Year 3",
-        "Year 7",
-        "Year 10"
+        "3rd saal",
+        "7th saal",
+        "10th saal"
       ],
       "a": 1,
-      "why": "One withdrawal per year from the 7th year, capped at 50% of the 4th-year balance."
+      "why": "7th saal se saal me ek withdrawal, 4th saal ke balance ka 50% tak."
     },
     {
-      "q": "To earn interest for a month, deposit before…",
+      "q": "Mahine ka interest paane ke liye deposit karo…",
       "options": [
-        "The 5th",
-        "The 15th",
-        "The last day"
+        "5 tarikh se pehle",
+        "15 tarikh se pehle",
+        "Aakhri din"
       ],
       "a": 0,
-      "why": "Interest uses the lowest balance between the 5th and month-end."
+      "why": "Interest 5 tarikh aur mahine ke ant ke sabse kam balance par lagta hai."
     }
   ],
   "prepayment": [
     {
-      "q": "Prepayment penalty on a floating-rate home loan is usually…",
+      "q": "Floating-rate home loan par prepayment penalty aksar…",
       "options": [
         "Nil",
-        "2% of the loan",
-        "Always charged"
+        "Loan ka 2%",
+        "Hamesha lagti hai"
       ],
       "a": 0,
-      "why": "RBI does not allow a penalty on floating-rate home loans for individuals."
+      "why": "RBI individuals ke floating-rate home loan par penalty allow nahi karta."
     },
     {
-      "q": "A 9% loan versus a 6% FD — which costs more?",
+      "q": "9% ka loan ya 6% ki FD — kaun mehnga hai?",
       "options": [
-        "The loan costs more",
-        "The FD costs more",
-        "Both equal"
+        "Loan mehnga hai",
+        "FD mehngi hai",
+        "Dono barabar"
       ],
       "a": 0,
-      "why": "Paying off a 9% loan is equivalent to earning 9% after tax — better than a 6% FD."
+      "why": "9% loan chukana 9% after-tax kamane ke barabar hai — 6% FD se behtar."
     },
     {
-      "q": "Prepayment mainly reduces…",
+      "q": "Prepayment mainly kya ghatata hai…",
       "options": [
-        "The interest you pay",
-        "The processing fee",
-        "Your credit score"
+        "Aapka bhara interest",
+        "Processing fee",
+        "Aapka credit score"
       ],
       "a": 0,
-      "why": "Cutting principal early removes the interest that would have compounded on it."
+      "why": "Principal jaldi kaatne se us par lagne wala interest hat jata hai."
     }
   ],
   "rd": [
     {
-      "q": "In an RD, interest is calculated on…",
+      "q": "RD me interest kis par lagta hai…",
       "options": [
-        "The final balance only",
-        "Each monthly deposit for the time it stays",
-        "Only the first deposit"
+        "Sirf final balance par",
+        "Har mahine ki kisht par, jitne samay tak rahe",
+        "Sirf pehli kisht par"
       ],
       "a": 1,
-      "why": "Every instalment earns interest for the months it stays in the account."
+      "why": "Har kisht account me jitne mahine rehti hai utna interest kamati hai."
     },
     {
-      "q": "Breaking an RD early usually…",
+      "q": "RD jaldi todne par aksar…",
       "options": [
-        "Costs nothing",
-        "Applies a small rate penalty",
-        "Returns no interest"
+        "Kuch nahi lagta",
+        "Chhoti rate penalty lagti hai",
+        "Interest wapas nahi milta"
       ],
       "a": 1,
-      "why": "Banks cut the applicable rate by about 0.5–1% if you close before maturity."
+      "why": "Maturity se pehle band karo to bank rate lagbhag 0.5–1% kaat leta hai."
     }
   ],
   "retirement-corpus": [
     {
-      "q": "A common rule of thumb for retirement corpus is…",
+      "q": "Retirement corpus ka aam rule of thumb hai…",
       "options": [
-        "5 times annual expenses",
-        "25–30 times annual expenses",
-        "100 times annual expenses"
+        "Saalana kharch ka 5 guna",
+        "Saalana kharch ka 25–30 guna",
+        "Saalana kharch ka 100 guna"
       ],
       "a": 1,
-      "why": "That corresponds to roughly a 3.5–4% withdrawal rate."
+      "why": "Ye lagbhag 3.5–4% withdrawal rate ke barabar hai."
     },
     {
-      "q": "Which cost is most often underestimated in retirement planning?",
+      "q": "Retirement planning me kaunsa kharch sabse zyada kam aankaa jata hai?",
       "options": [
         "Travel",
-        "Health care and insurance premiums",
-        "Food"
+        "Ilaaj aur insurance premium",
+        "Khana"
       ],
       "a": 1,
-      "why": "Health costs rise faster than general inflation with age."
+      "why": "Umar ke saath health cost aam mehngai se tez badhta hai."
     },
     {
-      "q": "Inflation matters because…",
+      "q": "Inflation maayne rakhta hai kyunki…",
       "options": [
-        "It increases your returns",
-        "The same lifestyle costs more each year",
-        "It only affects loans"
+        "Isse aapka return badhta hai",
+        "Wahi lifestyle har saal mehngi hoti hai",
+        "Iska asar sirf loans par hai"
       ],
       "a": 1,
-      "why": "At 6% inflation, monthly expenses double in about 12 years."
+      "why": "6% inflation par mahine ka kharch lagbhag 12 saal me dugna ho jata hai."
     },
     {
-      "q": "Starting 10 years later usually means…",
+      "q": "10 saal baad shuru karne ka matlab aksar…",
       "options": [
-        "A small difference",
-        "You must save much more each month",
-        "No difference"
+        "Thoda farak",
+        "Har mahine bahut zyada bachana padega",
+        "Koi farak nahi"
       ],
       "a": 1,
-      "why": "Missing years of compounding is expensive — the monthly amount needed rises sharply."
+      "why": "Compounding ke saal chhootne mehnga padta hai — mahine ki rakam tezi se badhti hai."
     }
   ],
   "salary-negotiation": [
     {
-      "q": "CTC includes…",
+      "q": "CTC me shaamil hota hai…",
       "options": [
-        "Only your salary",
-        "Employer PF and gratuity too",
-        "Only variable pay"
+        "Sirf aapki salary",
+        "Employer PF aur gratuity bhi",
+        "Sirf variable pay"
       ],
       "a": 1,
-      "why": "CTC is the total cost to company, including employer contributions."
+      "why": "CTC company ka total kharch hai, employer contributions samet."
     },
     {
-      "q": "Which is better for monthly cash flow?",
+      "q": "Mahine ke cash flow ke liye behtar kya hai?",
       "options": [
-        "Higher variable, lower fixed",
-        "Higher fixed, lower variable",
-        "Both are equal"
+        "Zyada variable, kam fixed",
+        "Zyada fixed, kam variable",
+        "Dono barabar"
       ],
       "a": 1,
-      "why": "Variable pay depends on targets; fixed pay arrives every month."
+      "why": "Variable pay target par depend karta hai; fixed pay har mahine aata hai."
     },
     {
-      "q": "A joining bonus should be treated as…",
+      "q": "Joining bonus ko kya maanna chahiye…",
       "options": [
-        "Monthly income",
-        "One-time income",
-        "Part of CTC forever"
+        "Mahine ki income",
+        "Ek baar ki income",
+        "Hamesha CTC ka hissa"
       ],
       "a": 1,
-      "why": "It is paid once and often has a clawback clause."
+      "why": "Ye ek baar milta hai aur aksar clawback clause hota hai."
     }
   ],
   "salary-structure": [
     {
-      "q": "Your basic salary is usually what share of CTC?",
+      "q": "Aapka basic salary aksar CTC ka kitna hota hai?",
       "options": [
         "10–20%",
         "40–50%",
         "80–90%"
       ],
       "a": 1,
-      "why": "Around 40–50%; it drives PF and HRA calculations."
+      "why": "Lagbhag 40–50%; PF aur HRA ka hisaab isi par banta hai."
     },
     {
-      "q": "A higher basic means…",
+      "q": "Zyada basic ka matlab hai…",
       "options": [
-        "More take-home pay",
-        "More PF and less take-home",
-        "No difference"
+        "Zyada take-home",
+        "Zyada PF aur kam take-home",
+        "Koi farak nahi"
       ],
       "a": 1,
-      "why": "PF is a percentage of basic, so a higher basic increases retirement savings and cuts cash in hand."
+      "why": "PF basic ka percentage hota hai, isliye zyada basic retirement bachat badhata hai aur haath me cash kam karta hai."
     },
     {
-      "q": "While comparing job offers, you should compare…",
+      "q": "Job offers compare karte waqt kya compare karo…",
       "options": [
         "CTC",
-        "Fixed pay and in-hand",
+        "Fixed pay aur in-hand",
         "Variable pay"
       ],
       "a": 1,
-      "why": "CTC includes employer PF and gratuity; variable pay may never be paid."
+      "why": "CTC me employer PF aur gratuity bhi hai; variable pay kabhi na mile."
     }
   ],
   "scss": [
     {
-      "q": "SCSS is available to people aged…",
+      "q": "SCSS kis umar se milta hai…",
       "options": [
-        "50 and above",
-        "60 and above",
-        "Any age"
+        "50 aur upar",
+        "60 aur upar",
+        "Koi bhi umar"
       ],
       "a": 1,
-      "why": "60+, or 55+ for certain retirement cases."
+      "why": "60+, ya kuch retirement cases me 55+."
     },
     {
-      "q": "SCSS pays interest…",
+      "q": "SCSS interest deta hai…",
       "options": [
-        "At maturity",
-        "Every quarter",
-        "Every month"
+        "Maturity par",
+        "Har quarter",
+        "Har mahine"
       ],
       "a": 1,
-      "why": "Interest is paid quarterly — the principal stays invested."
+      "why": "Interest quarterly milta hai — principal invested rehta hai."
     }
   ],
   "sip": [
     {
-      "q": "A monthly SIP buys…",
+      "q": "Mahine ka SIP kharidta hai…",
       "options": [
-        "The same number of units every month",
-        "More units when the price is low",
-        "Units only at year end"
+        "Har mahine utni hi units",
+        "Kimat kam ho to zyada units",
+        "Sirf saal ke ant me units"
       ],
       "a": 1,
-      "why": "That is rupee-cost averaging — a fixed amount buys more units when prices fall."
+      "why": "Yahi rupee-cost averaging hai — fix rakam kam kimat par zyada units leti hai."
     },
     {
-      "q": "Does a SIP guarantee returns?",
+      "q": "SIP return guarantee karta hai?",
       "options": [
-        "Yes",
-        "No",
-        "Only in equity funds"
+        "Haan",
+        "Nahi",
+        "Sirf equity funds me"
       ],
       "a": 1,
-      "why": "A SIP averages your purchase price; it does not remove market risk."
+      "why": "SIP aapki kharid ka average nikalta hai; market risk hatata nahi."
     },
     {
-      "q": "A step-up SIP means…",
+      "q": "Step-up SIP ka matlab hai…",
       "options": [
-        "Raising the amount every year",
-        "Pausing in bad months",
-        "Switching funds yearly"
+        "Har saal rakam badhana",
+        "Bure mahino me rok dena",
+        "Har saal fund badalna"
       ],
       "a": 0,
-      "why": "Increasing the SIP yearly with your income is the single biggest lever."
+      "why": "Income ke saath SIP har saal badhana sabse bada lever hai."
     }
   ],
   "sip-vs-lumpsum": [
     {
-      "q": "A SIP buys more units when…",
+      "q": "SIP zyada units kab kharidta hai…",
       "options": [
-        "Prices are high",
-        "Prices are low",
-        "Never"
+        "Kimat zyada ho",
+        "Kimat kam ho",
+        "Kabhi nahi"
       ],
       "a": 1,
-      "why": "A fixed amount buys more units when the price falls."
+      "why": "Fix rakam kam kimat par zyada units kharidti hai."
     },
     {
-      "q": "Why can a lumpsum beat a SIP over 10 years?",
+      "q": "10 saal me lumpsum SIP ko kaise beat kar sakta hai?",
       "options": [
-        "It has lower fees",
-        "The money stays invested longer",
-        "It avoids tax"
+        "Fees kam hoti hain",
+        "Paisa zyada samay tak invested rehta hai",
+        "Tax nahi lagta"
       ],
       "a": 1,
-      "why": "All the money compounds from day one."
+      "why": "Poora paisa pehle din se compound hota hai."
     },
     {
-      "q": "An STP is used to…",
+      "q": "STP kis kaam aata hai…",
       "options": [
-        "Move money into equity in instalments",
-        "Withdraw monthly income",
-        "Buy insurance"
+        "Paisa kishton me equity me le jana",
+        "Mahine ki income nikalna",
+        "Insurance kharidna"
       ],
       "a": 0,
-      "why": "It spreads entry over months from a debt fund."
+      "why": "Ye debt fund se kuch mahino me entry failata hai."
     }
   ],
   "ssy": [
     {
-      "q": "Sukanya Samriddhi matures after…",
+      "q": "Sukanya Samriddhi kitne saal me mature hoti hai…",
       "options": [
-        "15 years",
-        "21 years",
-        "10 years"
+        "15 saal",
+        "21 saal",
+        "10 saal"
       ],
       "a": 1,
-      "why": "21 years from opening, though deposits stop after 15 years."
+      "why": "Kholne se 21 saal, halanki deposit 15 saal baad band ho jate hain."
     },
     {
-      "q": "Maximum deposit per year in SSY is…",
+      "q": "SSY me saal ka maximum deposit hai…",
       "options": [
         "₹1 lakh",
         "₹1.5 lakh",
         "₹2.5 lakh"
       ],
       "a": 1,
-      "why": "₹1.5 lakh a year, same as PPF."
+      "why": "Saal me ₹1.5 lakh, PPF jaisa."
     },
     {
-      "q": "Partial withdrawal is allowed for education at age…",
+      "q": "Padhai ke liye partial withdrawal kis umar me milta hai…",
       "options": [
         "16",
         "18",
         "21"
       ],
       "a": 1,
-      "why": "Up to 50% of the balance can be withdrawn when the girl turns 18, for education."
+      "why": "Beti 18 ki ho to balance ka 50% tak padhai ke liye nikal sakte ho."
     }
   ],
   "stepup-sip": [
     {
-      "q": "A step-up SIP increases your investment…",
+      "q": "Step-up SIP aapki investment badhata hai…",
       "options": [
-        "Every month",
-        "Every year by a chosen percentage",
-        "Only when the market falls"
+        "Har mahine",
+        "Har saal chune hue percentage se",
+        "Sirf market girne par"
       ],
       "a": 1,
-      "why": "Typically 5–10% a year, aligned with salary growth."
+      "why": "Aam taur par saal me 5–10%, salary growth ke hisaab se."
     },
     {
-      "q": "Compared with a flat SIP, a step-up SIP usually…",
+      "q": "Flat SIP ke muqable step-up SIP aksar…",
       "options": [
-        "Invests less overall",
-        "Invests more and builds a larger corpus",
-        "Has lower returns"
+        "Kam invest karta hai",
+        "Zyada invest karta hai aur bada corpus banata hai",
+        "Kam return deta hai"
       ],
       "a": 1,
-      "why": "More money goes in each year, so compounding works on a bigger base."
+      "why": "Har saal zyada paisa lagta hai, isliye compounding bade base par chalta hai."
     },
     {
-      "q": "The step-up percentage should be…",
+      "q": "Step-up percentage kaisa hona chahiye…",
       "options": [
-        "As high as possible",
-        "Below your expected annual raise",
-        "Fixed at 50%"
+        "Jitna zyada ho sake",
+        "Expected saalana raise se kam",
+        "Fix 50%"
       ],
       "a": 1,
-      "why": "A step-up you cannot sustain is worse than a smaller flat SIP."
+      "why": "Jo step-up nibha na sako wo chhoti flat SIP se bura hai."
     }
   ],
   "swp": [
     {
-      "q": "In an SWP, the monthly amount comes from…",
+      "q": "SWP me mahine ki rakam kahan se aati hai…",
       "options": [
-        "Interest paid by the fund",
-        "Selling units each month",
-        "The fund house"
+        "Fund ka diya interest",
+        "Har mahine units bech kar",
+        "Fund house se"
       ],
       "a": 1,
-      "why": "Units are redeemed to fund each withdrawal."
+      "why": "Har withdrawal ke liye units redeem hote hain."
     },
     {
-      "q": "A commonly used safe withdrawal rate is…",
+      "q": "Aam taur par safe withdrawal rate hai…",
       "options": [
-        "10–12% a year",
-        "4–6% a year",
-        "20% a year"
+        "10–12% saalana",
+        "4–6% saalana",
+        "20% saalana"
       ],
       "a": 1,
-      "why": "Higher rates risk exhausting the corpus, especially in a bad market."
+      "why": "Zyada rate corpus khatam karne ka risk rakhte hain, khaas kar bure market me."
     },
     {
-      "q": "Sequence-of-returns risk means…",
+      "q": "Sequence-of-returns risk ka matlab hai…",
       "options": [
-        "Order of returns does not matter",
-        "Bad years early hurt much more",
-        "Only taxes matter"
+        "Return ka order maayne nahi rakhta",
+        "Shuruaat me bure saal bahut zyada nuksan karte hain",
+        "Sirf tax maayne rakhta hai"
       ],
       "a": 1,
-      "why": "Withdrawing in a falling market locks in losses and shortens the corpus life."
+      "why": "Girte market me withdrawal loss pakka karta hai aur corpus ki umar chhoti kar deta hai."
     }
   ],
   "tax-notice": [
     {
-      "q": "A 143(1) intimation is usually…",
+      "q": "143(1) intimation aksar hota hai…",
       "options": [
-        "A reassessment",
-        "A mismatch intimation",
-        "A refund order only"
+        "Reassessment",
+        "Mismatch ki jaankari",
+        "Sirf refund order"
       ],
       "a": 1,
-      "why": "It compares your return with the department's data."
+      "why": "Ye aapke return ko department ke data se milata hai."
     },
     {
-      "q": "Where do you check the exact question being asked?",
+      "q": "Exact sawal kahan check karte hain?",
       "options": [
-        "E-proceedings on the portal",
-        "The bank",
-        "A newspaper"
+        "Portal par e-proceedings",
+        "Bank",
+        "Akhbar"
       ],
       "a": 0,
-      "why": "The e-proceedings tab shows the notice and the deadline."
+      "why": "e-proceedings tab notice aur deadline dikhata hai."
     },
     {
-      "q": "The best way to close a TDS mismatch is…",
+      "q": "TDS mismatch band karne ka best tarika hai…",
       "options": [
-        "Ignore it",
-        "Upload Form 16 and interest certificates",
-        "Pay the tax immediately"
+        "Ignore karna",
+        "Form 16 aur interest certificate upload karna",
+        "Turant tax bharna"
       ],
       "a": 1,
-      "why": "Proof usually closes it without extra tax."
+      "why": "Proof se aksar bina extra tax ke mismatch band ho jata hai."
     }
   ],
   "tax-regime": [
     {
-      "q": "Can you claim 80C deductions under the new regime?",
+      "q": "Naye regime me 80C deduction claim kar sakte hain?",
       "options": [
-        "Yes",
-        "No",
-        "Only for ELSS"
+        "Haan",
+        "Nahi",
+        "Sirf ELSS par"
       ],
       "a": 1,
-      "why": "The new regime gives lower slabs but removes most deductions, including 80C."
+      "why": "Naya regime kam slab deta hai par 80C samet zyadatar deductions hata deta hai."
     },
     {
-      "q": "Which regime generally has lower slab rates?",
+      "q": "Kis regime me slab rate aam taur par kam hai?",
       "options": [
-        "Old regime",
-        "New regime",
-        "Both are identical"
+        "Purana regime",
+        "Naya regime",
+        "Dono same"
       ],
       "a": 1,
-      "why": "New regime rates are lower, but you give up deductions."
+      "why": "Naye regime ke rate kam hain, par deductions chhoot jate hain."
     },
     {
-      "q": "Is the standard deduction available in the new regime?",
+      "q": "Standard deduction naye regime me milta hai?",
       "options": [
-        "Yes, for salaried taxpayers",
-        "No",
-        "Only above 60"
+        "Haan, salaried taxpayers ko",
+        "Nahi",
+        "Sirf 60 ke upar"
       ],
       "a": 0,
-      "why": "Salaried filers get the standard deduction in both regimes."
+      "why": "Salaried filers ko dono regimes me standard deduction milta hai."
     }
   ],
   "tax-saver-fd": [
     {
-      "q": "A tax saver FD is locked for…",
+      "q": "Tax saver FD kitne saal ke liye locked hoti hai…",
       "options": [
-        "3 years",
-        "5 years",
-        "7 years"
+        "3 saal",
+        "5 saal",
+        "7 saal"
       ],
       "a": 1,
-      "why": "Five years, and it cannot be broken early."
+      "why": "5 saal, aur jaldi tod nahi sakte."
     },
     {
-      "q": "The interest on a tax saver FD is…",
+      "q": "Tax saver FD ka interest hota hai…",
       "options": [
         "Tax-free",
-        "Taxable at your slab",
-        "Taxed at 12.5%"
+        "Aapke slab par taxable",
+        "12.5% par taxed"
       ],
       "a": 1,
-      "why": "Only the deposit gets the 80C deduction; interest is taxed every year."
+      "why": "Sirf deposit par 80C deduction milta hai; interest har saal taxable hai."
     },
     {
-      "q": "In the new tax regime, a tax saver FD…",
+      "q": "Naye tax regime me tax saver FD…",
       "options": [
-        "Still gives 80C benefit",
-        "Gives no 80C benefit",
-        "Gives double benefit"
+        "80C fayda deti hai",
+        "Koi 80C fayda nahi deti",
+        "Dugna fayda deti hai"
       ],
       "a": 1,
-      "why": "The new regime does not allow 80C, so the main reason to choose it disappears."
+      "why": "Naya regime 80C allow nahi karta, isliye ise chunne ki main wajah hi khatam ho jati hai."
     }
   ],
   "term-insurance": [
     {
-      "q": "A term plan pays…",
+      "q": "Term plan paisa deta hai…",
       "options": [
-        "On maturity",
-        "On death during the term",
-        "In both cases"
+        "Maturity par",
+        "Term ke andar maut par",
+        "Dono cases me"
       ],
       "a": 1,
-      "why": "It is pure protection; there is no maturity value."
+      "why": "Ye pure protection hai; maturity value nahi hoti."
     },
     {
-      "q": "Cover should be roughly…",
+      "q": "Cover lagbhag kitna hona chahiye…",
       "options": [
-        "1–2 times annual income",
-        "10–15 times annual income",
-        "30 times annual income"
+        "Saalana income ka 1–2 guna",
+        "Saalana income ka 10–15 guna",
+        "Saalana income ka 30 guna"
       ],
       "a": 1,
-      "why": "Enough to replace income and clear loans for your family."
+      "why": "Parivaar ke liye income replace karne aur loans chukane ke liye kaafi."
     },
     {
-      "q": "Buying the same cover at an older age costs…",
+      "q": "Wahi cover zyada umar me lene par mehnga padta hai…",
       "options": [
-        "The same",
-        "More",
-        "Less"
+        "Wahi",
+        "Zyada",
+        "Kam"
       ],
       "a": 1,
-      "why": "Premiums are locked at the age and health at purchase, so earlier is cheaper."
+      "why": "Premium kharidte waqt ki umar aur health par lock hota hai, isliye jaldi sasta."
     }
   ],
   "upi-safety": [
     {
-      "q": "To receive money on UPI you must enter your PIN…",
+      "q": "UPI par paisa lene ke liye PIN dalna padta hai…",
       "options": [
-        "Yes, always",
-        "No, never",
-        "Only above ₹5,000"
+        "Haan, hamesha",
+        "Nahi, kabhi nahi",
+        "Sirf ₹5,000 se upar"
       ],
       "a": 1,
-      "why": "A PIN is only needed to send money. Any request to enter it to receive is a fraud."
+      "why": "PIN sirf paisa bhejne ke liye chahiye. Lene ke liye PIN maangne wali koi bhi request fraud hai."
     },
     {
-      "q": "The number to report a financial fraud is…",
+      "q": "Financial fraud report karne ka number hai…",
       "options": [
         "1930",
         "100",
         "181"
       ],
       "a": 0,
-      "why": "1930 is the national cyber-fraud helpline; the earlier you call, the better the chance of a freeze."
+      "why": "1930 national cyber-fraud helpline hai; jitni jaldi call, freeze ka chance utna behtar."
     },
     {
-      "q": "Someone claiming to be from your bank asks for an OTP. You should…",
+      "q": "Bank se hone ka dawa karne wala OTP maangta hai. Aapko…",
       "options": [
-        "Share it if they know your name",
-        "Never share it",
-        "Share only the last four digits"
+        "Naam jaanta hai to share karo",
+        "Kabhi share na karo",
+        "Sirf aakhri 4 digits share karo"
       ],
       "a": 1,
-      "why": "No bank, UPI app or police will ever ask for an OTP or PIN."
+      "why": "Koi bank, UPI app ya police kabhi OTP ya PIN nahi maangta."
     }
   ],
   "xirr": [
     {
-      "q": "XIRR is used when…",
+      "q": "XIRR kab use hota hai…",
       "options": [
-        "You invest once and withdraw once",
-        "There are multiple investments at different dates",
-        "Only for fixed deposits"
+        "Ek baar invest aur ek baar withdraw",
+        "Alag-alag dates par kai investments",
+        "Sirf fixed deposits ke liye"
       ],
       "a": 1,
-      "why": "XIRR handles irregular cash flows, which CAGR cannot."
+      "why": "XIRR irregular cash flows sambhalta hai, jo CAGR nahi kar sakta."
     },
     {
-      "q": "CAGR assumes…",
+      "q": "CAGR kya maan leta hai…",
       "options": [
-        "Multiple cash flows",
-        "A single investment growing steadily",
-        "Only equity"
+        "Kai cash flows",
+        "Ek investment jo steadily badh rahi hai",
+        "Sirf equity"
       ],
       "a": 1,
-      "why": "CAGR works for one lump sum over a period."
+      "why": "CAGR ek lumpsum ke liye ek avadhi me chalta hai."
     },
     {
-      "q": "If you invested ₹10,000 monthly and the value is ₹2.5 lakh after 2 years, the right measure is…",
+      "q": "Aapne har mahine ₹10,000 lagaye aur 2 saal me value ₹2.5 lakh hai — sahi measure kaunsa hai…",
       "options": [
         "CAGR",
         "XIRR",
         "Simple interest"
       ],
       "a": 1,
-      "why": "Monthly investments are multiple cash flows, so XIRR is correct."
+      "why": "Mahine ki investments kai cash flows hain, isliye XIRR sahi hai."
     },
     {
-      "q": "XIRR of 12% means…",
+      "q": "XIRR 12% ka matlab hai…",
       "options": [
-        "You earned 12% in total",
-        "The annualised return on your cash flows is 12%",
-        "Your fund returned 12% last year"
+        "Aapne total 12% kamaya",
+        "Aapke cash flows ka annualised return 12% hai",
+        "Aapke fund ne pichhle saal 12% diya"
       ],
       "a": 1,
-      "why": "It is an annualised rate that accounts for the timing of each investment."
+      "why": "Ye annualised rate hai jo har investment ke timing ka hisaab rakhta hai."
     }
   ]
 };
+window.FHQuizLabels = {
+  "advance-tax": "Tax",
+  "budget-50-30-20": "Basics",
+  "capital-gains-tax": "Tax",
+  "credit-card-basics": "Investing",
+  "credit-card-fraud": "Investing",
+  "credit-score": "Basics",
+  "ctc": "Salary",
+  "debt-funds": "Investing",
+  "debt-payoff": "Basics",
+  "elss": "Investing",
+  "emergency-fund": "Investing",
+  "emi": "Loans",
+  "epf": "Salary",
+  "epf-withdrawal": "Salary",
+  "eps": "Retirement",
+  "fd": "Savings",
+  "fd-laddering": "Savings",
+  "fire-number": "Retirement",
+  "gold-sgb": "Investing",
+  "gratuity": "Salary",
+  "health-insurance": "Basics",
+  "home-loan-process": "Loans",
+  "home-loan-tax": "Loans",
+  "hra-rules": "Tax",
+  "index-funds": "Investing",
+  "inflation": "Basics",
+  "insurance-claim": "Basics",
+  "investment-scams": "Basics",
+  "itr-filing": "Tax",
+  "kvp": "Savings",
+  "loan-eligibility": "Loans",
+  "loan-transfer": "Loans",
+  "lumpsum": "Investing",
+  "mis": "Savings",
+  "mutual-fund-types": "Investing",
+  "nps": "Retirement",
+  "nps-details": "Retirement",
+  "nps-vs-ppf": "Retirement",
+  "nri-basics": "Tax",
+  "nsc": "Savings",
+  "ppf": "Savings",
+  "ppf-vs-fd": "Savings",
+  "ppf-withdrawal": "Savings",
+  "prepayment": "Loans",
+  "rd": "Savings",
+  "retirement-corpus": "Retirement",
+  "salary-negotiation": "Salary",
+  "salary-structure": "Salary",
+  "scss": "Savings",
+  "sip": "Investing",
+  "sip-vs-lumpsum": "Investing",
+  "ssy": "Savings",
+  "stepup-sip": "Investing",
+  "swp": "Investing",
+  "tax-notice": "Tax",
+  "tax-regime": "Tax",
+  "tax-saver-fd": "Savings",
+  "term-insurance": "Basics",
+  "upi-safety": "Basics",
+  "xirr": "Investing"
+};
+window.FHQuizList = [
+  {
+    "id": "advance-tax",
+    "title": "Advance tax: saal khatam hone se pehle tax bharo",
+    "label": "Tax",
+    "cat": "tax",
+    "questions": [
+      {
+        "q": "Advance tax tab lagta hai jab aapka tax liability ho…",
+        "options": [
+          "₹1,000 se upar",
+          "TDS ke baad ₹10,000 se upar",
+          "Koi bhi rakam"
+        ],
+        "a": 1,
+        "why": "TDS ke baad ₹10,000 ya zyada tax bache to advance tax bharna padta hai."
+      },
+      {
+        "q": "Pehli kisht, 15 June tak, kitna percent hoti hai?",
+        "options": [
+          "10%",
+          "15%",
+          "45%"
+        ],
+        "a": 1,
+        "why": "15%, phir September tak 45%, December tak 75% aur March tak 100%."
+      },
+      {
+        "q": "Late bharna lagbhag kitna interest laata hai…",
+        "options": [
+          "1% mahina",
+          "10% mahina",
+          "Kuch nahi"
+        ],
+        "a": 0,
+        "why": "Section 234B aur 234C lagbhag 1% mahina charge karte hain."
+      }
+    ]
+  },
+  {
+    "id": "budget-50-30-20",
+    "title": "50/30/20: aisa budget jo nibhaya ja sake",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "50/30/20 me 20% kis cheez ke liye hai…",
+        "options": [
+          "Shauk",
+          "Bachat",
+          "Rent"
+        ],
+        "a": 1,
+        "why": "Zaroorat 50%, shauk 30%, bachat 20%."
+      },
+      {
+        "q": "Home loan EMI kis me ginti hai…",
+        "options": [
+          "Shauk",
+          "Zaroorat",
+          "Bachat"
+        ],
+        "a": 1,
+        "why": "EMI pehle se tay obligation hai, isliye wo needs me aati hai."
+      },
+      {
+        "q": "Needs 60% se upar chale jayein to aam wajah hoti hai…",
+        "options": [
+          "Rashan",
+          "Rent ya EMI",
+          "Subscriptions"
+        ],
+        "a": 1,
+        "why": "Ghar ka kiraya aur karz sabse bhaari hote hain — wahi asli lever hain."
+      }
+    ]
+  },
+  {
+    "id": "capital-gains-tax",
+    "title": "Capital gains: tax is par ki aapne kitne din rakha",
+    "label": "Tax",
+    "cat": "tax",
+    "questions": [
+      {
+        "q": "Equity me long-term ka matlab hai kitne time se zyada rakhna…",
+        "options": [
+          "6 mahine",
+          "12 mahine",
+          "24 mahine"
+        ],
+        "a": 1,
+        "why": "Equity shares aur equity mutual funds me 12 mahine."
+      },
+      {
+        "q": "Equity ke long-term gain ₹1.25 lakh se upar par tax kitna hai…",
+        "options": [
+          "10%",
+          "12.5%",
+          "30%"
+        ],
+        "a": 1,
+        "why": "₹1.25 lakh saalana chhoot ke upar ke gain par 12.5%."
+      },
+      {
+        "q": "Debt fund ke gain par tax lagta hai…",
+        "options": [
+          "3 saal rakho to 12.5%",
+          "Holding period chahe kuch bhi ho, aapke slab par",
+          "Bilkul nahi"
+        ],
+        "a": 1,
+        "why": "Debt funds par ab slab rate hi lagta hai, holding period koi bhi ho."
+      }
+    ]
+  },
+  {
+    "id": "credit-card-basics",
+    "title": "Credit card: 45 din ka interest-free window",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Interest-free period khatam hota hai…",
+        "options": [
+          "Statement date par",
+          "Payment due date par",
+          "Purchase date par"
+        ],
+        "a": 1,
+        "why": "Due date tak poora statement amount bharo to interest zero."
+      },
+      {
+        "q": "Sirf minimum due bharna matlab…",
+        "options": [
+          "Koi interest nahi",
+          "Purchase date se poore outstanding par interest",
+          "Ek chhoti fix fee"
+        ],
+        "a": 1,
+        "why": "Isliye minimum due card ki sabse mehngi aadat hai."
+      },
+      {
+        "q": "Credit card se cash nikalna…",
+        "options": [
+          "Free hai",
+          "Fees alag aur pehle din se interest",
+          "Purchase jaisa hi hai"
+        ],
+        "a": 1,
+        "why": "Cash advance par koi interest-free period nahi hota."
+      }
+    ]
+  },
+  {
+    "id": "credit-card-fraud",
+    "title": "Card fraud: pehle ghante me kya karo",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Unauthorised card transaction reverse karane ke liye report karo…",
+        "options": [
+          "3 working days me",
+          "30 din me",
+          "6 mahine me"
+        ],
+        "a": 0,
+        "why": "3 working days me report karo to zero liability milti hai."
+      },
+      {
+        "q": "Financial cyber-fraud ke liye kaunsi helpline hai?",
+        "options": [
+          "1930",
+          "100",
+          "181"
+        ],
+        "a": 0,
+        "why": "1930 national cyber-fraud reporting number hai."
+      },
+      {
+        "q": "Bank se hone ka dawa karne wala caller CVV maangta hai. Aapko…",
+        "options": [
+          "Share karna chahiye",
+          "Kabhi share nahi karna",
+          "Sirf 3 digits share karna"
+        ],
+        "a": 1,
+        "why": "Koi bank CVV, OTP ya PIN kabhi nahi maangta."
+      }
+    ]
+  },
+  {
+    "id": "credit-score",
+    "title": "Credit score: wo number jo aapka loan tay karta hai",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "Credit score kitne se kitne tak hota hai…",
+        "options": [
+          "0 se 100",
+          "300 se 900",
+          "1 se 10"
+        ],
+        "a": 1,
+        "why": "CIBIL jaise bureaus 300–900 use karte hain."
+      },
+      {
+        "q": "Kaunsa score aksar best loan rate deta hai?",
+        "options": [
+          "650+",
+          "750+",
+          "850+"
+        ],
+        "a": 1,
+        "why": "750 aur upar ko zyadatar lenders low-risk maante hain."
+      },
+      {
+        "q": "Card utilisation ideally kitna rakhna chahiye…",
+        "options": [
+          "30% se kam",
+          "70%",
+          "100%"
+        ],
+        "a": 0,
+        "why": "Limit ka 30% se kam use score healthy rakhta hai."
+      }
+    ]
+  },
+  {
+    "id": "ctc",
+    "title": "CTC se in-hand: aapki salary kahan jati hai",
+    "label": "Salary",
+    "cat": "salary",
+    "questions": [
+      {
+        "q": "CTC me employer ka PF contribution bhi hota hai?",
+        "options": [
+          "Haan",
+          "Nahi",
+          "Sirf sarkari naukri me"
+        ],
+        "a": 0,
+        "why": "CTC = gross salary + employer PF + gratuity + insurance premium."
+      },
+      {
+        "q": "Gratuity kitne saal service ke baad milti hai?",
+        "options": [
+          "1 saal",
+          "5 saal",
+          "10 saal"
+        ],
+        "a": 1,
+        "why": "5 saal lagataar service, kuch khaas cases chhod kar (maut ya disability)."
+      },
+      {
+        "q": "Aapki in-hand salary hoti hai…",
+        "options": [
+          "CTC minus sirf tax",
+          "CTC minus PF, tax aur baaki deductions",
+          "CTC ke barabar"
+        ],
+        "a": 1,
+        "why": "Employer PF aur gratuity is mahine aapke bank me nahi aate."
+      }
+    ]
+  },
+  {
+    "id": "debt-funds",
+    "title": "Debt funds: FD aur equity ke beech ka rasta",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Debt fund ke gain par tax lagta hai…",
+        "options": [
+          "Long-term par 12.5%",
+          "Aapke income slab par",
+          "Bilkul nahi"
+        ],
+        "a": 1,
+        "why": "Debt fund ke gain income me judte hain aur slab par tax lagta hai."
+      },
+      {
+        "q": "Interest rate badhne par debt fund ki NAV aksar…",
+        "options": [
+          "Badhti hai",
+          "Girti hai",
+          "Wahi rehti hai"
+        ],
+        "a": 1,
+        "why": "Bond ka price aur yield ulta chalta hai."
+      },
+      {
+        "q": "Credit risk fund me sabse bada extra risk kya hai…",
+        "options": [
+          "Currency risk",
+          "Koi company apna bond default kar de",
+          "Sirf liquidity risk"
+        ],
+        "a": 1,
+        "why": "Zyada yield ka matlab aksar kam rating wala paper aur zyada default risk."
+      }
+    ]
+  },
+  {
+    "id": "debt-payoff",
+    "title": "Snowball vs avalanche: karze se nikalne ka tez rasta",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "Avalanche method sabse pehle kis karz ko chukati hai…",
+        "options": [
+          "Sabse chhota balance",
+          "Sabse zyada interest rate",
+          "Naya loan"
+        ],
+        "a": 1,
+        "why": "Ye sabse mehnga karz nishana banati hai, sabse zyada interest bachta hai."
+      },
+      {
+        "q": "Snowball method sabse pehle kis karz ko chukati hai…",
+        "options": [
+          "Sabse chhota balance",
+          "Sabse zyada rate",
+          "Sabse bada loan"
+        ],
+        "a": 0,
+        "why": "Jaldi jeet se motivation bana rehta hai."
+      },
+      {
+        "q": "Sabse pehle aksar kaunsa karz chukna chahiye?",
+        "options": [
+          "Home loan",
+          "Credit card balance",
+          "Education loan"
+        ],
+        "a": 1,
+        "why": "Card 36–42% saalana lete hain — kisi bhi doosre loan se bahut zyada."
+      }
+    ]
+  },
+  {
+    "id": "elss",
+    "title": "ELSS: 3 saal lock-in wali equity",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "ELSS ka lock-in hai…",
+        "options": [
+          "1 saal",
+          "3 saal",
+          "5 saal"
+        ],
+        "a": 1,
+        "why": "Har kharid ki date se 3 saal."
+      },
+      {
+        "q": "ELSS kis section me deduction deta hai…",
+        "options": [
+          "80C",
+          "80D",
+          "80CCD(1B)"
+        ],
+        "a": 0,
+        "why": "ELSS 80C ka instrument hai, ₹1.5 lakh limit ke andar."
+      },
+      {
+        "q": "ELSS mainly kahan invest karta hai…",
+        "options": [
+          "Debt",
+          "Equity",
+          "Gold"
+        ],
+        "a": 1,
+        "why": "Ye equity-linked savings scheme hai, isliye market risk hai."
+      }
+    ]
+  },
+  {
+    "id": "emergency-fund",
+    "title": "Emergency fund: aapka pehla safety net",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Emergency fund aam taur par kitne mahine ka kharch cover kare…",
+        "options": [
+          "1–2 mahine",
+          "Lagbhag 6 mahine",
+          "3 saal"
+        ],
+        "a": 1,
+        "why": "Zyadatar planners 6 mahine bolte hain; freelancer aur akela kamane wala 9–12 rakhta hai."
+      },
+      {
+        "q": "Emergency fund kahan rakhna chahiye?",
+        "options": [
+          "Equity mutual funds",
+          "Savings account + short FD",
+          "5 saal ki locked FD"
+        ],
+        "a": 1,
+        "why": "Ek din me nikal sake — bina market risk ya penalty."
+      },
+      {
+        "q": "Inme se emergency kya hai?",
+        "options": [
+          "Jo shaadi pehle se plan thi",
+          "Job chhutna ya hospital ka bill",
+          "Naya phone lena"
+        ],
+        "a": 1,
+        "why": "Emergency achaanak aur na-taalne wali hoti hai. Plan ki hui cheezein goals me aati hain."
+      }
+    ]
+  },
+  {
+    "id": "emi",
+    "title": "EMI: har mahine aap asal me kitna dete ho",
+    "label": "Loans",
+    "cat": "loans",
+    "questions": [
+      {
+        "q": "Lamba tenure matlab…",
+        "options": [
+          "Kam EMI aur kam total interest",
+          "Kam EMI par zyada total interest",
+          "Zyada EMI aur kam interest"
+        ],
+        "a": 1,
+        "why": "Mahine ka payment girta hai, par interest kai mahine zyada bharna padta hai."
+      },
+      {
+        "q": "EMI kis par depend karti hai…",
+        "options": [
+          "Sirf loan amount",
+          "Amount, interest rate aur tenure",
+          "Sirf bank"
+        ],
+        "a": 1,
+        "why": "Teeno milkar EMI tay karte hain; ek badlo to EMI hilegi."
+      },
+      {
+        "q": "Prepayment se kya ghatta hai…",
+        "options": [
+          "Sirf EMI",
+          "Principal, phir tenure ya EMI",
+          "Kuch nahi"
+        ],
+        "a": 1,
+        "why": "Paisa pehle principal kaat-ta hai; aap chunte ho EMI ghatana hai ya tenure."
+      }
+    ]
+  },
+  {
+    "id": "epf",
+    "title": "EPF: wo salary jo aapko dikhti nahi",
+    "label": "Salary",
+    "cat": "salary",
+    "questions": [
+      {
+        "q": "Employee basic ka kitna percent EPF me deta hai?",
+        "options": [
+          "8%",
+          "12%",
+          "15%"
+        ],
+        "a": 1,
+        "why": "Basic plus DA ka 12%, aur employer bhi utna hi deta hai."
+      },
+      {
+        "q": "Employer bhi contribution deta hai?",
+        "options": [
+          "Haan, 12%",
+          "Nahi",
+          "Sirf 5%"
+        ],
+        "a": 0,
+        "why": "Employer 12% deta hai, jisme 8.33% EPS (pension) me jata hai."
+      },
+      {
+        "q": "EPF maturity par tax kaise lagta hai?",
+        "options": [
+          "Poora taxable",
+          "5 saal service ke baad exempt",
+          "Hamesha 30%"
+        ],
+        "a": 1,
+        "why": "5+ saal service par corpus tax-free."
+      }
+    ]
+  },
+  {
+    "id": "epf-withdrawal",
+    "title": "EPF withdrawal: kab tax-free hai aur kab nahi",
+    "label": "Salary",
+    "cat": "salary",
+    "questions": [
+      {
+        "q": "PF withdrawal kitne saal service ke baad poori tarah tax-free hai?",
+        "options": [
+          "2 saal",
+          "5 saal",
+          "10 saal"
+        ],
+        "a": 1,
+        "why": "5 saal lagataar service corpus ko tax-free bana dete hain."
+      },
+      {
+        "q": "Form 10C kis cheez ke liye hota hai…",
+        "options": [
+          "PF balance",
+          "Pension (EPS) withdrawal",
+          "Income tax return"
+        ],
+        "a": 1,
+        "why": "Form 19 PF ke liye, Form 10C pension wale hisse ke liye."
+      },
+      {
+        "q": "Job badalne par behtar option hai…",
+        "options": [
+          "PF withdraw kar lena",
+          "Naye employer me transfer karna",
+          "Hamesha dormant chhod dena"
+        ],
+        "a": 1,
+        "why": "Transfer se paisa tax-free compound hota rehta hai."
+      }
+    ]
+  },
+  {
+    "id": "eps",
+    "title": "EPS: aapke PF ke andar chhupi pension",
+    "label": "Retirement",
+    "cat": "retirement",
+    "questions": [
+      {
+        "q": "Employer ke PF contribution ka kitna hissa EPS me jata hai?",
+        "options": [
+          "3.67%",
+          "8.33%",
+          "12%"
+        ],
+        "a": 1,
+        "why": "Salary ka 8.33% pension fund me, aur 3.67% EPF me."
+      },
+      {
+        "q": "EPS pension ke liye kam se kam kitne saal service chahiye?",
+        "options": [
+          "5 saal",
+          "10 saal",
+          "20 saal"
+        ],
+        "a": 1,
+        "why": "Mahine ki pension ke liye 10 saal ki pensionable service."
+      },
+      {
+        "q": "EPS ki pensionable salary par cap hai…",
+        "options": [
+          "₹15,000 mahina",
+          "₹50,000 mahina",
+          "Koi cap nahi"
+        ],
+        "a": 0,
+        "why": "Kanuni ceiling ₹15,000 hai, halanki kuch cases me court ne zyada allow kiya."
+      }
+    ]
+  },
+  {
+    "id": "fd",
+    "title": "FD: fix date ke liye band paisa",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "FD ke interest par tax lagta hai…",
+        "options": [
+          "Sirf maturity par",
+          "Har saal aapke slab par",
+          "Bilkul nahi"
+        ],
+        "a": 1,
+        "why": "Interest har saal income me judta hai, chahe aap nikalna ya nahi."
+      },
+      {
+        "q": "FD time se pehle todne par aksar…",
+        "options": [
+          "Kuch nahi lagta",
+          "Thodi rate penalty lagti hai",
+          "Poora interest chala jata hai"
+        ],
+        "a": 1,
+        "why": "Bank aam taur par 0.5–1% rate kaat leta hai us avadhi ke liye."
+      },
+      {
+        "q": "Senior citizens ko FD rate aksar milta hai…",
+        "options": [
+          "Wahi",
+          "0.25–0.5% zyada",
+          "Dugna"
+        ],
+        "a": 1,
+        "why": "Zyadatar bank seniors ko chuni hui tenure par 0.25–0.5% extra dete hain."
+      }
+    ]
+  },
+  {
+    "id": "fd-laddering",
+    "title": "FD laddering: rate chhode bina liquidity",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "FD laddering ka matlab hai…",
+        "options": [
+          "Ek badi lambi FD",
+          "Alag-alag tenure ki kai FD",
+          "Sirf overnight FD"
+        ],
+        "a": 1,
+        "why": "Kai tenure milkar har saal ek maturity date banate hain."
+      },
+      {
+        "q": "Ladder ka main fayda hai…",
+        "options": [
+          "Zyada guaranteed rate",
+          "FD tode bina liquidity",
+          "Zero tax"
+        ],
+        "a": 1,
+        "why": "Har saal ek rung mature hoti hai."
+      },
+      {
+        "q": "Rate badhne par ladder madad karta hai kyunki…",
+        "options": [
+          "Saari FD apne aap reset ho jati hain",
+          "Mature hoti FD zyada rate par reinvest ho sakti hai",
+          "Penalty nahi lagti"
+        ],
+        "a": 1,
+        "why": "Har maturity ek mauka hai behtar rate lock karne ka."
+      }
+    ]
+  },
+  {
+    "id": "fire-number",
+    "title": "Aapka FIRE number: kitna paisa asal me kaafi hai",
+    "label": "Retirement",
+    "cat": "retirement",
+    "questions": [
+      {
+        "q": "FIRE number aam taur par hota hai…",
+        "options": [
+          "Saalana kharch ka 10 guna",
+          "Saalana kharch ka 25–30 guna",
+          "Saalana income ka 50 guna"
+        ],
+        "a": 1,
+        "why": "3.3–4% withdrawal rate par based."
+      },
+      {
+        "q": "4% withdrawal rate ka matlab hai…",
+        "options": [
+          "Salary ka 4% nikalna",
+          "Corpus ka 4% saal me nikalna",
+          "4% interest kamana"
+        ],
+        "a": 1,
+        "why": "Withdrawal corpus ka percentage hota hai, inflation ke hisaab se."
+      },
+      {
+        "q": "Agar kharch 6% saalana badhe, to target corpus…",
+        "options": [
+          "Wahi rehta hai",
+          "Samay ke saath badhta hai",
+          "Ghatta hai"
+        ],
+        "a": 1,
+        "why": "Aage zyada kharch ke liye bada corpus chahiye."
+      },
+      {
+        "q": "FIRE ke hisaab me aksar kaunsa kharch chhoot jata hai?",
+        "options": [
+          "Rent",
+          "Health insurance premium aur ilaaj ka kharch",
+          "Khana"
+        ],
+        "a": 1,
+        "why": "Ye umar ke saath badhte hain aur aksar shuruaati hisaab me nahi aate."
+      }
+    ]
+  },
+  {
+    "id": "gold-sgb",
+    "title": "Gold: jewellery, coin, ETF ya SGB?",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Gold jewellery me aksar extra lagta hai…",
+        "options": [
+          "Sirf GST",
+          "Making charges aur buyback nuksan",
+          "Kuch nahi"
+        ],
+        "a": 1,
+        "why": "8–25% making charges plus resale discount isse kamzor investment banate hain."
+      },
+      {
+        "q": "Sovereign Gold Bonds interest dete the…",
+        "options": [
+          "0%",
+          "Gold price ke upar 2.5% saalana",
+          "10% saalana"
+        ],
+        "a": 1,
+        "why": "Yahi extra interest SGB ko gold ka sabse behtar form banata tha."
+      },
+      {
+        "q": "Portfolio me gold ka samajhdari wala hissa hai…",
+        "options": [
+          "30–40%",
+          "5–10%",
+          "50%"
+        ],
+        "a": 1,
+        "why": "Gold ek hedge hai, return ka main engine nahi."
+      }
+    ]
+  },
+  {
+    "id": "gratuity",
+    "title": "Gratuity: 5 saal ka rule",
+    "label": "Salary",
+    "cat": "salary",
+    "questions": [
+      {
+        "q": "Gratuity kaise nikalti hai…",
+        "options": [
+          "Basic × saal",
+          "15/26 × aakhri salary × saal",
+          "Har saal ek mahine ki salary"
+        ],
+        "a": 1,
+        "why": "Har saal 15 din ki salary, base 26 working days."
+      },
+      {
+        "q": "Gratuity ke liye kam se kam kitni lagataar service chahiye…",
+        "options": [
+          "1 saal",
+          "5 saal",
+          "10 saal"
+        ],
+        "a": 1,
+        "why": "5 saal, kuch exceptions jaise maut ya disability chhod kar."
+      },
+      {
+        "q": "Private employees ke liye gratuity kitni rakam tak tax-free hai?",
+        "options": [
+          "₹5 lakh",
+          "₹10 lakh",
+          "₹20 lakh"
+        ],
+        "a": 2,
+        "why": "Abhi ki limit me zindagi bhar ₹20 lakh tak."
+      }
+    ]
+  },
+  {
+    "id": "health-insurance",
+    "title": "Health insurance: wo bill jiska kisi ne plan nahi kiya",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "Purani bimari (pre-existing) aksar kab se cover hoti hai…",
+        "options": [
+          "Pehle din se",
+          "2–4 saal ke waiting period ke baad",
+          "Kabhi nahi"
+        ],
+        "a": 1,
+        "why": "Zyadatar policies me waiting period hota hai, isliye jaldi lena zaroori hai."
+      },
+      {
+        "q": "Policy me 'room rent cap' ka matlab hai…",
+        "options": [
+          "Koi bhi room le sakte ho",
+          "Claim room category tak seemit hai",
+          "Room rent free hai"
+        ],
+        "a": 1,
+        "why": "Cap poore claim ko proportionally kaat sakta hai — capped policies se bacho."
+      },
+      {
+        "q": "Employer ka health cover hota hai…",
+        "options": [
+          "Zindagi bhar kaafi",
+          "Kaam ka par job chhodte hi khatam",
+          "Hamesha personal policy se behtar"
+        ],
+        "a": 1,
+        "why": "Personal policy job badalne ke baad bhi chalti hai aur wo bhi cover karti hai jo employer plan nahi karta."
+      }
+    ]
+  },
+  {
+    "id": "home-loan-process",
+    "title": "Home loan: aapki EMI tay karne wale numbers",
+    "label": "Loans",
+    "cat": "loans",
+    "questions": [
+      {
+        "q": "Safe EMI limit aam taur par take-home pay ka kitna hota hai?",
+        "options": [
+          "40% se kam",
+          "70% se kam",
+          "Koi bhi rakam"
+        ],
+        "a": 0,
+        "why": "Bank zyada approve kar sakta hai, par 40% baaki sab ke liye jagah rakhta hai."
+      },
+      {
+        "q": "Floating-rate home loan par prepayment penalty aksar…",
+        "options": [
+          "2%",
+          "Individuals ke liye nil",
+          "5%"
+        ],
+        "a": 1,
+        "why": "RBI individuals ke floating-rate home loan par penalty allow nahi karta."
+      },
+      {
+        "q": "Tenure 20 se 25 saal karna…",
+        "options": [
+          "EMI aur total interest dono kam",
+          "EMI kam par total interest zyada",
+          "Dono zyada"
+        ],
+        "a": 1,
+        "why": "Mahine ka bojh girta hai, par paanch saal extra interest bharna padta hai."
+      }
+    ]
+  },
+  {
+    "id": "home-loan-tax",
+    "title": "Home loan interest: Section 24(b)",
+    "label": "Loans",
+    "cat": "loans",
+    "questions": [
+      {
+        "q": "Section 24(b) ke tehat home loan interest deduction kitna hai…",
+        "options": [
+          "₹1.5 lakh",
+          "₹2 lakh",
+          "₹3 lakh"
+        ],
+        "a": 1,
+        "why": "Purane regime me self-occupied property par saalana ₹2 lakh."
+      },
+      {
+        "q": "Home loan ka principal repayment kis section me aata hai…",
+        "options": [
+          "80C",
+          "80D",
+          "24(b)"
+        ],
+        "a": 0,
+        "why": "Principal 80C ki ₹1.5 lakh limit ka hissa hai; interest 24(b) me alag hai."
+      },
+      {
+        "q": "Ye deductions naye tax regime me milte hain?",
+        "options": [
+          "Haan, sab",
+          "Nahi, naya regime zyadatar deductions hata deta hai",
+          "Sirf first-time buyers ko"
+        ],
+        "a": 1,
+        "why": "Naya regime kam slab deta hai par 80C ya 24(b) deduction nahi."
+      },
+      {
+        "q": "Kiraye par di property ke liye interest deduction…",
+        "options": [
+          "₹2 lakh par capped hai",
+          "Us tarah capped nahi, loss set-off ki limit hai",
+          "Allowed nahi"
+        ],
+        "a": 1,
+        "why": "Let-out property ke alag rules hain, loss ko doosri income se set off karne ki limit hai."
+      }
+    ]
+  },
+  {
+    "id": "hra-rules",
+    "title": "HRA: teen rule jo aapki chhoot tay karte hain",
+    "label": "Tax",
+    "cat": "tax",
+    "questions": [
+      {
+        "q": "Metro cities me basic salary ka kitna percent HRA hota hai…",
+        "options": [
+          "40%",
+          "50%",
+          "60%"
+        ],
+        "a": 1,
+        "why": "Delhi, Mumbai, Kolkata aur Chennai me 50%; baaki jagah 40%."
+      },
+      {
+        "q": "Exemption hoti hai…",
+        "options": [
+          "Teen rakam me sabse zyada",
+          "Teen rakam me sabse kam",
+          "Teeno ka average"
+        ],
+        "a": 1,
+        "why": "Sabse chhoti: mila HRA, rent minus basic ka 10%, aur basic ka 50%/40%."
+      },
+      {
+        "q": "HRA exemption kis regime me milti hai…",
+        "options": [
+          "Dono me",
+          "Sirf purane me",
+          "Sirf naye me"
+        ],
+        "a": 1,
+        "why": "Naya regime HRA allow nahi karta."
+      }
+    ]
+  },
+  {
+    "id": "index-funds",
+    "title": "Index funds: market kharido, andaaza nahi",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Index fund…",
+        "options": [
+          "Stocks chun kar market ko harata hai",
+          "Kam cost par index ki naql karta hai",
+          "Sirf bonds me lagata hai"
+        ],
+        "a": 1,
+        "why": "Ye index ko beat karne ki koshish nahi karta, uski naql karta hai."
+      },
+      {
+        "q": "Index fund me sabse zaroori cheez dekhni hai…",
+        "options": [
+          "Pichhle saal ka return",
+          "Tracking error aur expense ratio",
+          "Fund manager ka naam"
+        ],
+        "a": 1,
+        "why": "Kam cost aur index ka close tracking past return se zyada maayne rakhte hain."
+      },
+      {
+        "q": "Index funds girawat se safe hain?",
+        "options": [
+          "Haan",
+          "Nahi, ye market ke saath girte hain",
+          "Sirf crash me"
+        ],
+        "a": 1,
+        "why": "Inme poora market risk hai — index bure saal me 30% ya zyada gir sakta hai."
+      }
+    ]
+  },
+  {
+    "id": "inflation",
+    "title": "Inflation: 7% asal me 7% nahi hota",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "6% inflation par kimtein lagbhag dugni hone me kitna samay lagta hai?",
+        "options": [
+          "Lagbhag 6 saal",
+          "Lagbhag 12 saal",
+          "Lagbhag 25 saal"
+        ],
+        "a": 1,
+        "why": "Rule of 72: 72 ÷ 6 = 12 saal."
+      },
+      {
+        "q": "FD 7% deti hai aur inflation 6% hai, to real return lagbhag…",
+        "options": [
+          "13%",
+          "1%",
+          "7%"
+        ],
+        "a": 1,
+        "why": "Real return ≈ nominal return minus inflation. Isliye post-tax real return maayne rakhta hai."
+      },
+      {
+        "q": "15 saal me inme se aksar inflation ko kaun harata hai?",
+        "options": [
+          "Savings account",
+          "Equity index funds",
+          "Ghar par cash"
+        ],
+        "a": 1,
+        "why": "Lambe samay me equity aksar inflation se tez badhi hai, thoda utar-chadhav ke saath."
+      }
+    ]
+  },
+  {
+    "id": "insurance-claim",
+    "title": "Health insurance claim: cashless ya reimbursement",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "Cashless claim ke liye chahiye…",
+        "options": [
+          "Insurer ki pre-authorisation",
+          "Discharge ke baad sirf bill",
+          "Kuch nahi"
+        ],
+        "a": 0,
+        "why": "Hospital pre-auth bhejta hai aur insurer ilaaj se pehle approve karta hai."
+      },
+      {
+        "q": "Reimbursement me hospital ko pehle kaun bharta hai?",
+        "options": [
+          "Insurer",
+          "Aap",
+          "Sarkar"
+        ],
+        "a": 1,
+        "why": "Aap bharte ho, phir rakam claim karke wapas lete ho."
+      },
+      {
+        "q": "Room-rent cap kya kar sakta hai…",
+        "options": [
+          "Claim badha de",
+          "Claim ko proportionally kam kar de",
+          "Koi asar nahi"
+        ],
+        "a": 1,
+        "why": "Cap se upar ka room payable amount kaat sakta hai."
+      }
+    ]
+  },
+  {
+    "id": "investment-scams",
+    "title": "Teen red flags jo lagbhag har investment scam pakad lete hain",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "3% mahina ka vaada saalana lagbhag kitna hota hai…",
+        "options": [
+          "12% saalana",
+          "42% saalana",
+          "3% saalana"
+        ],
+        "a": 1,
+        "why": "3% × 12 = 36% simple, aur lagbhag 42% compounded — koi legal product itna nahi deta."
+      },
+      {
+        "q": "Securities aur investment advisors ka regulator kaun hai?",
+        "options": [
+          "SEBI",
+          "IRDAI",
+          "RBI"
+        ],
+        "a": 0,
+        "why": "SEBI securities market aur registered advisors ko regulate karta hai."
+      },
+      {
+        "q": "Ponzi scheme purane investors ko kis paise se deti hai…",
+        "options": [
+          "Asli assets ke munafe se",
+          "Naye investors ke paise se",
+          "Sarkari funds se"
+        ],
+        "a": 1,
+        "why": "Koi asli business nahi hota — naya paisa rukte hi dhah jati hai."
+      }
+    ]
+  },
+  {
+    "id": "itr-filing",
+    "title": "ITR filing: kisko karna hai, aur na karne par kya hota hai",
+    "label": "Tax",
+    "cat": "tax",
+    "questions": [
+      {
+        "q": "Non-audit cases ke liye ITR ki aam deadline hai…",
+        "options": [
+          "31 March",
+          "31 July",
+          "31 December"
+        ],
+        "a": 1,
+        "why": "31 July; belated return 31 December tak fee ke saath bhar sakte ho."
+      },
+      {
+        "q": "Kaunsa document batata hai ki department ko kya pehle se pata hai?",
+        "options": [
+          "Form 16",
+          "AIS",
+          "Bank statement"
+        ],
+        "a": 1,
+        "why": "Annual Information Statement me interest, dividend aur doosri reported income hoti hai."
+      },
+      {
+        "q": "Time par filing se aap…",
+        "options": [
+          "Saara tax bacha lete ho",
+          "Capital loss aage le ja sakte ho",
+          "Agle saal TDS se bach jate ho"
+        ],
+        "a": 1,
+        "why": "Loss 8 saal tak aage ja sakta hai, par sirf time par file karo to."
+      }
+    ]
+  },
+  {
+    "id": "kvp",
+    "title": "KVP: wo certificate jo double hota hai",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "KVP aisa banaya gaya hai ki paisa…",
+        "options": [
+          "Lagbhag 9 saal 7 mahine me double",
+          "10 saal me teen guna",
+          "Wahi rehta hai"
+        ],
+        "a": 0,
+        "why": "KVP lagbhag 115 mahine ki tenure me rakam double kar deta hai."
+      },
+      {
+        "q": "KVP par 80C deduction milta hai?",
+        "options": [
+          "Haan",
+          "Nahi"
+        ],
+        "a": 1,
+        "why": "KVP 80C deduction nahi deta, halanki interest tax-free hai."
+      }
+    ]
+  },
+  {
+    "id": "loan-eligibility",
+    "title": "Bank kaise tay karta hai ki aap kitna udhaar le sakte ho",
+    "label": "Loans",
+    "cat": "loans",
+    "questions": [
+      {
+        "q": "Lenders total EMI ko income ke kitne hisse tak rakhte hain…",
+        "options": [
+          "Lagbhag 20%",
+          "Lagbhag 40–50%",
+          "Lagbhag 80%"
+        ],
+        "a": 1,
+        "why": "FOIR aam taur par net income ka 40–55% hota hai, jisme chal rahi saari EMI shaamil."
+      },
+      {
+        "q": "Lamba tenure aapko kis loan ke liye eligible banata hai…",
+        "options": [
+          "Chhota loan",
+          "Bada loan, par zyada total interest",
+          "Wahi loan"
+        ],
+        "a": 1,
+        "why": "Lamba tenure EMI ghatata hai, to bank zyada de sakta hai — zyada total cost par."
+      },
+      {
+        "q": "Eligibility sabse zyada inme se kaun badhata hai?",
+        "options": [
+          "Upar credit score aur kam existing EMI",
+          "Badi gaadi",
+          "Zyada credit cards"
+        ],
+        "a": 0,
+        "why": "Score aur existing obligations hi do sabse bade factors hain."
+      }
+    ]
+  },
+  {
+    "id": "loan-transfer",
+    "title": "Balance transfer: loan shift karne se asal me paisa bachta hai?",
+    "label": "Loans",
+    "cat": "loans",
+    "questions": [
+      {
+        "q": "Balance transfer tab samajh aata hai jab…",
+        "options": [
+          "Rate ka farak chhota ho",
+          "Bachaya interest fees se bahut zyada ho",
+          "Naye bank ka app accha ho"
+        ],
+        "a": 1,
+        "why": "Aam jaanch: bachaya interest transfer cost ka kam se kam 3 guna ho."
+      },
+      {
+        "q": "Balance transfer me kaunsa kharch aksar bhool jate hain?",
+        "options": [
+          "Processing aur legal fees",
+          "EMI",
+          "Loan par GST"
+        ],
+        "a": 0,
+        "why": "Processing, valuation aur legal charges jud jaate hain aur break-even late karte hain."
+      },
+      {
+        "q": "Teaser rate loan…",
+        "options": [
+          "Hamesha kam rehta hai",
+          "Baad me zyada rate par reset ho jata hai",
+          "Illegal hai"
+        ],
+        "a": 1,
+        "why": "Kam rate sirf shuruaati avadhi ke liye hota hai."
+      }
+    ]
+  },
+  {
+    "id": "lumpsum",
+    "title": "Lumpsum ya SIP: kaunsa use karein",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Lumpsum investment me main risk kya hai…",
+        "options": [
+          "Tax",
+          "Market girne se theek pehle invest karna",
+          "Kam return"
+        ],
+        "a": 1,
+        "why": "Ek hi entry point aapko us din ke market level par le aata hai."
+      },
+      {
+        "q": "Lumpsum ko kuch mahino me baant kar lagana kehlata hai…",
+        "options": [
+          "SWP",
+          "STP (systematic transfer)",
+          "SIP"
+        ],
+        "a": 1,
+        "why": "STP paisa debt fund se equity me kishton me le jata hai."
+      },
+      {
+        "q": "15+ saal me lumpsum aur SIP me farak mainly kis wajah se hota hai…",
+        "options": [
+          "Tax",
+          "Entry price aur market me samay",
+          "Fees"
+        ],
+        "a": 1,
+        "why": "Lamba samay timing risk kam karta hai, par entry price phir bhi maayne rakhta hai."
+      }
+    ]
+  },
+  {
+    "id": "mis",
+    "title": "MIS: post office se har mahine ki cheque",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "Post Office MIS interest deta hai…",
+        "options": [
+          "Har mahine",
+          "Har quarter",
+          "Maturity par"
+        ],
+        "a": 0,
+        "why": "Mahine ka payout, isliye ise regular income ke liye use karte hain."
+      },
+      {
+        "q": "MIS me deposit ki rakam khud…",
+        "options": [
+          "Interest ke saath badhti hai",
+          "Wahi rehti hai aur maturity par wapas milti hai",
+          "Khatam ho jati hai"
+        ],
+        "a": 1,
+        "why": "Sirf interest milta hai; principal 5 saal baad wapas aata hai."
+      }
+    ]
+  },
+  {
+    "id": "mutual-fund-types",
+    "title": "Equity, debt, hybrid, index: mutual fund me asal me kya hota hai",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Equity funds mainly kya rakhte hain…",
+        "options": [
+          "Bonds",
+          "Shares",
+          "Gold"
+        ],
+        "a": 1,
+        "why": "Equity funds company ke shares rakhte hain, isliye market risk hota hai."
+      },
+      {
+        "q": "Ek saal me chahiye paisa kahan jana chahiye…",
+        "options": [
+          "Equity funds",
+          "Debt funds ya FD",
+          "Sectoral funds"
+        ],
+        "a": 1,
+        "why": "Chhota samay market ki girawat nahi jhel sakta."
+      },
+      {
+        "q": "Index fund…",
+        "options": [
+          "Market ko beat karne ki koshish karta hai",
+          "Kam cost par benchmark ki naql karta hai",
+          "Sirf bonds rakhta hai"
+        ],
+        "a": 1,
+        "why": "Ye stock chunne ke bajaye index ki naql karta hai."
+      }
+    ]
+  },
+  {
+    "id": "nps",
+    "title": "NPS: market se juda retirement savings",
+    "label": "Retirement",
+    "cat": "retirement",
+    "questions": [
+      {
+        "q": "NPS exit par kam se kam kitna percent annuity me jana chahiye?",
+        "options": [
+          "40%",
+          "60%",
+          "100%"
+        ],
+        "a": 0,
+        "why": "Corpus ka kam se kam 40% annuity me, jo pension deti hai."
+      },
+      {
+        "q": "80CCD(1B) ke tehat extra NPS deduction hai…",
+        "options": [
+          "₹25,000",
+          "₹50,000",
+          "₹1.5 lakh"
+        ],
+        "a": 1,
+        "why": "Purane regime me ₹1.5 lakh 80C limit ke upar ₹50,000."
+      },
+      {
+        "q": "NPS ke return hote hain…",
+        "options": [
+          "Fixed",
+          "Market se jude",
+          "Sarkar se guaranteed"
+        ],
+        "a": 1,
+        "why": "Aap equity/debt mix chunte ho, isliye return market ke saath badalta hai."
+      }
+    ]
+  },
+  {
+    "id": "nps-details",
+    "title": "NPS detail me: tiers, tax sections aur 40% annuity",
+    "label": "Retirement",
+    "cat": "retirement",
+    "questions": [
+      {
+        "q": "60 par NPS ka kitna hissa annuity me jana chahiye?",
+        "options": [
+          "20%",
+          "40%",
+          "100%"
+        ],
+        "a": 1,
+        "why": "Kam se kam 40% annuity me; 60% nikal sakte ho."
+      },
+      {
+        "q": "Extra NPS deduction kis section me hai…",
+        "options": [
+          "80C",
+          "80CCD(1B)",
+          "80D"
+        ],
+        "a": 1,
+        "why": "Purane regime me 80CCD(1B) me ₹50,000 extra."
+      },
+      {
+        "q": "NPS ka Tier-2 hota hai…",
+        "options": [
+          "60 tak locked",
+          "Kabhi bhi nikal sakte ho",
+          "Sirf employers ke liye"
+        ],
+        "a": 1,
+        "why": "Tier-2 voluntary hai aur isme koi lock-in nahi."
+      }
+    ]
+  },
+  {
+    "id": "nps-vs-ppf",
+    "title": "NPS vs PPF: retirement ke liye kaunsa?",
+    "label": "Retirement",
+    "cat": "retirement",
+    "questions": [
+      {
+        "q": "NPS me kam se kam kitna percent annuity me jana chahiye?",
+        "options": [
+          "20%",
+          "40%",
+          "60%"
+        ],
+        "a": 1,
+        "why": "Kam se kam 40% annuity me, jo pension deti hai."
+      },
+      {
+        "q": "PPF par tax kaise lagta hai?",
+        "options": [
+          "Teeno stage par exempt",
+          "Sirf interest exempt",
+          "Poora taxable"
+        ],
+        "a": 0,
+        "why": "Deposit, interest aur maturity teeno exempt hain."
+      },
+      {
+        "q": "80C ke aage extra deduction kaun deta hai?",
+        "options": [
+          "PPF",
+          "NPS (80CCD(1B))",
+          "Dono"
+        ],
+        "a": 1,
+        "why": "Purane regime me NPS ₹50,000 extra allow karta hai."
+      }
+    ]
+  },
+  {
+    "id": "nri-basics",
+    "title": "NRE, NRO ya FCNR: kaunsa account kis paise ke liye",
+    "label": "Tax",
+    "cat": "tax",
+    "questions": [
+      {
+        "q": "NRE account ka interest…",
+        "options": [
+          "Slab par taxable",
+          "India me tax-free",
+          "30% par taxed"
+        ],
+        "a": 1,
+        "why": "NRE interest India me exempt hai."
+      },
+      {
+        "q": "NRI ki India me kamayi income kis account me aati hai…",
+        "options": [
+          "NRE",
+          "NRO",
+          "FCNR"
+        ],
+        "a": 1,
+        "why": "NRO India-sourced income ke liye hai aur wo taxable hai."
+      },
+      {
+        "q": "FCNR deposit kis me hoti hai…",
+        "options": [
+          "Rupee",
+          "Foreign currency",
+          "Gold"
+        ],
+        "a": 1,
+        "why": "FCNR foreign-currency deposit hai, jo rupee ke badlav se bachata hai."
+      }
+    ]
+  },
+  {
+    "id": "nsc",
+    "title": "NSC: 5 saal ka post office certificate",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "NSC ki fix tenure hai…",
+        "options": [
+          "3 saal",
+          "5 saal",
+          "10 saal"
+        ],
+        "a": 1,
+        "why": "NSC 5 saal ka instrument hai, saalana compounding ke saath."
+      },
+      {
+        "q": "NSC kis section me deduction deta hai…",
+        "options": [
+          "80C",
+          "80D",
+          "80CCD"
+        ],
+        "a": 0,
+        "why": "₹1.5 lakh 80C limit me ginta hai, par interest taxable hai."
+      }
+    ]
+  },
+  {
+    "id": "ppf",
+    "title": "PPF: 15 saal ka tax-free account",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "PPF ka lock-in hai…",
+        "options": [
+          "10 saal",
+          "15 saal",
+          "20 saal"
+        ],
+        "a": 1,
+        "why": "15 saal, 5-5 saal ke block me badha sakte ho. Partial withdrawal 7th saal se."
+      },
+      {
+        "q": "PPF me har saal kitna jama kar sakte ho?",
+        "options": [
+          "₹1 lakh",
+          "₹1.5 lakh",
+          "₹2.5 lakh"
+        ],
+        "a": 1,
+        "why": "₹1.5 lakh max hai jis par interest milta hai; upar ka deposit interest nahi deta."
+      },
+      {
+        "q": "PPF par tax kaise lagta hai?",
+        "options": [
+          "Teeno stage par exempt",
+          "Sirf interest exempt",
+          "Poora taxable"
+        ],
+        "a": 0,
+        "why": "Deposit, interest aur maturity teeno exempt — EEE status."
+      }
+    ]
+  },
+  {
+    "id": "ppf-vs-fd",
+    "title": "PPF vs FD: same safety, tax me zameen-aasman ka farak",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "FD ka interest taxable hai…",
+        "options": [
+          "Har saal slab par",
+          "Maturity par",
+          "Bilkul nahi"
+        ],
+        "a": 0,
+        "why": "Har saal income me judta hai, chahe nikalna ya nahi."
+      },
+      {
+        "q": "PPF ka lock-in hai…",
+        "options": [
+          "5 saal",
+          "10 saal",
+          "15 saal"
+        ],
+        "a": 2,
+        "why": "15 saal, 7th saal se partial withdrawal."
+      },
+      {
+        "q": "30% slab wale ke liye 10 saal ke samay me aksar kaun jeetta hai?",
+        "options": [
+          "FD",
+          "PPF",
+          "Dono barabar"
+        ],
+        "a": 1,
+        "why": "PPF poora tax-free hai, isliye post-tax return zyada."
+      }
+    ]
+  },
+  {
+    "id": "ppf-withdrawal",
+    "title": "PPF: 3 saal se loan, 7 saal se partial withdrawal",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "PPF par loan kab se milta hai…",
+        "options": [
+          "3rd saal",
+          "7th saal",
+          "15th saal"
+        ],
+        "a": 0,
+        "why": "3rd financial year se, 2nd saal ke balance ka 25% tak."
+      },
+      {
+        "q": "Partial withdrawal kab se shuru hota hai…",
+        "options": [
+          "3rd saal",
+          "7th saal",
+          "10th saal"
+        ],
+        "a": 1,
+        "why": "7th saal se saal me ek withdrawal, 4th saal ke balance ka 50% tak."
+      },
+      {
+        "q": "Mahine ka interest paane ke liye deposit karo…",
+        "options": [
+          "5 tarikh se pehle",
+          "15 tarikh se pehle",
+          "Aakhri din"
+        ],
+        "a": 0,
+        "why": "Interest 5 tarikh aur mahine ke ant ke sabse kam balance par lagta hai."
+      }
+    ]
+  },
+  {
+    "id": "prepayment",
+    "title": "Prepayment: sabse safe high return jo mil sakta hai",
+    "label": "Loans",
+    "cat": "loans",
+    "questions": [
+      {
+        "q": "Floating-rate home loan par prepayment penalty aksar…",
+        "options": [
+          "Nil",
+          "Loan ka 2%",
+          "Hamesha lagti hai"
+        ],
+        "a": 0,
+        "why": "RBI individuals ke floating-rate home loan par penalty allow nahi karta."
+      },
+      {
+        "q": "9% ka loan ya 6% ki FD — kaun mehnga hai?",
+        "options": [
+          "Loan mehnga hai",
+          "FD mehngi hai",
+          "Dono barabar"
+        ],
+        "a": 0,
+        "why": "9% loan chukana 9% after-tax kamane ke barabar hai — 6% FD se behtar."
+      },
+      {
+        "q": "Prepayment mainly kya ghatata hai…",
+        "options": [
+          "Aapka bhara interest",
+          "Processing fee",
+          "Aapka credit score"
+        ],
+        "a": 0,
+        "why": "Principal jaldi kaatne se us par lagne wala interest hat jata hai."
+      }
+    ]
+  },
+  {
+    "id": "rd",
+    "title": "RD: mahine-mahine banne wali fixed deposit",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "RD me interest kis par lagta hai…",
+        "options": [
+          "Sirf final balance par",
+          "Har mahine ki kisht par, jitne samay tak rahe",
+          "Sirf pehli kisht par"
+        ],
+        "a": 1,
+        "why": "Har kisht account me jitne mahine rehti hai utna interest kamati hai."
+      },
+      {
+        "q": "RD jaldi todne par aksar…",
+        "options": [
+          "Kuch nahi lagta",
+          "Chhoti rate penalty lagti hai",
+          "Interest wapas nahi milta"
+        ],
+        "a": 1,
+        "why": "Maturity se pehle band karo to bank rate lagbhag 0.5–1% kaat leta hai."
+      }
+    ]
+  },
+  {
+    "id": "retirement-corpus",
+    "title": "Retirement ke liye asal me kitna corpus chahiye?",
+    "label": "Retirement",
+    "cat": "retirement",
+    "questions": [
+      {
+        "q": "Retirement corpus ka aam rule of thumb hai…",
+        "options": [
+          "Saalana kharch ka 5 guna",
+          "Saalana kharch ka 25–30 guna",
+          "Saalana kharch ka 100 guna"
+        ],
+        "a": 1,
+        "why": "Ye lagbhag 3.5–4% withdrawal rate ke barabar hai."
+      },
+      {
+        "q": "Retirement planning me kaunsa kharch sabse zyada kam aankaa jata hai?",
+        "options": [
+          "Travel",
+          "Ilaaj aur insurance premium",
+          "Khana"
+        ],
+        "a": 1,
+        "why": "Umar ke saath health cost aam mehngai se tez badhta hai."
+      },
+      {
+        "q": "Inflation maayne rakhta hai kyunki…",
+        "options": [
+          "Isse aapka return badhta hai",
+          "Wahi lifestyle har saal mehngi hoti hai",
+          "Iska asar sirf loans par hai"
+        ],
+        "a": 1,
+        "why": "6% inflation par mahine ka kharch lagbhag 12 saal me dugna ho jata hai."
+      },
+      {
+        "q": "10 saal baad shuru karne ka matlab aksar…",
+        "options": [
+          "Thoda farak",
+          "Har mahine bahut zyada bachana padega",
+          "Koi farak nahi"
+        ],
+        "a": 1,
+        "why": "Compounding ke saal chhootne mehnga padta hai — mahine ki rakam tezi se badhti hai."
+      }
+    ]
+  },
+  {
+    "id": "salary-negotiation",
+    "title": "CTC nahi, fixed pay negotiate karo",
+    "label": "Salary",
+    "cat": "salary",
+    "questions": [
+      {
+        "q": "CTC me shaamil hota hai…",
+        "options": [
+          "Sirf aapki salary",
+          "Employer PF aur gratuity bhi",
+          "Sirf variable pay"
+        ],
+        "a": 1,
+        "why": "CTC company ka total kharch hai, employer contributions samet."
+      },
+      {
+        "q": "Mahine ke cash flow ke liye behtar kya hai?",
+        "options": [
+          "Zyada variable, kam fixed",
+          "Zyada fixed, kam variable",
+          "Dono barabar"
+        ],
+        "a": 1,
+        "why": "Variable pay target par depend karta hai; fixed pay har mahine aata hai."
+      },
+      {
+        "q": "Joining bonus ko kya maanna chahiye…",
+        "options": [
+          "Mahine ki income",
+          "Ek baar ki income",
+          "Hamesha CTC ka hissa"
+        ],
+        "a": 1,
+        "why": "Ye ek baar milta hai aur aksar clawback clause hota hai."
+      }
+    ]
+  },
+  {
+    "id": "salary-structure",
+    "title": "Salary structure: CTC aapki salary kyun nahi hai",
+    "label": "Salary",
+    "cat": "salary",
+    "questions": [
+      {
+        "q": "Aapka basic salary aksar CTC ka kitna hota hai?",
+        "options": [
+          "10–20%",
+          "40–50%",
+          "80–90%"
+        ],
+        "a": 1,
+        "why": "Lagbhag 40–50%; PF aur HRA ka hisaab isi par banta hai."
+      },
+      {
+        "q": "Zyada basic ka matlab hai…",
+        "options": [
+          "Zyada take-home",
+          "Zyada PF aur kam take-home",
+          "Koi farak nahi"
+        ],
+        "a": 1,
+        "why": "PF basic ka percentage hota hai, isliye zyada basic retirement bachat badhata hai aur haath me cash kam karta hai."
+      },
+      {
+        "q": "Job offers compare karte waqt kya compare karo…",
+        "options": [
+          "CTC",
+          "Fixed pay aur in-hand",
+          "Variable pay"
+        ],
+        "a": 1,
+        "why": "CTC me employer PF aur gratuity bhi hai; variable pay kabhi na mile."
+      }
+    ]
+  },
+  {
+    "id": "scss",
+    "title": "SCSS: 60+ walon ke liye quarterly income",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "SCSS kis umar se milta hai…",
+        "options": [
+          "50 aur upar",
+          "60 aur upar",
+          "Koi bhi umar"
+        ],
+        "a": 1,
+        "why": "60+, ya kuch retirement cases me 55+."
+      },
+      {
+        "q": "SCSS interest deta hai…",
+        "options": [
+          "Maturity par",
+          "Har quarter",
+          "Har mahine"
+        ],
+        "a": 1,
+        "why": "Interest quarterly milta hai — principal invested rehta hai."
+      }
+    ]
+  },
+  {
+    "id": "sip",
+    "title": "SIP: har mahine fix rakam invest karna",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Mahine ka SIP kharidta hai…",
+        "options": [
+          "Har mahine utni hi units",
+          "Kimat kam ho to zyada units",
+          "Sirf saal ke ant me units"
+        ],
+        "a": 1,
+        "why": "Yahi rupee-cost averaging hai — fix rakam kam kimat par zyada units leti hai."
+      },
+      {
+        "q": "SIP return guarantee karta hai?",
+        "options": [
+          "Haan",
+          "Nahi",
+          "Sirf equity funds me"
+        ],
+        "a": 1,
+        "why": "SIP aapki kharid ka average nikalta hai; market risk hatata nahi."
+      },
+      {
+        "q": "Step-up SIP ka matlab hai…",
+        "options": [
+          "Har saal rakam badhana",
+          "Bure mahino me rok dena",
+          "Har saal fund badalna"
+        ],
+        "a": 0,
+        "why": "Income ke saath SIP har saal badhana sabse bada lever hai."
+      }
+    ]
+  },
+  {
+    "id": "sip-vs-lumpsum",
+    "title": "SIP vs lumpsum: asal me kaun jeetta hai",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "SIP zyada units kab kharidta hai…",
+        "options": [
+          "Kimat zyada ho",
+          "Kimat kam ho",
+          "Kabhi nahi"
+        ],
+        "a": 1,
+        "why": "Fix rakam kam kimat par zyada units kharidti hai."
+      },
+      {
+        "q": "10 saal me lumpsum SIP ko kaise beat kar sakta hai?",
+        "options": [
+          "Fees kam hoti hain",
+          "Paisa zyada samay tak invested rehta hai",
+          "Tax nahi lagta"
+        ],
+        "a": 1,
+        "why": "Poora paisa pehle din se compound hota hai."
+      },
+      {
+        "q": "STP kis kaam aata hai…",
+        "options": [
+          "Paisa kishton me equity me le jana",
+          "Mahine ki income nikalna",
+          "Insurance kharidna"
+        ],
+        "a": 0,
+        "why": "Ye debt fund se kuch mahino me entry failata hai."
+      }
+    ]
+  },
+  {
+    "id": "ssy",
+    "title": "SSY: beti ka savings account",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "Sukanya Samriddhi kitne saal me mature hoti hai…",
+        "options": [
+          "15 saal",
+          "21 saal",
+          "10 saal"
+        ],
+        "a": 1,
+        "why": "Kholne se 21 saal, halanki deposit 15 saal baad band ho jate hain."
+      },
+      {
+        "q": "SSY me saal ka maximum deposit hai…",
+        "options": [
+          "₹1 lakh",
+          "₹1.5 lakh",
+          "₹2.5 lakh"
+        ],
+        "a": 1,
+        "why": "Saal me ₹1.5 lakh, PPF jaisa."
+      },
+      {
+        "q": "Padhai ke liye partial withdrawal kis umar me milta hai…",
+        "options": [
+          "16",
+          "18",
+          "21"
+        ],
+        "a": 1,
+        "why": "Beti 18 ki ho to balance ka 50% tak padhai ke liye nikal sakte ho."
+      }
+    ]
+  },
+  {
+    "id": "stepup-sip",
+    "title": "Step-up SIP: salary ke saath investment badhao",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "Step-up SIP aapki investment badhata hai…",
+        "options": [
+          "Har mahine",
+          "Har saal chune hue percentage se",
+          "Sirf market girne par"
+        ],
+        "a": 1,
+        "why": "Aam taur par saal me 5–10%, salary growth ke hisaab se."
+      },
+      {
+        "q": "Flat SIP ke muqable step-up SIP aksar…",
+        "options": [
+          "Kam invest karta hai",
+          "Zyada invest karta hai aur bada corpus banata hai",
+          "Kam return deta hai"
+        ],
+        "a": 1,
+        "why": "Har saal zyada paisa lagta hai, isliye compounding bade base par chalta hai."
+      },
+      {
+        "q": "Step-up percentage kaisa hona chahiye…",
+        "options": [
+          "Jitna zyada ho sake",
+          "Expected saalana raise se kam",
+          "Fix 50%"
+        ],
+        "a": 1,
+        "why": "Jo step-up nibha na sako wo chhoti flat SIP se bura hai."
+      }
+    ]
+  },
+  {
+    "id": "swp",
+    "title": "SWP: corpus ko mahine ki income me badalna",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "SWP me mahine ki rakam kahan se aati hai…",
+        "options": [
+          "Fund ka diya interest",
+          "Har mahine units bech kar",
+          "Fund house se"
+        ],
+        "a": 1,
+        "why": "Har withdrawal ke liye units redeem hote hain."
+      },
+      {
+        "q": "Aam taur par safe withdrawal rate hai…",
+        "options": [
+          "10–12% saalana",
+          "4–6% saalana",
+          "20% saalana"
+        ],
+        "a": 1,
+        "why": "Zyada rate corpus khatam karne ka risk rakhte hain, khaas kar bure market me."
+      },
+      {
+        "q": "Sequence-of-returns risk ka matlab hai…",
+        "options": [
+          "Return ka order maayne nahi rakhta",
+          "Shuruaat me bure saal bahut zyada nuksan karte hain",
+          "Sirf tax maayne rakhta hai"
+        ],
+        "a": 1,
+        "why": "Girte market me withdrawal loss pakka karta hai aur corpus ki umar chhoti kar deta hai."
+      }
+    ]
+  },
+  {
+    "id": "tax-notice",
+    "title": "Income tax notice aaya? Ghabrane se pehle padho",
+    "label": "Tax",
+    "cat": "tax",
+    "questions": [
+      {
+        "q": "143(1) intimation aksar hota hai…",
+        "options": [
+          "Reassessment",
+          "Mismatch ki jaankari",
+          "Sirf refund order"
+        ],
+        "a": 1,
+        "why": "Ye aapke return ko department ke data se milata hai."
+      },
+      {
+        "q": "Exact sawal kahan check karte hain?",
+        "options": [
+          "Portal par e-proceedings",
+          "Bank",
+          "Akhbar"
+        ],
+        "a": 0,
+        "why": "e-proceedings tab notice aur deadline dikhata hai."
+      },
+      {
+        "q": "TDS mismatch band karne ka best tarika hai…",
+        "options": [
+          "Ignore karna",
+          "Form 16 aur interest certificate upload karna",
+          "Turant tax bharna"
+        ],
+        "a": 1,
+        "why": "Proof se aksar bina extra tax ke mismatch band ho jata hai."
+      }
+    ]
+  },
+  {
+    "id": "tax-regime",
+    "title": "Purana vs naya regime: 2026 ki haqeeqat",
+    "label": "Tax",
+    "cat": "tax",
+    "questions": [
+      {
+        "q": "Naye regime me 80C deduction claim kar sakte hain?",
+        "options": [
+          "Haan",
+          "Nahi",
+          "Sirf ELSS par"
+        ],
+        "a": 1,
+        "why": "Naya regime kam slab deta hai par 80C samet zyadatar deductions hata deta hai."
+      },
+      {
+        "q": "Kis regime me slab rate aam taur par kam hai?",
+        "options": [
+          "Purana regime",
+          "Naya regime",
+          "Dono same"
+        ],
+        "a": 1,
+        "why": "Naye regime ke rate kam hain, par deductions chhoot jate hain."
+      },
+      {
+        "q": "Standard deduction naye regime me milta hai?",
+        "options": [
+          "Haan, salaried taxpayers ko",
+          "Nahi",
+          "Sirf 60 ke upar"
+        ],
+        "a": 0,
+        "why": "Salaried filers ko dono regimes me standard deduction milta hai."
+      }
+    ]
+  },
+  {
+    "id": "tax-saver-fd",
+    "title": "Tax saver FD: 80C deduction, 5 saal ka lock",
+    "label": "Savings",
+    "cat": "savings",
+    "questions": [
+      {
+        "q": "Tax saver FD kitne saal ke liye locked hoti hai…",
+        "options": [
+          "3 saal",
+          "5 saal",
+          "7 saal"
+        ],
+        "a": 1,
+        "why": "5 saal, aur jaldi tod nahi sakte."
+      },
+      {
+        "q": "Tax saver FD ka interest hota hai…",
+        "options": [
+          "Tax-free",
+          "Aapke slab par taxable",
+          "12.5% par taxed"
+        ],
+        "a": 1,
+        "why": "Sirf deposit par 80C deduction milta hai; interest har saal taxable hai."
+      },
+      {
+        "q": "Naye tax regime me tax saver FD…",
+        "options": [
+          "80C fayda deti hai",
+          "Koi 80C fayda nahi deti",
+          "Dugna fayda deti hai"
+        ],
+        "a": 1,
+        "why": "Naya regime 80C allow nahi karta, isliye ise chunne ki main wajah hi khatam ho jati hai."
+      }
+    ]
+  },
+  {
+    "id": "term-insurance",
+    "title": "Term insurance: sirf protection, aur kuch nahi",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "Term plan paisa deta hai…",
+        "options": [
+          "Maturity par",
+          "Term ke andar maut par",
+          "Dono cases me"
+        ],
+        "a": 1,
+        "why": "Ye pure protection hai; maturity value nahi hoti."
+      },
+      {
+        "q": "Cover lagbhag kitna hona chahiye…",
+        "options": [
+          "Saalana income ka 1–2 guna",
+          "Saalana income ka 10–15 guna",
+          "Saalana income ka 30 guna"
+        ],
+        "a": 1,
+        "why": "Parivaar ke liye income replace karne aur loans chukane ke liye kaafi."
+      },
+      {
+        "q": "Wahi cover zyada umar me lene par mehnga padta hai…",
+        "options": [
+          "Wahi",
+          "Zyada",
+          "Kam"
+        ],
+        "a": 1,
+        "why": "Premium kharidte waqt ki umar aur health par lock hota hai, isliye jaldi sasta."
+      }
+    ]
+  },
+  {
+    "id": "upi-safety",
+    "title": "UPI safety: paanch rule jo zyadatar fraud rok dete hain",
+    "label": "Basics",
+    "cat": "basics",
+    "questions": [
+      {
+        "q": "UPI par paisa lene ke liye PIN dalna padta hai…",
+        "options": [
+          "Haan, hamesha",
+          "Nahi, kabhi nahi",
+          "Sirf ₹5,000 se upar"
+        ],
+        "a": 1,
+        "why": "PIN sirf paisa bhejne ke liye chahiye. Lene ke liye PIN maangne wali koi bhi request fraud hai."
+      },
+      {
+        "q": "Financial fraud report karne ka number hai…",
+        "options": [
+          "1930",
+          "100",
+          "181"
+        ],
+        "a": 0,
+        "why": "1930 national cyber-fraud helpline hai; jitni jaldi call, freeze ka chance utna behtar."
+      },
+      {
+        "q": "Bank se hone ka dawa karne wala OTP maangta hai. Aapko…",
+        "options": [
+          "Naam jaanta hai to share karo",
+          "Kabhi share na karo",
+          "Sirf aakhri 4 digits share karo"
+        ],
+        "a": 1,
+        "why": "Koi bank, UPI app ya police kabhi OTP ya PIN nahi maangta."
+      }
+    ]
+  },
+  {
+    "id": "xirr",
+    "title": "XIRR: imaandaar return number",
+    "label": "Investing",
+    "cat": "invest",
+    "questions": [
+      {
+        "q": "XIRR kab use hota hai…",
+        "options": [
+          "Ek baar invest aur ek baar withdraw",
+          "Alag-alag dates par kai investments",
+          "Sirf fixed deposits ke liye"
+        ],
+        "a": 1,
+        "why": "XIRR irregular cash flows sambhalta hai, jo CAGR nahi kar sakta."
+      },
+      {
+        "q": "CAGR kya maan leta hai…",
+        "options": [
+          "Kai cash flows",
+          "Ek investment jo steadily badh rahi hai",
+          "Sirf equity"
+        ],
+        "a": 1,
+        "why": "CAGR ek lumpsum ke liye ek avadhi me chalta hai."
+      },
+      {
+        "q": "Aapne har mahine ₹10,000 lagaye aur 2 saal me value ₹2.5 lakh hai — sahi measure kaunsa hai…",
+        "options": [
+          "CAGR",
+          "XIRR",
+          "Simple interest"
+        ],
+        "a": 1,
+        "why": "Mahine ki investments kai cash flows hain, isliye XIRR sahi hai."
+      },
+      {
+        "q": "XIRR 12% ka matlab hai…",
+        "options": [
+          "Aapne total 12% kamaya",
+          "Aapke cash flows ka annualised return 12% hai",
+          "Aapke fund ne pichhle saal 12% diya"
+        ],
+        "a": 1,
+        "why": "Ye annualised rate hai jo har investment ke timing ka hisaab rakhta hai."
+      }
+    ]
+  }
+];
+window.FHQuizCats = [
+  {
+    "id": "basics",
+    "title": "Basics",
+    "sub": "Paisa ki ABCD",
+    "icon": "book",
+    "emoji": "💡",
+    "color": "#0f766e"
+  },
+  {
+    "id": "savings",
+    "title": "Savings",
+    "sub": "Bachat ke tarike",
+    "icon": "wallet",
+    "emoji": "🐖",
+    "color": "#2563eb"
+  },
+  {
+    "id": "invest",
+    "title": "Investing",
+    "sub": "SIP, funds aur market",
+    "icon": "trend",
+    "emoji": "📈",
+    "color": "#7c3aed"
+  },
+  {
+    "id": "tax",
+    "title": "Tax",
+    "sub": "Tax bachao, sahi tarike se",
+    "icon": "percent",
+    "emoji": "🧾",
+    "color": "#b45309"
+  },
+  {
+    "id": "salary",
+    "title": "Salary",
+    "sub": "CTC, HRA aur in-hand",
+    "icon": "receipt",
+    "emoji": "💼",
+    "color": "#0891b2"
+  },
+  {
+    "id": "loans",
+    "title": "Loans",
+    "sub": "EMI, eligibility aur prepay",
+    "icon": "bank",
+    "emoji": "🏦",
+    "color": "#dc2626"
+  },
+  {
+    "id": "retirement",
+    "title": "Retirement",
+    "sub": "PPF, NPS aur corpus",
+    "icon": "target",
+    "emoji": "🎯",
+    "color": "#4d7c0f"
+  }
+];
 window.FHGlossary = [
   {
     "term": "Advance tax",
-    "text": "Tax paid in instalments during the year instead of a lump sum at the end."
+    "text": "Saal ke andar thoda-thoda tax bhar dena, aakhir me ek saath nahi."
   },
   {
     "term": "Amortisation",
-    "text": "A month-by-month table showing how much of each EMI is interest and how much reduces the principal."
+    "text": "Mahine-ba-mahine ka table — EMI me kitna interest aur kitna principal."
   },
   {
     "term": "Annualised return",
-    "text": "The average return per year, expressed as a percentage."
+    "text": "Saal ka average return, percentage me."
   },
   {
     "term": "APR",
-    "text": "Annual percentage rate — the true yearly cost of a loan including fees."
+    "text": "Annual percentage rate — loan ka asli saalana kharcha, fees ke saath."
   },
   {
     "term": "Asset allocation",
-    "text": "How your money is split between equity, debt, gold and cash."
+    "text": "Aapka paisa equity, debt, gold aur cash me kaise bata hua hai."
   },
   {
     "term": "AUM",
-    "text": "Assets under management — the total money a fund manages."
+    "text": "Assets under management — fund ke paas kitna total paisa hai."
+  },
+  {
+    "term": "Balance transfer",
+    "text": "Purana loan doosre bank me shift karna — kam rate ke liye."
   },
   {
     "term": "CAGR",
-    "text": "Compound annual growth rate — the steady yearly rate that turns a start value into an end value."
+    "text": "Compound annual growth rate — shuruaat se aaj tak ka steady saalana rate."
   },
   {
     "term": "Capital gain",
-    "text": "Profit from selling an asset for more than you paid."
+    "text": "Kharidne se zyada me bechne par hua munafa."
   },
   {
     "term": "Cess",
-    "text": "An extra charge on tax, used for specific purposes like health and education."
+    "text": "Tax ke upar ek chhota extra charge — health aur education jaise kaam ke liye."
   },
   {
     "term": "CGST",
-    "text": "Central GST — the central government share of GST on intra-state sales."
+    "text": "Central GST — usi state me bikri par centre ka hissa."
   },
   {
     "term": "CIBIL score",
-    "text": "A 300-900 credit score that lenders use to judge how safely they can lend to you."
+    "text": "300 se 900 ka credit score — bank isse dekhta hai ki aap kitna safe borrower ho."
   },
   {
     "term": "Compound interest",
-    "text": "Interest earned on interest, so the balance grows faster than with simple interest."
+    "text": "Interest par bhi interest — isliye paisa simple interest se tez badhta hai."
   },
   {
     "term": "Corpus",
-    "text": "The total accumulated amount, usually for retirement or a long-term goal."
+    "text": "Total jama paisa — aksar retirement ya lambe goal ke liye."
+  },
+  {
+    "term": "Credit card",
+    "text": "Bank ka card — abhi kharch karo, baad me bill bharo. Bill time par na bhara to 36-42% saalana interest."
+  },
+  {
+    "term": "Credit score",
+    "text": "Bank ka number jo batata hai aap kitne safe borrower ho — 300 se 900 ke beech."
+  },
+  {
+    "term": "CTC",
+    "text": "Cost to company — company aap par saal me kitna kharch karti hai, salary + PF + bonus sab mila kar."
+  },
+  {
+    "term": "Debt payoff",
+    "text": "Karza utarne ka plan — aksar sabse mehnge loan se shuru karte hain."
   },
   {
     "term": "Deduction",
-    "text": "An amount subtracted from income before tax is calculated."
+    "text": "Tax lagne se pehle income me se jo amount ghata diya jata hai."
   },
   {
     "term": "Demat account",
-    "text": "An account that holds shares and securities in electronic form."
+    "text": "Jisme shares aur securities electronic form me rakhe jate hain."
   },
   {
     "term": "ELSS",
-    "text": "Equity linked savings scheme — a mutual fund with a 3-year lock-in and 80C benefit."
+    "text": "Equity linked savings scheme — 3 saal lock-in wala mutual fund, 80C ka fayda."
+  },
+  {
+    "term": "Emergency fund",
+    "text": "3-6 mahine ke kharch ka paisa, sirf emergency ke liye — FD ya savings me rakho."
   },
   {
     "term": "EMI",
-    "text": "Equated monthly instalment — the fixed amount you pay on a loan each month."
+    "text": "Har mahine loan ka fixed amount."
   },
   {
     "term": "EPF",
-    "text": "Employees Provident Fund — retirement savings built from employee and employer contributions."
+    "text": "Employees Provident Fund — aapke aur employer ke contribution se banti retirement bachat."
   },
   {
     "term": "EPS",
-    "text": "Employees Pension Scheme — the pension part of your PF, paid monthly after retirement."
+    "text": "Employees Pension Scheme — PF ka wo hissa jo retirement ke baad mahine ki pension deta hai."
   },
   {
     "term": "Exemption",
-    "text": "Income that is excluded from tax, such as HRA within limits."
+    "text": "Wo income jo tax se bahar hai — jaise limit ke andar HRA."
   },
   {
     "term": "FD",
-    "text": "Fixed deposit — money locked with a bank for a fixed term at a fixed rate."
+    "text": "Fixed deposit — bank me fix time aur fix rate par band paisa."
+  },
+  {
+    "term": "FD laddering",
+    "text": "Ek badi FD ki jagah kai chhoti FD alag-alag time ki — har saal ek free hoti hai."
+  },
+  {
+    "term": "FD prepayment",
+    "text": "FD time se pehle todna — aksar 0.5-1% kam rate milta hai."
   },
   {
     "term": "FIRE",
-    "text": "Financial independence, retire early — a corpus large enough to live without a salary."
+    "text": "Financial independence, retire early — itna corpus ki salary ke bina guzara ho."
+  },
+  {
+    "term": "FIRE number",
+    "text": "Wo corpus jisme salary ke bina guzara ho jaye — aam taur par saalana kharch ka 25 guna."
   },
   {
     "term": "FOIR",
-    "text": "Fixed obligation to income ratio — how much of your income goes to EMIs. Lenders usually cap it near 50%."
+    "text": "Fixed obligation to income ratio — income ka kitna hissa EMI me jata hai (aam taur par 50% tak)."
   },
   {
     "term": "Gratuity",
-    "text": "A lump sum paid by an employer after 5+ years of continuous service."
+    "text": "Employer ka bada ek-mushth paisa — 5 saal lagataar service ke baad."
   },
   {
     "term": "GST",
-    "text": "Goods and services tax — the indirect tax on most goods and services in India."
+    "text": "Goods and services tax — India me zyadatar cheezon par lagne wala indirect tax."
+  },
+  {
+    "term": "Health insurance",
+    "text": "Medical bill ka cover — family floater me ek policy sabke liye."
+  },
+  {
+    "term": "Home loan",
+    "text": "Ghar kharidne ka loan — property bank ke paas girvi rehti hai."
   },
   {
     "term": "HRA",
-    "text": "House rent allowance — part of salary that can be tax-exempt if you pay rent."
+    "text": "House rent allowance — salary ka hissa jo rent dene par tax-free ho sakta hai."
   },
   {
     "term": "IGST",
-    "text": "Integrated GST — charged on inter-state sales and imports."
+    "text": "Integrated GST — doosre state ki bikri aur import par."
+  },
+  {
+    "term": "Index fund",
+    "text": "Wo mutual fund jo market index (jaise Nifty 50) ki naql karta hai — kharch kam hota hai."
   },
   {
     "term": "Inflation",
-    "text": "The rate at which prices rise, which reduces what your money can buy."
+    "text": "Mehngai ka rate — paisa jitna khareed sakta tha, wo kam hota jata hai."
+  },
+  {
+    "term": "Investment scam",
+    "text": "Zyada return ka jhootha lalach — paisa doobne ka khatra."
   },
   {
     "term": "ITR",
-    "text": "Income tax return — the annual form where you declare income and tax paid."
+    "text": "Income tax return — saal ka form jisme income aur bhara tax batate ho."
   },
   {
     "term": "KVP",
-    "text": "Kisan Vikas Patra — a post office scheme where the deposit doubles over a fixed period."
+    "text": "Kisan Vikas Patra — post office scheme jisme deposit fix samay me double hota hai."
   },
   {
     "term": "Lakh",
-    "text": "One hundred thousand. Written as 1,00,000 in the Indian number system."
+    "text": "Ek lakh = 1,00,000."
   },
   {
     "term": "Liquidity",
-    "text": "How quickly you can turn something into cash without losing value."
+    "text": "Kisi cheez ko cash me kitni jaldi badal sakte ho, bina value girne ke."
+  },
+  {
+    "term": "Loan eligibility",
+    "text": "Bank aapko kitna loan dega — income, EMI aur credit score se tay hota hai."
   },
   {
     "term": "LTCG",
-    "text": "Long-term capital gains — profit on an asset held longer than the specified period."
+    "text": "Long-term capital gains — fix time se zyada rakhne par hua munafa."
+  },
+  {
+    "term": "Lumpsum",
+    "text": "Ek saath bada paisa ek hi baar invest karna."
   },
   {
     "term": "Maturity",
-    "text": "The date a deposit or policy ends and the money is paid out."
+    "text": "Wo din jab deposit ya policy khatam hoti hai aur paisa milta hai."
   },
   {
     "term": "MIS",
-    "text": "Monthly income scheme — a post office deposit that pays interest every month."
+    "text": "Monthly income scheme — post office deposit jo har mahine interest deta hai."
   },
   {
     "term": "Mutual fund",
-    "text": "A pool of money from many investors, managed professionally."
+    "text": "Kai logon ka paisa ek pool me — professional manager chalata hai."
+  },
+  {
+    "term": "Mutual fund types",
+    "text": "Equity, debt, hybrid, index — har ek ka risk alag."
   },
   {
     "term": "NAV",
-    "text": "Net asset value — the per-unit price of a mutual fund."
+    "text": "Net asset value — mutual fund ki ek unit ki keemat."
   },
   {
     "term": "NPS",
-    "text": "National Pension System — a retirement scheme with market-linked returns and extra tax benefits."
+    "text": "National Pension System — market se juda retirement scheme, extra tax fayda."
+  },
+  {
+    "term": "NRI account",
+    "text": "Videsh me rehte hue India me khola gaya bank account (NRE/NRO)."
   },
   {
     "term": "NSC",
-    "text": "National Savings Certificate — a 5-year post office savings instrument."
+    "text": "National Savings Certificate — 5 saal ka post office savings."
+  },
+  {
+    "term": "Old vs New tax regime",
+    "text": "Do tax system — purane me deduction, naye me kam rate."
   },
   {
     "term": "PPF",
-    "text": "Public Provident Fund — a 15-year government savings scheme with tax-free interest."
+    "text": "Public Provident Fund — 15 saal ki sarkari scheme, interest tax-free."
   },
   {
     "term": "Prepayment",
-    "text": "Paying extra towards a loan to reduce interest and finish it sooner."
+    "text": "Loan me extra paisa daalna — interest kam aur loan jaldi khatam."
   },
   {
     "term": "Principal",
-    "text": "The original amount borrowed or invested, before interest."
+    "text": "Shuru ka original amount — interest se pehle."
   },
   {
     "term": "RD",
-    "text": "Recurring deposit — a fixed amount deposited every month for a fixed term."
+    "text": "Recurring deposit — har mahine fix amount, fix time ke liye."
   },
   {
     "term": "Rebate",
-    "text": "A reduction in tax after it is calculated, such as the 87A rebate."
+    "text": "Tax nikalne ke baad usme chhoot — jaise 87A rebate."
+  },
+  {
+    "term": "Retirement corpus",
+    "text": "Retirement tak jama kiya gaya total paisa."
+  },
+  {
+    "term": "Salary structure",
+    "text": "Salary ka breakup — basic, HRA, allowances, PF."
   },
   {
     "term": "SCSS",
-    "text": "Senior Citizens Savings Scheme — a 5-year deposit for people aged 60 and above."
+    "text": "Senior Citizens Savings Scheme — 60+ umar walon ke liye 5 saal ka deposit."
   },
   {
     "term": "SIP",
-    "text": "Systematic investment plan — investing a fixed amount in a mutual fund every month."
+    "text": "Systematic investment plan — har mahine mutual fund me fix amount."
   },
   {
     "term": "SSY",
-    "text": "Sukanya Samriddhi Yojana — a savings scheme for a girl child, maturing at 21 years."
+    "text": "Sukanya Samriddhi Yojana — beti ke liye savings, 21 saal me maturity."
   },
   {
     "term": "STCG",
-    "text": "Short-term capital gains — profit on an asset held for less than the specified period."
+    "text": "Short-term capital gains — kam samay rakhne par hua munafa."
+  },
+  {
+    "term": "Step-up SIP",
+    "text": "SIP jo har saal thoda badhta hai — salary badhne ke saath."
   },
   {
     "term": "Surcharge",
-    "text": "An extra charge on tax for very high incomes."
+    "text": "Bahut zyada income par tax ke upar extra charge."
   },
   {
     "term": "SWP",
-    "text": "Systematic withdrawal plan — taking a fixed amount from your corpus every month."
+    "text": "Systematic withdrawal plan — corpus se har mahine fix amount nikalna."
+  },
+  {
+    "term": "Tax notice",
+    "text": "Income tax department ka letter — jawab time par dena hota hai."
+  },
+  {
+    "term": "Tax saver FD",
+    "text": "5 saal ki FD jo 80C me aa jati hai — paisa lock ho jata hai."
   },
   {
     "term": "TDS",
-    "text": "Tax deducted at source — tax cut by the payer before money reaches you."
+    "text": "Tax deducted at source — paisa aapko milne se pehle hi tax kat jata hai."
   },
   {
     "term": "Tenure",
-    "text": "The length of a loan or deposit."
+    "text": "Loan ya deposit ka samay."
+  },
+  {
+    "term": "Term insurance",
+    "text": "Sirf risk cover — kam premium, bada cover; paisa wapas nahi milta."
+  },
+  {
+    "term": "UPI safety",
+    "text": "UPI se paisa bhejne ki aadat — PIN kabhi kisi ko na do."
   },
   {
     "term": "XIRR",
-    "text": "A single annual return figure for cash flows that happen on different dates."
+    "text": "Alag-alag dates par hue cash flows ka ek saalana return number."
   },
   {
     "term": "Yield",
-    "text": "The income an investment produces, usually expressed as a percentage per year."
+    "text": "Investment se milne wali income, saalana percentage me."
   }
 ];
 window.FHLearnPaths = [

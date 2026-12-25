@@ -2,31 +2,31 @@
   "id": "mis",
   "category": "savings",
   "instrument": "Post Office Monthly Income Scheme",
-  "title": "MIS: a monthly cheque from the post office",
-  "oneLine": "A five-year post office deposit that pays interest every month, with a cap of 9 lakh for a single account.",
+  "title": "MIS: post office se har mahine ki cheque",
+  "oneLine": "5 saal ki post office deposit jo har mahine interest deti hai, single account me ₹9 lakh ki cap.",
   "how": [
-    "Deposit up to 9 lakh in a single account, or 15 lakh in a joint account. The term is 5 years and the rate is fixed at opening.",
-    "Interest is paid out monthly. The deposit itself comes back at maturity.",
-    "Interest is fully taxable at your slab. There is no 80C benefit.",
-    "It is often used together with SCSS by retirees to spread income across instruments."
+    "Single account me ₹9 lakh tak, joint account me ₹15 lakh tak. Term 5 saal aur rate kholte waqt fix.",
+    "Interest har mahine milta hai. Deposit khud maturity par wapas.",
+    "Interest poora aapke slab par taxable. 80C ka fayda nahi.",
+    "Retirees ise aksar SCSS ke saath use karte hain taaki income kai instruments me baant jaye."
   ],
   "numbers": {
-    "text": "9,00,000 at 7.4% pays 5,550 every month for 5 years, and the deposit returns at maturity.",
+    "text": "₹9,00,000, 7.4% par: 5 saal tak har mahine ₹5,550, aur deposit maturity par wapas.",
     "toolId": "post-office-mis"
   },
   "suits": [
-    "You want a monthly income, not quarterly",
-    "A retiree spreading deposits",
-    "You want post office safety"
+    "Har mahine ki income chahiye, quarterly nahi",
+    "Retiree jo deposits baant raha hai",
+    "Post office ki safety chahiye"
   ],
   "notSuits": [
-    "You want compounding growth",
-    "You need tax-free income"
+    "Compounding growth chahiye",
+    "Tax-free income chahiye"
   ],
   "watch": [
-    "Interest is taxable every year",
-    "No premature withdrawal in the first year",
-    "Monthly payout does not compound"
+    "Interest har saal taxable hai",
+    "Pehle saal premature withdrawal nahi",
+    "Mahine ka payout compound nahi hota"
   ],
   "related": [
     "scss",

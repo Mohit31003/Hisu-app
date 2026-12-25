@@ -2,30 +2,30 @@
   "id": "index-funds",
   "category": "invest",
   "instrument": "Index funds",
-  "title": "Index funds: buy the market, not a guess",
-  "oneLine": "A fund that simply copies an index like the Nifty 50, at a very low fee.",
+  "title": "Index funds: market kharido, andaaza nahi",
+  "oneLine": "Ek fund jo Nifty 50 jaise index ki naql karta hai, bahut kam fee me.",
   "how": [
-    "Instead of a manager picking stocks, the fund buys the same shares in the same proportion as the index. If the index has Reliance at 9%, the fund holds 9% Reliance.",
-    "Cost is the main advantage. An index fund charges 0.1–0.3% a year; an active fund charges 1–2%. Over 20 years that gap compounds into a large difference.",
-    "Most active large-cap funds fail to beat the index over long periods after fees. That is why index funds are a sensible default for the core of a portfolio.",
-    "Choose by tracking error (how closely it follows the index) and expense ratio, not by last year's return. Both are in the fund's monthly factsheet."
+    "Manager ke stock chunne ke bajaye fund index ke wahi shares usi proportion me kharidta hai. Index me Reliance 9% ho to fund me bhi 9% Reliance.",
+    "Kharch main fayda hai. Index fund saalana 0.1-0.3% leta hai; active fund 1-2%. 20 saal me ye farak bahut bada ban jata hai.",
+    "Zyadatar active large-cap funds fees ke baad lambe samay me index ko nahi haraate. Isliye portfolio ke core ke liye index fund samajhdari hai.",
+    "Tracking error (index kitna closely follow karta hai) aur expense ratio dekh kar chuno, pichhle saal ke return se nahi. Dono monthly factsheet me hote hain."
   ],
   "numbers": {
-    "text": "₹10,000 a month at 12% for 20 years becomes about ₹99 lakh. A 1.5% higher fee reduces that by roughly ₹25 lakh over the same period.",
+    "text": "₹10,000 mahina 12% par 20 saal: lagbhag ₹99 lakh. 1.5% zyada fee isse usi samay me lagbhag ₹25 lakh kam kar deti hai.",
     "toolId": "sip"
   },
   "suits": [
-    "You want equity exposure without picking funds",
-    "You are investing for 10+ years"
+    "Equity exposure chahiye par fund chunna nahi hai",
+    "10+ saal ke liye invest kar rahe ho"
   ],
   "notSuits": [
-    "You need the money within 3 years",
-    "You cannot tolerate a 30% fall in value without selling"
+    "3 saal me paisa chahiye",
+    "30% girawat par bech diye bina nahi reh sakte"
   ],
   "watch": [
-    "Index funds are not \"safe\" — they fall as much as the market",
-    "Tracking error matters more than the fund's name",
-    "Do not chase a new fund just because it is new"
+    "Index funds 'safe' nahi hain — market jitna girte hain",
+    "Fund ke naam se zyada tracking error maayne rakhta hai",
+    "Naya fund sirf naya hone par na kharido"
   ],
   "related": [
     "sip",

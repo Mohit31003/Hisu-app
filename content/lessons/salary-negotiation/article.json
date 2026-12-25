@@ -2,29 +2,29 @@
   "id": "salary-negotiation",
   "category": "salary",
   "instrument": "Salary negotiation",
-  "title": "Negotiate fixed pay, not CTC",
-  "oneLine": "CTC includes employer PF and gratuity. Variable pay may never arrive. Ask for fixed.",
+  "title": "CTC nahi, fixed pay negotiate karo",
+  "oneLine": "CTC me employer PF aur gratuity bhi hote hain. Variable pay kabhi na aaye. Fixed maango.",
   "how": [
-    "Get the full breakdown in writing before you accept: basic, HRA, special allowance, variable, joining bonus, employer PF and gratuity.",
-    "A high CTC with 20% variable can pay much less every month than a lower CTC that is all fixed. Compare in-hand, not the headline.",
-    "Ask for a higher fixed component instead of a bigger variable. Fixed pay also raises PF and gratuity, which are computed on basic.",
-    "Joining bonuses are one-time. Do not treat them as part of your monthly budget or your home-loan eligibility."
+    "Ha bolne se pehle poora breakup likh kar lo: basic, HRA, special allowance, variable, joining bonus, employer PF aur gratuity.",
+    "20% variable wala high CTC har mahine kam de sakta hai, poori fixed wale kam CTC se. In-hand compare karo, headline nahi.",
+    "Bade variable ke bajaye zyada fixed maango. Fixed pay se PF aur gratuity bhi badhte hain, kyunki wo basic par bante hain.",
+    "Joining bonus ek baar milta hai. Ise mahine ke budget ya home loan eligibility me na gino."
   ],
   "numbers": {
-    "text": "₹18 lakh CTC with 20% variable versus ₹16 lakh all-fixed: monthly in-hand can differ by ₹15,000+, and the variable may pay zero if targets are missed.",
+    "text": "₹18 lakh CTC me 20% variable versus ₹16 lakh poori fixed: mahine ka in-hand ₹15,000+ alag ho sakta hai, aur target miss hone par variable zero.",
     "toolId": "ctc-inhand"
   },
   "suits": [
-    "You have an offer in hand",
-    "You are switching jobs for a hike"
+    "Haath me offer hai",
+    "Job badal kar hike le rahe ho"
   ],
   "notSuits": [
-    "You are a freelancer negotiating project rates"
+    "Aap freelancer ho aur project rate negotiate karte ho"
   ],
   "watch": [
-    "Verbal promises mean nothing without a letter",
-    "A hike on CTC can be smaller on fixed pay",
-    "Notice-period buyout terms matter"
+    "Letter ke bina zubaani vaade kuch nahi",
+    "CTC par hike, fixed par kam ho sakti hai",
+    "Notice-period buyout ki shartein maayne rakhti hain"
   ],
   "related": [
     "ctc",

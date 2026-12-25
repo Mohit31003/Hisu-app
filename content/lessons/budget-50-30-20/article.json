@@ -2,30 +2,30 @@
   "id": "budget-50-30-20",
   "category": "basics",
   "instrument": "Budget rule",
-  "title": "50/30/20: a budget you can actually follow",
-  "oneLine": "Needs 50%, wants 30%, savings 20%. A starting point, not a law.",
+  "title": "50/30/20: aisa budget jo nibhaya ja sake",
+  "oneLine": "Zaroorat 50%, shauk 30%, bachat 20%. Shuruaat ka rule, koi kanoon nahi.",
   "how": [
-    "Needs are what you must pay to live: rent, groceries, utilities, school fees, EMIs, insurance. Wants are everything optional: eating out, subscriptions, travel, shopping. Savings is what you keep.",
-    "The rule is a diagnostic, not a target. If needs cross 60%, the problem is usually rent or EMIs, not your coffee. If wants cross 40%, that is the easiest place to cut.",
-    "Track for one month with the app's Budget tab. Most people are surprised by one category — often food delivery or subscriptions they forgot about.",
-    "Once savings reach 20%, the next step is not \"save more\" but \"save in the right place\": emergency fund first, then goals, then long-term investing."
+    "Needs wo hain jo jeevne ke liye zaroori hain: rent, rashan, bijli, school fees, EMI, insurance. Wants sab optional: bahar khana, subscriptions, travel, shopping. Savings wo jo aap bachate ho.",
+    "Ye rule ek jaanch hai, target nahi. Agar needs 60% se upar chale jayein, to galti aksar rent ya EMI me hoti hai, chai me nahi. Wants 40% se upar ho to wahin se kaato.",
+    "Ek mahina app ke Budget tab me track karo. Zyadatar log ek hi category par hairaan hote hain — aksar food delivery ya bhule hue subscriptions.",
+    "Savings 20% ho jaye to agla kadam 'aur bachao' nahi, 'sahi jagah bachao' hai: pehle emergency fund, phir goals, phir long-term investing."
   ],
   "numbers": {
-    "text": "On ₹60,000 income: needs ₹30,000, wants ₹18,000, savings ₹12,000. Saving ₹12,000 a month at 10% becomes about ₹23 lakh in 10 years.",
+    "text": "₹60,000 income par: needs ₹30,000, wants ₹18,000, savings ₹12,000. ₹12,000 mahina 10% par 10 saal me lagbhag ₹23 lakh ban jata hai.",
     "toolId": "goal-planner"
   },
   "suits": [
-    "You have never tracked spending",
-    "Your salary comes and disappears",
-    "You want one simple rule instead of an app full of categories"
+    "Aapne kabhi kharch track nahi kiya",
+    "Salary aati hai aur gayab ho jati hai",
+    "Aap ek simple rule chahte hain, categories se bhara app nahi"
   ],
   "notSuits": [
-    "Your income is irregular month to month — use a percentage of each payment instead"
+    "Income har mahine alag ho — har payment ka percentage use karo"
   ],
   "watch": [
-    "EMIs count as needs, which is why a big loan squeezes everything else",
-    "Savings is not \"whatever is left\" — move it out on salary day",
-    "The rule ignores irregular costs like insurance and school fees; spread them monthly"
+    "EMI needs me ginte hain — isliye bada loan baaki sabko daba deta hai",
+    "Savings 'jo bacha' wo nahi — salary ke din hi alag karo",
+    "Insurance aur school fees jaise saalana kharch is rule me nahi aate; unhe mahine me baant lo"
   ],
   "related": [
     "emergency-fund",

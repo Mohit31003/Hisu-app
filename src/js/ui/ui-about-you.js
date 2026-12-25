@@ -50,7 +50,7 @@ window.FHUIAboutYou = (() => {
         <div class="ay-stats">
           <div class="ay-stat"><div class="ay-stat-v">${readCount}</div><div class="ay-stat-l">Lessons</div></div>
           <div class="ay-stat"><div class="ay-stat-v">${st.done}</div><div class="ay-stat-l">Quizzes</div></div>
-          <div class="ay-stat"><div class="ay-stat-v">${earned}</div><div class="ay-stat-l">Badges</div></div>
+          <div class="ay-stat"><div class="ay-stat-v">${(window.FHXP ? window.FHXP.xp() : 0)}</div><div class="ay-stat-l">XP</div></div>
         </div>
 
         <button type="button" class="ay-row" id="aySaved">
@@ -62,28 +62,6 @@ window.FHUIAboutYou = (() => {
         <button type="button" class="ay-row" id="ayFav">
           <span class="ay-ic">⭐</span>
           <span class="ay-main"><span class="ay-title">Favourite tools</span><span class="ay-sub">Your starred calculators</span></span>
-          <span class="ay-arrow">›</span>
-        </button>
-
-        <button type="button" class="ay-row" id="ayLearn">
-          <span class="ay-ic">📚</span>
-          <span class="ay-main">
-            <span class="ay-title">Learning</span>
-            <span class="ay-sub">${readCount} of ${totalLessons} lessons</span>
-            <span class="ay-bar"><i style="width:${totalLessons ? Math.round((readCount / totalLessons) * 100) : 0}%"></i></span>
-          </span>
-          <span class="ay-arrow">›</span>
-        </button>
-
-        <button type="button" class="ay-row" id="ayBadges">
-          <span class="ay-ic">🏅</span>
-          <span class="ay-main"><span class="ay-title">Badges</span><span class="ay-sub">${earned} of ${bd.length} earned</span></span>
-          <span class="ay-arrow">›</span>
-        </button>
-
-        <button type="button" class="ay-row" id="ayQuiz">
-          <span class="ay-ic">📝</span>
-          <span class="ay-main"><span class="ay-title">Quiz</span><span class="ay-sub">${st.done ? st.done + ' done' + (st.pct ? ' · ' + st.pct + '%' : '') : 'Start your first quiz'}</span></span>
           <span class="ay-arrow">›</span>
         </button>
 
@@ -110,21 +88,11 @@ window.FHUIAboutYou = (() => {
 
     container.querySelector('#ayBack').addEventListener('click', onBack);
     container.querySelector('#ayEdit').addEventListener('click', onEditProfile);
-    const sq = container.querySelector('#ayStartQuiz');
-    if (sq) sq.addEventListener('click', onStartQuiz);
     container.querySelector('#aySaved').addEventListener('click', onSavedArticles);
 
     const favBtn = container.querySelector('#ayFav');
     if (favBtn) favBtn.addEventListener('click', () => { if (typeof onOpenFavourites === 'function') onOpenFavourites(); });
 
-    const learnBtn = container.querySelector('#ayLearn');
-    if (learnBtn) learnBtn.addEventListener('click', () => { if (typeof onOpenLearning === 'function') onOpenLearning(); });
-
-    const badgesBtn = container.querySelector('#ayBadges');
-    if (badgesBtn) badgesBtn.addEventListener('click', () => { if (typeof onOpenBadges === 'function') onOpenBadges(); });
-
-    const quizBtn = container.querySelector('#ayQuiz');
-    if (quizBtn) quizBtn.addEventListener('click', () => { if (typeof onStartQuiz === 'function') onStartQuiz(); });
 
     const setBtn = container.querySelector('#aySettings');
     if (setBtn) setBtn.addEventListener('click', () => { if (typeof onOpenSettings === 'function') onOpenSettings(); });

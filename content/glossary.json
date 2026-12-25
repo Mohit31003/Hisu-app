@@ -1,222 +1,322 @@
 {
   "version": 1,
-  "updatedOn": "2026-12-14",
+  "updatedOn": "2026-12-25",
   "items": [
     {
       "term": "Advance tax",
-      "text": "Tax paid in instalments during the year instead of a lump sum at the end."
+      "text": "Saal ke andar thoda-thoda tax bhar dena, aakhir me ek saath nahi."
     },
     {
       "term": "Amortisation",
-      "text": "A month-by-month table showing how much of each EMI is interest and how much reduces the principal."
+      "text": "Mahine-ba-mahine ka table — EMI me kitna interest aur kitna principal."
     },
     {
       "term": "Annualised return",
-      "text": "The average return per year, expressed as a percentage."
+      "text": "Saal ka average return, percentage me."
     },
     {
       "term": "APR",
-      "text": "Annual percentage rate — the true yearly cost of a loan including fees."
+      "text": "Annual percentage rate — loan ka asli saalana kharcha, fees ke saath."
     },
     {
       "term": "Asset allocation",
-      "text": "How your money is split between equity, debt, gold and cash."
+      "text": "Aapka paisa equity, debt, gold aur cash me kaise bata hua hai."
     },
     {
       "term": "AUM",
-      "text": "Assets under management — the total money a fund manages."
+      "text": "Assets under management — fund ke paas kitna total paisa hai."
+    },
+    {
+      "term": "Balance transfer",
+      "text": "Purana loan doosre bank me shift karna — kam rate ke liye."
     },
     {
       "term": "CAGR",
-      "text": "Compound annual growth rate — the steady yearly rate that turns a start value into an end value."
+      "text": "Compound annual growth rate — shuruaat se aaj tak ka steady saalana rate."
     },
     {
       "term": "Capital gain",
-      "text": "Profit from selling an asset for more than you paid."
+      "text": "Kharidne se zyada me bechne par hua munafa."
     },
     {
       "term": "Cess",
-      "text": "An extra charge on tax, used for specific purposes like health and education."
+      "text": "Tax ke upar ek chhota extra charge — health aur education jaise kaam ke liye."
     },
     {
       "term": "CGST",
-      "text": "Central GST — the central government share of GST on intra-state sales."
+      "text": "Central GST — usi state me bikri par centre ka hissa."
     },
     {
       "term": "CIBIL score",
-      "text": "A 300-900 credit score that lenders use to judge how safely they can lend to you."
+      "text": "300 se 900 ka credit score — bank isse dekhta hai ki aap kitna safe borrower ho."
     },
     {
       "term": "Compound interest",
-      "text": "Interest earned on interest, so the balance grows faster than with simple interest."
+      "text": "Interest par bhi interest — isliye paisa simple interest se tez badhta hai."
     },
     {
       "term": "Corpus",
-      "text": "The total accumulated amount, usually for retirement or a long-term goal."
+      "text": "Total jama paisa — aksar retirement ya lambe goal ke liye."
+    },
+    {
+      "term": "Credit card",
+      "text": "Bank ka card — abhi kharch karo, baad me bill bharo. Bill time par na bhara to 36-42% saalana interest."
+    },
+    {
+      "term": "Credit score",
+      "text": "Bank ka number jo batata hai aap kitne safe borrower ho — 300 se 900 ke beech."
+    },
+    {
+      "term": "CTC",
+      "text": "Cost to company — company aap par saal me kitna kharch karti hai, salary + PF + bonus sab mila kar."
+    },
+    {
+      "term": "Debt payoff",
+      "text": "Karza utarne ka plan — aksar sabse mehnge loan se shuru karte hain."
     },
     {
       "term": "Deduction",
-      "text": "An amount subtracted from income before tax is calculated."
+      "text": "Tax lagne se pehle income me se jo amount ghata diya jata hai."
     },
     {
       "term": "Demat account",
-      "text": "An account that holds shares and securities in electronic form."
+      "text": "Jisme shares aur securities electronic form me rakhe jate hain."
     },
     {
       "term": "ELSS",
-      "text": "Equity linked savings scheme — a mutual fund with a 3-year lock-in and 80C benefit."
+      "text": "Equity linked savings scheme — 3 saal lock-in wala mutual fund, 80C ka fayda."
+    },
+    {
+      "term": "Emergency fund",
+      "text": "3-6 mahine ke kharch ka paisa, sirf emergency ke liye — FD ya savings me rakho."
     },
     {
       "term": "EMI",
-      "text": "Equated monthly instalment — the fixed amount you pay on a loan each month."
+      "text": "Har mahine loan ka fixed amount."
     },
     {
       "term": "EPF",
-      "text": "Employees Provident Fund — retirement savings built from employee and employer contributions."
+      "text": "Employees Provident Fund — aapke aur employer ke contribution se banti retirement bachat."
     },
     {
       "term": "EPS",
-      "text": "Employees Pension Scheme — the pension part of your PF, paid monthly after retirement."
+      "text": "Employees Pension Scheme — PF ka wo hissa jo retirement ke baad mahine ki pension deta hai."
     },
     {
       "term": "Exemption",
-      "text": "Income that is excluded from tax, such as HRA within limits."
+      "text": "Wo income jo tax se bahar hai — jaise limit ke andar HRA."
     },
     {
       "term": "FD",
-      "text": "Fixed deposit — money locked with a bank for a fixed term at a fixed rate."
+      "text": "Fixed deposit — bank me fix time aur fix rate par band paisa."
+    },
+    {
+      "term": "FD laddering",
+      "text": "Ek badi FD ki jagah kai chhoti FD alag-alag time ki — har saal ek free hoti hai."
+    },
+    {
+      "term": "FD prepayment",
+      "text": "FD time se pehle todna — aksar 0.5-1% kam rate milta hai."
     },
     {
       "term": "FIRE",
-      "text": "Financial independence, retire early — a corpus large enough to live without a salary."
+      "text": "Financial independence, retire early — itna corpus ki salary ke bina guzara ho."
+    },
+    {
+      "term": "FIRE number",
+      "text": "Wo corpus jisme salary ke bina guzara ho jaye — aam taur par saalana kharch ka 25 guna."
     },
     {
       "term": "FOIR",
-      "text": "Fixed obligation to income ratio — how much of your income goes to EMIs. Lenders usually cap it near 50%."
+      "text": "Fixed obligation to income ratio — income ka kitna hissa EMI me jata hai (aam taur par 50% tak)."
     },
     {
       "term": "Gratuity",
-      "text": "A lump sum paid by an employer after 5+ years of continuous service."
+      "text": "Employer ka bada ek-mushth paisa — 5 saal lagataar service ke baad."
     },
     {
       "term": "GST",
-      "text": "Goods and services tax — the indirect tax on most goods and services in India."
+      "text": "Goods and services tax — India me zyadatar cheezon par lagne wala indirect tax."
+    },
+    {
+      "term": "Health insurance",
+      "text": "Medical bill ka cover — family floater me ek policy sabke liye."
+    },
+    {
+      "term": "Home loan",
+      "text": "Ghar kharidne ka loan — property bank ke paas girvi rehti hai."
     },
     {
       "term": "HRA",
-      "text": "House rent allowance — part of salary that can be tax-exempt if you pay rent."
+      "text": "House rent allowance — salary ka hissa jo rent dene par tax-free ho sakta hai."
     },
     {
       "term": "IGST",
-      "text": "Integrated GST — charged on inter-state sales and imports."
+      "text": "Integrated GST — doosre state ki bikri aur import par."
+    },
+    {
+      "term": "Index fund",
+      "text": "Wo mutual fund jo market index (jaise Nifty 50) ki naql karta hai — kharch kam hota hai."
     },
     {
       "term": "Inflation",
-      "text": "The rate at which prices rise, which reduces what your money can buy."
+      "text": "Mehngai ka rate — paisa jitna khareed sakta tha, wo kam hota jata hai."
+    },
+    {
+      "term": "Investment scam",
+      "text": "Zyada return ka jhootha lalach — paisa doobne ka khatra."
     },
     {
       "term": "ITR",
-      "text": "Income tax return — the annual form where you declare income and tax paid."
+      "text": "Income tax return — saal ka form jisme income aur bhara tax batate ho."
     },
     {
       "term": "KVP",
-      "text": "Kisan Vikas Patra — a post office scheme where the deposit doubles over a fixed period."
+      "text": "Kisan Vikas Patra — post office scheme jisme deposit fix samay me double hota hai."
     },
     {
       "term": "Lakh",
-      "text": "One hundred thousand. Written as 1,00,000 in the Indian number system."
+      "text": "Ek lakh = 1,00,000."
     },
     {
       "term": "Liquidity",
-      "text": "How quickly you can turn something into cash without losing value."
+      "text": "Kisi cheez ko cash me kitni jaldi badal sakte ho, bina value girne ke."
+    },
+    {
+      "term": "Loan eligibility",
+      "text": "Bank aapko kitna loan dega — income, EMI aur credit score se tay hota hai."
     },
     {
       "term": "LTCG",
-      "text": "Long-term capital gains — profit on an asset held longer than the specified period."
+      "text": "Long-term capital gains — fix time se zyada rakhne par hua munafa."
+    },
+    {
+      "term": "Lumpsum",
+      "text": "Ek saath bada paisa ek hi baar invest karna."
     },
     {
       "term": "Maturity",
-      "text": "The date a deposit or policy ends and the money is paid out."
+      "text": "Wo din jab deposit ya policy khatam hoti hai aur paisa milta hai."
     },
     {
       "term": "MIS",
-      "text": "Monthly income scheme — a post office deposit that pays interest every month."
+      "text": "Monthly income scheme — post office deposit jo har mahine interest deta hai."
     },
     {
       "term": "Mutual fund",
-      "text": "A pool of money from many investors, managed professionally."
+      "text": "Kai logon ka paisa ek pool me — professional manager chalata hai."
+    },
+    {
+      "term": "Mutual fund types",
+      "text": "Equity, debt, hybrid, index — har ek ka risk alag."
     },
     {
       "term": "NAV",
-      "text": "Net asset value — the per-unit price of a mutual fund."
+      "text": "Net asset value — mutual fund ki ek unit ki keemat."
     },
     {
       "term": "NPS",
-      "text": "National Pension System — a retirement scheme with market-linked returns and extra tax benefits."
+      "text": "National Pension System — market se juda retirement scheme, extra tax fayda."
+    },
+    {
+      "term": "NRI account",
+      "text": "Videsh me rehte hue India me khola gaya bank account (NRE/NRO)."
     },
     {
       "term": "NSC",
-      "text": "National Savings Certificate — a 5-year post office savings instrument."
+      "text": "National Savings Certificate — 5 saal ka post office savings."
+    },
+    {
+      "term": "Old vs New tax regime",
+      "text": "Do tax system — purane me deduction, naye me kam rate."
     },
     {
       "term": "PPF",
-      "text": "Public Provident Fund — a 15-year government savings scheme with tax-free interest."
+      "text": "Public Provident Fund — 15 saal ki sarkari scheme, interest tax-free."
     },
     {
       "term": "Prepayment",
-      "text": "Paying extra towards a loan to reduce interest and finish it sooner."
+      "text": "Loan me extra paisa daalna — interest kam aur loan jaldi khatam."
     },
     {
       "term": "Principal",
-      "text": "The original amount borrowed or invested, before interest."
+      "text": "Shuru ka original amount — interest se pehle."
     },
     {
       "term": "RD",
-      "text": "Recurring deposit — a fixed amount deposited every month for a fixed term."
+      "text": "Recurring deposit — har mahine fix amount, fix time ke liye."
     },
     {
       "term": "Rebate",
-      "text": "A reduction in tax after it is calculated, such as the 87A rebate."
+      "text": "Tax nikalne ke baad usme chhoot — jaise 87A rebate."
+    },
+    {
+      "term": "Retirement corpus",
+      "text": "Retirement tak jama kiya gaya total paisa."
+    },
+    {
+      "term": "Salary structure",
+      "text": "Salary ka breakup — basic, HRA, allowances, PF."
     },
     {
       "term": "SCSS",
-      "text": "Senior Citizens Savings Scheme — a 5-year deposit for people aged 60 and above."
+      "text": "Senior Citizens Savings Scheme — 60+ umar walon ke liye 5 saal ka deposit."
     },
     {
       "term": "SIP",
-      "text": "Systematic investment plan — investing a fixed amount in a mutual fund every month."
+      "text": "Systematic investment plan — har mahine mutual fund me fix amount."
     },
     {
       "term": "SSY",
-      "text": "Sukanya Samriddhi Yojana — a savings scheme for a girl child, maturing at 21 years."
+      "text": "Sukanya Samriddhi Yojana — beti ke liye savings, 21 saal me maturity."
     },
     {
       "term": "STCG",
-      "text": "Short-term capital gains — profit on an asset held for less than the specified period."
+      "text": "Short-term capital gains — kam samay rakhne par hua munafa."
+    },
+    {
+      "term": "Step-up SIP",
+      "text": "SIP jo har saal thoda badhta hai — salary badhne ke saath."
     },
     {
       "term": "Surcharge",
-      "text": "An extra charge on tax for very high incomes."
+      "text": "Bahut zyada income par tax ke upar extra charge."
     },
     {
       "term": "SWP",
-      "text": "Systematic withdrawal plan — taking a fixed amount from your corpus every month."
+      "text": "Systematic withdrawal plan — corpus se har mahine fix amount nikalna."
+    },
+    {
+      "term": "Tax notice",
+      "text": "Income tax department ka letter — jawab time par dena hota hai."
+    },
+    {
+      "term": "Tax saver FD",
+      "text": "5 saal ki FD jo 80C me aa jati hai — paisa lock ho jata hai."
     },
     {
       "term": "TDS",
-      "text": "Tax deducted at source — tax cut by the payer before money reaches you."
+      "text": "Tax deducted at source — paisa aapko milne se pehle hi tax kat jata hai."
     },
     {
       "term": "Tenure",
-      "text": "The length of a loan or deposit."
+      "text": "Loan ya deposit ka samay."
+    },
+    {
+      "term": "Term insurance",
+      "text": "Sirf risk cover — kam premium, bada cover; paisa wapas nahi milta."
+    },
+    {
+      "term": "UPI safety",
+      "text": "UPI se paisa bhejne ki aadat — PIN kabhi kisi ko na do."
     },
     {
       "term": "XIRR",
-      "text": "A single annual return figure for cash flows that happen on different dates."
+      "text": "Alag-alag dates par hue cash flows ka ek saalana return number."
     },
     {
       "term": "Yield",
-      "text": "The income an investment produces, usually expressed as a percentage per year."
+      "text": "Investment se milne wali income, saalana percentage me."
     }
   ]
 }

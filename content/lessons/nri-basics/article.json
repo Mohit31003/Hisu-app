@@ -2,29 +2,29 @@
   "id": "nri-basics",
   "category": "tax",
   "instrument": "NRI accounts",
-  "title": "NRE, NRO or FCNR: which account for which money",
-  "oneLine": "NRE is for foreign earnings and is tax-free in India. NRO is for India income and is taxable.",
+  "title": "NRE, NRO ya FCNR: kaunsa account kis paise ke liye",
+  "oneLine": "NRE videsh ki kamai ke liye, India me tax-free. NRO India ki income ke liye, taxable.",
   "how": [
-    "NRE account: money you earn abroad, kept in rupees. Interest is tax-free in India and the balance is fully repatriable.",
-    "NRO account: income earned in India — rent, pension, dividends. Interest is taxable and TDS applies; repatriation has limits and needs a certificate.",
-    "FCNR: a foreign-currency deposit, so it protects you from rupee movement. Interest is tax-free in India.",
-    "If you are an NRI with Indian income, you still file an ITR in India. DTAA can reduce double taxation — keep the tax residency certificate."
+    "NRE account: videsh me kamaya paisa, rupee me. India me interest tax-free aur balance poora repatriable.",
+    "NRO account: India me kamayi income — kiraya, pension, dividend. Interest taxable aur TDS lagta hai; repatriation par limit aur certificate chahiye.",
+    "FCNR: foreign currency deposit, isliye rupee ke badlav se bachata hai. India me interest tax-free.",
+    "Agar aap NRI ho aur India me income hai, to India me ITR file karna hota hai. DTAA double tax kam kar sakta hai — tax residency certificate sambhalo."
   ],
   "numbers": {
-    "text": "₹10 lakh in an NRO FD at 7% earns ₹70,000 interest; TDS at 30% is about ₹21,000, though a DTAA benefit can lower it. The same money in NRE earns tax-free interest.",
+    "text": "₹10 lakh NRO FD me 7% par ₹70,000 interest; 30% TDS lagbhag ₹21,000, jisme DTAA ka fayda kam kar sakta hai. Wahi paisa NRE me tax-free interest deta hai.",
     "toolId": "fd"
   },
   "suits": [
-    "You moved abroad but have Indian income",
-    "You want to keep money in India tax-efficiently"
+    "Aap videsh shift ho gaye par India me income hai",
+    "Paisa India me tax-efficient rakhna hai"
   ],
   "notSuits": [
-    "You are a resident Indian — NRE/NRO are not for you"
+    "Aap resident Indian ho — NRE/NRO aapke liye nahi"
   ],
   "watch": [
-    "NRO repatriation needs Form 15CA/15CB",
-    "Residential status changes your tax treatment",
-    "Joint NRE accounts with residents have rules"
+    "NRO repatriation ke liye Form 15CA/15CB chahiye",
+    "Residential status aapka tax treatment badal deta hai",
+    "Residents ke saath joint NRE account ke apne rules hain"
   ],
   "related": [
     "fd",

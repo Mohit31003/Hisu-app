@@ -2,30 +2,30 @@
   "id": "nps-details",
   "category": "retirement",
   "instrument": "NPS",
-  "title": "NPS in detail: tiers, tax sections and the 40% annuity",
-  "oneLine": "Two accounts, two tax sections, and at 60 you must put at least 40% into an annuity.",
+  "title": "NPS detail me: tiers, tax sections aur 40% annuity",
+  "oneLine": "Do account, do tax sections, aur 60 par kam se kam 40% annuity me dalna padta hai.",
   "how": [
-    "Tier-1 is the retirement account — locked until 60, with tax benefits. Tier-2 is a voluntary account you can withdraw from anytime.",
-    "Contributions qualify under 80CCD(1) inside the ₹1.5 lakh 80C limit, plus an extra ₹50,000 under 80CCD(1B) in the old regime. Employer contributions have their own limit.",
-    "At 60, at least 40% of the corpus must buy an annuity that pays a pension. The remaining 60% can be withdrawn, mostly tax-free.",
-    "You choose the equity/debt mix yourself (auto-choice if you do not). More equity means more ups and downs, and a bigger corpus if you stay invested."
+    "Tier-1 retirement account hai — 60 tak locked, tax fayda ke saath. Tier-2 voluntary account hai jisse kabhi bhi nikal sakte ho.",
+    "Contribution 80CCD(1) me ₹1.5 lakh 80C limit ke andar, plus purane regime me 80CCD(1B) me extra ₹50,000. Employer contribution ki apni limit hai.",
+    "60 par corpus ka kam se kam 40% annuity me dena padta hai jo pension deti hai. Baaki 60% nikal sakte ho, zyadatar tax-free.",
+    "Equity/debt mix aap chunte ho (na chuno to auto-choice). Zyada equity matlab zyada utar-chadhav, aur invested rahe to bada corpus."
   ],
   "numbers": {
-    "text": "₹50,000 a year for 25 years at 10% grows to about ₹49 lakh. Of that, at least ₹19.6 lakh must go into an annuity at 60.",
+    "text": "₹50,000 saalana 25 saal 10% par lagbhag ₹49 lakh. Usme se kam se kam ₹19.6 lakh 60 par annuity me jana hoga.",
     "toolId": "nps"
   },
   "suits": [
-    "You want an extra ₹50,000 deduction",
-    "You are 10+ years from retirement"
+    "Extra ₹50,000 deduction chahiye",
+    "Retirement se 10+ saal door ho"
   ],
   "notSuits": [
-    "You may need the money before 60",
-    "You already have a pension from EPS and want liquidity"
+    "60 se pehle paisa pad sakta hai",
+    "EPS se pension already hai aur liquidity chahiye"
   ],
   "watch": [
-    "Annuity rates at retirement are out of your control",
-    "Premature exit rules are strict",
-    "Do not put everything in one product"
+    "Retirement ke waqt annuity rate aapke haath me nahi",
+    "Premature exit ke rules sakht hain",
+    "Sab kuch ek product me na dalo"
   ],
   "related": [
     "nps-vs-ppf",

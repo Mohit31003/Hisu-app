@@ -2,31 +2,31 @@
   "id": "sip",
   "category": "invest",
   "instrument": "SIP",
-  "title": "SIP: investing a fixed amount every month",
-  "oneLine": "A fixed monthly investment into a mutual fund, which averages your purchase price over time.",
+  "title": "SIP: har mahine fix rakam invest karna",
+  "oneLine": "Mutual fund me har mahine fix investment, jo samay ke saath aapki kharid ka average nikalta hai.",
   "how": [
-    "You choose a fund and an amount, and it is debited on a fixed date each month. You get units at that day's NAV.",
-    "When prices fall you buy more units, and when they rise you buy fewer. Over time this averages your cost.",
-    "A SIP is a method, not a product. What you own is still a mutual fund, with market risk.",
-    "Gains are taxed as capital gains: equity LTCG above 1.25 lakh at 12.5% after one year, and 20% STCG within a year."
+    "Aap fund aur rakam chunte ho, aur wo har mahine fix date par kat jati hai. Us din ki NAV par units milti hain.",
+    "Kimtein girti hain to zyada units milti hain, badhti hain to kam. Samay ke saath ye aapka average cost ban jata hai.",
+    "SIP ek tarika hai, product nahi. Aapke paas mutual fund hi hota hai, market risk ke saath.",
+    "Gain par capital gains tax: equity me ek saal baad ₹1.25 lakh se upar LTCG 12.5%, ek saal ke andar STCG 20%."
   ],
   "numbers": {
-    "text": "10,000 a month at an assumed 12% becomes about 23 lakh in 10 years, of which 12 lakh is your money.",
+    "text": "₹10,000 mahina, maan lo 12%: 10 saal me lagbhag ₹23 lakh, jisme ₹12 lakh aapka paisa.",
     "toolId": "sip"
   },
   "suits": [
-    "Salaried investors building a corpus",
-    "Long horizons of 7 years or more",
-    "Anyone who wants to avoid timing the market"
+    "Salaried investors jo corpus bana rahe hain",
+    "7 saal ya zyada ka samay",
+    "Jo market timing se bachna chahte hain"
   ],
   "notSuits": [
-    "Money needed within 2 to 3 years",
-    "Anyone who cannot tolerate a fall in value"
+    "2-3 saal me paisa chahiye",
+    "Girawat dekh kar beche bina nahi reh sakte"
   ],
   "watch": [
-    "A 12% return is an assumption, not a promise",
-    "Step up the amount as income rises",
-    "Review the fund, not just the return"
+    "12% return anumaan hai, vaada nahi",
+    "Income badhne par amount step-up karo",
+    "Sirf return nahi, fund bhi review karo"
   ],
   "related": [
     "lumpsum",

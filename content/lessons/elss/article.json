@@ -2,31 +2,31 @@
   "id": "elss",
   "category": "invest",
   "instrument": "ELSS",
-  "title": "ELSS: equity with a 3-year lock-in",
-  "oneLine": "An equity mutual fund with the shortest lock-in among 80C options, and market-linked returns.",
+  "title": "ELSS: 3 saal lock-in wali equity",
+  "oneLine": "80C options me sabse kam lock-in wala equity mutual fund, market se juda return.",
   "how": [
-    "ELSS invests at least 80% in equity. The lock-in is 3 years per instalment, which is the shortest among tax-saving options.",
-    "It qualifies under Section 80C, but only in the old regime. In the new regime it gives no tax benefit.",
-    "Returns are not guaranteed. Over 10-year periods equity has historically done well, but short periods can be negative.",
-    "Gains are taxed like other equity funds: LTCG above 1.25 lakh at 12.5%."
+    "ELSS kam se kam 80% equity me lagata hai. Lock-in har kisht par 3 saal, jo tax-saving options me sabse kam hai.",
+    "Ye Section 80C me aata hai, par sirf purane regime me. Naye regime me iska koi tax fayda nahi.",
+    "Return guaranteed nahi. 10 saal se lambe time me equity acha kiya hai, par chhoti avadhi negative ho sakti hai.",
+    "Gain par baaki equity funds jaisa tax: ₹1.25 lakh se upar LTCG par 12.5%."
   ],
   "numbers": {
-    "text": "1,00,000 held for 3 years at an assumed 12% becomes about 1.40 lakh, before capital gains tax.",
+    "text": "₹1,00,000, 3 saal, maan lo 12% — capital gains tax se pehle lagbhag ₹1.40 lakh.",
     "toolId": "lumpsum"
   },
   "suits": [
-    "Old regime users who want 80C with equity exposure",
-    "A horizon of 5 years or more",
-    "Investors comfortable with volatility"
+    "Purana regime use karte ho aur 80C me equity chahiye",
+    "5 saal ya zyada ka samay hai",
+    "Utaar-chadhav se ghabrate nahi"
   ],
   "notSuits": [
-    "New regime users looking only for tax saving",
-    "Anyone who needs the money within 3 years"
+    "Naya regime use karte ho aur sirf tax bachana hai",
+    "3 saal ke andar paisa chahiye"
   ],
   "watch": [
-    "The lock-in is per investment, not per account",
-    "Do not choose a fund only for tax",
-    "Returns can be negative in a bad year"
+    "Lock-in har investment ka hai, account ka nahi",
+    "Sirf tax ke liye fund na chuno",
+    "Bure saal me return negative ho sakta hai"
   ],
   "related": [
     "sip",

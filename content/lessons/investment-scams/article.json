@@ -2,27 +2,27 @@
   "id": "investment-scams",
   "category": "basics",
   "instrument": "Investment scams",
-  "title": "Three red flags that catch almost every investment scam",
-  "oneLine": "Guaranteed high returns, urgency, and no SEBI or RBI registration.",
+  "title": "Teen red flags jo lagbhag har investment scam pakad lete hain",
+  "oneLine": "Guaranteed high return, jaldi ka dabaav, aur SEBI ya RBI registration nahi.",
   "how": [
-    "No legal product guarantees a high fixed return. If someone promises 3% a month, that is 42% a year — nothing legitimate pays that sustainably.",
-    "Check registration before you transfer money: SEBI for securities and advisors, RBI for deposits and NBFCs, IRDAI for insurance. The registration number should be verifiable on the regulator's site.",
-    "Ponzi schemes pay early investors with new investors' money. They collapse when new money stops — usually within 1–3 years.",
-    "Urgency is a weapon: \"only today\", \"limited slots\", \"my senior will call you\". Real investments do not need pressure."
+    "Koi legal product high fixed return guarantee nahi karta. Koi 3% mahina bole to wo 42% saalana hai — koi jaayaz cheez itna lagataar nahi deti.",
+    "Paisa bhejne se pehle registration check karo: securities aur advisors ke liye SEBI, deposits aur NBFC ke liye RBI, insurance ke liye IRDAI. Number regulator ki site par verify hona chahiye.",
+    "Ponzi schemes purane investors ko naye investors ke paise se dete hain. Naya paisa rukte hi wo dhaam se gir jate hain — aam taur par 1-3 saal me.",
+    "Jaldi ka dabaav ek hathiyar hai: 'sirf aaj', 'limited slots', 'mera senior aapko call karega'. Asli investment me pressure nahi hota."
   ],
   "numbers": {
-    "text": "₹1 lakh at \"3% monthly guaranteed\" is 42% a year. If it were real, ₹1 lakh would become ₹66 lakh in 10 years — no legal product does that.",
+    "text": "'3% monthly guaranteed' ₹1 lakh par 42% saalana hai. Asli hota to ₹1 lakh 10 saal me ₹66 lakh ban jata — koi legal product aisa nahi karta.",
     "toolId": "cagr-xirr"
   },
   "suits": [
-    "Someone approached you with an investment offer",
-    "You see high-return ads on social media"
+    "Kisi ne investment ka offer diya hai",
+    "Social media par high-return ads dikhte hain"
   ],
   "notSuits": [],
   "watch": [
-    "WhatsApp and Telegram \"trading groups\" are the most common trap",
-    "A fancy office and a website prove nothing",
-    "Never transfer to a personal account"
+    "WhatsApp aur Telegram ke 'trading groups' sabse aam jaal hain",
+    "Bada office aur website kuch sabit nahi karte",
+    "Kisi ke personal account me paisa kabhi na bhejo"
   ],
   "related": [
     "upi-safety",

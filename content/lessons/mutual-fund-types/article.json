@@ -2,30 +2,30 @@
   "id": "mutual-fund-types",
   "category": "invest",
   "instrument": "Mutual fund types",
-  "title": "Equity, debt, hybrid, index: what a mutual fund actually holds",
-  "oneLine": "The fund type decides the risk, not the fund house. Match it to your horizon.",
+  "title": "Equity, debt, hybrid, index: mutual fund me asal me kya hota hai",
+  "oneLine": "Risk fund ka type tay karta hai, fund house nahi. Ise apne samay se match karo.",
   "how": [
-    "Equity funds hold shares. Over 10+ years they have historically beaten inflation, but they can fall 30–40% in a bad year and take 2–3 years to recover.",
-    "Debt funds hold bonds and government paper. They move less, but they are not fixed deposits — when interest rates rise, their NAV can fall.",
-    "Hybrid funds mix both. Index funds copy a benchmark like the Nifty 50 at a very low fee, which is why they are a sensible core holding.",
-    "Rule of thumb: money needed within 3 years goes to debt or a fixed deposit. Money for 7+ years can go to equity."
+    "Equity funds shares rakhte hain. 10+ saal me inho ne aam taur par mehngai ko haraya hai, par bure saal me 30-40% gir sakte hain aur 2-3 saal me sambhalte hain.",
+    "Debt funds bonds aur government paper rakhte hain. Kam hilte hain, par FD nahi hain — interest rate badhne par NAV gir sakti hai.",
+    "Hybrid funds dono milate hain. Index funds Nifty 50 jaise benchmark ki naql bahut kam fee me karte hain, isliye core holding ke liye samajhdari hai.",
+    "Rule of thumb: 3 saal me chahiye paisa debt ya FD me. 7+ saal ka paisa equity me ja sakta hai."
   ],
   "numbers": {
-    "text": "₹10,000 a month for 10 years: at 12% (equity) about ₹23 lakh; at 7% (debt) about ₹17.3 lakh. The gap is the price of taking equity risk.",
+    "text": "₹10,000 mahina, 10 saal: 12% (equity) par lagbhag ₹23 lakh; 7% (debt) par lagbhag ₹17.3 lakh. Farak equity risk ki keemat hai.",
     "toolId": "sip"
   },
   "suits": [
-    "You are choosing your first fund",
-    "Your goal is 5+ years away"
+    "Pehla fund chun rahe ho",
+    "Aapka goal 5+ saal door hai"
   ],
   "notSuits": [
-    "You need the money within a year",
-    "You cannot watch the value fall 30% without selling"
+    "Ek saal me paisa chahiye",
+    "30% girawat dekh kar bina beche nahi reh sakte"
   ],
   "watch": [
-    "Last year's top fund is rarely next year's",
-    "Sectoral funds are concentrated bets, not diversification",
-    "Regular plans pay commission; direct plans cost less"
+    "Pichhle saal ka top fund agle saal aksar top nahi hota",
+    "Sectoral funds concentrated bets hain, diversification nahi",
+    "Regular plan commission deta hai; direct plan sasta hai"
   ],
   "related": [
     "index-funds",

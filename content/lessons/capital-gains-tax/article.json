@@ -2,29 +2,29 @@
   "id": "capital-gains-tax",
   "category": "tax",
   "instrument": "Capital gains tax",
-  "title": "Capital gains: the tax depends on how long you held",
-  "oneLine": "Sell within the holding period and you pay a higher rate. Hold longer and the rate drops — or an exemption appears.",
+  "title": "Capital gains: tax is par ki aapne kitne din rakha",
+  "oneLine": "Holding period ke andar becho to zyada tax. Zyada rakho to rate kam — ya chhoot mil jati hai.",
   "how": [
-    "For equity shares and equity mutual funds, more than 12 months is long-term: gains above ₹1.25 lakh a year are taxed at 12.5%. Under 12 months it is short-term at 20%.",
-    "For property and gold, the long-term threshold is 24 months. Debt funds are always taxed at your slab, regardless of holding period.",
-    "Losses can be set off against gains of the same type, and carried forward for eight years if you file on time. That makes a loss year less painful than it looks.",
-    "Keep the purchase and sale statements. Without a cost basis, the entire sale value can be treated as gain."
+    "Equity shares aur equity mutual funds me 12 mahine se zyada = long-term: saal me ₹1.25 lakh se upar ke gain par 12.5% tax. 12 mahine se kam = short-term, 20%.",
+    "Property aur gold me long-term ki had 24 mahine hai. Debt funds par holding period chahe kuch bhi ho, tax aapke slab par hi lagta hai.",
+    "Loss ko usi type ke gain se mila sakte ho, aur time par return bharne par 8 saal tak aage le ja sakte ho. Isliye loss wala saal utna bura nahi hota.",
+    "Kharid aur bech ke statements sambhal ke rakho. Cost ka proof na ho to poori sale value gain maani ja sakti hai."
   ],
   "numbers": {
-    "text": "₹2 lakh invested, ₹3.5 lakh after 18 months: gain ₹1.5 lakh. As equity long-term, tax is 12.5% on ₹25,000 (after the ₹1.25 lakh exemption) = ₹3,125. Sell at 6 months and the tax is ₹30,000.",
+    "text": "₹2 lakh lagaye, 18 mahine baad ₹3.5 lakh: gain ₹1.5 lakh. Equity long-term me ₹25,000 par 12.5% tax (₹1.25 lakh chhoot ke baad) = ₹3,125. 6 mahine me becho to tax ₹30,000.",
     "toolId": "capital-gains"
   },
   "suits": [
-    "You sold shares, funds, gold or property this year",
-    "You have losses you want to set off"
+    "Aapne is saal shares, funds, gold ya property bechi",
+    "Aapke paas loss hai jise set off karna hai"
   ],
   "notSuits": [
-    "You only hold and have not sold anything — there is nothing to tax yet"
+    "Aapne sirf rakha hai, becha kuch nahi — abhi tax ka sawal hi nahi"
   ],
   "watch": [
-    "Each sale resets the holding period for the units sold",
-    "The exemption is per financial year, not per sale",
-    "Property indexation rules have changed — check the current rule before selling"
+    "Har sale beche gaye units ka holding period naya shuru karti hai",
+    "Chhoot har financial year ki hai, har sale ki nahi",
+    "Property ke indexation rules badle hain — bechne se pehle aaj ka rule dekho"
   ],
   "related": [
     "itr-filing",

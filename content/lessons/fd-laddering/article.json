@@ -2,31 +2,31 @@
   "id": "fd-laddering",
   "category": "savings",
   "instrument": "FD laddering",
-  "title": "FD laddering: liquidity without giving up the rate",
-  "oneLine": "Split one large FD into several tenures so money frees up every year.",
+  "title": "FD laddering: rate chhode bina liquidity",
+  "oneLine": "Ek badi FD ko kai tenures me baanto — taaki har saal kuch paisa free ho.",
   "how": [
-    "Instead of ₹5 lakh in a single 5-year FD, open five FDs of ₹1 lakh each for 1, 2, 3, 4 and 5 years.",
-    "Every year one FD matures, so you get liquidity without breaking anything, and you reinvest at whatever rate is then available.",
-    "If rates rise, your maturing FD gets the higher rate. If rates fall, the longer FDs are already locked at the older, higher rate.",
-    "Laddering also helps with tax: interest is spread across years instead of bunching in one.",
-    "Keep the ladder simple — 3 to 5 rungs is enough for most people."
+    "₹5 lakh ek 5-saal ki FD me daalne ke bajaye ₹1 lakh ki 5 FD kholo: 1, 2, 3, 4 aur 5 saal ki.",
+    "Har saal ek FD mature hoti hai — bina kuch tode liquidity milti hai, aur aap us waqt ke rate par dobara lagate ho.",
+    "Rate badhe to mature hoti FD ko zyada rate milta hai. Rate gire to lambi FD purane zyada rate par pehle se locked hain.",
+    "Laddering tax me bhi madad karti hai: interest ek saal me thopne ke bajaye saalon me baant jata hai.",
+    "Ladder simple rakho — 3 se 5 rungs zyadatar logon ke liye kaafi hain."
   ],
   "numbers": {
-    "text": "₹5 lakh in one 5-year FD at 7% becomes about ₹7.01 lakh, but the money is locked. A 5-year ladder gives a similar return with ₹1 lakh becoming available every year.",
+    "text": "₹5 lakh ek 5-saal ki FD me 7% par lagbhag ₹7.01 lakh, par paisa locked. 5-saal ka ladder lagbhag wahi return deta hai aur har saal ₹1 lakh free hota hai.",
     "toolId": "fd"
   },
   "suits": [
-    "You have a large amount and may need part of it",
-    "You want to benefit from rising rates"
+    "Badi rakam hai aur uska kuch hissa kabhi bhi pad sakta hai",
+    "Badhte rate ka fayda lena hai"
   ],
   "notSuits": [
-    "The amount is small — one FD is simpler",
-    "You need the highest possible return and no liquidity"
+    "Rakam chhoti hai — ek FD aasan hai",
+    "Sabse zyada return chahiye aur liquidity nahi chahiye"
   ],
   "watch": [
-    "Each FD has its own rate and maturity date",
-    "Reinvesting at lower rates can reduce the overall return",
-    "Premature withdrawal still carries a penalty"
+    "Har FD ka apna rate aur maturity date hota hai",
+    "Kam rate par reinvest karne se overall return gir sakta hai",
+    "Premature withdrawal par penalty phir bhi lagti hai"
   ],
   "related": [
     "fd",

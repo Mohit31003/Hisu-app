@@ -2,7 +2,7 @@
 window.FHContentSync = (() => {
   const CACHE_KEY = 'hisu_content_cache_v1';
   const REMOTE_BASE = 'https://mohit31003.github.io/Hisu-app/src/data/';
-  const FILES = ['articles', 'quizzes', 'glossary', 'paths', 'notices', 'picks', 'bankrates', 'govtrates', 'keydates'];
+  const FILES = ['articles', 'quizzes', 'quizcats', 'glossary', 'paths', 'notices', 'picks', 'bankrates', 'govtrates', 'keydates'];
 
   // APK (Capacitor) me app apne andar se chalti hai — wahan ./data/ build ke waqt ka
   // purana copy hota hai. Isliye wahan remote URL se fetch karte hain.
@@ -51,7 +51,26 @@ window.FHContentSync = (() => {
     return j && Array.isArray(j.items) && j.items.length > 0;
   }
   function validQuiz(j) {
-    return j && j.items && typeof j.items === 'object' && Object.keys(j.items).length > 0;
+    if (!j || !j.items) return false;
+    if (Array.isArray(j.items)) return j.items.length > 0;
+    return typeof j.items === 'object' && Object.keys(j.items).length > 0;
+  }
+
+  // quizzes.json: items = [{ id, title, label, questions }]
+  function applyQuizzes(json) {
+    const items = json.items;
+    if (!Array.isArray(items)) return false;
+    const map = {};
+    const labels = {};
+    items.forEach((q) => {
+      if (!q || !q.id || !Array.isArray(q.questions)) return;
+      map[q.id] = q.questions;
+      if (q.label) labels[q.id] = q.label;
+    });
+    window.FHQuizList = items;
+    window.FHQuizData = map;
+    window.FHQuizLabels = labels;
+    return Object.keys(map).length > 0;
   }
 
   function apply(key, json) {
@@ -66,7 +85,11 @@ window.FHContentSync = (() => {
     }
     if (key === 'quizzes') {
       if (!validQuiz(json)) return false;
-      window.FHQuizData = json.items;
+      return applyQuizzes(json);
+    }
+    if (key === 'quizcats') {
+      if (!json || !Array.isArray(json.items)) return false;
+      window.FHQuizCats = json.items;
       return true;
     }
     if (key === 'glossary') {

@@ -29,6 +29,7 @@ window.FHUIBills = (() => {
 
     container.innerHTML = `
       <div class="page-head">
+        <button type="button" id="billsBack" class="back-btn" aria-label="Back" style="margin-bottom:6px;"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
         <h1 class="page-title">Bills</h1>
         <p class="page-sub">All your bills in one place, with due reminders</p>
       </div>

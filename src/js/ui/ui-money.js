@@ -138,6 +138,13 @@ window.FHUIMoney = (() => {
     } catch (e) { return null; }
   }
 
+  function profileName() {
+    try {
+      const p = window.FHStore.profile();
+      return (p && p.name ? String(p.name).trim() : '');
+    } catch (e) { return ''; }
+  }
+
   function bestFdRate() {
     const banks = (window.FHBankRates || {}).banks || [];
     let best = 0;
@@ -166,8 +173,8 @@ window.FHUIMoney = (() => {
     const rate = bestFdRate();
 
     container.innerHTML = `
-      <div class="hm-hero">
-        <div class="hm-hello">Namaste 🙏</div>
+      <div class="hm-band">
+        <div class="hm-hello">Namaste${profileName() ? ', ' + profileName() : ''} 🙏</div>
         <div class="hm-title">Aapka paisa, ek nazar me.</div>
         <div class="hm-sub">Aaj ka hisaab dekhiye — sab kuch ek jagah</div>
       </div>
@@ -203,6 +210,28 @@ window.FHUIMoney = (() => {
           </div>
         </div>
       </div>
+
+      ${(function () {
+        const terms = window.FHGlossary || [];
+        if (!terms.length) return '';
+        // ek din me ek hi shabd — date se tay
+        const now = new Date();
+        const todayKey = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
+        // aaj dekha ja chuka hai to card nahi dikhega (kal wapas aayega)
+        try { if (localStorage.getItem('fh_word_seen') === todayKey) return ''; } catch (e) {}
+        const dayNo = Math.floor((now - new Date(now.getFullYear(), 0, 0)) / 86400000) + now.getFullYear() * 366;
+        const word = terms[dayNo % terms.length];
+        if (!word) return '';
+        return `<button type="button" class="hm-word" id="hmWord" data-day="${todayKey}">
+          <div class="hm-word-head">
+            <span class="hm-word-kicker">AAJ KA SHABD</span>
+            <span class="hm-word-ic">📖</span>
+          </div>
+          <div class="hm-word-term">${word.term}</div>
+          <div class="hm-word-text">${word.text}</div>
+          <div class="hm-word-more">Shabd Kosh Dekho ›</div>
+        </button>`;
+      })()}
 
       ${rate ? `
       <div class="hm-banner" id="hmRates">
@@ -257,7 +286,7 @@ window.FHUIMoney = (() => {
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg>
             </span>
             <span class="hm-card-main">
-              <span class="hm-card-title">Learn</span>
+              <span class="hm-card-title">Seekho</span>
               <span class="hm-card-sub">${learnDone()} of ${learnTotal()} lessons</span>
             </span>
             <span class="hm-card-arrow">›</span>
@@ -369,6 +398,31 @@ window.FHUIMoney = (() => {
     if (taxBtn) taxBtn.addEventListener('click', () => { if (o.onOpenTaxDates) o.onOpenTaxDates(); });
     const bestBtn = container.querySelector('#hmBestRates');
     if (bestBtn) bestBtn.addEventListener('click', () => { if (o.onOpenRates) o.onOpenRates(); });
+
+    const wordBtn = container.querySelector('#hmWord');
+    if (wordBtn) wordBtn.addEventListener('click', () => {
+      try { localStorage.setItem('fh_word_seen', wordBtn.dataset.day || ''); } catch (e) {}
+      if (o.onOpenGlossary) o.onOpenGlossary();
+    });
+
+    const insList = window.FHInsights ? window.FHInsights.top(2) : [];
+    container.querySelectorAll('[data-insight]').forEach((b) => {
+      b.addEventListener('click', () => {
+        const x = insList[Number(b.dataset.insight)];
+        if (!x || !x.action) return;
+        const a = x.action;
+        if (a.type === 'tool' && a.id) return o.onOpenTool && o.onOpenTool(a.id);
+        if (a.type === 'bankRates') return o.onOpenRates && o.onOpenRates();
+        if (a.type === 'page') {
+          const pg = a.page;
+          if (pg === 'holdings' && o.onOpenNetWorth) return o.onOpenNetWorth();
+          if (pg === 'numbers' || pg === 'numbers-form') return o.onOpenNumbers && o.onOpenNumbers();
+          if (pg === 'goals' && o.onOpenGoals) return o.onOpenGoals();
+          if (pg === 'loans' && o.onOpenLoans) return o.onOpenLoans();
+        }
+        if (a.type === 'category' && o.onOpenLearn) return o.onOpenLearn();
+      });
+    });
   }
 
   function holdings(container, opts) {

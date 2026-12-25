@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "updatedOn": "2026-12-25",
+  "items": [
+    {
+      "id": "basics",
+      "title": "Basics",
+      "sub": "Paisa ki ABCD",
+      "icon": "book",
+      "emoji": "💡",
+      "color": "#0f766e"
+    },
+    {
+      "id": "savings",
+      "title": "Savings",
+      "sub": "Bachat ke tarike",
+      "icon": "wallet",
+      "emoji": "🐖",
+      "color": "#2563eb"
+    },
+    {
+      "id": "invest",
+      "title": "Investing",
+      "sub": "SIP, funds aur market",
+      "icon": "trend",
+      "emoji": "📈",
+      "color": "#7c3aed"
+    },
+    {
+      "id": "tax",
+      "title": "Tax",
+      "sub": "Tax bachao, sahi tarike se",
+      "icon": "percent",
+      "emoji": "🧾",
+      "color": "#b45309"
+    },
+    {
+      "id": "salary",
+      "title": "Salary",
+      "sub": "CTC, HRA aur in-hand",
+      "icon": "receipt",
+      "emoji": "💼",
+      "color": "#0891b2"
+    },
+    {
+      "id": "loans",
+      "title": "Loans",
+      "sub": "EMI, eligibility aur prepay",
+      "icon": "bank",
+      "emoji": "🏦",
+      "color": "#dc2626"
+    },
+    {
+      "id": "retirement",
+      "title": "Retirement",
+      "sub": "PPF, NPS aur corpus",
+      "icon": "target",
+      "emoji": "🎯",
+      "color": "#4d7c0f"
+    }
+  ]
+}

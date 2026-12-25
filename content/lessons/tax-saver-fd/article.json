@@ -2,30 +2,30 @@
   "id": "tax-saver-fd",
   "category": "savings",
   "instrument": "Tax saver FD",
-  "title": "Tax saver FD: 80C deduction with a 5-year lock",
-  "oneLine": "A fixed deposit that gives a Section 80C deduction — but the interest is still taxed, and the money is locked for 5 years.",
+  "title": "Tax saver FD: 80C deduction, 5 saal ka lock",
+  "oneLine": "Wo fixed deposit jo Section 80C deduction deti hai — par interest par tax phir bhi lagta hai, aur paisa 5 saal locked.",
   "how": [
-    "You get a deduction up to ₹1.5 lakh under 80C in the old regime. The FD runs 5 years and cannot be broken early, not even with a penalty.",
-    "Interest is taxable at your slab every year, and TDS applies. So the effective return at a 30% slab is roughly the rate minus 30%.",
-    "Compare with ELSS: same 80C benefit, 3-year lock-in, market-linked returns, and gains taxed at 12.5% above ₹1.25 lakh. ELSS usually wins over 5+ years, but with market risk.",
-    "If you are on the new regime, there is no 80C benefit — a normal FD or a debt fund makes more sense."
+    "Purane regime me 80C me ₹1.5 lakh tak deduction. FD 5 saal ki hoti hai aur jaldi nahi toot sakti, penalty de kar bhi nahi.",
+    "Interest har saal aapke slab par taxable, aur TDS lagta hai. To 30% slab par asli return lagbhag rate minus 30%.",
+    "ELSS se compare karo: wahi 80C fayda, 3 saal lock-in, market se juda return, aur ₹1.25 lakh se upar gain par 12.5%. 5+ saal me ELSS aksar jeetta hai, par market risk ke saath.",
+    "Naye regime me 80C ka fayda nahi — normal FD ya debt fund zyada samajhdari hai."
   ],
   "numbers": {
-    "text": "₹1.5 lakh at 7% for 5 years: maturity ≈ ₹2.10 lakh, interest ₹60,000. At a 30% slab, tax on interest is about ₹18,000, so the post-tax value is roughly ₹1.92 lakh — about 5% a year.",
+    "text": "₹1.5 lakh, 7%, 5 saal: maturity lagbhag ₹2.10 lakh, interest ₹60,000. 30% slab par interest par tax lagbhag ₹18,000, to post-tax value lagbhag ₹1.92 lakh — saalana lagbhag 5%.",
     "toolId": "tax-saver-fd"
   },
   "suits": [
-    "You are on the old regime and have unused 80C limit",
-    "You want zero market risk with a tax benefit"
+    "Purana regime use karte ho aur 80C limit bachi hai",
+    "Zero market risk chahiye tax fayde ke saath"
   ],
   "notSuits": [
-    "You are on the new regime",
-    "You may need the money within 5 years"
+    "Naya regime use karte ho",
+    "5 saal me paisa chahiye"
   ],
   "watch": [
-    "The 5-year lock is absolute",
-    "Interest is taxed every year, not at maturity",
-    "Do not buy it only for the deduction — compare the post-tax return"
+    "5 saal ka lock pakka hai",
+    "Interest har saal taxable hai, maturity par nahi",
+    "Sirf deduction ke liye na kharido — post-tax return compare karo"
   ],
   "related": [
     "elss",

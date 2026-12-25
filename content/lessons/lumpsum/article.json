@@ -2,31 +2,31 @@
   "id": "lumpsum",
   "category": "invest",
   "instrument": "Lumpsum vs SIP",
-  "title": "Lumpsum or SIP: which one to use",
-  "oneLine": "SIP suits monthly income; lumpsum suits money you already have. Neither is automatically better.",
+  "title": "Lumpsum ya SIP: kaunsa use karein",
+  "oneLine": "SIP mahine ki income ke liye, lumpsum us paise ke liye jo aapke paas pehle se hai. Koi apne aap me behtar nahi.",
   "how": [
-    "A SIP spreads purchases over time, averaging your cost and removing the need to time the market.",
-    "A lumpsum invests everything at once. If the market rises, it does better; if it falls, the loss is immediate.",
-    "Money you already hold can be invested in instalments over 6 to 12 months through a liquid fund, which is a middle path.",
-    "The longer your horizon, the less the entry timing matters."
+    "SIP kharid ko samay par baant deta hai, average cost banata hai aur market time karne ki zaroorat hatata hai.",
+    "Lumpsum ek hi din sab kuch invest karta hai. Market upar gaya to fayda; gira to nuksan turant dikhta hai.",
+    "Jo paisa pehle se hai use 6-12 mahine me kishton me liquid fund se nikal kar lagaya ja sakta hai — beech ka rasta.",
+    "Samay jitna lamba ho, entry ka timing utna hi kam maayne rakhta hai."
   ],
   "numbers": {
-    "text": "1 lakh invested as a lumpsum for 10 years at 12% becomes about 3.1 lakh. The same 1 lakh through a 10-year SIP from monthly income depends on when each instalment went in.",
+    "text": "₹1 lakh lumpsum 12% par 10 saal: lagbhag ₹3.1 lakh. Wahi ₹1 lakh mahine ki income se 10 saal ke SIP me kitna banega wo har kisht ke time par depend karta hai.",
     "toolId": "lumpsum"
   },
   "suits": [
-    "Salaried investors: SIP from monthly income",
-    "Bonus or maturity proceeds: staged lumpsum",
-    "Long horizons where timing matters less"
+    "Salaried investors: mahine ki income se SIP",
+    "Bonus ya maturity ka paisa: thoda-thoda karke lumpsum",
+    "Lambe samay jahan timing kam maayne rakhta hai"
   ],
   "notSuits": [
-    "Investing a lumpsum into equity all at once without a buffer",
-    "Stopping a SIP during a market fall"
+    "Buffer ke bina poora lumpsum ek saath equity me daalna",
+    "Market girne par SIP band kar dena"
   ],
   "watch": [
-    "A 12% return is an assumption",
-    "Keep an emergency fund before any lumpsum",
-    "Tax treatment is the same for both"
+    "12% return ek anumaan hai",
+    "Kisi bhi lumpsum se pehle emergency fund rakho",
+    "Dono ka tax treatment same hai"
   ],
   "related": [
     "sip",

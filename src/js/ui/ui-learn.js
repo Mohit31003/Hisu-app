@@ -11,7 +11,8 @@ window.FHUILearn = (() => {
     target: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>`,
     book: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 012-2h12v18H6a2 2 0 01-2-2z"/><path d="M8 3v18"/></svg>`,
     calendar: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>`,
-    percent: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>`
+    percent: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7.5" cy="7.5" r="2.5"/><circle cx="16.5" cy="16.5" r="2.5"/></svg>`,
+    glossary: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15H6.5A2.5 2.5 0 004 20.5z"/><path d="M8 7h8M8 11h6"/></svg>`
   };
 
   const FALLBACK_DATES = [
@@ -149,83 +150,35 @@ window.FHUILearn = (() => {
   }
 
   function tab(container, opts) {
-    const { onOpenCategory, onOpenArticle, onOpenGlossary, onOpenDates, onOpenRates, onOpenPath, onBack, onOpenGovRates, onOpenBankRates } = opts;
+    const { onOpenCategory, onBack, onOpenGlossary } = opts || {};
     const cats = content().categories.filter((c) => articlesIn(c.id).length > 0);
     const all = content().articles;
     const readMapNow = window.FHStore.readMap ? window.FHStore.readMap() : {};
     const readDone = Object.keys(readMapNow).length;
     const prog = { done: readDone, total: all.length, pct: all.length ? (readDone / all.length) * 100 : 0 };
-    const st = window.FHStore.streak ? window.FHStore.streak() : { count: 0 };
-    const hero = startArticle();
-    const paths = (window.FHLearnPaths || []);
-    const picks = forYouArticles();
     const terms = (window.FHGlossary || []).length;
 
     container.innerHTML = `
       <div class="page-head">
         ${typeof onBack === 'function' ? `<button type="button" id="learnBack" class="back-btn" aria-label="Back" style="margin-bottom:6px;"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>` : ''}
-        <h1 class="page-title">Learn</h1>
+        <h1 class="page-title">Seekho</h1>
         <p class="page-sub">Clear, practical lessons on Indian personal finance</p>
       </div>
 
-      <div class="learn-progress">
-        <div class="lp-top">
-          <span class="lp-count">${prog.done} of ${prog.total} articles read</span>
-          <span class="lp-pct">${Math.round(prog.pct)}%</span>
+      <div class="lp-card">
+        <div class="lp-card-top">
+          <div>
+            <div class="lp-card-kicker">AAKI PROGRESS</div>
+            <div class="lp-card-num">${prog.done}<span>/${prog.total}</span></div>
+            <div class="lp-card-lbl">lessons read</div>
+          </div>
+          <div class="lp-ring" style="--p:${Math.round(prog.pct)}">
+            <span>${Math.round(prog.pct)}%</span>
+          </div>
         </div>
-        <div class="lp-bar"><span style="width:${prog.pct.toFixed(1)}%"></span></div>
-        ${st.count > 1 ? `<div class="lp-streak">${st.count}-day reading streak</div>` : ''}
-        ${(() => {
-          const qs = window.FHQuiz ? window.FHQuiz.scores() : {};
-          const keys = Object.keys(qs);
-          if (!keys.length) return '';
-          const total = keys.reduce((s, k) => s + qs[k].score, 0);
-          const max = keys.reduce((s, k) => s + qs[k].total, 0);
-          return `<div class="lp-quiz">${keys.length} quiz${keys.length === 1 ? '' : 'zes'} done · ${total}/${max} correct</div>`;
-        })()}
+        <div class="lp-card-bar"><span style="width:${prog.pct.toFixed(1)}%"></span></div>
+        <div class="lp-card-foot">${prog.total - prog.done} lessons baaki</div>
       </div>
-
-      ${hero ? `
-        <button type="button" class="learn-hero" data-article="${hero.id}" style="--hc:${colorOf(hero.category)[0]};--hs:${colorOf(hero.category)[1]};">
-          <span class="lh-kicker">${window.FHStore.isRead && window.FHStore.isRead(hero.id) ? 'Read again' : 'Start here'}</span>
-          <span class="lh-title">${hero.title}</span>
-          <span class="lh-sub">${hero.oneLine || hero.instrument || ''}</span>
-          <span class="lh-meta">${readTime(hero)} · ${findCategory(hero.category) ? findCategory(hero.category).title : ''}</span>
-        </button>
-      ` : ''}
-
-      <div class="home-section-head">
-        <span class="home-section-title">Learning paths</span>
-      </div>
-      <div class="path-list">
-        ${paths.map((p) => {
-          const pr = progressOf(p.articles);
-          return `
-            <button type="button" class="path-card" data-path="${p.id}" style="--pc:${p.color};">
-              <span class="path-main">
-                <span class="path-title">${p.title}</span>
-                <span class="path-sub">${p.sub}</span>
-                <span class="path-bar"><span style="width:${pr.pct.toFixed(1)}%"></span></span>
-              </span>
-              <span class="path-count">${pr.done}/${pr.total}</span>
-            </button>
-          `;
-        }).join('')}
-      </div>
-
-      ${picks.length ? `
-        <div class="home-section-head">
-          <span class="home-section-title">For you</span>
-        </div>
-        <div class="art-list">
-          ${picks.map((a) => `
-            <button type="button" class="art-row" data-article="${a.id}">
-              <span class="art-title">${a.title}</span>
-              <span class="art-meta">${a.instrument} · ${readTime(a)}</span>
-            </button>
-          `).join('')}
-        </div>
-      ` : ''}
 
       <div class="home-section-head">
         <span class="home-section-title">All topics</span>
@@ -244,12 +197,12 @@ window.FHUILearn = (() => {
             </button>
           `;
         }).join('')}
-      </div>
-
-      <div class="learn-tools-row">
-        <button type="button" class="learn-tool" data-util="gov"><span>Govt rates</span><span class="lt-count">6</span></button>
-        <button type="button" class="learn-tool" data-util="glossary"><span>Glossary</span><span class="lt-count">${terms}</span></button>
-        <button type="button" class="learn-tool" data-util="dates"><span>Tax Dates</span><span class="lt-count">6</span></button>
+        <button type="button" class="cat-box cat-gloss" id="catGlossary">
+          <span class="cat-icon">${ICONS.glossary || ICONS.book}</span>
+          <span class="cat-title">Shabd Kosh</span>
+          <span class="cat-sub">Paisa wale shabd, aasan matlab</span>
+          <span class="cat-count">${terms} terms</span>
+        </button>
       </div>
     `;
 
@@ -259,25 +212,11 @@ window.FHUILearn = (() => {
     container.querySelectorAll('[data-cat]').forEach((el) => {
       el.addEventListener('click', () => onOpenCategory(el.dataset.cat));
     });
-    container.querySelectorAll('[data-article]').forEach((el) => {
-      el.addEventListener('click', () => onOpenArticle(el.dataset.article));
-    });
-    container.querySelectorAll('[data-path]').forEach((el) => {
-      el.addEventListener('click', () => onOpenPath && onOpenPath(el.dataset.path));
-    });
-    container.querySelectorAll('[data-util]').forEach((el) => {
-      el.addEventListener('click', () => {
-        const k = el.dataset.util;
-        if (k === 'glossary') onOpenGlossary();
-        else if (k === 'dates') onOpenDates();
-        else if (k === 'rates') onOpenRates();
-        else if (k === 'gov' && typeof onOpenGovRates === 'function') onOpenGovRates();
-        else if (k === 'banks' && typeof onOpenBankRates === 'function') onOpenBankRates();
-      });
-    });
+
+    const gl = container.querySelector('#catGlossary');
+    if (gl) gl.addEventListener('click', () => { if (typeof onOpenGlossary === 'function') onOpenGlossary(); });
   }
 
-  /* ---------------- Category page ---------------- */
   function category(container, catId, opts) {
     const { onBack, onOpenArticle, onOpenTool } = opts;
     const cat = findCategory(catId);
@@ -341,6 +280,7 @@ window.FHUILearn = (() => {
     });
     return out;
   }
+
 
   function article(container, articleId, opts) {
     const { onBack, onOpenArticle, onOpenTool, onNotify } = opts;
@@ -419,7 +359,6 @@ window.FHUILearn = (() => {
             <button type="button" id="saveArt" class="art-save ${saved ? 'on' : ''}">${saved ? 'Saved' : 'Save article'}</button>
           </div>
 
-          <div id="quizSlot"></div>
           <div id="artOffer"></div>
 
           ${related.length ? `
@@ -443,70 +382,6 @@ window.FHUILearn = (() => {
 
     const artOffer = container.querySelector('#artOffer');
     /* offer removed */
-
-    // quiz
-    const quizSlot = container.querySelector('#quizSlot');
-    if (quizSlot && window.FHQuiz && window.FHQuiz.has(a.id)) {
-      const qs = window.FHQuiz.get(a.id);
-      let answered = 0;
-      let correct = 0;
-      quizSlot.innerHTML = `
-        <div class="quiz-card">
-          <div class="quiz-head">
-            <span>Quick check</span>
-            <span class="quiz-count">${qs.length} questions</span>
-          </div>
-          ${qs.map((q, qi) => `
-            <div class="quiz-q" data-q="${qi}">
-              <div class="quiz-text">${qi + 1}. ${q.q}</div>
-              <div class="quiz-opts">
-                ${q.options.map((o, oi) => `<button type="button" class="quiz-opt" data-q="${qi}" data-o="${oi}">${o}</button>`).join('')}
-              </div>
-              <div class="quiz-why" hidden>${q.why}</div>
-            </div>
-          `).join('')}
-          <div class="quiz-score" hidden></div>
-        </div>
-      `;
-
-      quizSlot.querySelectorAll('.quiz-opt').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const qi = Number(btn.dataset.q);
-          const oi = Number(btn.dataset.o);
-          const q = qs[qi];
-          const box = quizSlot.querySelector('.quiz-q[data-q="' + qi + '"]');
-          if (box.dataset.done) return;
-          box.dataset.done = '1';
-
-          box.querySelectorAll('.quiz-opt').forEach((b, bi) => {
-            b.classList.add('locked');
-            if (bi === q.a) b.classList.add('right');
-            else if (bi === oi) b.classList.add('wrong');
-          });
-          const why = box.querySelector('.quiz-why');
-          why.hidden = false;
-
-          answered += 1;
-          if (oi === q.a) correct += 1;
-
-          if (answered === qs.length) {
-            const sc = quizSlot.querySelector('.quiz-score');
-            sc.hidden = false;
-            sc.textContent = 'Score: ' + correct + ' of ' + qs.length + (correct === qs.length ? ' — perfect' : '');
-            if (window.FHQuiz) window.FHQuiz.save(a.id, correct, qs.length);
-            if (window.FHBadgeToast) setTimeout(() => window.FHBadgeToast.check(), 400);
-            if (opts.onNotify) opts.onNotify('Quiz saved: ' + correct + '/' + qs.length);
-          }
-        });
-      });
-    }
-
-    if (opts.focusQuiz) {
-      setTimeout(() => {
-        const q = container.querySelector('.quiz-card');
-        if (q) { q.scrollIntoView({ behavior: 'smooth', block: 'center' }); q.classList.add('quiz-focus'); }
-      }, 250);
-    }
 
     container.querySelector('#artBack').addEventListener('click', onBack);
 

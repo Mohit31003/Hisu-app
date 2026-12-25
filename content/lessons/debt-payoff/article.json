@@ -2,29 +2,29 @@
   "id": "debt-payoff",
   "category": "basics",
   "instrument": "Debt payoff",
-  "title": "Snowball vs avalanche: the fastest way out of debt",
-  "oneLine": "Pay the highest interest rate first (avalanche) or the smallest balance first (snowball).",
+  "title": "Snowball vs avalanche: karze se nikalne ka tez rasta",
+  "oneLine": "Sabse zyada interest wala pehle chukao (avalanche) ya sabse chhota balance pehle (snowball).",
   "how": [
-    "Avalanche: list debts by interest rate, pay minimums on all, throw every spare rupee at the highest rate. It saves the most money.",
-    "Snowball: list by smallest balance, clear it fast for a quick win, then move to the next. It costs a little more but keeps people going.",
-    "Order matters more than method. Credit cards at 36–42% a year cost far more than a home loan at 8.75%, so cards go first.",
-    "Never borrow to invest. A 12% expected return cannot beat a 40% card rate."
+    "Avalanche: karzon ko interest rate ke hisaab se list karo, sab par minimum bharo, aur bacha hua har rupya sabse zyada rate wale par lagao. Isse sabse zyada paisa bachta hai.",
+    "Snowball: sabse chhote balance se shuru karo, jaldi khatam karke josh badhao, phir agla. Thoda mehnga padta hai par log isse tike rehte hain.",
+    "Method se zyada order maayne rakhta hai. 36-42% wale credit card, 8.75% wale home loan se bahut mehnge hain — to card pehle.",
+    "Invest karne ke liye udhaar kabhi na lo. 12% ka expected return 40% wale card rate ko nahi hara sakta."
   ],
   "numbers": {
-    "text": "₹2 lakh of credit card debt at 40% costs about ₹80,000 in interest in a year. The same ₹2 lakh as a personal loan at 14% costs about ₹28,000 — ₹52,000 less for the same money.",
+    "text": "₹2 lakh credit card debt 40% par ek saal me lagbhag ₹80,000 interest. Wahi ₹2 lakh 14% ke personal loan me lagbhag ₹28,000 — usi paise par ₹52,000 kam.",
     "toolId": "loan-emi"
   },
   "suits": [
-    "You have more than one loan or card balance",
-    "You can free up a fixed amount each month"
+    "Aapke paas ek se zyada loan ya card balance hai",
+    "Har mahine ek fix amount bacha sakte ho"
   ],
   "notSuits": [
-    "You have no emergency fund — one shock pushes you back into debt"
+    "Emergency fund nahi hai — ek jhatka aapko wapas karze me dhakel dega"
   ],
   "watch": [
-    "Minimum due keeps the card alive, not your money safe",
-    "Balance transfer fees can cancel the saving",
-    "Closing old cards can hurt your credit score"
+    "Minimum due card zinda rakhta hai, paisa safe nahi",
+    "Balance transfer ki fees bachat kha sakti hai",
+    "Purane card band karne se credit score gir sakta hai"
   ],
   "related": [
     "credit-card-basics",

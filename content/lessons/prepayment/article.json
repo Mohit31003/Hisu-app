@@ -2,31 +2,31 @@
   "id": "prepayment",
   "category": "loans",
   "instrument": "Loan prepayment",
-  "title": "Prepayment: the safest high return you can get",
-  "oneLine": "Every rupee you prepay saves interest at your loan rate, guaranteed — which usually beats a fixed deposit.",
+  "title": "Prepayment: sabse safe high return jo mil sakta hai",
+  "oneLine": "Har rupya jo prepay karte ho, loan rate par interest bachata hai — guaranteed. Ye aksar FD se behtar hai.",
   "how": [
-    "When you prepay, the amount goes straight to the principal, so future interest is calculated on a smaller balance.",
-    "You can choose to reduce the EMI or keep the EMI and cut the tenure. Cutting the tenure saves much more interest.",
-    "The earlier you prepay, the bigger the saving, because early EMIs are mostly interest.",
-    "Compare the loan rate with what your money would earn after tax elsewhere. If the loan costs 9% and an FD pays 5% after tax, prepaying is better."
+    "Prepay karne par rakam seedha principal me jati hai, isliye aage ka interest chhote balance par lagta hai.",
+    "Aap chun sakte ho: EMI kam karo, ya EMI wahi rakho aur tenure kaato. Tenure katne se bahut zyada interest bachta hai.",
+    "Jitna pehle prepay, utni badi bachat, kyunki shuruaati EMI me interest zyada hota hai.",
+    "Loan rate ko doosri jagah tax ke baad milne wale return se compare karo. Loan 9% ka hai aur FD tax ke baad 5% deti hai, to prepay behtar hai."
   ],
   "numbers": {
-    "text": "On a 20 lakh loan at 9% for 20 years, paying 5,000 extra every month can save about 10.7 lakh in interest and close the loan around 8 years early.",
+    "text": "₹20 lakh ka loan 9% par 20 saal: har mahine ₹5,000 extra dalo to lagbhag ₹10.7 lakh interest bachta hai aur loan lagbhag 8 saal pehle khatam.",
     "toolId": "prepayment-savings"
   },
   "suits": [
-    "Loans above 8% interest",
-    "You have spare cash and no better use for it",
-    "You want a guaranteed saving"
+    "8% se upar interest wale loan",
+    "Kuch extra paisa hai aur behtar use nahi",
+    "Guaranteed bachat chahiye"
   ],
   "notSuits": [
-    "You have no emergency fund yet",
-    "The loan rate is lower than your post-tax investment return"
+    "Emergency fund nahi hai",
+    "Loan rate aapke post-tax investment return se kam hai"
   ],
   "watch": [
-    "Some loans charge a prepayment fee",
-    "Keep the emergency fund intact first",
-    "Tell the bank to reduce tenure, not EMI, if you want maximum saving"
+    "Kuch loans par prepayment fee hai",
+    "Pehle emergency fund ko chhedo mat",
+    "Zyada bachat chahiye to bank ko tenure kaatne ko bolo, EMI nahi"
   ],
   "related": [
     "emi",

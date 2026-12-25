@@ -2,29 +2,29 @@
   "id": "insurance-claim",
   "category": "basics",
   "instrument": "Health claim",
-  "title": "Health insurance claim: cashless vs reimbursement",
-  "oneLine": "Cashless needs pre-approval before treatment. Reimbursement needs every bill after it.",
+  "title": "Health insurance claim: cashless ya reimbursement",
+  "oneLine": "Cashless me ilaaj se pehle approval chahiye. Reimbursement me baad me har bill chahiye.",
   "how": [
-    "Inform the insurer early — usually within 24 hours for an emergency admission, and a few days ahead for planned treatment.",
-    "Cashless: use a network hospital, show the card, the hospital sends a pre-authorisation request. The insurer pays the hospital directly.",
-    "Reimbursement: you pay first, then submit bills, discharge summary, prescriptions and reports. Settlement usually takes 15–30 days.",
-    "Check exclusions and the room-rent limit before admission. A room above the cap can cut the whole claim proportionally."
+    "Insurer ko jaldi batana hota hai — emergency admission me aam taur par 24 ghante me, planned treatment me kuch din pehle.",
+    "Cashless: network hospital me jao, card dikhao, hospital pre-authorisation bhejta hai. Insurer seedha hospital ko paisa deta hai.",
+    "Reimbursement: pehle aap bharte ho, phir bills, discharge summary, prescriptions aur reports jama karte ho. Settlement aksar 15-30 din me.",
+    "Admission se pehle exclusions aur room-rent limit dekh lo. Cap se upar ka room poore claim ko proportionally kaat sakta hai."
   ],
   "numbers": {
-    "text": "On a ₹2 lakh hospital bill, cashless means you pay nothing upfront; reimbursement means you arrange ₹2 lakh yourself and get it back later.",
+    "text": "₹2 lakh ke hospital bill par cashless me aap aage kuch nahi dete; reimbursement me ₹2 lakh khud arrange karke baad me wapas milte hain.",
     "toolId": null
   },
   "suits": [
-    "You have a policy and a planned admission",
-    "You want to know what documents to keep"
+    "Aapke paas policy hai aur admission plan hai",
+    "Janna hai kaunse documents sambhalne hain"
   ],
   "notSuits": [
-    "You are choosing a policy — that is a different decision"
+    "Aap policy chun rahe ho — wo alag faisla hai"
   ],
   "watch": [
-    "Non-disclosure can void a claim years later",
-    "Keep original bills and the discharge summary",
-    "Ask for the claim rejection reason in writing"
+    "Non-disclosure saalon baad claim khatam kar sakta hai",
+    "Original bills aur discharge summary sambhalo",
+    "Claim rejection ki wajah likh kar maango"
   ],
   "related": [
     "health-insurance",
