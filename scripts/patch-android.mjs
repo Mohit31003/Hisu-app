@@ -1,9 +1,38 @@
 /* scripts/patch-android.mjs — MainActivity me purana web cache / service worker clear karo */
-import { readFile, writeFile, access } from 'node:fs/promises';
+import { readFile, writeFile, readdir } from 'node:fs/promises';
+import path from 'node:path';
 
-const path = 'android/app/src/main/java/com/hisu/app/MainActivity.java';
+async function findMainActivity(dir) {
+  const out = [];
+  async function walk(d) {
+    let items = [];
+    try { items = await readdir(d, { withFileTypes: true }); } catch { return; }
+    for (const it of items) {
+      const p = path.join(d, it.name);
+      if (it.isDirectory()) await walk(p);
+      else if (it.name === 'MainActivity.java') out.push(p);
+    }
+  }
+  await walk(dir);
+  return out[0] || null;
+}
 
-const JAVA = `package com.hisu.app;
+const file = await findMainActivity('android/app/src/main/java');
+if (!file) {
+  console.log('MainActivity not found');
+  process.exit(0);
+}
+
+const cur = await readFile(file, 'utf8');
+if (cur.includes('deleteRecursive')) {
+  console.log('MainActivity already patched:', file);
+  process.exit(0);
+}
+
+const m = cur.match(/^\s*package\s+([\w.]+)\s*;/m);
+const pkg = m ? m[1] : 'com.fixbitstudio.hisu';
+
+const JAVA = `package ${pkg};
 
 import android.os.Bundle;
 import com.getcapacitor.BridgeActivity;
@@ -34,17 +63,5 @@ public class MainActivity extends BridgeActivity {
 }
 `;
 
-try {
-  await access(path);
-} catch (e) {
-  console.log('MainActivity not found at', path);
-  process.exit(0);
-}
-
-const cur = await readFile(path, 'utf8');
-if (cur.includes('deleteRecursive')) {
-  console.log('MainActivity already patched');
-} else {
-  await writeFile(path, JAVA);
-  console.log('MainActivity patched — cache clear on start');
-}
+await writeFile(file, JAVA);
+console.log('MainActivity patched:', file, '| package', pkg);

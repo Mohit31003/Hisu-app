@@ -86,7 +86,7 @@ window.FHUILearn = (() => {
         </div>
       ` : ''}
       <div class="tools-card">
-        <div class="section-label">Key dates</div>
+        <div class="section-label">Tax Dates</div>
         ${deadlines().map((d) => `
           <div class="deadline-row">
             <div class="deadline-date">${d.date}</div>
@@ -249,7 +249,7 @@ window.FHUILearn = (() => {
       <div class="learn-tools-row">
         <button type="button" class="learn-tool" data-util="gov"><span>Govt rates</span><span class="lt-count">6</span></button>
         <button type="button" class="learn-tool" data-util="glossary"><span>Glossary</span><span class="lt-count">${terms}</span></button>
-        <button type="button" class="learn-tool" data-util="dates"><span>Key dates</span><span class="lt-count">6</span></button>
+        <button type="button" class="learn-tool" data-util="dates"><span>Tax Dates</span><span class="lt-count">6</span></button>
       </div>
     `;
 
@@ -602,7 +602,7 @@ window.FHUILearn = (() => {
         <div class="calc-header">
           <div class="calc-title-group">
             <button type="button" id="datesBack" class="back-btn" aria-label="Back">${BACK}</button>
-            <h2 class="calc-title">Key dates</h2>
+            <h2 class="calc-title">Tax Dates</h2>
           </div>
         </div>
         ${next ? `

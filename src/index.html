@@ -69,44 +69,42 @@
   </div>
 
   <div class="app-shell">
-    <header class="topbar">
-      <button id="menuBtn" class="topbar-avatar" type="button" aria-label="Profile">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="12" cy="8.5" r="3.6"/><path d="M4.5 20.5c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/>
-        </svg>
-      </button>
-
-      <div class="topbar-brand">
+    <header class="topbar topbar-dark">
+      <button id="brandHome" class="topbar-brand" type="button" aria-label="Go to Home">
         <span class="hisu-logo sm" aria-hidden="true">
           <svg viewBox="0 0 32 32" fill="none">
-            <rect width="32" height="32" rx="9" fill="#0f766e"/>
-            <path d="M9.5 8.5V23.5M16.5 8.5V23.5M9.5 16H16.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
-            <path d="M19.5 10.5H24.5M19.5 14H24.5M19.5 10.5C22.2 10.5 23.2 11.7 23.2 14C23.2 16.3 22.2 17.5 19.5 17.5L24.2 22.5" stroke="#ecfdf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect width="32" height="32" rx="9" fill="#ffffff"/>
+            <path d="M9.5 8.5V23.5M16.5 8.5V23.5M9.5 16H16.5" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M19.5 10.5H24.5M19.5 14H24.5M19.5 10.5C22.2 10.5 23.2 11.7 23.2 14C23.2 16.3 22.2 17.5 19.5 17.5L24.2 22.5" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </span>
-        <div class="brand-text">
+        <span class="brand-text">
           <h1 id="topTitle" class="topbar-title">HISU</h1>
           <span class="topbar-tagline">Paisa ka Pooraa Hisaab</span>
-        </div>
-      </div>
+        </span>
+      </button>
 
       <div class="topbar-actions">
-      <div class="bell-wrap">
-        <button id="bellBtn" class="icon-btn" type="button" aria-label="Notifications" aria-expanded="false">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M18 8a6 6 0 1 0-12 0c0 6-2 7-2 7h16s-2-1-2-7"/>
-            <path d="M10.3 20a2 2 0 0 0 3.4 0"/>
+        <button id="searchToggleBtn" class="icon-btn" type="button" aria-label="Search tools">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
           </svg>
-          <span id="bellDot" class="bell-dot" hidden></span>
         </button>
-        <div id="bellPanel" class="bell-panel" hidden></div>
-      </div>
 
-      <button id="searchToggleBtn" class="icon-btn" type="button" aria-label="Search tools">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
-        </svg>
-      </button>
+        <div class="bell-wrap">
+          <button id="bellBtn" class="icon-btn" type="button" aria-label="Notifications" aria-expanded="false">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8a6 6 0 1 0-12 0c0 6-2 7-2 7h16s-2-1-2-7"/>
+              <path d="M10.3 20a2 2 0 0 0 3.4 0"/>
+            </svg>
+            <span id="bellDot" class="bell-dot" hidden></span>
+          </button>
+          <div id="bellPanel" class="bell-panel" hidden></div>
+        </div>
+
+        <button id="menuBtn" class="icon-btn" type="button" aria-label="More">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+        </button>
       </div>
     </header>
 
@@ -117,22 +115,14 @@
 
     <main id="mainView" class="main-view"></main>
 
-    <nav class="bottom-nav" aria-label="Bottom Navigation">
+    <nav class="bottom-nav nav2" aria-label="Bottom Navigation">
       <button id="navMoneyBtn" class="nav-btn active" type="button">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
-        <span>Home</span>
+        <span class="nav-label">Home</span>
       </button>
-      <button id="navRatesBtn" class="nav-btn" type="button">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9"/><path d="M10 19V5"/><path d="M16 19v-7"/><path d="M22 19H2"/></svg>
-        <span>Best Rates</span>
-      </button>
-      <button id="navToolsBtn" class="nav-btn" type="button">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
-        <span>Tools</span>
-      </button>
-      <button id="navBillsBtn" class="nav-btn" type="button">
-        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
-        <span>Bills</span>
+      <button id="navBlogBtn" class="nav-btn" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></svg>
+        <span class="nav-label">Blog</span>
       </button>
     </nav>
   </div>

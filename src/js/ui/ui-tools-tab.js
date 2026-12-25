@@ -75,8 +75,13 @@ window.FHUIToolsTab = (() => {
 
     container.innerHTML = `
       <div class="tt-head">
-        <h1 class="tt-title">Tools</h1>
-        <p class="tt-sub">What do you want to calculate today?</p>
+        <button type="button" class="tt-back" id="ttBack" aria-label="Back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div>
+          <h1 class="tt-title">Tools</h1>
+          <p class="tt-sub">What do you want to calculate today?</p>
+        </div>
       </div>
 
       <div class="tt-search">
@@ -110,6 +115,9 @@ window.FHUIToolsTab = (() => {
 
       <p class="tt-note">* Indicative. Check current rates before investing.</p>
     `;
+
+    const backBtn = container.querySelector('#ttBack');
+    if (backBtn && typeof o.onBack === 'function') backBtn.addEventListener('click', o.onBack);
 
     const bindTools = (root) => {
       root.querySelectorAll('[data-tool]').forEach((b) => b.addEventListener('click', () => {

@@ -43,19 +43,17 @@
 
     const els = {
       mainView: document.getElementById('mainView'),
-      searchToggleBtn: document.getElementById('searchToggleBtn'),
       menuBtn: document.getElementById('menuBtn'),
+      searchToggleBtn: document.getElementById('searchToggleBtn'),
       searchBarWrap: document.getElementById('searchBarWrap'),
       searchInput: document.getElementById('searchInput'),
-      navRates: document.getElementById('navRatesBtn'),
-      navTools: document.getElementById('navToolsBtn'),
       navMoney: document.getElementById('navMoneyBtn'),
-      navBills: document.getElementById('navBillsBtn'),
-      navMore: document.getElementById('navMoreBtn'),
+      navBlog: document.getElementById('navBlogBtn'),
+      brandHome: document.getElementById('brandHome'),
       toast: document.getElementById('toast')
     };
 
-    const NAV = { tools: els.navTools, rates: els.navRates, money: els.navMoney, bills: els.navBills, more: els.navMore };
+    const NAV = { money: els.navMoney, blog: els.navBlog };
 
     function showToast(msg) {
       els.toast.textContent = msg;
@@ -72,8 +70,8 @@
     }
 
     function updateNavActive() {
-      // Compare (tab 'tax') ka apna button nahi hai — us waqt Tools highlight rahega
-      const activeKey = state.tab === 'tax' ? 'tools' : state.tab;
+      // sirf do tab: Home (money) aur Blog. Tools/Rates/Bills/Compare Home ke andar hain
+      const activeKey = state.tab === 'blog' ? 'blog' : 'money';
       Object.keys(NAV).forEach((k) => {
         if (!NAV[k]) return;
         NAV[k].classList.toggle('active', activeKey === k);
@@ -612,6 +610,14 @@
       if (state.tab === 'money') {
         window.FHUIMoney.render(els.mainView, {
           onOpenTool: openTool,
+          onOpenTools: () => { state.tab = 'tools'; state.page = null; state.activeToolId = null; render(); },
+          onOpenRates: () => { state.tab = 'rates'; state.page = null; state.activeToolId = null; render(); },
+          onOpenBills: () => { state.tab = 'bills'; state.page = null; state.activeToolId = null; render(); },
+          onOpenLearn: () => { state.tab = 'more'; state.page = null; state.activeToolId = null; render(); },
+          onOpenQuiz: () => { state.page = 'quiz-hub'; render(); },
+          onOpenCompare: () => { state.page = 'compare'; render(); },
+          onOpenGovRates: () => { state.page = 'gov-rates'; render(); },
+          onOpenTaxDates: () => { state.page = 'learn-dates'; render(); },
           onOpenPlan: (plan) => openTool(plan.type, plan.inputs),
           onNotify: showToast,
           onAddHolding: () => { state.formReturn = 'money'; state.editInstrumentId = null; state.page = 'instrument-form'; render(); },
@@ -632,11 +638,18 @@
           onOpenMyMoney: () => { state.activeToolId = null; state.page = 'mymoney'; render(); },
           onOpenPicks: () => { state.activeToolId = null; state.page = 'articles'; render(); },
           onOpenPick: (id) => { state.activeToolId = null; state.articlePickId = id; state.page = 'article-page'; render(); },
-          onOpenRates: (id) => { state.activeToolId = null; state.rateSetId = id; state.page = 'rates'; render(); },
           onOpenToolsSheet: () => { if (window.FHUIToolsSheet) window.FHUIToolsSheet.open(openTool); },
           onEditNumbers: () => { state.page = 'numbers-form'; render(); },
           onOpenArticle: (id) => { state.articleId = id; state.learnCatId = null; state.page = 'learn-article'; render(); },
           onClearData: () => { render(); }
+        });
+        return;
+      }
+
+      if (state.tab === 'blog') {
+        window.FHUIArticles.list(els.mainView, {
+          onBack: () => { state.tab = 'money'; state.page = null; render(); },
+          onOpen: (id) => { state.articlePickId = id; state.page = 'article-page'; render(); }
         });
         return;
       }
@@ -659,6 +672,7 @@
       if (state.tab === 'tools') {
         window.FHUIToolsTab.render(els.mainView, {
           onOpenTool: openTool,
+          onBack: () => { state.tab = 'money'; state.page = null; render(); },
           onOpenCompare: () => { state.page = 'compare'; render(); }
         });
         return;
@@ -746,29 +760,21 @@
       render();
     });
 
-    const navRates = document.getElementById('navRatesBtn');
-    if (navRates) navRates.addEventListener('click', () => {
-      state.tab = 'rates'; state.page = null; state.activeToolId = null;
-      setSearchOpen(false); state.searchQuery = ''; if (els.searchInput) els.searchInput.value = '';
-      render();
-    });
-
-    if (els.navTools) els.navTools.addEventListener('click', () => {
-      state.tab = 'tools'; state.page = null; state.activeToolId = null;
-      setSearchOpen(false); state.searchQuery = ''; if (els.searchInput) els.searchInput.value = '';
-      render();
-    });
     if (els.navMoney) els.navMoney.addEventListener('click', () => {
       state.tab = 'money'; state.page = null; state.activeToolId = null;
       setSearchOpen(false); render();
     });
-    if (els.navBills) els.navBills.addEventListener('click', () => {
-      state.tab = 'bills'; state.page = null; state.activeToolId = null;
+    if (els.navBlog) els.navBlog.addEventListener('click', () => {
+      state.tab = 'blog'; state.page = null; state.activeToolId = null;
       setSearchOpen(false); render();
     });
-    if (els.navMore) els.navMore.addEventListener('click', () => {
-      state.tab = 'more'; state.page = null; state.activeToolId = null;
-      setSearchOpen(false); render();
+
+    // logo par tap = hamesha Home
+    if (els.brandHome) els.brandHome.addEventListener('click', () => {
+      state.tab = 'money'; state.page = null; state.activeToolId = null; state.articlePickId = null;
+      setSearchOpen(false); state.searchQuery = ''; if (els.searchInput) els.searchInput.value = '';
+      render();
+      window.scrollTo(0, 0);
     });
 
     // pehli baar app khula hai?

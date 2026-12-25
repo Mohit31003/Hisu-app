@@ -121,256 +121,256 @@ window.FHUIMoney = (() => {
     `;
   }
 
-  function render(container, opts) {
-    const {
-      onOpenTool, onNotify, onAddHolding, onEditNumbers,
-      onOpenArticle, onOpenHoldings, onOpenPlans, onOpenReading,
-      onOpenFavourites, onOpenGoals, onOpenNetWorth, onOpenData, onOpenLoans, onOpenReminders,
-      onOpenBankRates, onGoTab
-    } = opts;
+  function nwChange(value) {
+    try {
+      const KEY = 'fh_nw_snap';
+      let map = {};
+      try { map = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { map = {}; }
+      const d = new Date();
+      const ym = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0');
+      map[ym] = Math.round(value);
+      const keys = Object.keys(map).sort();
+      if (keys.length > 12) delete map[keys[0]];
+      localStorage.setItem(KEY, JSON.stringify(map));
+      const prev = Object.keys(map).sort().filter((k) => k < ym).pop();
+      if (!prev || !map[prev]) return null;
+      return ((value - map[prev]) / map[prev]) * 100;
+    } catch (e) { return null; }
+  }
 
+  function bestFdRate() {
+    const banks = (window.FHBankRates || {}).banks || [];
+    let best = 0;
+    banks.forEach((b) => {
+      const fd = b.fd || {};
+      Object.keys(fd).forEach((k) => { const v = Number(fd[k]) || 0; if (v > best) best = v; });
+    });
+    return best;
+  }
+
+  function render(container, opts) {
+    const o = opts || {};
     const tools = window.FHRegistry || [];
-    const profile = window.FHStore.profile();
     const holdings = window.FHStore.instruments();
     const liabilities = window.FHStore.liabilities();
-    const goals = window.FHStore.goals();
-    const sum = window.FHInstruments.summary(holdings);
     const nw = window.FHNetWorth.compute(holdings, liabilities);
+    const sum = window.FHInstruments.summary(holdings);
     const budget = window.FHBudget.totals();
-    const goalRows = goals.map((g) => window.FHGoals.compute(g, holdings));
-    const avgProgress = goalRows.length ? goalRows.reduce((s, r) => s + r.progress, 0) / goalRows.length : 0;
-    const emiTotal = window.FHLoans.emiTotal(liabilities);
-    const rem = window.FHReminders.summary(null, 30);
-    const articles = (window.FHLearnContent || { articles: [] }).articles || [];
-    const reading = window.FHStore.reading();
-    // newest articles pehle (array ke aakhir me naye hote hain)
-    const newest = articles.slice().reverse();
-    const suggestArticle = newest.filter((a) => reading.indexOf(a.id) === -1)[0] || newest[0];
-    const isNewArticle = suggestArticle && newest.slice(0, 3).some((a) => a.id === suggestArticle.id);
-
-    const empty = !holdings.length && !goals.length && !profile.income && !liabilities.length;
-
-    const quick = QUICK_IDS.map((id) => tools.find((t) => t.id === id)).filter(Boolean).slice(0, 8);
-
     const hidden = window.FHStore.moneyHidden();
     const mask = (v) => (hidden ? '••••••' : money(v));
+    const chg = nwChange(nw.netWorth);
+
+    const quickIds = ['fd', 'sip', 'ppf', 'loan-emi'];
+    const quick = quickIds.map((id) => tools.find((x) => x.id === id)).filter(Boolean);
+
+    const rate = bestFdRate();
 
     container.innerHTML = `
-      <div class="home-hero">
-        <div class="home-hero-row">
-          <div style="min-width:0;">
-            <div class="hero-kicker">Net worth</div>
-            <div class="hero-big">${mask(nw.netWorth)}</div>
-            <div class="hero-sub">Assets ${mask(nw.assetsTotal)} · Loans ${mask(nw.debtTotal)}</div>
-            ${sum.gain ? `<div class="hero-chip">${sum.gain >= 0 ? '▲' : '▼'} ${mask(Math.abs(sum.gain))} gain on holdings</div>` : ''}
+      <div class="hm-hero">
+        <div class="hm-hello">Namaste 🙏</div>
+        <div class="hm-title">Aapka paisa, ek nazar me.</div>
+        <div class="hm-sub">Aaj ka hisaab dekhiye — sab kuch ek jagah</div>
+      </div>
+
+      <div class="hm-nw" id="hmNw" role="button">
+        <div class="hm-nw-top">
+          <div>
+            <div class="hm-nw-label">NET WORTH</div>
+            <div class="hm-nw-value">${mask(nw.netWorth)}</div>
           </div>
-          <div class="hero-side">
-            ${ring(avgProgress)}
-            <button type="button" class="hero-eye" id="heroEye" aria-label="Hide or show the balance" aria-label="${hidden ? 'Show' : 'Hide'} amounts">
+          <div class="hm-nw-chips">
+            <button type="button" class="hm-eye" id="heroEye" aria-label="Hide or show amounts">
               ${hidden
                 ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 3l18 18"/><path d="M10.6 6.2A9.9 9.9 0 0 1 12 6c5 0 9 4.5 9 6 0 .6-.6 1.7-1.7 2.8"/><path d="M6.2 8.3C4.3 9.6 3 11.2 3 12c0 1.5 4 6 9 6 1 0 2-.2 2.9-.5"/></svg>'
                 : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.6"/></svg>'}
             </button>
+            ${chg === null ? '' : `<span class="hm-chip">${chg >= 0 ? '↑' : '↓'} ${Math.abs(chg).toFixed(1)}% is mahine</span>`}
+            <span class="hm-nw-arrow">›</span>
           </div>
         </div>
 
-        <div class="hero-mm">
-          <button type="button" class="hero-mm-head" data-page="mymoney">
-            <span>My money</span><span class="hero-mm-arrow">›</span>
+        <div class="hm-nw-grid">
+          <div>
+            <div class="hm-cell-lbl">Total Gain</div>
+            <div class="hm-cell-val">${mask(sum.gain || 0)}</div>
+            <div class="hm-cell-note">Gain on holdings</div>
+            <div class="hm-cell-note"><span class="hm-dot"></span>Investments + Savings</div>
+          </div>
+          <div>
+            <div class="hm-cell-lbl">Monthly Expenses</div>
+            <div class="hm-cell-val">${mask(budget.expense || 0)}</div>
+            <div class="hm-cell-note">Is mahine ka kharch</div>
+          </div>
+        </div>
+      </div>
+
+      ${rate ? `
+      <div class="hm-banner" id="hmRates">
+        <div class="hm-banner-label">BEST RATES</div>
+        <div class="hm-banner-title">${rate}% p.a. tak kamao</div>
+        <div class="hm-banner-sub">Aaj ke top FD aur savings rates</div>
+        <button type="button" class="hm-banner-btn" id="hmRatesBtn">View Rates →</button>
+        <svg class="hm-banner-art" viewBox="0 0 150 104" fill="none">
+          <defs>
+            <linearGradient id="hmBar" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".92"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity=".28"/>
+            </linearGradient>
+            <linearGradient id="hmLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#ffd2a8"/>
+              <stop offset="1" stop-color="#ff9a4d"/>
+            </linearGradient>
+          </defs>
+          <circle cx="96" cy="46" r="44" fill="#ffffff" fill-opacity=".07"/>
+          <circle cx="96" cy="46" r="30" fill="#ffffff" fill-opacity=".06"/>
+          <rect x="16" y="66" width="15" height="26" rx="4" fill="url(#hmBar)" fill-opacity=".55"/>
+          <rect x="38" y="54" width="15" height="38" rx="4" fill="url(#hmBar)" fill-opacity=".72"/>
+          <rect x="60" y="42" width="15" height="50" rx="4" fill="url(#hmBar)" fill-opacity=".86"/>
+          <rect x="82" y="28" width="15" height="64" rx="4" fill="url(#hmBar)"/>
+          <path d="M14 62 C34 58, 44 44, 62 40 C78 36, 88 24, 108 14" stroke="url(#hmLine)" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M108 14 L97 15 L105 24 Z" fill="#ff9a4d"/>
+          <circle cx="122" cy="72" r="13" fill="#ffffff" fill-opacity=".16"/>
+          <circle cx="122" cy="72" r="13" stroke="#ffffff" stroke-opacity=".55" stroke-width="1.6"/>
+          <path d="M117.5 66.5h9M117.5 70h9M117.5 66.5c3.6 0 4.8 1.4 4.8 3.5s-1.2 3.5-4.8 3.5l6 6.5" stroke="#ffffff" stroke-opacity=".9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>` : ''}
+
+      <div class="hm-section">
+        <div class="hm-sec-head">
+          <span class="hm-sec-title">Tools</span>
+          <button type="button" class="hm-sec-link" id="hmAllTools">See all ›</button>
+        </div>
+        <div class="hm-tools">
+          ${quick.map((x) => `
+            <button type="button" class="hm-tool" data-tool="${x.id}">
+              <span class="hm-tool-ic">${x.iconSVG || ''}</span>
+              <span class="hm-tool-name">${x.shortLabel || x.name}</span>
+              <span class="hm-tool-sub">${x.subtitle || ''}</span>
+            </button>`).join('')}
+        </div>
+      </div>
+
+      <div class="hm-section">
+        <div class="hm-pair">
+          <button type="button" class="hm-card" id="hmLearn">
+            <span class="hm-card-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg>
+            </span>
+            <span class="hm-card-main">
+              <span class="hm-card-title">Learn</span>
+              <span class="hm-card-sub">${learnDone()} of ${learnTotal()} lessons</span>
+            </span>
+            <span class="hm-card-arrow">›</span>
           </button>
-          <div class="hero-mm-row">
-            <button type="button" class="hero-mm-item" data-page="holdings">
-              <span class="hero-mm-val">${holdings.length}</span>
-              <span class="hero-mm-lbl">Holdings</span>
-            </button>
-            <button type="button" class="hero-mm-item" data-page="numbers">
-              <span class="hero-mm-val">${budget.rate === null ? '—' : Math.round(budget.rate) + '%'}</span>
-              <span class="hero-mm-lbl">Budget</span>
-            </button>
-            <button type="button" class="hero-mm-item" data-page="goals">
-              <span class="hero-mm-val">${goals.length}</span>
-              <span class="hero-mm-lbl">Goals</span>
-            </button>
-            <button type="button" class="hero-mm-item" data-page="loans">
-              <span class="hero-mm-val">${liabilities.length ? money(emiTotal) : '₹0'}</span>
-              <span class="hero-mm-lbl">EMI</span>
-            </button>
-          </div>
+          <button type="button" class="hm-card" id="hmQuiz">
+            <span class="hm-card-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11.5 11.5 14 15 9.5"/><circle cx="12" cy="12" r="9"/></svg>
+            </span>
+            <span class="hm-card-main">
+              <span class="hm-card-title">Quiz</span>
+              <span class="hm-card-sub">Khud ko test karo</span>
+            </span>
+            <span class="hm-card-arrow">›</span>
+          </button>
         </div>
 
-        <button type="button" class="hero-learn" data-page="learn">
-          <span class="hero-learn-top">
-            <span><strong>Continue learning</strong> · ${learnDone()} of ${learnTotal()} lessons</span>
-            <span class="hero-learn-arrow">›</span>
+        <div class="hm-pair">
+          <button type="button" class="hm-card" id="hmCompare">
+            <span class="hm-card-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 8h14M5 8l-2 6h4zM19 8l-2 6h4z"/></svg>
+            </span>
+            <span class="hm-card-main">
+              <span class="hm-card-title">Compare</span>
+              <span class="hm-card-sub">2-3 options</span>
+            </span>
+            <span class="hm-card-arrow">›</span>
+          </button>
+          <button type="button" class="hm-card" id="hmGovRates">
+            <span class="hm-card-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 12 4l9 6"/><path d="M5 10v9h14v-9"/><path d="M9 19v-5h6v5"/></svg>
+            </span>
+            <span class="hm-card-main">
+              <span class="hm-card-title">Govt Rates</span>
+              <span class="hm-card-sub">PPF, SSY, NSC</span>
+            </span>
+            <span class="hm-card-arrow">›</span>
+          </button>
+        </div>
+
+        <div class="hm-pair">
+          <button type="button" class="hm-card" id="hmBills">
+            <span class="hm-card-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg>
+            </span>
+            <span class="hm-card-main">
+              <span class="hm-card-title">Bills</span>
+              <span class="hm-card-sub">Bill bharo, track karo</span>
+            </span>
+            <span class="hm-card-arrow">›</span>
+          </button>
+          <button type="button" class="hm-card" id="hmTaxDates">
+            <span class="hm-card-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>
+            </span>
+            <span class="hm-card-main">
+              <span class="hm-card-title">Tax Dates</span>
+              <span class="hm-card-sub">Deadlines yaad rakho</span>
+            </span>
+            <span class="hm-card-arrow">›</span>
+          </button>
+        </div>
+
+        <div class="hm-card hm-card-wide" id="hmBestRates" role="button">
+          <span class="hm-card-ic">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V10M10 20V4M15 20v-7M20 20V8"/></svg>
           </span>
-          <span class="hero-learn-bar"><i style="width:${learnPct()}%"></i></span>
-        </button>
-      </div>
-
-
-
-
-      ${(() => {
-        const list = window.FHInsights ? window.FHInsights.top(2) : [];
-        if (!list.length) return '';
-        return `
-          <div class="tip-card">
-            <div class="tip-head">For you</div>
-            ${list.map((x, i) => `
-              <div class="tip-row tone-${x.tone}">
-                <div class="tip-title">${x.title}</div>
-                <div class="tip-body">${x.body}</div>
-                ${x.why ? `<div class="tip-why">${x.why}</div>` : ''}
-                <div class="tip-actions">
-                  <button type="button" class="tip-act" data-insight="${i}">${x.action.label} ›</button>
-                  <button type="button" class="tip-snooze" data-snooze="${x.id}">Snooze</button>
-                </div>
-              </div>
-            `).join('')}
-          </div>`;
-      })()}
-
-      <div class="home-section-head">
-        <span class="home-section-title">Quick tools</span>
-        <button type="button" class="home-section-link" id="openAllTools">All tools</button>
-      </div>
-      <div class="quick-tools">
-        ${quick.map((t) => {
-          const col = CAT_COLOR[t.category] || ['#0f766e', '#e6f4f1'];
-          return `
-            <button type="button" class="quick-tool" data-tool="${t.id}" style="--qt-bg:${col[1]};--qt-fg:${col[0]};">
-              <span class="quick-tool-box">${t.iconSVG}</span>
-              <span class="quick-tool-name">${t.shortLabel || t.name}</span>
-            </button>
-          `;
-        }).join('')}
-      </div>
-
-      ${window.FHUIArticles ? window.FHUIArticles.homeSection(10) : ''}
-      ${window.FHUIArticles ? `
-        <button type="button" class="home-more" id="artMoreBtn">
-          <span>More from the blog</span>
-          <span class="home-more-arrow">›</span>
-        </button>` : ''}
-
-      ${empty && !(window.FHInsights && window.FHInsights.top(1).length) ? `
-        <div class="calc-card">
-          <div class="empty-title">Your dashboard is empty</div>
-          <div class="empty-text" style="margin:6px 0 12px;">Two steps and this becomes your money dashboard.</div>
-          <button type="button" class="secondary-btn full-width" id="startHolding">1. Add your first holding</button>
-          <button type="button" class="secondary-btn full-width" id="startBudget" style="margin-top:8px;">2. Set up your budget</button>
+          <span class="hm-card-main">
+            <span class="hm-card-title">Best Rates</span>
+            <span class="hm-card-sub">FD aur savings compare karo</span>
+          </span>
+          <span class="hm-card-cta">Explore ›</span>
         </div>
-      ` : ''}
-
-      
-
-
-
+      </div>
     `;
 
-    const insightList = window.FHInsights ? window.FHInsights.top(2) : [];
-    container.querySelectorAll('[data-snooze]').forEach((b) => {
-      b.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (window.FHInsights && window.FHInsights.snooze) window.FHInsights.snooze(b.dataset.snooze);
-        render(container, opts);
-      });
-    });
-    container.querySelectorAll('[data-insight]').forEach((b) => {
-      b.addEventListener('click', () => {
-        const x = insightList[Number(b.dataset.insight)];
-        if (!x) return;
-        const a = x.action || {};
-        if (a.type === 'tool' && a.id) return onOpenTool(a.id);
-        if (a.type === 'bankRates') return onOpenBankRates ? onOpenBankRates() : null;
-        if (a.type === 'category' && opts.onOpenLearnCategory) return opts.onOpenLearnCategory(a.id);
-        if (a.type === 'page') {
-          const pg = a.page;
-          if (pg === 'holdings') return onOpenHoldings();
-          if (pg === 'numbers' || pg === 'numbers-form') return onEditNumbers();
-          if (pg === 'goals') return onOpenGoals();
-          if (pg === 'loans') return onOpenLoans();
-          if (pg === 'networth') return onOpenNetWorth();
-          if (pg === 'tools') return onGoTab ? onGoTab('tools') : null;
-          if (pg === 'learn') return onGoTab ? onGoTab('more') : null;
-        }
-      });
-    });
-
-    container.querySelectorAll('[data-page]').forEach((el) => {
-      el.addEventListener('click', () => {
-        const pg = el.dataset.page;
-        if (pg === 'holdings') onOpenHoldings();
-        else if (pg === 'numbers') onEditNumbers();
-        else if (pg === 'goals') onOpenGoals();
-        else if (pg === 'loans') onOpenLoans();
-        else if (pg === 'networth') onOpenNetWorth();
-        else if (pg === 'data') onOpenData();
-        else if (pg === 'favourites') onOpenFavourites();
-        else if (pg === 'reading') onOpenReading();
-        else if (pg === 'reminders') onOpenReminders();
-        else if (pg === 'mymoney' && opts.onOpenMyMoney) opts.onOpenMyMoney();
-        else if (pg === 'bank-rates' && onOpenBankRates) onOpenBankRates();
-        else if (pg === 'learn') { if (opts.onGoTab) opts.onGoTab('more'); }
-      });
-    });
-
-    const artMoreBtn = container.querySelector('#artMoreBtn');
-    if (artMoreBtn && opts.onOpenPicks) artMoreBtn.addEventListener('click', () => opts.onOpenPicks());
-
-    const artSeeAll = container.querySelector('#artSeeAll');
-    if (artSeeAll && opts.onOpenPicks) artSeeAll.addEventListener('click', () => opts.onOpenPicks());
-    container.querySelectorAll('[data-art]').forEach((b) => {
-      b.addEventListener('click', () => {
-        const list = window.FHUIArticles ? window.FHUIArticles.all() : [];
-        const a = list[Number(b.dataset.art)];
-        if (a && opts.onOpenPick) opts.onOpenPick(a.id);
-      });
-    });
-
-
-    container.querySelectorAll('[data-rates]').forEach((el) => {
-      el.addEventListener('click', () => {
-        const id = el.dataset.rates;
-        // bank-rates ka apna screen hai (tenure sort), baaki generic screen
-        if (id === 'bank-rates') {
-          if (onOpenBankRates) return onOpenBankRates();
-          return;
-        }
-        if (opts.onOpenRates) return opts.onOpenRates(id);
-      });
-    });
-
     container.querySelectorAll('[data-tool]').forEach((el) => {
-      el.addEventListener('click', () => onOpenTool(el.dataset.tool));
-    });
-
-    container.querySelectorAll('[data-article]').forEach((el) => {
-      el.addEventListener('click', () => onOpenArticle(el.dataset.article));
+      el.addEventListener('click', () => o.onOpenTool && o.onOpenTool(el.dataset.tool));
     });
 
     const eye = container.querySelector('#heroEye');
-    if (eye) eye.addEventListener('click', () => {
+    if (eye) eye.addEventListener('click', (e) => {
+      e.stopPropagation();
       window.FHStore.setMoneyHidden(!window.FHStore.moneyHidden());
       render(container, opts);
     });
 
+    const nwCard = container.querySelector('#hmNw');
+    if (nwCard) nwCard.addEventListener('click', () => { if (o.onOpenNetWorth) o.onOpenNetWorth(); });
 
+    const allTools = container.querySelector('#hmAllTools');
+    if (allTools) allTools.addEventListener('click', () => { if (o.onOpenTools) o.onOpenTools(); });
 
-    const sh = container.querySelector('#startHolding');
-    if (sh) sh.addEventListener('click', onAddHolding);
-    const sb = container.querySelector('#startBudget');
-    if (sb) sb.addEventListener('click', onEditNumbers);
-    const allTools = container.querySelector('#openAllTools');
-    if (allTools) allTools.addEventListener('click', () => { state_tools(); });
-    const openLearn = container.querySelector('#openLearn');
-    if (openLearn) openLearn.addEventListener('click', () => { state_learn(); });
+    const ratesBtn = container.querySelector('#hmRatesBtn');
+    if (ratesBtn) ratesBtn.addEventListener('click', (e) => { e.stopPropagation(); if (o.onOpenRates) o.onOpenRates(); });
+    const ratesCard = container.querySelector('#hmRates');
+    if (ratesCard) ratesCard.addEventListener('click', () => { if (o.onOpenRates) o.onOpenRates(); });
 
-    function state_tools() { if (opts.onOpenToolsSheet) opts.onOpenToolsSheet(); else if (opts.onGoTab) opts.onGoTab('tools'); }
-    function state_learn() { if (opts.onGoTab) opts.onGoTab('more'); }
+    const learnBtn = container.querySelector('#hmLearn');
+    if (learnBtn) learnBtn.addEventListener('click', () => { if (o.onOpenLearn) o.onOpenLearn(); });
+    const quizBtn = container.querySelector('#hmQuiz');
+    if (quizBtn) quizBtn.addEventListener('click', () => { if (o.onOpenQuiz) o.onOpenQuiz(); });
+    const cmpBtn = container.querySelector('#hmCompare');
+    if (cmpBtn) cmpBtn.addEventListener('click', () => { if (o.onOpenCompare) o.onOpenCompare(); });
+    const govBtn = container.querySelector('#hmGovRates');
+    if (govBtn) govBtn.addEventListener('click', () => { if (o.onOpenGovRates) o.onOpenGovRates(); });
+    const billsBtn = container.querySelector('#hmBills');
+    if (billsBtn) billsBtn.addEventListener('click', () => { if (o.onOpenBills) o.onOpenBills(); });
+    const taxBtn = container.querySelector('#hmTaxDates');
+    if (taxBtn) taxBtn.addEventListener('click', () => { if (o.onOpenTaxDates) o.onOpenTaxDates(); });
+    const bestBtn = container.querySelector('#hmBestRates');
+    if (bestBtn) bestBtn.addEventListener('click', () => { if (o.onOpenRates) o.onOpenRates(); });
   }
 
-  /* ---------------- holdings page ---------------- */
   function holdings(container, opts) {
     const list = window.FHStore.instruments();
     const sum = window.FHInstruments.summary(list);
